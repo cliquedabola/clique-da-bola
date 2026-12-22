@@ -1,0 +1,92 @@
+{
+ "source": "TheSportsDB",
+ "source_url": "https://www.thesportsdb.com",
+ "league": "Brasileirão Série A",
+ "league_id": "4351",
+ "live": false,
+ "note": "Dados da API gratuita TheSportsDB (limite de 30 requisições/min). Sem placar ao vivo: resultados e tabela refletem a última atualização da API. A chave gratuita retorna apenas os 5 primeiros colocados da tabela e poucos resultados recentes; nao completamos com dados inventados.",
+ "season": "2026",
+ "table_complete": false,
+ "generated_at": "2026-12-22T21:54:12.028152Z",
+ "table": [
+  {
+   "rank": 1,
+   "team": "Flamengo",
+   "played": 38,
+   "won": 24,
+   "drawn": 10,
+   "lost": 4,
+   "goals_for": 76,
+   "goals_against": 33,
+   "goal_diff": 43,
+   "points": 82,
+   "form": "DDDWW"
+  },
+  {
+   "rank": 2,
+   "team": "Palmeiras",
+   "played": 38,
+   "won": 21,
+   "drawn": 12,
+   "lost": 5,
+   "goals_for": 65,
+   "goals_against": 30,
+   "goal_diff": 35,
+   "points": 75,
+   "form": "DLDLW"
+  },
+  {
+   "rank": 3,
+   "team": "Cruzeiro",
+   "played": 38,
+   "won": 22,
+   "drawn": 6,
+   "lost": 10,
+   "goals_for": 63,
+   "goals_against": 52,
+   "goal_diff": 11,
+   "points": 72,
+   "form": "WWWWW"
+  },
+  {
+   "rank": 4,
+   "team": "Fluminense",
+   "played": 38,
+   "won": 18,
+   "drawn": 9,
+   "lost": 11,
+   "goals_for": 58,
+   "goals_against": 45,
+   "goal_diff": 13,
+   "points": 63,
+   "form": "LLWWW"
+  },
+  {
+   "rank": 5,
+   "team": "Bahia",
+   "played": 38,
+   "won": 16,
+   "drawn": 12,
+   "lost": 10,
+   "goals_for": 54,
+   "goals_against": 48,
+   "goal_diff": 6,
+   "points": 60,
+   "form": "WWLDL"
+  }
+ ],
+ "results": [
+  {
+   "home": "Vasco da Gama",
+   "away": "Vitória",
+   "home_score": 3,
+   "away_score": 0,
+   "round": 38,
+   "venue": "Estádio São Januário",
+   "date": "2026-12-03",
+   "kickoff_at": "2026-12-03T00:30:00Z",
+   "status": "FT"
+  }
+ ],
+ "upcoming": []
+}
