@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administração — Clique da Bola</title>
+<meta name="description" content="Painel de status do portal Clique da Bola: saúde das fontes, última atualização e atalhos de manutenção.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#063d20">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/config.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Voltar ao Clique da Bola">
+      <span><h1>Clique <span>da Bola</span></h1>
+      <p>Painel de status e administração</p></span>
+    </a>
+    <div class="top-actions"><a class="btn" href="./" style="text-decoration:none">← Voltar ao portal</a></div>
+  </div>
+</header>
+
+<main class="wrap" id="conteudo">
+  <div class="empty" id="config-warning" hidden style="text-align:left;margin-top:1rem">
+    ⚠️ <strong>Configuração pendente:</strong> edite <code>assets/config.js</code> e troque
+    <code>USUARIO/clique-da-bola</code> pelo seu repositório real no GitHub para os atalhos abaixo funcionarem.
+  </div>
+
+  <h2 class="section-title">Saúde do sistema</h2>
+  <div class="admin-cards">
+    <div class="admin-card"><div>Última atualização</div><div class="big" id="last-update" style="font-size:1.25rem">—</div></div>
+    <div class="admin-card"><div>Notícias publicadas</div><div class="big" id="news-count">—</div></div>
+    <div class="admin-card"><div>Fontes saudáveis</div><div class="big" id="sources-ok">—</div></div>
+    <div class="admin-card"><div>Frequência automática</div><div class="big" style="font-size:1.25rem">a cada 5 min</div>
+      <small>GitHub Actions (cron pode atrasar alguns minutos)</small></div>
+  </div>
+
+  <h2 class="section-title">Fontes de informação</h2>
+  <div class="table-box"><table>
+    <thead><tr><th scope="col" class="team">Fonte</th><th scope="col">Estado</th>
+      <th scope="col">Itens</th><th scope="col">Verificado em</th><th scope="col" class="team">Detalhe / erro</th></tr></thead>
+    <tbody id="sources-body"><tr><td colspan="5">Carregando…</td></tr></tbody>
+  </table></div>
+  <p class="legend">Fonte com erro não derruba o portal: as últimas notícias válidas dela são
+    preservadas e a próxima execução tenta de novo automaticamente (com retry).</p>
+
+  <h2 class="section-title">Últimas notícias publicadas</h2>
+  <ol id="recent-news"><li>Carregando…</li></ol>
+
+  <h2 class="section-title">Ações administrativas</h2>
+  <p class="lead">Este painel é <strong>somente leitura</strong>. Não há senha fake no frontend:
+    todas as ações abaixo acontecem no GitHub, protegidas pelo <strong>login real da sua conta
+    GitHub</strong> (a autenticação do repositório <code id="repo-name">USUARIO/clique-da-bola</code>).
+    Só quem tem acesso ao repositório consegue executar.</p>
+  <ul>
+    <li><a id="link-workflow" href="#" target="_blank" rel="noopener noreferrer">Rodar atualização manual agora</a>
+      — abra, clique em <strong>Run workflow</strong> (botão à direita) e confirme.</li>
+    <li><a id="link-actions" href="#" target="_blank" rel="noopener noreferrer">Ver histórico de execuções e erros</a>
+      — cada execução mostra o log do coletor por fonte.</li>
+    <li><a id="link-blocklist" href="#" target="_blank" rel="noopener noreferrer">Editar blocklist</a>
+      (<code>data/blocklist.json</code>) — bloquear links/títulos ou desativar uma fonte
+      (<code>sources_disabled</code>). Vale na próxima atualização.</li>
+    <li><a id="link-sources" href="#" target="_blank" rel="noopener noreferrer">Gerenciar fontes</a>
+      (<code>scripts/update.py</code>, lista <code>SOURCES</code>) — ativar/desativar feeds RSS.</li>
+    <li><a id="link-config" href="#" target="_blank" rel="noopener noreferrer">Editar configuração do site</a>
+      (<code>assets/config.js</code>) — nome do repositório usado nestes atalhos.</li>
+    <li><a id="link-settings-pages" href="#" target="_blank" rel="noopener noreferrer">Configurações do GitHub Pages</a>
+      — domínio, HTTPS e branch de publicação.</li>
+    <li><a id="link-repo" href="#" target="_blank" rel="noopener noreferrer">Abrir o repositório</a>
+      — código completo, README com instruções de manutenção.</li>
+  </ul>
+  <p class="lead">Para remover uma notícia específica: copie o link dela para
+    <code>links</code> na blocklist e rode a atualização manual. Para consumo dos limites
+    gratuitos: GitHub Actions em repositório público é gratuito; a TheSportsDB gratuita
+    permite 30 requisições/minuto e o coletor usa no máximo 4 por execução (a cada 5 min).</p>
+</main>
+
+<footer><div class="wrap">
+  <p>Clique da Bola — painel de status. Ações exigem login GitHub do dono do repositório.</p>
+</div></footer>
+<script src="assets/admin.js"></script>
+</body>
+</html>
