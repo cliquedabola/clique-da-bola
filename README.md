@@ -84,7 +84,7 @@ Você precisa de uma **conta gratuita no GitHub**. Depois:
    - Em "Build and deployment": Source = **Deploy from a branch**,
      Branch = **main**, pasta = **/ (root)** → **Save**
    - Em 1–2 minutos o site estará em
-     `https://SEU-jvffb2802.github.io/clique-da-bola/`
+     `https://jvffb2802.github.io/clique-da-bola/`
 
 5. **Ative e teste a automação**
    - Aba **Actions** → se aparecer um aviso, clique em
