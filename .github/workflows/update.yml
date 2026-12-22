@@ -1,0 +1,44 @@
+name: Atualizar Clique da Bola
+
+# Coleta noticias (RSS) + Brasileirao (TheSportsDB) a cada 5 minutos (menor intervalo do GitHub Actions) e
+# commita os JSONs em data/ somente se algo mudou. O GitHub Pages republica
+# o site automaticamente a cada commit na branch main.
+# Observacao: o cron do GitHub Actions pode atrasar alguns minutos em
+# horarios de pico e e desativado apos 60 dias sem atividade no repositorio
+# (os commits automaticos contam como atividade; se parar, reative na aba
+# Actions). Em repositorio PUBLICO, Actions e Pages sao gratuitos.
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-portal
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Coletar noticias e jogos
+        run: python3 scripts/update.py
+
+      - name: Publicar dados atualizados (somente se mudou)
+        run: |
+          git config user.name "Clique da Bola Bot"
+          git config user.email "actions@github.com"
+          git add data/news.json data/matches.json data/status.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou; nenhum commit necessario."
+          else
+            git commit -m "Atualizacao automatica $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
