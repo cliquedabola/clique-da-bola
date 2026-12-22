@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 # Troque USUARIO pelo seu usuario do GitHub apos publicar:
-Sitemap: https://USUARIO.github.io/clique-da-bola/sitemap.xml
+Sitemap: https://jvffb2802.github.io/clique-da-bola/sitemap.xml
