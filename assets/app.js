@@ -1,19 +1,38 @@
 "use strict";
-const CATEGORIES = [
-  ["ultimas", "Últimas"], ["brasileirao", "Brasileirão"],
-  ["mercado", "Mercado da Bola"], ["internacional", "Internacional"],
-  ["selecao", "Seleção"], ["copas", "Copas"],
+// Modulos do Menu, na ordem definida pelo portal (futebol brasileiro e Selecao)
+const MODULES = [
+  ["mercado", "Mercado da Bola"],
+  ["brasileirao-a", "Campeonato Brasileiro"],
+  ["brasileirao-b", "Campeonato Brasileiro B"],
+  ["brasileirao-c", "Campeonato Brasileiro C"],
+  ["brasileirao-d", "Campeonato Brasileiro D"],
+  ["estaduais", "Estaduais"],
+  ["libertadores", "Libertadores"],
+  ["sul-americana", "Sul-Americana"],
+  ["copas-estaduais", "Copas Estaduais"],
+  ["copa-do-brasil", "Copa do Brasil"],
+  ["ultimas", "Últimas Notícias"],
+  ["selecao", "Seleção Brasileira"],
 ];
-const CAT_LABEL = Object.fromEntries(CATEGORIES);
-const CLUB_LABEL = {
-  "flamengo":"Flamengo","palmeiras":"Palmeiras","corinthians":"Corinthians",
-  "sao-paulo":"São Paulo","santos":"Santos","gremio":"Grêmio",
-  "internacional":"Internacional","atletico-mg":"Atlético-MG","cruzeiro":"Cruzeiro",
-  "botafogo":"Botafogo","fluminense":"Fluminense","vasco":"Vasco","bahia":"Bahia",
-  "fortaleza":"Fortaleza","athletico-pr":"Athletico-PR","bragantino":"Bragantino",
-  "coritiba":"Coritiba","vitoria":"Vitória","ceara":"Ceará","sport":"Sport",
+const MODULE_LABEL = Object.fromEntries(MODULES);
+const CAT_LABEL = { ...MODULE_LABEL, "mundial": "Mundial de Clubes",
+  "supercopa": "Supercopa" };
+const MODULE_LEAD = {
+  "mercado": "Contratações, negociações, renovações e o vai e vem da janela de transferências dos clubes brasileiros.",
+  "brasileirao-a": "Notícias da Série A do Campeonato Brasileiro, com tabela, últimos resultados e próximos jogos.",
+  "brasileirao-b": "Notícias da Série B do Campeonato Brasileiro.",
+  "brasileirao-c": "Notícias da Série C do Campeonato Brasileiro.",
+  "brasileirao-d": "Notícias da Série D do Campeonato Brasileiro.",
+  "estaduais": "Os 27 campeonatos estaduais do Brasil: do Paulistão e do Carioca ao Acreano e ao Roraimense.",
+  "libertadores": "Clubes brasileiros na CONMEBOL Libertadores.",
+  "sul-americana": "Clubes brasileiros na CONMEBOL Sul-Americana.",
+  "copas-estaduais": "Copas estaduais e regionais: Copa Paulista, Copa do Nordeste, Copa Verde e outras.",
+  "copa-do-brasil": "Notícias da Copa do Brasil.",
+  "ultimas": "Todas as notícias de futebol brasileiro e da Seleção, classificadas automaticamente por módulo.",
+  "selecao": "Seleção Brasileira: próximos compromissos, convocações e notícias, conforme publicado pelas fontes.",
 };
-let NEWS = [], state = { cat: "ultimas", club: "", q: "" };
+const CLUB_LABEL = {"flamengo": "Flamengo", "palmeiras": "Palmeiras", "corinthians": "Corinthians", "sao-paulo": "São Paulo", "santos": "Santos", "gremio": "Grêmio", "internacional": "Internacional", "atletico-mg": "Atlético-MG", "cruzeiro": "Cruzeiro", "botafogo": "Botafogo", "fluminense": "Fluminense", "vasco": "Vasco", "bahia": "Bahia", "fortaleza": "Fortaleza", "athletico-pr": "Athletico-PR", "bragantino": "Bragantino", "coritiba": "Coritiba", "vitoria": "Vitória", "ceara": "Ceará", "sport": "Sport", "atletico-go": "Atlético-GO", "goias": "Goiás", "vila-nova": "Vila Nova", "america-mg": "América-MG", "ponte-preta": "Ponte Preta", "guarani": "Guarani", "botafogo-sp": "Botafogo-SP", "novorizontino": "Novorizontino", "mirassol": "Mirassol", "cuiaba": "Cuiabá", "juventude": "Juventude", "criciuma": "Criciúma", "chapecoense": "Chapecoense", "avai": "Avaí", "figueirense": "Figueirense", "paysandu": "Paysandu", "remo": "Remo", "amazonas": "Amazonas", "operario-pr": "Operário-PR", "crb": "CRB", "csa": "CSA", "nautico": "Náutico", "santa-cruz": "Santa Cruz", "abc": "ABC", "america-rn": "América-RN", "londrina": "Londrina", "maringa": "Maringá", "brusque": "Brusque", "ituano": "Ituano", "sao-bernardo": "São Bernardo", "ferroviaria": "Ferroviária", "botafogo-pb": "Botafogo-PB", "confianca": "Confiança", "noroeste": "Noroeste", "capivariano": "Capivariano", "treze": "Treze", "portuguesa": "Portuguesa", "portuguesa-santista": "Portuguesa Santista", "sao-caetano": "São Caetano", "santo-andre": "Santo André", "inter-de-limeira": "Inter de Limeira", "agua-santa": "Água Santa", "hercilio-luz": "Hercílio Luz", "ypiranga": "Ypiranga", "brasil-de-pelotas": "Brasil de Pelotas", "sampaio-correa": "Sampaio Corrêa", "ferroviario": "Ferroviário", "manaus": "Manaus", "volta-redonda": "Volta Redonda", "tombense": "Tombense", "athletic": "Athletic", "retro": "Retrô", "anapolis": "Anápolis", "caxias": "Caxias", "sao-jose-rs": "São José-RS", "floresta": "Floresta", "itabaiana": "Itabaiana", "marica": "Maricá", "goiatuba": "Goiatuba", "sergipe": "Sergipe", "santa-cruz-rn": "Santa Cruz-RN", "manauara": "Manauara"};
+let NEWS = [], state = { module: "ultimas", club: "", q: "" };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g,
@@ -45,9 +64,23 @@ function tagsHTML(item) {
   return tags.length ? `<div class="tags">${tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : "";
 }
 
+// Noticias antigas (sem module) sao mapeadas das categorias anteriores;
+// a coleta nova regrava tudo classificado em ate 5 minutos.
+function normalizeItem(item) {
+  if (item.module) return item;
+  const old = item.categories || [];
+  const map = { brasileirao: "brasileirao-a", mercado: "mercado",
+    selecao: "selecao" };
+  const categories = old.map((c) => map[c]).filter(Boolean);
+  return { ...item, module: categories[0] || "ultimas", categories };
+}
+function inModule(item, moduleId) {
+  return moduleId === "ultimas" || item.module === moduleId ||
+    (item.categories || []).includes(moduleId);
+}
 function filtered() {
   return NEWS.filter((item) => {
-    if (state.cat !== "ultimas" && !(item.categories || []).includes(state.cat)) return false;
+    if (!inModule(item, state.module)) return false;
     if (state.club && !(item.clubs || []).includes(state.club)) return false;
     if (state.q && !norm(item.title + " " + item.summary + " " + item.source).includes(norm(state.q))) return false;
     return true;
@@ -60,7 +93,11 @@ function renderNews() {
   $("#result-count").textContent = items.length
     ? `${items.length} notícia${items.length > 1 ? "s" : ""}` : "";
   if (!items.length) {
-    heroBox.innerHTML = ""; grid.innerHTML = ""; empty.hidden = false; return;
+    heroBox.innerHTML = ""; grid.innerHTML = ""; empty.hidden = false;
+    empty.textContent = state.module === "selecao"
+      ? "Nenhuma notícia da Seleção Brasileira no momento. Assim que houver convocação, compromisso ou notícia publicada pelas fontes, ela aparece aqui."
+      : `Nenhuma notícia de ${MODULE_LABEL[state.module]} no momento — pode ser recesso da competição ou filtro de clube/busca. O portal coleta notícias novas a cada 5 minutos.`;
+    return;
   }
   empty.hidden = true;
   const [first, ...rest] = items;
@@ -131,6 +168,62 @@ function renderMatches(data) {
     `${data.note || ""} Última coleta: ${fmtDate(data.generated_at)} (Brasília). Fonte: TheSportsDB.`;
 }
 
+function renderMenu() {
+  const list = $("#menu-list");
+  list.innerHTML = MODULES.map(([id, label]) => {
+    const count = NEWS.filter((item) => inModule(item, id)).length;
+    return `<li><button type="button" class="menu-item" data-module="${id}"
+      aria-current="${state.module === id ? "true" : "false"}">
+      <span>${label}</span>
+      <span class="menu-count" aria-label="${count} notícias">${count}</span>
+      <span class="menu-arrow" aria-hidden="true">›</span></button></li>`;
+  }).join("");
+}
+function selectModule(id) {
+  state.module = id;
+  $("#module-title").textContent = MODULE_LABEL[id];
+  $("#nav-module").textContent = MODULE_LABEL[id];
+  $("#module-lead").textContent = MODULE_LEAD[id];
+  $("#matches-section").hidden = !(id === "ultimas" || id === "brasileirao-a");
+  $("#selecao-note").hidden = id !== "selecao";
+  renderMenu();
+  renderNews();
+}
+function setMenu(open) {
+  const drawer = $("#drawer"), overlay = $("#drawer-overlay"), btn = $("#menu-btn");
+  drawer.classList.toggle("open", open);
+  overlay.hidden = !open;
+  btn.setAttribute("aria-expanded", String(open));
+  drawer.setAttribute("aria-hidden", String(!open));
+  if (open) $("#drawer-close").focus();
+  else btn.focus();
+}
+function initMenu() {
+  $("#menu-btn").addEventListener("click", () => setMenu(true));
+  $("#drawer-close").addEventListener("click", () => setMenu(false));
+  $("#drawer-overlay").addEventListener("click", () => setMenu(false));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && $("#drawer").classList.contains("open")) setMenu(false);
+  });
+  $("#menu-list").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-module]");
+    if (!btn) return;
+    selectModule(btn.dataset.module);
+    setMenu(false);
+    $("#conteudo").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+function renderClubFilter() {
+  const sel = $("#club-filter");
+  const present = [...new Set(NEWS.flatMap((i) => i.clubs || []))]
+    .filter((c) => CLUB_LABEL[c])
+    .sort((a, b) => CLUB_LABEL[a].localeCompare(CLUB_LABEL[b], "pt-BR"));
+  sel.innerHTML = `<option value="">Todos os clubes</option>` +
+    present.map((id) => `<option value="${id}">${CLUB_LABEL[id]}</option>`).join("");
+  sel.value = present.includes(state.club) ? state.club : "";
+  state.club = sel.value;
+}
+
 async function loadJSON(path) {
   const r = await fetch(path, { cache: "no-cache" });
   if (!r.ok) throw new Error(path + " HTTP " + r.status);
@@ -151,20 +244,9 @@ function initTheme() {
 
 async function init() {
   initTheme();
-  const nav = $("#cat-nav");
-  nav.innerHTML = CATEGORIES.map(([id, label]) =>
-    `<button type="button" class="chip" data-cat="${id}" aria-pressed="${id === "ultimas"}">${label}</button>`).join("");
-  nav.addEventListener("click", (e) => {
-    const btn = e.target.closest("[data-cat]");
-    if (!btn) return;
-    state.cat = btn.dataset.cat;
-    nav.querySelectorAll(".chip").forEach((c) =>
-      c.setAttribute("aria-pressed", String(c.dataset.cat === state.cat)));
-    renderNews();
-  });
+  initMenu();
+  renderMenu();
   const clubSel = $("#club-filter");
-  clubSel.innerHTML = `<option value="">Todos os clubes</option>` +
-    Object.entries(CLUB_LABEL).map(([id, label]) => `<option value="${id}">${label}</option>`).join("");
   clubSel.addEventListener("change", () => { state.club = clubSel.value; renderNews(); });
   $("#search-input").addEventListener("input", (e) => { state.q = e.target.value.trim(); renderNews(); });
 
@@ -178,7 +260,7 @@ async function loadData() {
   try {
     const [news, matches, status] = await Promise.allSettled([
       loadJSON("data/news.json"), loadJSON("data/matches.json"), loadJSON("data/status.json")]);
-    if (news.status === "fulfilled") { NEWS = news.value.items || []; renderNews(); }
+    if (news.status === "fulfilled") { NEWS = (news.value.items || []).map(normalizeItem); renderMenu(); renderClubFilter(); renderNews(); }
     else $("#news-empty").hidden = false;
     if (matches.status === "fulfilled") renderMatches(matches.value);
     const generated = (status.status === "fulfilled" && status.value.generated_at) ||
