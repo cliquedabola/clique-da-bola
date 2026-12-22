@@ -1,9 +1,204 @@
 {
- "generated_at": "2026-12-22T22:09:26.469203Z",
+ "generated_at": "2026-12-22T23:27:27.861567Z",
  "timezone": "America/Sao_Paulo",
- "count": 115,
+ "count": 122,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8cbfbef9e89f43b7",
+   "title": "Técnico do Mirassol, Mozart se envolve em acidente com caminhão no Paraná",
+   "summary": "Apesar da gravidade da colisão com um caminhão na BR-277, no Paraná, o técnico não sofreu ferimentos",
+   "link": "https://www.metropoles.com/esportes/tecnico-do-mirassol-mozart-se-envolve-em-acidente-com-caminhao-no-parana",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-22T23:22:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "mirassol"
+   ]
+  },
+  {
+   "id": "b1de2cb915bd79a4",
+   "title": "Juventude desiste da contratação do volante Rezende, ex-Bahia; entenda",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude desistiu da contratação do volante Júlio Rezende. Os exames de pré-temporada identificaram lesão que levaria de 60 a 90 dias para a recuperação. Rezende chegou a se apresentar na última…",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/22/juventude-desiste-da-contratacao-do-volante-rezende-ex-bahia-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:19:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "bahia",
+    "juventude"
+   ]
+  },
+  {
+   "id": "a7f7701428c63d63",
+   "title": "Com dois acessos à Série B, Michel Douglas projeta o terceiro pelo ASA",
+   "summary": "Michel Douglas, de cabeça, marca o quarto do ASA contra o Ivinhema O atacante Michel Douglas foi um dos destaques do acesso do ASA à Série C. De contrato renovado com o clube arapiraquense, ele projeta agora mais uma conquista: levar o Alvinegro novamente à…",
+   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/22/com-dois-acessos-a-serie-b-michel-douglas-projeta-o-terceiro-pelo-asa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:14:04Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": []
+  },
+  {
+   "id": "50e40254c6a71506",
+   "title": "Após um ano parado, Nathan chega ao Avaí apto fisicamente para o retorno aos gramados: \"Não deixei de treinar, me sinto bem\"",
+   "summary": "Avaí apresenta os primeiros reforços para 2027 O meia Nathan foi oficialmente apresentado pelo Avaí nesta terça-feira. O jogador de 30 anos chega ao Leão após um ano longe dos gramados por motivos pessoais, mas afirma que está preparado fisicamente para a…",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/22/mesmo-um-ano-parado-nathan-chega-ao-avai-apto-fisicamente-para-o-retorno-aos-gramados-nao-deixei-de-treinar-me-sinto-bem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:05:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "avai"
+   ]
+  },
+  {
+   "id": "e32637042e8ba992",
+   "title": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
+   "summary": "Central do Mercado: Ana Canhedo traz detalhes da renovação de Neymar com o Santos A chegada do técnico Rafael Guanaes \"acordou\" o São Paulo na busca por reforços. O Tricolor foi um dos principais destaques dessa terça-feira na Central do Mercado, ao…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/resumo-do-central-sao-paulo-quer-barletta-prioridades-de-seedorf-no-corinthians-e-bahia-busca-ex-rival.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:04:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "sao-paulo",
+    "santos",
+    "bahia"
+   ]
+  },
+  {
+   "id": "652148f83f0f145e",
+   "title": "Wander avalia equipes do futebol amazonense: \"Melhorou bastante a competitividade\"",
+   "summary": "Gavião pronto para 2027: Manaus apresenta elenco O meia-atacante Wander está de volta ao Manaus oito anos depois de sua primeira passagem pelo clube. Campeão amazonense em 2018 com a camisa do Gavião, o jogador avalia que o futebol da Região Norte ganhou…",
+   "link": "https://ge.globo.com/am/futebol/times/manaus/noticia/2026/12/22/wander-avalia-equipes-do-futebol-amazonense-melhorou-bastante-a-competitividade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:43:46Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": []
+  },
+  {
+   "id": "aed2956e2e6fb8ee",
+   "title": "Fluminense-PI disputa amistoso contra equipe sub-20 e faz pausa na preparação para o Natal",
+   "summary": "Técnico do Fluminense-PI, Édson Leivinha avalia pré-temporada do clube para 2027 O Fluminense-PI realizou um amistoso contra a equipe sub-20 nesta terça-feira, no Clube dos Comerciários, na zona Leste de Teresina. A atividade marcou o último compromisso do…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/22/fluminense-pi-disputa-amistoso-contra-equipe-sub-20-e-faz-pausa-na-preparacao-para-o-natal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:43:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ]
+  },
+  {
+   "id": "a95777bf8aab406d",
+   "title": "Mozart, técnico do Mirassol, sofre acidente de carro em rodovia do Paraná",
+   "summary": "Técnico Mozart sofre acidente no Paraná O técnico Mozart, recentemente anunciado pelo Mirassol, sofreu um acidente automobilístico, nesta terça-feira, no Paraná. Ele não se feriu. O carro que o treinador dirigia foi um dos veículos envolvidos em um…",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/22/mozart-tecnico-do-mirassol-sofre-acidente-de-carro-em-rodovia-do-parana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:38:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "mirassol"
+   ]
+  },
+  {
+   "id": "f21869c6a018df3b",
+   "title": "Cuiabá prevê orçamento de R$ 60 milhões para 2027 e mantém investimento elevado na base",
+   "summary": "Cuiabá planeja nova reformulação para 2027 O Cuiabá prevê um orçamento de R$ 60 milhões para a temporada 2027. O planejamento financeiro foi apresentado à Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF), dentro das exigências do Fair Play…",
+   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/22/cuiaba-preve-orcamento-de-r-60-milhoes-para-2027-e-mantem-investimento-elevado-na-base.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:28:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cuiaba"
+   ]
+  },
+  {
+   "id": "414c793b86d84ebe",
+   "title": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
+   "summary": "Veja as informações do Mercado da Bola do Corinthians Os jogadores do Corinthians não queriam se reapresentar no dia 26 de dezembro para iniciar a pré-temporada, como estava inicialmente previsto, devido aos constantes atrasos salariais. Nesta terça-feira, o…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-muda-data-da-reapresentacao-elenco-queria-voltar-so-em-2027-devido-a-atrasos-salariais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:26:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ]
+  },
+  {
+   "id": "010587ada78b46b3",
+   "title": "Luminense anuncia retorno de Tony Love para o Campeonato Maranhense de 2027",
+   "summary": "Luminense chega à segunda semana de pré-temporada em Paço do Lumiar O Luminense anunciou o retorno do atacante Tony Love para a disputa do Campeonato Maranhense de 2027. O jogador de 38 anos chega como mais uma opção para o setor ofensivo do Leão de Paço do…",
+   "link": "https://ge.globo.com/ma/futebol/times/luminense/noticia/2026/12/22/luminense-anuncia-retorno-de-tony-love-para-o-campeonato-maranhense-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:23:20Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": []
+  },
+  {
+   "id": "c88ca7880fa389e2",
+   "title": "Santa Cruz encaminha acerto com volante e negocia com mais um zagueiro",
+   "summary": "No mesmo dia, Santa Cruz perde goleiro e ganha outro O Santa Cruz espera o resultado dos exames médicos para assinar com o volante João Vitor, titular do Londrina na atual edição da Série B. O jogador já chegou no Recife e espera a aprovação nos testes para…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/22/santa-cruz-encaminha-acerto-com-volante-e-negocia-com-mais-um-zagueiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:18:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "londrina"
+   ]
+  },
+  {
+   "id": "a3a1775bf6b052e8",
+   "title": "Projeto usa IA para simular final entre Chapecoense e Atlético Nacional em homenagem às vítimas",
+   "summary": "Dez anos após a tragédia da Chapecoense , a inteligência artificial (IA) recriará a final da Copa Sul-Americana que a equipe brasileira nunca disputou contra o Atlético Nacional, da Colômbia , em um projeto que arrecadará fundos em apoio às famílias das…",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/projeto-usa-ia-para-simular-final-entre-chapecoense-e-atletico-nacional-em-homenagem-as-vitimas.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-22T22:04:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "chapecoense"
+   ]
+  },
   {
    "id": "43765b26b3bba321",
    "title": "Flamengo-PI anuncia zagueiro Ítalo Cutrim, ex-Ipojuca, para o Campeonato Piauiense 2027",
@@ -12,12 +207,12 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T22:02:35Z",
+   "module": "mercado",
    "categories": [
-    "mercado"
+    "mercado",
+    "estaduais"
    ],
-   "clubs": [
-    "flamengo"
-   ]
+   "clubs": []
   },
   {
    "id": "854b5223ca3ff6dc",
@@ -27,10 +222,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T22:00:13Z",
+   "module": "mercado",
    "categories": [
-    "mercado"
+    "mercado",
+    "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "vila-nova",
+    "noroeste"
+   ]
   },
   {
    "id": "b7db2c889f3c477a",
@@ -40,10 +240,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T22:00:01Z",
+   "module": "mercado",
    "categories": [
-    "mercado"
+    "mercado",
+    "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "ceara",
+    "nautico"
+   ]
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -56,7 +261,8 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [],
+   "module": "mercado"
   },
   {
    "id": "106d70ee5a8aeadc",
@@ -66,32 +272,13 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-22T21:59:57Z",
-   "categories": [],
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "santos"
-   ]
-  },
-  {
-   "id": "4a6926b5c593967d",
-   "title": "De Salah a avião particular: como foi 'força-tarefa' turca para fechar com Richarlison e superar concorrência",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17667613/salah-aviao-particular-como-foi-forca-tarefa-turca-fechar-richarlison-superar-concorrencia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:59:57Z",
-   "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "42791f764cee5a07",
-   "title": "Médico é condenado por morte de Maradona",
-   "summary": "Leopoldo Luque, médico particular de Maradona, foi condenado na Argentina",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17668539/maradona-morte-medico-condenado-prisao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:58:16Z",
-   "categories": [],
-   "clubs": []
+   ],
+   "module": "mercado"
   },
   {
    "id": "cf522695bf29d440",
@@ -104,33 +291,8 @@
    "categories": [],
    "clubs": [
     "vasco"
-   ]
-  },
-  {
-   "id": "014333feacf5102c",
-   "title": "City encerra apelação contra Premier League e deve conhecer decisão após condenação no início de 2027",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/manchester-city/artigo/_/id/17667847/city-encerra-apelacao-contra-premier-league-deve-conhecer-decisao-apos-condenacao-inicio-2027",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:54:20Z",
-   "categories": [
-    "internacional"
    ],
-   "clubs": []
-  },
-  {
-   "id": "07f76fc08e040e91",
-   "title": "Arsenal afundando United, show de Raphinha, Lazio voando e mais: o resumo da rodada do futebol pelo mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17659063/arsenal-afundando-manchester-united-show-raphinha-resumo-rodada-futebol-pelo-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:54:20Z",
-   "categories": [
-    "internacional"
-   ],
-   "clubs": []
+   "module": "ultimas"
   },
   {
    "id": "028fb9ca5b44bdd7",
@@ -140,7 +302,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:52:31Z",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "palmeiras"
    ]
@@ -153,6 +318,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:51:08Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "vasco"
@@ -166,7 +332,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:47:00Z",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": []
   },
   {
@@ -177,20 +346,12 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:46:30Z",
-   "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "bb6b77e20cb2a8de",
-   "title": "Bandeira do Atlético-MG que irritou esposa de Medina já foi utilizada em outro título brasileiro no surfe",
-   "summary": "\"Papai tá chegando com o troféu\", confira a comemoração de Miguel Pupo em Trestles O episódio envolvendo Gabriel Medina e a bandeira do Atlético-MG repercutiu nas redes sociais. Não é a primeira vez que essa situação aconteceu. Em setembro deste ano, o…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/bandeira-do-atletico-mg-que-irritou-esposa-de-medina-ja-foi-utilizada-em-outro-titulo-brasileiro-no-surfe.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T21:41:03Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
-    "atletico-mg"
+    "crb",
+    "confianca",
+    "sergipe"
    ]
   },
   {
@@ -201,7 +362,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:39:36Z",
-   "categories": [],
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
    "clubs": [
     "fortaleza"
    ]
@@ -214,13 +378,16 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-22T21:30:45Z",
-   "categories": [],
+   "categories": [
+    "estaduais"
+   ],
    "clubs": [
     "palmeiras",
     "corinthians",
     "sao-paulo",
     "santos"
-   ]
+   ],
+   "module": "estaduais"
   },
   {
    "id": "2a96d233ee2bbd55",
@@ -230,25 +397,13 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-22T21:27:57Z",
+   "module": "mercado",
    "categories": [
-    "internacional"
+    "mercado"
    ],
    "clubs": [
     "flamengo"
    ]
-  },
-  {
-   "id": "d7344b2d5f8bf29c",
-   "title": "Vini Jr. desabafa sobre episódios de racismo na Espanha: \"É horrível\"",
-   "summary": "Jogador do Real Madrid recorda episódio marcante no estádio do Valencia, em 2023, e reforça compromisso na luta por igualdade",
-   "link": "https://www.metropoles.com/esportes/vini-jr-desabafa-sobre-episodios-de-racismo-na-espanha-e-horrivel",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-22T21:25:48Z",
-   "categories": [
-    "internacional"
-   ],
-   "clubs": []
   },
   {
    "id": "1f74f47fbf486ce3",
@@ -258,6 +413,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:17:26Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -273,8 +429,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:04:23Z",
-   "categories": [],
-   "clubs": []
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "manauara"
+   ]
   },
   {
    "id": "ec89ca973fa0dd0f",
@@ -285,11 +446,12 @@
    "source_id": "metropoles",
    "published_at": "2026-12-22T21:02:55Z",
    "categories": [
-    "internacional"
+    "mercado"
    ],
    "clubs": [
     "flamengo"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "fce101c7d7372376",
@@ -304,7 +466,8 @@
    ],
    "clubs": [
     "santos"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "29e0e699b508b395",
@@ -315,11 +478,12 @@
    "source_id": "espn",
    "published_at": "2026-12-22T21:02:41Z",
    "categories": [
-    "copas"
+    "libertadores"
    ],
    "clubs": [
     "santos"
-   ]
+   ],
+   "module": "libertadores"
   },
   {
    "id": "2f2d652a65cc36da",
@@ -329,6 +493,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T21:01:38Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -344,6 +509,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:44:19Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -357,10 +523,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:39:22Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "crb"
+   ]
   },
   {
    "id": "89a25b5a29398195",
@@ -370,6 +539,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:39:04Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "palmeiras"
@@ -383,6 +553,7 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-22T20:26:19Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -399,9 +570,9 @@
    "source": "Agência Brasil — Esportes",
    "source_id": "agencia-brasil",
    "published_at": "2026-12-22T20:25:00Z",
+   "module": "ultimas",
    "categories": [
-    "copas",
-    "selecao"
+    "supercopa"
    ],
    "clubs": [
     "flamengo",
@@ -416,8 +587,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:24:41Z",
+   "module": "mercado",
    "categories": [
-    "mercado"
+    "mercado",
+    "estaduais"
    ],
    "clubs": []
   },
@@ -429,10 +602,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:22:07Z",
+   "module": "mercado",
    "categories": [
-    "mercado"
+    "mercado",
+    "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "treze"
+   ]
   },
   {
    "id": "c7b535ef4e4b0f4f",
@@ -442,7 +619,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:19:16Z",
-   "categories": [],
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
    "clubs": [
     "sport"
    ]
@@ -455,8 +635,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:17:08Z",
-   "categories": [],
-   "clubs": []
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "ferroviaria"
+   ]
   },
   {
    "id": "d4f6762964d0957f",
@@ -466,6 +651,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:17:00Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": []
   },
@@ -477,9 +663,8 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:16:07Z",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "vasco"
    ]
@@ -492,9 +677,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:07:22Z",
+   "module": "mercado",
    "categories": [
-    "mercado",
-    "copas"
+    "mercado"
    ],
    "clubs": [
     "corinthians"
@@ -508,10 +693,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:06:09Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "novorizontino",
+    "nautico",
+    "londrina"
+   ]
   },
   {
    "id": "6c5e6245d726f15c",
@@ -521,12 +711,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:05:47Z",
+   "module": "mercado",
    "categories": [
     "mercado",
-    "brasileirao"
+    "brasileirao-b"
    ],
    "clubs": [
-    "cruzeiro"
+    "cruzeiro",
+    "capivariano"
    ]
   },
   {
@@ -537,7 +729,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T20:01:03Z",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "flamengo"
    ]
@@ -550,8 +745,8 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:58:51Z",
+   "module": "selecao",
    "categories": [
-    "mercado",
     "selecao"
    ],
    "clubs": [
@@ -566,7 +761,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:50:19Z",
-   "categories": [],
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
    "clubs": []
   },
   {
@@ -577,6 +775,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:48:19Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "corinthians"
@@ -590,11 +789,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:46:50Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "athletico-pr"
+    "vasco",
+    "athletico-pr",
+    "vila-nova",
+    "novorizontino"
    ]
   },
   {
@@ -605,10 +808,13 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-22T19:46:37Z",
-   "categories": [],
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "botafogo"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "598c5c72e14edfdb",
@@ -621,7 +827,8 @@
    "categories": [],
    "clubs": [
     "botafogo"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "1a9b04e5cf0116d4",
@@ -631,6 +838,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:44:43Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "fluminense"
@@ -644,11 +852,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:43:36Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "athletico-pr"
+    "athletico-pr",
+    "vila-nova"
    ]
   },
   {
@@ -659,8 +869,11 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:43:08Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "criciuma"
+   ]
   },
   {
    "id": "8e61995a720f795e",
@@ -675,7 +888,8 @@
    ],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "a3938cbb0a3fd30b",
@@ -685,7 +899,10 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-22T19:42:14Z",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "corinthians"
    ]
@@ -698,8 +915,11 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:37:43Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "sergipe"
+   ]
   },
   {
    "id": "dc410660c1fe77e9",
@@ -709,21 +929,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:30:16Z",
-   "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "231104d85537df1d",
-   "title": "Al-Ahli x Al-Nassr - Supercopa da Arábia Saudita 2026 - globoesporte.com",
-   "summary": "Supercopa da Arábia Saudita 2026 no globoesporte.com - acompanhe tudo sobre Al-Ahli x Al-Nassr: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/jogo/23-12-2026/ah-ahli-arabia-al-nassr-sau.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:20:51Z",
+   "module": "mercado",
    "categories": [
-    "copas"
+    "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "guarani"
+   ]
   },
   {
    "id": "6a3e1af3f5adc183",
@@ -733,9 +945,8 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:19:08Z",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "sao-paulo"
    ]
@@ -748,10 +959,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:15:10Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "amazonas"
+   ]
   },
   {
    "id": "e2eb5a3101aafacd",
@@ -761,6 +975,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:14:24Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "fluminense"
@@ -774,10 +989,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:14:11Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "csa"
+   ]
   },
   {
    "id": "70e8cbed5eebc3f1",
@@ -787,6 +1005,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:07:57Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -795,16 +1014,15 @@
    ]
   },
   {
-   "id": "76cafa90a0dd4962",
-   "title": "Pai de Lamine Yamal ganha bolada de R$ 384 mil na loteria espanhola",
-   "summary": "Mounir Nasraoui foi contemplado com o quinto prêmio do sorteio e comemorou a conquista nas redes sociais",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/pai-de-lamine-yamal-ganha-bolada-de-r-384-mil-na-loteria-espanhola/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T19:05:22Z",
-   "categories": [
-    "internacional"
-   ],
+   "id": "863c6a84add99698",
+   "title": "Os novos tempos do futebol",
+   "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/tostao/2026/12/os-novos-tempos-do-futebol.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-22T19:05:00Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": []
   },
   {
@@ -815,9 +1033,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:02:32Z",
-   "categories": [],
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
    "clubs": [
-    "botafogo"
+    "botafogo",
+    "botafogo-sp"
    ]
   },
   {
@@ -828,6 +1050,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T19:01:46Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -843,10 +1066,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:59:57Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "internacional",
+    "crb"
+   ]
   },
   {
    "id": "35612651398e632b",
@@ -856,11 +1083,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:56:16Z",
+   "module": "estaduais",
    "categories": [
-    "mercado"
+    "estaduais"
    ],
    "clubs": [
-    "santos"
+    "santos",
+    "cruzeiro",
+    "guarani"
    ]
   },
   {
@@ -871,8 +1101,12 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:54:38Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "abc",
+    "santa-cruz-rn"
+   ]
   },
   {
    "id": "b6b6c686c70101ba",
@@ -882,6 +1116,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:44:01Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "palmeiras"
@@ -895,6 +1130,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:43:35Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "ceara"
@@ -908,8 +1144,11 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:39:26Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "america-rn"
+   ]
   },
   {
    "id": "b8fe644d50a1651e",
@@ -919,21 +1158,12 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:39:20Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "933e8f81213c6dbc",
-   "title": "Imprensa internacional repercute condenações no caso Maradona: “Deixado para morrer”",
-   "summary": "Jornais destacaram falhas no tratamento do ídolo argentino; principal diário esportivo do país afirmou que equipe médica deixou Maradona \"para morrer\"",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/imprensa-internacional-repercute-condenacoes-no-caso-maradona-deixado-para-morrer/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T18:39:15Z",
-   "categories": [
-    "internacional"
-   ],
-   "clubs": []
+   "clubs": [
+    "avai",
+    "hercilio-luz"
+   ]
   },
   {
    "id": "286ca52368fd3203",
@@ -943,10 +1173,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:38:54Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "novorizontino",
+    "mirassol"
+   ]
   },
   {
    "id": "8d406a0ced5c1b2f",
@@ -956,11 +1190,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:37:50Z",
+   "module": "mercado",
    "categories": [
-    "mercado",
-    "selecao"
+    "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "ponte-preta"
+   ]
   },
   {
    "id": "d0304a6d8a0b55fc",
@@ -970,10 +1206,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:27:28Z",
+   "module": "copas-estaduais",
    "categories": [
-    "copas"
+    "copas-estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze"
+   ]
   },
   {
    "id": "d7c71e55d5aa6fcc",
@@ -983,6 +1224,7 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-22T18:16:30Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "corinthians"
@@ -996,8 +1238,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:12:36Z",
+   "module": "estaduais",
    "categories": [
-    "mercado"
+    "estaduais"
    ],
    "clubs": [
     "bragantino"
@@ -1011,25 +1254,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T18:03:58Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "gremio"
+    "gremio",
+    "bahia"
    ]
-  },
-  {
-   "id": "ebc24dd2ec4bdbd1",
-   "title": "Após 90 anos, Manchester United passará o Natal na lanterna do Campeonato Inglês",
-   "summary": "Torcedores do United tentam impedir saída do ônibus do time para jogo da Premier League A crise em Old Trafford atingiu uma marca histórica e indigesta no último fim de semana. Com a derrota por 3 a 2 para o Arsenal, no domingo, no Emirates Stadium, pela 16ª…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/apos-90-anos-manchester-united-passara-o-natal-na-lanterna-do-campeonato-ingles.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:01:11Z",
-   "categories": [
-    "internacional"
-   ],
-   "clubs": []
   },
   {
    "id": "965c32d412463218",
@@ -1039,11 +1271,12 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:54:11Z",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "corinthians"
+    "corinthians",
+    "cruzeiro",
+    "cuiaba"
    ]
   },
   {
@@ -1054,8 +1287,15 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:51:58Z",
-   "categories": [],
-   "clubs": []
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ceara",
+    "sport",
+    "america-rn"
+   ]
   },
   {
    "id": "cd5d5490a1d8de76",
@@ -1065,10 +1305,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:47:57Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "internacional",
+    "goias"
+   ]
   },
   {
    "id": "e8ddfcc792929b38",
@@ -1078,9 +1322,8 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:44:49Z",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "corinthians"
    ]
@@ -1093,8 +1336,11 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:31:08Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "hercilio-luz"
+   ]
   },
   {
    "id": "8610df6aa373b265",
@@ -1104,9 +1350,11 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:31:07Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santos"
+    "santos",
+    "portuguesa-santista"
    ]
   },
   {
@@ -1117,11 +1365,29 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:27:45Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
     "palmeiras"
+   ]
+  },
+  {
+   "id": "9c8de3827bbccaf6",
+   "title": "Copa Brasil Feminina de vôlei 2027 tem os confrontos das quartas definidos; veja horários e datas",
+   "summary": "Brusque 0 x 3 Sesc Flamengo | Melhores Momentos | Superliga Feminina de Vôlei 2026/27 Com o fim do primeiro turno da Superliga Feminina, os oito melhores times da tabela vão disputar o título da Copa Brasil de Vôlei de 2027. Com todos os confrontos das…",
+   "link": "https://ge.globo.com/volei/noticia/2026/12/22/copa-brasil-feminina-de-volei-2027-tem-os-confrontos-das-quartas-definidos-veja-horarios-e-datas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T17:24:51Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "flamengo",
+    "brusque"
    ]
   },
   {
@@ -1135,7 +1401,8 @@
    "categories": [],
    "clubs": [
     "fluminense"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "067b30158e3d4e33",
@@ -1145,6 +1412,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:19:17Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -1160,27 +1428,16 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-22T17:17:53Z",
-   "categories": [],
+   "categories": [
+    "estaduais"
+   ],
    "clubs": [
     "palmeiras",
     "corinthians",
     "sao-paulo",
     "santos"
-   ]
-  },
-  {
-   "id": "76d4cd509d3933aa",
-   "title": "Manchester United faz contato por Éder Militão, mas Real Madrid descarta saída",
-   "summary": "La Coruña 0 x 3 Real Madrid | Melhores momentos | 17ª rodada | Campeonato Espanhol 26/27 No mercado em busca de reforços, o Manchester United demonstrou interesse em Éder Militão e fez uma consulta sobre a situação do zagueiro. O ge apurou que o Real Madrid…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/manchester-united-faz-consulta-por-militao-mas-real-madrid-descarta-saida.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:15:09Z",
-   "categories": [
-    "mercado",
-    "internacional"
    ],
-   "clubs": []
+   "module": "estaduais"
   },
   {
    "id": "2bc6cf06aabdb6b4",
@@ -1191,12 +1448,13 @@
    "source_id": "cnn",
    "published_at": "2026-12-22T17:11:21Z",
    "categories": [
-    "copas"
+    "supercopa"
    ],
    "clubs": [
     "flamengo",
     "palmeiras"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "b976f75ec7308c03",
@@ -1206,6 +1464,7 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:07:52Z",
+   "module": "mercado",
    "categories": [
     "mercado"
    ],
@@ -1224,7 +1483,8 @@
    "categories": [],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "4395bc070ff05650",
@@ -1234,21 +1494,14 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:07:29Z",
-   "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "2e34448941cfe2a4",
-   "title": "Máquina de gols de Flick ameaça recorde de quase 100 anos com Raphinha e Gabriel Jesus",
-   "summary": "Málaga 0 x 6 Barcelona | Melhores momentos | 16ª rodada | Campeonato Espanhol 2026/2027 O Barcelona encerrou sua participação em 2026 com números que desafiam a lógica do futebol moderno. Ao vencer a Real Sociedad por 3 a 0, no último sábado, a equipe…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/maquina-de-gols-de-flick-ameaca-recorde-de-quase-100-anos-com-raphinha-e-gabriel-jesus.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:02:59Z",
+   "module": "copas-estaduais",
    "categories": [
-    "internacional"
+    "copas-estaduais",
+    "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "sao-paulo"
+   ]
   },
   {
    "id": "ed57b8e565aaf1f0",
@@ -1258,8 +1511,28 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T17:01:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ituano",
+    "capivariano"
+   ]
+  },
+  {
+   "id": "07a243713b699d15",
+   "title": "Quem é quem na equipe médica condenada pela morte de Maradona",
+   "summary": "Um médico de confiança, um especialista em dependência química para desintoxicar Diego Maradona , um coordenador de enfermagem que não o viu uma única vez: estes são os profissionais da saúde considerados culpados pela morte da lenda do futebol argentino .…",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/quem-e-quem-na-equipe-medica-condenada-pela-morte-de-maradona.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-22T17:01:00Z",
+   "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "confianca"
+   ]
   },
   {
    "id": "17b0ffa18c44333c",
@@ -1270,13 +1543,13 @@
    "source_id": "ge",
    "published_at": "2026-12-22T17:00:00Z",
    "categories": [
-    "mercado",
-    "copas",
-    "internacional"
+    "mercado"
    ],
    "clubs": [
-    "santos"
-   ]
+    "santos",
+    "avai"
+   ],
+   "module": "mercado"
   },
   {
    "id": "0384c4c80ca3d7af",
@@ -1292,7 +1565,8 @@
    "clubs": [
     "sao-paulo",
     "sport"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "1d7861b4fa2f2c3c",
@@ -1302,19 +1576,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T16:55:50Z",
-   "categories": [],
-   "clubs": []
-  },
-  {
-   "id": "610017cbf8aabac9",
-   "title": "Imprensa internacional repercute condenações no caso Maradona: \"Sua morte era evitável\"",
-   "summary": "Morte de Maradona segue cercada de polêmicas com investigação e partilha de herança Mais de seis anos depois da morte de Diego Maradona, a condenação de seis profissionais de saúde responsáveis pelos cuidados do ídolo argentino ganhou destaque na imprensa…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/imprensa-internacional-repercute-condenacoes-no-caso-maradona-sua-morte-era-evitavel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:49:55Z",
-   "categories": [],
-   "clubs": []
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "abc"
+   ],
+   "module": "estaduais"
   },
   {
    "id": "0dad0ec6659acabd",
@@ -1325,13 +1593,13 @@
    "source_id": "ge",
    "published_at": "2026-12-22T16:39:59Z",
    "categories": [
-    "copas",
-    "selecao"
+    "supercopa"
    ],
    "clubs": [
     "flamengo",
     "palmeiras"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "f89bb82e31115847",
@@ -1344,7 +1612,10 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "internacional"
+   ],
+   "module": "mercado"
   },
   {
    "id": "25f7e68659f094c3",
@@ -1358,8 +1629,10 @@
     "mercado"
    ],
    "clubs": [
-    "vasco"
-   ]
+    "vasco",
+    "mirassol"
+   ],
+   "module": "mercado"
   },
   {
    "id": "32b28ade2a022272",
@@ -1369,8 +1642,13 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-22T16:24:29Z",
-   "categories": [],
-   "clubs": []
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "america-rn"
+   ],
+   "module": "estaduais"
   },
   {
    "id": "5727088568b1b885",
@@ -1383,7 +1661,8 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [],
+   "module": "mercado"
   },
   {
    "id": "6bae10fa827c5645",
@@ -1396,7 +1675,8 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [],
+   "module": "mercado"
   },
   {
    "id": "f479a956b4db17b5",
@@ -1407,11 +1687,12 @@
    "source_id": "ge",
    "published_at": "2026-12-22T16:17:45Z",
    "categories": [
-    "copas"
+    "mercado"
    ],
    "clubs": [
     "athletico-pr"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "1b0a4f264402d0fd",
@@ -1424,7 +1705,8 @@
    "categories": [],
    "clubs": [
     "flamengo"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "650d17bb54f45511",
@@ -1437,7 +1719,8 @@
    "categories": [],
    "clubs": [
     "flamengo"
-   ]
+   ],
+   "module": "ultimas"
   },
   {
    "id": "0f68bd885a3479b8",
@@ -1448,7 +1731,10 @@
    "source_id": "espn",
    "published_at": "2026-12-22T01:13:41Z",
    "categories": [],
-   "clubs": []
+   "clubs": [
+    "flamengo"
+   ],
+   "module": "ultimas"
   },
   {
    "id": "9059829ddef22871",
@@ -1461,7 +1747,24 @@
    "categories": [
     "selecao"
    ],
-   "clubs": []
+   "clubs": [],
+   "module": "selecao"
+  },
+  {
+   "id": "e79f1448a2b26aa5",
+   "title": "Neymar renova com o Santos até o fim de 2027",
+   "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/neymar-renova-com-o-santos-ate-o-fim-de-2027.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-22T00:16:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ]
   },
   {
    "id": "150821e28ca81786",
@@ -1476,7 +1779,8 @@
    ],
    "clubs": [
     "gremio"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "82921ba6904c8914",
@@ -1487,12 +1791,13 @@
    "source_id": "espn",
    "published_at": "2026-12-21T19:08:11Z",
    "categories": [
-    "internacional"
+    "mercado"
    ],
    "clubs": [
     "palmeiras",
     "gremio"
-   ]
+   ],
+   "module": "mercado"
   },
   {
    "id": "8afcf1bb56fe7741",
@@ -1502,11 +1807,40 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-21T19:08:11Z",
-   "categories": [],
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "flamengo",
     "gremio"
-   ]
+   ],
+   "module": "mercado"
+  },
+  {
+   "id": "d5cd76f0f6801d34",
+   "title": "Federação da Índia deve R$ 32 milhões à CBF e às entidades do Uruguai e do Panamá",
+   "summary": "A Federação Indiana de Futebol (AIFF) deve US$ 5,6 milhões (R$ 31,8 milhões na cotação atual) referentes a três amistosos internacionais que o país sediou entre setembro e outubro contra as seleções de Brasil , Uruguai e Panamá . Leia mais (12/21/2026 - 15h56)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/federacao-da-india-deve-r-32-milhoes-a-cbf-e-as-entidades-do-uruguai-e-do-panama.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-21T18:56:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": []
+  },
+  {
+   "id": "3679c37e3d4dbd8e",
+   "title": "Fifa abre terceira fase de venda de ingressos para Copa feminina no Brasil",
+   "summary": "A Fifa (Federação Internacional de Futebol ) abriu nesta segunda-feira (21) a terceira fase de venda de ingressos para a Copa do Mundo feminina de 2027, que será disputada no Brasil. Leia mais (12/21/2026 - 12h15)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/fifa-abre-terceira-fase-de-venda-da-ingressos-para-copa-feminina-no-brasil.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-21T15:15:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": []
   },
   {
    "id": "29131e2a48a8b40d",
@@ -1516,24 +1850,14 @@
    "source": "Folha de S.Paulo — Esporte",
    "source_id": "folha",
    "published_at": "2026-12-20T20:40:00Z",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ]
-  },
-  {
-   "id": "dfc11816f59f305c",
-   "title": "Lucas Pinheiro Braathen alcança sexta vitória na Copa do Mundo de esqui alpino",
-   "summary": "Lucas Pinheiro Braathen consolidou sua liderança na classificação geral da Copa do Mundo ao conquistar, neste domingo (20), sua sexta vitória na temporada de inverno, vencendo a prova de slalom gigante em Alta Badia, na Itália . Leia mais (12/20/2026 - 12h00)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/lucas-pinheiro-braathen-alcanca-sexta-vitoria-na-copa-do-mundo-de-esqui-alpino.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-20T15:00:00Z",
+   "module": "estaduais",
    "categories": [
-    "copas"
+    "estaduais"
    ],
    "clubs": [
-    "vitoria"
+    "palmeiras",
+    "vitoria",
+    "ferroviaria"
    ]
   },
   {
@@ -1544,10 +1868,39 @@
    "source": "Folha de S.Paulo — Esporte",
    "source_id": "folha",
    "published_at": "2026-12-18T20:48:00Z",
+   "module": "ultimas",
    "categories": [],
    "clubs": [
     "corinthians"
    ]
+  },
+  {
+   "id": "2f8117a107982dc9",
+   "title": "Após saída de Vasseur, Ferrari perde seu engenheiro-chefe",
+   "summary": "A Ferrari anunciou nesta sexta-feira (18) a saída de seu engenheiro-chefe de corrida, o italiano Matteo Togninalli. A mudança acontece dias após a saída do diretor da equipe de Fórmula 1 , o francês Frédéric Vasseur. Leia mais (12/18/2026 - 15h59)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/apos-saida-de-vasseur-ferrari-perde-seu-engenheiro-chefe.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-18T18:59:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": []
+  },
+  {
+   "id": "62542f03cb15e609",
+   "title": "É exagero midiático considerar campeão mundial o vencedor da Copa Intercontinental?",
+   "summary": "Tostão definiu como \"exagero midiático\" afirmar que o vencedor da Copa Intercontinental é campeão do mundo. Leia mais (12/17/2026 - 23h05)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/e-exagero-midiatico-considerar-o-vencedor-da-copa-intercontinental-campeao-mundial.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-18T02:05:00Z",
+   "module": "ultimas",
+   "categories": [
+    "mundial"
+   ],
+   "clubs": []
   }
  ]
 }
