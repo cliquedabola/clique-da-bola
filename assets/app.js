@@ -33,6 +33,7 @@ const MODULE_LEAD = {
 };
 const CLUB_LABEL = {"flamengo": "Flamengo", "palmeiras": "Palmeiras", "corinthians": "Corinthians", "sao-paulo": "São Paulo", "santos": "Santos", "gremio": "Grêmio", "internacional": "Internacional", "atletico-mg": "Atlético-MG", "cruzeiro": "Cruzeiro", "botafogo": "Botafogo", "fluminense": "Fluminense", "vasco": "Vasco", "bahia": "Bahia", "fortaleza": "Fortaleza", "athletico-pr": "Athletico-PR", "bragantino": "Bragantino", "coritiba": "Coritiba", "vitoria": "Vitória", "ceara": "Ceará", "sport": "Sport", "atletico-go": "Atlético-GO", "goias": "Goiás", "vila-nova": "Vila Nova", "america-mg": "América-MG", "ponte-preta": "Ponte Preta", "guarani": "Guarani", "botafogo-sp": "Botafogo-SP", "novorizontino": "Novorizontino", "mirassol": "Mirassol", "cuiaba": "Cuiabá", "juventude": "Juventude", "criciuma": "Criciúma", "chapecoense": "Chapecoense", "avai": "Avaí", "figueirense": "Figueirense", "paysandu": "Paysandu", "remo": "Remo", "amazonas": "Amazonas", "operario-pr": "Operário-PR", "crb": "CRB", "csa": "CSA", "nautico": "Náutico", "santa-cruz": "Santa Cruz", "abc": "ABC", "america-rn": "América-RN", "londrina": "Londrina", "maringa": "Maringá", "brusque": "Brusque", "ituano": "Ituano", "sao-bernardo": "São Bernardo", "ferroviaria": "Ferroviária", "botafogo-pb": "Botafogo-PB", "confianca": "Confiança", "noroeste": "Noroeste", "capivariano": "Capivariano", "treze": "Treze", "portuguesa": "Portuguesa", "portuguesa-santista": "Portuguesa Santista", "sao-caetano": "São Caetano", "santo-andre": "Santo André", "inter-de-limeira": "Inter de Limeira", "agua-santa": "Água Santa", "hercilio-luz": "Hercílio Luz", "ypiranga": "Ypiranga", "brasil-de-pelotas": "Brasil de Pelotas", "sampaio-correa": "Sampaio Corrêa", "ferroviario": "Ferroviário", "manaus": "Manaus", "volta-redonda": "Volta Redonda", "tombense": "Tombense", "athletic": "Athletic", "retro": "Retrô", "anapolis": "Anápolis", "caxias": "Caxias", "sao-jose-rs": "São José-RS", "floresta": "Floresta", "itabaiana": "Itabaiana", "marica": "Maricá", "goiatuba": "Goiatuba", "sergipe": "Sergipe", "santa-cruz-rn": "Santa Cruz-RN", "manauara": "Manauara"};
 let NEWS = [], state = { module: "ultimas", club: "", q: "" };
+let lastGenerated = null, lastChecked = null; // coleta (servidor) x verificacao (pagina)
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g,
@@ -44,6 +45,24 @@ function fmtDate(iso) {
   if (isNaN(d)) return "";
   return new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo",
     day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(d);
+}
+function fmtTime(date) {
+  return new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo",
+    hour: "2-digit", minute: "2-digit" }).format(date);
+}
+function renderUpdateLine() {
+  const el = $("#last-update");
+  if (!el || !lastGenerated) return;
+  const checked = lastChecked
+    ? ` · página verificou às ${fmtTime(lastChecked)}` : "";
+  el.innerHTML = `Última coleta: <strong>${fmtDate(lastGenerated)} (Brasília)</strong>` +
+    ` · ${relTime(lastGenerated)}${checked}`;
+}
+function refreshRelTimes() {
+  document.querySelectorAll("time[datetime]").forEach((t) => {
+    const iso = t.getAttribute("datetime");
+    if (iso) t.textContent = `${relTime(iso)} · ${fmtDate(iso)}`;
+  });
 }
 function relTime(iso) {
   const min = Math.round((Date.now() - new Date(iso)) / 60000);
@@ -58,9 +77,26 @@ function metaHTML(item) {
   return `<div class="meta"><span class="source-tag">${esc(item.source)}</span>
     <time datetime="${esc(item.published_at)}" title="${fmtDate(item.published_at)} (Brasília)">${relTime(item.published_at)} · ${fmtDate(item.published_at)}</time></div>`;
 }
+function formatSlug(slug) {
+  const ufs = ["ac","al","ap","am","ba","ce","df","es","go","ma","mt","ms","mg",
+    "pa","pb","pr","pe","pi","rj","rn","rs","ro","rr","sc","sp","se","to"];
+  const parts = String(slug).split("-");
+  const words = parts.map((w, i) =>
+    (i === parts.length - 1 && parts.length > 1 && ufs.includes(w)) ? w.toUpperCase()
+    : ["asa","crb","csa","abc","ec","fc"].includes(w) ? w.toUpperCase()
+    : (i > 0 && ["de","da","do","e"].includes(w)) ? w
+    : w.charAt(0).toUpperCase() + w.slice(1));
+  return (parts.length > 1 && ufs.includes(parts[parts.length - 1]))
+    ? words.slice(0, -1).join(" ") + "-" + words[words.length - 1]
+    : words.join(" ");
+}
+function clubLabel(item, slug) {
+  return (item && item.club_labels && item.club_labels[slug]) ||
+    CLUB_LABEL[slug] || formatSlug(slug);
+}
 function tagsHTML(item) {
   const tags = [...(item.categories || []).map((c) => CAT_LABEL[c]).filter(Boolean),
-    ...(item.clubs || []).map((c) => CLUB_LABEL[c]).filter(Boolean)];
+    ...(item.clubs || []).map((c) => clubLabel(item, c))];
   return tags.length ? `<div class="tags">${tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : "";
 }
 
@@ -215,13 +251,20 @@ function initMenu() {
 }
 function renderClubFilter() {
   const sel = $("#club-filter");
-  const present = [...new Set(NEWS.flatMap((i) => i.clubs || []))]
-    .filter((c) => CLUB_LABEL[c])
-    .sort((a, b) => CLUB_LABEL[a].localeCompare(CLUB_LABEL[b], "pt-BR"));
+  const labels = {};
+  for (const item of NEWS)
+    for (const slug of item.clubs || [])
+      if (!labels[slug]) labels[slug] = clubLabel(item, slug);
+  const present = Object.keys(labels);
+  // preserva a selecao entre as atualizacoes de 1 minuto, mesmo se o clube
+  // sumir temporariamente das noticias
+  if (state.club && !labels[state.club])
+    labels[state.club] = CLUB_LABEL[state.club] || formatSlug(state.club);
+  const ids = Object.keys(labels)
+    .sort((a, b) => labels[a].localeCompare(labels[b], "pt-BR"));
   sel.innerHTML = `<option value="">Todos os clubes</option>` +
-    present.map((id) => `<option value="${id}">${CLUB_LABEL[id]}</option>`).join("");
-  sel.value = present.includes(state.club) ? state.club : "";
-  state.club = sel.value;
+    ids.map((id) => `<option value="${esc(id)}">${esc(labels[id])}</option>`).join("");
+  sel.value = state.club || "";
 }
 
 async function loadJSON(path) {
@@ -251,9 +294,14 @@ async function init() {
   $("#search-input").addEventListener("input", (e) => { state.q = e.target.value.trim(); renderNews(); });
 
   await loadData();
-  // A pagina verifica novos dados a cada minuto; a coleta no servidor
-  // roda no menor intervalo que o GitHub Actions permite (5 minutos).
-  setInterval(() => { if (!document.hidden) loadData(); }, 60000);
+  // A pagina verifica novos dados a cada minuto e atualiza os horarios
+  // relativos; a coleta no servidor roda a cada 5 minutos (menor
+  // intervalo que o GitHub Actions permite).
+  setInterval(() => {
+    renderUpdateLine();
+    refreshRelTimes();
+    if (!document.hidden) loadData();
+  }, 60000);
 }
 
 async function loadData() {
@@ -265,11 +313,13 @@ async function loadData() {
     if (matches.status === "fulfilled") renderMatches(matches.value);
     const generated = (status.status === "fulfilled" && status.value.generated_at) ||
       (news.status === "fulfilled" && news.value.generated_at);
-    if (generated) $("#last-update").innerHTML =
-      `Última atualização: <strong>${fmtDate(generated)} (Brasília)</strong> · ${relTime(generated)}`;
+    if (generated) lastGenerated = generated;
+    lastChecked = new Date();
+    renderUpdateLine();
     if (status.status === "fulfilled") {
-      $("#footer-sources").innerHTML = (status.value.sources || []).map((s) =>
-        `<li>${esc(s.name)} — <span class="${s.status === "ok" || s.status === "parcial" ? "status-ok" : "status-err"}">${esc(s.status)}</span>${s.items ? ` (${s.items})` : ""}</li>`).join("");
+      // Rodape publico: somente os nomes das fontes, sem status/contagem.
+      const names = [...new Set((status.value.sources || []).map((s) => s.name))];
+      $("#footer-sources").innerHTML = names.map((n) => `<li>${esc(n)}</li>`).join("");
     }
   } catch (err) {
     $("#news-empty").hidden = false;
