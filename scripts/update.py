@@ -2,9 +2,17 @@
 """
 CLIQUE DA BOLA - coletor automatico (somente biblioteca padrao do Python).
 
+ESCOPO EXCLUSIVO: futebol brasileiro e Selecao Brasileira (Brasileirao
+A/B/C/D, os 27 estaduais, Copa do Brasil, Copas Estaduais/regionais,
+clubes brasileiros em competicoes sul-americanas e mundiais, mercado da
+bola e Selecao). Noticias de outros esportes ou de ligas/clubes
+estrangeiros sem envolvimento brasileiro sao descartadas na coleta.
+
 Coleta noticias de feeds RSS publicos (titulo, resumo curto do proprio feed,
 fonte e link para a materia original - nunca o texto integral de terceiros)
 e dados do Brasileirao via TheSportsDB (chave publica gratuita "123").
+Cada noticia e classificada num modulo principal (module) e em todos os
+modulos aplicaveis (categories) por pontuacao de palavras-chave.
 
 Gera:
   data/news.json    - noticias deduplicadas e classificadas
@@ -34,10 +42,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-USER_AGENT = "CliqueDaBola/1.0 (portal de futebol; +https://github.com/USUARIO/clique-da-bola)"
+USER_AGENT = "CliqueDaBola/1.0 (portal de futebol; +https://github.com/jvffb2802/clique-da-bola)"
 TIMEOUT = 20
 MAX_BYTES = 6_000_000
-MAX_NEWS = 120
+MAX_NEWS = 150
 MAX_AGE_DAYS = 5
 TZ_BR = timezone(timedelta(hours=-3), "America/Sao_Paulo")
 
@@ -62,9 +70,7 @@ def _footballish(link, title, cats):
     """Para fontes esportivas gerais (opcionais): so futebol."""
     if "/futebol" in link or "futebol" in cats:
         return True
-    return bool(detect_clubs(title)) or any(
-        k in title for k in ("brasileirao", "copa do brasil", "libertadores",
-                             "selecao brasileira", "mercado da bola"))
+    return True  # o filtro de escopo brasileiro decide na classificacao
 
 SOURCES = [
     {"id": "espn", "name": "ESPN Brasil", "url": "https://www.espn.com.br/rss",
@@ -90,95 +96,440 @@ THESPORTSDB = "https://www.thesportsdb.com/api/v1/json/123"
 LEAGUE_ID = "4351"  # Brazilian Serie A
 
 # ------------------------------------------------------------ classificacao
+# Modulos do menu (ordem de exibicao no portal; "ultimas" = todas as aceitas)
+MODULES = [
+    ("mercado", "Mercado da Bola"),
+    ("brasileirao-a", "Campeonato Brasileiro"),
+    ("brasileirao-b", "Campeonato Brasileiro B"),
+    ("brasileirao-c", "Campeonato Brasileiro C"),
+    ("brasileirao-d", "Campeonato Brasileiro D"),
+    ("estaduais", "Estaduais"),
+    ("libertadores", "Libertadores"),
+    ("sul-americana", "Sul-Americana"),
+    ("copas-estaduais", "Copas Estaduais"),
+    ("copa-do-brasil", "Copa do Brasil"),
+    ("ultimas", "Últimas Notícias"),
+    ("selecao", "Seleção Brasileira"),
+]
+MODULE_IDS = [m[0] for m in MODULES if m[0] != "ultimas"]
+# categorias internas sem item de menu (clube brasileiro em torneio mundial etc.)
+INTERNAL_CATEGORIES = ("mundial", "supercopa")
+
 CLUBS = [
-    ("flamengo", "Flamengo", ["flamengo", "mengao", "rubro-negro carioca"]),
+    ("flamengo", "Flamengo", ["flamengo", "mengao", "rubro negro carioca", "fla"]),
     ("palmeiras", "Palmeiras", ["palmeiras", "verdao"]),
     ("corinthians", "Corinthians", ["corinthians", "timao"]),
-    ("sao-paulo", "São Paulo", ["sao paulo fc", "sao paulo futebol", "tricolor paulista", "spfc"]),
-    ("santos", "Santos", ["santos fc", "peixe da vila", "santos (time)"]),
+    ("sao-paulo", "São Paulo", ["sao paulo fc", "sao paulo futebol clube", "tricolor paulista", "spfc"]),
+    ("santos", "Santos", ["santos fc", "peixe da vila"]),
     ("gremio", "Grêmio", ["gremio"]),
     ("internacional", "Internacional", ["internacional de porto alegre", "colorado gaucho", "inter de porto alegre"]),
-    ("atletico-mg", "Atlético-MG", ["atletico-mg", "atletico mineiro", "galo mineiro"]),
-    ("cruzeiro", "Cruzeiro", ["cruzeiro", "raposa mineira"]),
-    ("botafogo", "Botafogo", ["botafogo"]),
-    ("fluminense", "Fluminense", ["fluminense", "tricolor carioca", "fluzao"]),
-    ("vasco", "Vasco", ["vasco da gama", "vasco", "cruzmaltino"]),
-    ("bahia", "Bahia", ["bahia", "esquadrao de aco"]),
-    ("fortaleza", "Fortaleza", ["fortaleza ec", "leao do pici", "fortaleza (time)"]),
-    ("athletico-pr", "Athletico-PR", ["athletico", "atletico-pr", "atletico paranaense", "furacao"]),
+    ("atletico-mg", "Atlético-MG", ["atletico mg", "atletico mineiro", "galo mineiro"]),
+    ("cruzeiro", "Cruzeiro", ["cruzeiro esporte clube", "raposa mineira"]),
+    ("botafogo", "Botafogo", ["botafogo de futebol e regatas", "glorioso carioca"]),
+    ("fluminense", "Fluminense", ["fluminense", "tricolor carioca", "fluzao", "flu"]),
+    ("vasco", "Vasco", ["vasco da gama", "cruzmaltino"]),
+    ("bahia", "Bahia", ["esporte clube bahia", "esquadrao de aco"]),
+    ("fortaleza", "Fortaleza", ["fortaleza esporte clube", "leao do pici"]),
+    ("athletico-pr", "Athletico-PR", ["athletico", "atletico pr", "atletico paranaense", "furacao"]),
     ("bragantino", "Bragantino", ["bragantino", "red bull bragantino", "massa bruta"]),
     ("coritiba", "Coritiba", ["coritiba", "coxa"]),
-    ("vitoria", "Vitória", ["vitoria (time)", "leao da barra", "ec vitoria"]),
-    ("ceara", "Ceará", ["ceara sc", "vozao", "ceara (time)"]),
+    ("vitoria", "Vitória", ["esporte clube vitoria", "leao da barra"]),
+    ("ceara", "Ceará", ["ceara sporting", "vozao"]),
     ("sport", "Sport", ["sport recife", "sport club do recife", "leao da ilha"]),
+    ("atletico-go", "Atlético-GO", ["atletico go", "atletico goianiense", "dragao goiano"]),
+    ("goias", "Goiás", ["goias esporte clube", "esmeraldino"]),
+    ("vila-nova", "Vila Nova", ["vila nova"]),
+    ("america-mg", "América-MG", ["america mg", "america mineiro"]),
+    ("ponte-preta", "Ponte Preta", ["ponte preta", "macaca campineira"]),
+    ("guarani", "Guarani", ["guarani de campinas", "bugre campineiro"]),
+    ("botafogo-sp", "Botafogo-SP", ["botafogo sp", "botafogo de ribeirao preto"]),
+    ("novorizontino", "Novorizontino", ["novorizontino"]),
+    ("mirassol", "Mirassol", ["mirassol"]),
+    ("cuiaba", "Cuiabá", ["cuiaba esporte clube", "dourado cuiabano"]),
+    ("juventude", "Juventude", ["esporte clube juventude", "juventude de caxias"]),
+    ("criciuma", "Criciúma", ["criciuma"]),
+    ("chapecoense", "Chapecoense", ["chapecoense", "chape"]),
+    ("avai", "Avaí", ["avai"]),
+    ("figueirense", "Figueirense", ["figueirense", "figueira catarinense"]),
+    ("paysandu", "Paysandu", ["paysandu", "papao da curuzu"]),
+    ("remo", "Remo", ["clube do remo", "leao azul paraense"]),
+    ("amazonas", "Amazonas", ["amazonas fc", "amazonas futebol clube"]),
+    ("operario-pr", "Operário-PR", ["operario pr", "operario ferroviario", "fantasma de ponta grossa"]),
+    ("crb", "CRB", ["crb", "clube de regatas brasil"]),
+    ("csa", "CSA", ["csa", "centro sportivo alagoano"]),
+    ("nautico", "Náutico", ["nautico", "timbu"]),
+    ("santa-cruz", "Santa Cruz", ["santa cruz futebol clube", "santa cruz do recife", "tricolor do arruda"]),
+    ("abc", "ABC", ["abc futebol clube", "abc de natal"]),
+    ("america-rn", "América-RN", ["america rn", "america de natal"]),
+    ("londrina", "Londrina", ["londrina esporte clube"]),
+    ("maringa", "Maringá", ["maringa futebol clube", "maringa fc"]),
+    ("brusque", "Brusque", ["brusque futebol clube"]),
+    ("ituano", "Ituano", ["ituano"]),
+    ("sao-bernardo", "São Bernardo", ["sao bernardo futebol clube", "sao bernardo fc"]),
+    ("ferroviaria", "Ferroviária", ["ferroviaria de araraquara", "ferroviaria futebol"]),
+    ("botafogo-pb", "Botafogo-PB", ["botafogo pb", "botafogo da paraiba", "belo paraibano"]),
+    ("confianca", "Confiança", ["confianca de aracaju", "dragao sergipano"]),
+    ("noroeste", "Noroeste", ["noroeste de bauru"]),
+    ("capivariano", "Capivariano", ["capivariano"]),
+    ("treze", "Treze", ["treze futebol clube", "galo da borborema"]),
+    ("portuguesa", "Portuguesa", ["portuguesa de desportos", "lusa do caninde"]),
+    ("portuguesa-santista", "Portuguesa Santista", ["portuguesa santista"]),
+    ("sao-caetano", "São Caetano", ["sao caetano futebol", "azulao do abc"]),
+    ("santo-andre", "Santo André", ["esporte clube santo andre"]),
+    ("inter-de-limeira", "Inter de Limeira", ["inter de limeira", "internacional de limeira"]),
+    ("agua-santa", "Água Santa", ["agua santa de diadema"]),
+    ("hercilio-luz", "Hercílio Luz", ["hercilio luz"]),
+    ("ypiranga", "Ypiranga", ["ypiranga de erechim"]),
+    ("brasil-de-pelotas", "Brasil de Pelotas", ["brasil de pelotas", "xavante"]),
+    ("sampaio-correa", "Sampaio Corrêa", ["sampaio correa"]),
+    ("ferroviario", "Ferroviário", ["ferroviario atletico clube", "tubarao da barra"]),
+    ("manaus", "Manaus", ["manaus futebol clube"]),
+    ("volta-redonda", "Volta Redonda", ["volta redonda futebol clube", "voltaço"]),
+    ("tombense", "Tombense", ["tombense"]),
+    ("athletic", "Athletic", ["athletic club de sao joao del rei", "athletic mg"]),
+    ("retro", "Retrô", ["retro futebol clube brasil", "retro fc"]),
+    ("anapolis", "Anápolis", ["anapolis futebol clube"]),
+    ("caxias", "Caxias", ["ser caxias", "caxias do sul futebol"]),
+    ("sao-jose-rs", "São José-RS", ["sao jose de porto alegre", "sao jose rs"]),
+    ("floresta", "Floresta", ["floresta esporte clube"]),
+    ("itabaiana", "Itabaiana", ["itabaiana"]),
+    ("marica", "Maricá", ["marica futebol clube"]),
+    ("goiatuba", "Goiatuba", ["goiatuba esporte clube"]),
+    ("sergipe", "Sergipe", ["club sportivo sergipe", "sergipe futebol"]),
+    ("santa-cruz-rn", "Santa Cruz-RN", ["santa cruz de natal", "santa cruz rn"]),
+    ("manauara", "Manauara", ["manauara esporte clube", "manauara"]),
 ]
-# nomes simples que tambem sao palavras comuns: exigem contexto de futebol
+# nomes simples que tambem sao palavras/cidades/estados: exigem contexto de futebol
 _CLUB_SIMPLE = {"santos": "santos", "bahia": "bahia", "vasco": "vasco",
                 "fortaleza": "fortaleza", "cruzeiro": "cruzeiro",
-                "vitoria": "vitoria", "ceara": "ceara", "sport": "sport"}
+                "vitoria": "vitoria", "ceara": "ceara", "sport": "sport",
+                "goias": "goias", "cuiaba": "cuiaba", "juventude": "juventude",
+                "guarani": "guarani", "botafogo": "botafogo",
+                "londrina": "londrina", "maringa": "maringa",
+                "brusque": "brusque", "confianca": "confianca",
+                "noroeste": "noroeste", "treze": "treze",
+                "ferroviaria": "ferroviaria", "caxias": "caxias",
+                "anapolis": "anapolis", "itabaiana": "itabaiana", "sergipe": "sergipe", "abc": "abc",
+                "goiatuba": "goiatuba", "tombense": "tombense"}
 _FOOTBALL_CTX = ("futebol", "time", "clube", "jogador", "tecnico", "gol",
                  "campeonato", "brasileirao", "contrat", "elenco", "torcida",
-                 "estadio", "partida", "jogo", "serie a", "serie b", "copa")
+                 "estadio", "partida", "jogo", "serie a", "serie b", "serie c",
+                 "serie d", "copa", "atacante", "zagueiro", "goleiro", "meia",
+                 "volante", "lateral", "treinador", "temporada", "rodada",
+                 "amistoso", "pre temporada", "jogo treino", "sub 20", "estreia")
 
-CATEGORY_KEYWORDS = {
-    "mercado": ["mercado da bola", "contrata", "contratacao", "reforco",
-                "negocia", "emprestimo", "transferencia", "renova",
-                "renovacao", "rescinde", "rescisao", "venda de", "vendido",
-                "compra de", "emprestad", "sonda", "interesse em",
-                "acerta com", "fecha com", "anuncia a chegada", "deixa o clube",
-                "saida de", "chegada de"],
-    "brasileirao": ["brasileirao", "campeonato brasileiro", "serie a do brasileiro",
-                    "serie b do brasileiro", "tabela do brasileirao", "pontos corridos",
-                    "zona de rebaixamento", "g-4", "g-6"],
-    "copas": ["copa do brasil", "libertadores", "sul-americana", "sulamericana",
-              "copa do mundo", "mundial de clubes", "recopa", "supercopa"],
-    "selecao": ["selecao brasileira", "selecao de futebol", "convocad",
-                "convocacao", "cbf", "amarelinha", "eliminatorias"],
-    "internacional": ["champions league", "liga dos campeoes", "premier league",
-                      "la liga", "serie a italiana", "bundesliga", "ligue 1",
-                      "real madrid", "barcelona", "manchester", "liverpool",
-                      "arsenal", "chelsea", "bayern", "psg", "paris saint",
-                      "inter de milao", "milan", "juventus", "atletico de madrid",
-                      "futebol europeu", "futebol internacional", "boca juniors",
-                      "river plate", "penarol", "nacional do uruguai"],
+# Regras por modulo: (frase normalizada ou "re:<regex>", pontos-base).
+# Peso do campo: titulo x3, URL/categorias do feed x2, resumo x1.
+# Competicao explicita no titulo (4-5 pts) vence termo generico (1-2);
+# verbo forte de transferencia (5) vence competicao citada de passagem.
+_ESTADUAIS = [
+    "paulistao", "campeonato paulista", "barezao", "cariocao", "campeonato carioca",
+    "campeonato mineiro", "gauchao", "campeonato gaucho",
+    "campeonato paranaense", "campeonato catarinense", "baianao",
+    "campeonato baiano", "campeonato pernambucano", "campeonato cearense",
+    "campeonato goiano", "candagao", "campeonato brasiliense",
+    "campeonato capixaba", "parazao", "campeonato paraense",
+    "campeonato amazonense", "campeonato maranhense", "campeonato potiguar",
+    "campeonato paraibano", "campeonato alagoano", "campeonato sergipano",
+    "campeonato piauiense", "campeonato mato grossense",
+    "campeonato sul mato grossense", "campeonato tocantinense",
+    "campeonato rondoniense", "campeonato acreano", "campeonato amapaense",
+    "campeonato roraimense",
+]
+_ESTADUAIS_POPULARES = [
+    "mineiro", "gaucho", "paranaense", "catarinense", "baiano",
+    "pernambucano", "cearense", "goiano", "brasiliense", "capixaba",
+    "paraense", "amazonense", "maranhense", "potiguar", "paraibano",
+    "alagoano", "sergipano", "piauiense", "mato grossense",
+    "sul mato grossense", "tocantinense", "rondoniense", "acreano",
+    "amapaense", "roraimense", "carioca", "paulista",
+]
+MODULE_RULES = {
+    "mercado": [
+        ("mercado da bola", 5), ("vai e vem do mercado", 5),
+        ("janela de transferencias", 5), ("janela de transferencia", 5),
+        ("transferencia", 4), ("contratacao", 5), ("contratacoes", 5),
+        ("contrata", 5), ("contratado", 4), ("contratada", 4),
+        ("acerta com", 5), ("acerto com", 4), ("fecha com", 5),
+        ("fechado com", 4), ("encaminha contratacao", 5),
+        ("encaminha emprestimo", 5), ("encaminha renovacao", 5),
+        ("reforco", 4), ("reforcos", 4), ("negociacao", 4),
+        ("negocia", 4), ("emprestimo", 4), ("emprestado", 4),
+        ("emprestada", 4), ("renovacao", 4), ("renova contrato", 5),
+        ("renova com", 4), ("prorroga contrato", 4), ("rescisao", 4),
+        ("rescinde", 4), ("sondagem", 4), ("sonda", 3),
+        ("proposta", 3), ("propostas", 3), ("oferta", 3),
+        ("interesse em", 3), ("demonstra interesse", 4),
+        ("anuncia a contratacao", 5), ("anuncia contratacao", 5),
+        ("anuncia o atacante", 4), ("anuncia o meia", 4),
+        ("anuncia o zagueiro", 4), ("anuncia o goleiro", 4),
+        ("anuncia o tecnico", 4), ("anuncia a chegada", 4),
+        ("anuncia saida", 4), ("anuncia a saida", 4),
+        ("confirma contratacoes", 5), ("confirma a contratacao", 5),
+        ("apresentado", 3), ("apresentada", 3), ("apresentados", 3),
+        ("apresenta oficialmente", 3), ("novo tecnico", 3),
+        ("novo treinador", 3), ("deixa o clube", 4), ("deixa o time", 4),
+        ("saida de", 3), ("chegada de", 3), ("a caminho do", 3),
+        ("a caminho da", 3), ("vendido", 4), ("venda de", 3),
+        ("compra de", 3), ("quer comprar", 4), ("resiste a comprar", 4),
+        ("transfer ban", 4), ("lista de negociaveis", 4),
+        ("negociaveis", 3), ("dispensado", 3), ("dispensa", 3),
+        ("demitido", 3), ("demissao", 3), ("assume o comando", 3),
+        ("re:anuncia (o|a|os|as)? ?(atacante|meia|zagueiro|goleiro|volante|lateral|tecnico|treinador|defensor|jogador)", 4),
+        ("re:(mira|procura|quer|busca) (o|a|um|uma)? ?(atacante|meia|zagueiro|goleiro|volante|lateral|tecnico|treinador|reforco|jogador)", 4),
+        ("re:deixa (o|a) [a-z]+ de cabeca erguida", 4),
+        ("re:trocar o [a-z ]+ pelo", 4), ("re:troca o [a-z ]+ pelo", 4),
+        ("re:ofertas? de times", 4), ("re:recusa ofertas", 4),
+        ("esbarra", 3), ("tentativa de tirar", 3), ("vender jogadores", 4),
+        ("vender jogador", 4), ("transfer bans", 4),
+        ("quer voltar", 3), ("desejo de retornar", 3),
+        ("sonho e voltar", 3), ("de olho em", 3), ("monitora", 3),
+        ("re:deixa (o|a)? ?[a-z]+ de cabeca erguida", 4),
+    ],
+    "brasileirao-a": [
+        ("campeonato brasileiro serie a", 5), ("brasileirao serie a", 5),
+        ("serie a do brasileirao", 5), ("serie a do campeonato brasileiro", 5),
+        ("brasileirao", 4), ("campeonato brasileiro", 3),
+        ("tabela do brasileirao", 4), ("pontos corridos", 2),
+        ("zona de rebaixamento", 2), ("rebaixamento", 2),
+        ("serie a", 2),
+    ],
+    "brasileirao-b": [
+        ("campeonato brasileiro serie b", 5), ("brasileirao serie b", 5),
+        ("serie b do brasileirao", 5), ("serie b do campeonato brasileiro", 5),
+        ("serie b", 3),
+    ],
+    "brasileirao-c": [
+        ("campeonato brasileiro serie c", 5), ("brasileirao serie c", 5),
+        ("serie c do brasileirao", 5), ("serie c do campeonato brasileiro", 5),
+        ("serie c", 3),
+    ],
+    "brasileirao-d": [
+        ("campeonato brasileiro serie d", 5), ("brasileirao serie d", 5),
+        ("serie d do brasileirao", 5), ("serie d do campeonato brasileiro", 5),
+        ("serie d", 3),
+    ],
+    "estaduais": (
+        [(name, 4) for name in _ESTADUAIS]
+        + [(name, 2) for name in _ESTADUAIS_POPULARES]
+        + [("campeonato estadual", 4), ("campeonatos estaduais", 4),
+           ("estaduais", 3), ("titulo estadual", 3), ("estadual", 2),
+           ("re:campeonato [a-z ]+ 20[0-9][0-9] e lancado", 3)]
+    ),
+    "libertadores": [
+        ("conmebol libertadores", 5), ("copa libertadores", 5),
+        ("taca libertadores", 5), ("libertadores", 4),
+    ],
+    "sul-americana": [
+        ("conmebol sul americana", 5), ("conmebol sudamericana", 5),
+        ("copa sul americana", 5), ("sul americana", 4),
+        ("sulamericana", 4), ("sudamericana", 4),
+    ],
+    "copas-estaduais": [
+        ("copa paulista", 5), ("copa rio", 5), ("copa santa catarina", 5),
+        ("copa parana", 5), ("copa fgf", 5), ("copa espirito santo", 5),
+        ("copa alagoas", 5), ("copa pernambuco", 5),
+        ("copa do nordeste", 5), ("copa verde", 5),
+        ("copa maria bonita", 4), ("paulista cup", 4),
+        ("recopa paraibana", 4), ("recopa estadual", 4),
+        ("copa estadual", 4), ("copas estaduais", 5),
+        ("re:recopa [a-z]+ana", 3),
+    ],
+    "copa-do-brasil": [
+        ("copa do brasil", 5), ("copa brasil", 3),
+    ],
+    "selecao": [
+        ("selecao brasileira", 5), ("selecao de futebol do brasil", 5),
+        ("convocacao", 4), ("convocados", 4), ("convocado", 3),
+        ("lista de convocados", 5), ("selecoes de base do brasil", 4),
+        ("selecao sub 20", 4), ("selecao sub 17", 4),
+        ("selecao feminina", 4), ("amarelinha", 3),
+        ("eliminatorias", 4), ("amistoso da selecao", 5),
+        ("na selecao", 3), ("da selecao", 3),
+        ("re:copa do mundo[^.]{0,40}(brasil|selecao)", 4),
+        ("re:(brasil|selecao)[^.]{0,40}copa do mundo", 4),
+        ("re:cbf[^.]{0,40}selecao", 4),
+    ],
+    "mundial": [
+        ("mundial de clubes", 5), ("copa do mundo de clubes", 5),
+        ("copa intercontinental", 5), ("intercontinental da fifa", 5),
+        ("mundial interclubes", 5),
+    ],
+    "supercopa": [
+        ("supercopa rei", 5), ("supercopa do brasil", 5), ("supercopa", 3),
+    ],
 }
+# desempate quando dois modulos empatam em pontos: selecao e mercado (verbo
+# forte de transferencia) vencem competicao citada de passagem.
+_TIE_PRIORITY = {"selecao": 9, "mercado": 8, "copa-do-brasil": 7,
+                 "libertadores": 7, "sul-americana": 7, "brasileirao-a": 6,
+                 "brasileirao-b": 6, "brasileirao-c": 6, "brasileirao-d": 6,
+                 "copas-estaduais": 5, "estaduais": 5}
+
+_OTHER_SPORT_TERMS = (
+    "formula 1", "formula e", "grand prix", "nba", "nfl", "tenis",
+    "volei", "basquete", "surfe", "surf", "skate", "ginastica",
+    "natacao", "atletismo", "ciclismo", "golfe", "mma", "ufc", "boxe",
+    "esqui", "olimpiadas", "paralimpiadas", "futsal", "handebol",
+    "rugby", "beisebol", "hoquei", "motogp", "stock car",
+)
+_FOREIGN_TERMS = (
+    "premier league", "la liga", "champions league", "liga dos campeoes",
+    "bundesliga", "ligue 1", "serie a italiana", "campeonato ingles",
+    "campeonato espanhol", "campeonato italiano", "campeonato alemao",
+    "campeonato frances", "campeonato portugues", "europa league",
+    "liga europa", "conference league", "real madrid", "barcelona",
+    "manchester united", "manchester city", "liverpool", "arsenal",
+    "chelsea", "tottenham", "newcastle", "bayern", "borussia",
+    "paris saint germain", "psg", "inter de milao", "milan", "juventus",
+    "napoli", "roma", "atletico de madrid", "sevilla", "valencia",
+    "benfica", "porto", "sporting", "ajax", "psv", "boca juniors",
+    "river plate", "penarol", "nacional do uruguai", "colo colo",
+    "al hilal", "al nassr", "al ahli", "al sadd", "inter miami",
+    "futebol europeu", "futebol internacional", "supercopa da arabia",
+    "liga saudita", "mls",
+)
+_BR_CONTEXT_TERMS = (
+    "futebol brasileiro", "clubes brasileiros", "times brasileiros",
+    "equipes brasileiras", "jogadores brasileiros", "cbf",
+    "confederacao brasileira de futebol", "federacao paulista de futebol",
+    "federacao carioca", "federacao mineira", "federacao gaucha",
+    "federacao baiana", "federacao pernambucana", "federacao cearense",
+    "federacao paranaense", "federacao catarinense", "federacao goiana",
+    "federacao acreana", "ffac", "saf", "categorias de base",
+    "futebol feminino brasileiro", "brasileirao feminino",
+    "campeonato brasileiro feminino",
+)
 
 def norm(text: str) -> str:
     text = unicodedata.normalize("NFKD", (text or "").lower())
     text = "".join(c for c in text if not unicodedata.combining(c))
     return re.sub(r"\s+", " ", text).strip()
 
+def _hay(text: str) -> str:
+    """Texto normalizado so com letras/numeros e espacos, para casar frases."""
+    return " " + re.sub(r"[^a-z0-9]+", " ", norm(text)).strip() + " "
+
+def _phrase_in(phrase: str, hay: str) -> bool:
+    if phrase.startswith("re:"):
+        return bool(re.search(phrase[3:], hay))
+    return f" {phrase} " in hay
+
 def detect_clubs(title_norm: str, extra_norm: str = "") -> list[str]:
-    hay = f" {title_norm} {extra_norm} "
+    hay = _hay(title_norm + " " + extra_norm)
     found = []
     for slug, _name, aliases in CLUBS:
         for alias in aliases:
-            if re.search(r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])", hay):
+            if _phrase_in(alias, hay):
                 found.append(slug)
                 break
+    # homonimos estaduais nao sao o clube grande: Flamengo-PI != Flamengo,
+    # Botafogo-SP/PB != Botafogo-RJ (os especificos ja entraram acima).
+    if " flamengo pi " in hay or " flamengo do piaui " in hay:
+        found = [f for f in found if f != "flamengo"]
+    if any(s in found for s in ("botafogo-sp", "botafogo-pb")):
+        found = [f for f in found if f != "botafogo"]
+    if "portuguesa-santista" in found and " santos fc " not in hay:
+        found = [f for f in found if f != "santos"]
     for word, slug in _CLUB_SIMPLE.items():
         if slug in found:
             continue
-        if re.search(r"(?<![a-z0-9])" + word + r"(?![a-z0-9])", hay) and \
-                any(ctx in hay for ctx in _FOOTBALL_CTX):
-            # 'sao paulo'/'rio' etc. nao entram aqui; santos/bahia como
-            # cidade/estado sem clube citado sao raros em feed de futebol.
+        if _phrase_in(word, hay) and any(ctx in hay for ctx in _FOOTBALL_CTX):
             found.append(slug)
-    if "sao paulo" in hay and any(c in hay for c in _FOOTBALL_CTX + ("tricolor",)):
+    if " sao paulo " in hay and any(c in hay for c in _FOOTBALL_CTX + ("tricolor",)):
         if "sao-paulo" not in found:
             found.append("sao-paulo")
-    if re.search(r"(?<![a-z0-9])inter(?![a-z0-9])", hay) and \
-            any(c in hay for c in ("porto alegre", "colorado", "gaucho", "beira-rio")):
+    if _phrase_in("inter", hay) and "inter de milao" not in hay \
+            and "inter de limeira" not in hay \
+            and any(c in hay for c in ("porto alegre", "colorado", "gaucho",
+                                       "beira rio", "contrat", "elenco")):
         if "internacional" not in found:
             found.append("internacional")
     order = [c[0] for c in CLUBS]
     return sorted(set(found), key=order.index)
 
-def classify(title: str, summary: str, link: str, feed_cats: list[str]) -> list[str]:
-    hay = norm(f"{title} {summary} {' '.join(feed_cats)} {link}")
-    cats = [cat for cat, kws in CATEGORY_KEYWORDS.items()
-            if any(k in hay for k in kws)]
-    return cats
+def classify(title: str, summary: str, link: str,
+             feed_cats: list[str]) -> dict:
+    """Classifica a noticia: modulo principal, categorias e escopo.
+
+    Retorna dict com module, categories, clubs, scores e in_scope.
+    Fora de escopo (outro esporte ou futebol estrangeiro sem envolvimento
+    brasileiro, ou sem nenhuma relevancia brasileira detectavel) deve ser
+    descartado pelo chamador.
+    """
+    fields = [(_hay(title), 3), (_hay(link + " " + " ".join(feed_cats)), 2),
+              (_hay(summary), 1)]
+    title_hay = fields[0][0]
+    clubs = detect_clubs(title, summary + " " + link + " " + " ".join(feed_cats))
+    scores: dict[str, int] = {}
+    serie_bcd_explicit = any(
+        _phrase_in(p, title_hay)
+        for p in ("serie b", "serie c", "serie d"))
+    for module, rules in MODULE_RULES.items():
+        total = 0
+        for phrase, points in rules:
+            for hay, weight in fields:
+                if _phrase_in(phrase, hay):
+                    # nome popular nao soma quando o nome explicito do mesmo
+                    # estadual ja casou no mesmo campo (evita inflar pontos)
+                    if module == "estaduais" and phrase in _ESTADUAIS_POPULARES \
+                            and any(_phrase_in(e, hay) for e in _ESTADUAIS):
+                        continue
+                    if phrase in ("libertadores", "sul americana", "supercopa",
+                                  "copa brasil") and any(
+                            _phrase_in(e, hay) for e in (
+                                "conmebol libertadores", "copa libertadores",
+                                "conmebol sul americana", "copa sul americana",
+                                "supercopa rei", "supercopa do brasil",
+                                "copa do brasil")):
+                        continue
+                    # "brasileirao/campeonato brasileiro" generico nao conta
+                    # para a Serie A quando a noticia e da B/C/D.
+                    if module == "brasileirao-a" and serie_bcd_explicit \
+                            and phrase in ("brasileirao", "campeonato brasileiro"):
+                        continue
+                    # "serie a" solto so e Brasileirao com contexto brasileiro
+                    if phrase == "serie a" and not clubs \
+                            and "brasileirao" not in hay and "brasil" not in hay:
+                        continue
+                    total += points * weight
+        if total:
+            scores[module] = total
+    # ajustes de mercado: emprestimo bancario e cargos administrativos nao
+    # sao movimentacao de jogador/tecnico.
+    if "mercado" in scores:
+        if ("emprestimo de r" in title_hay or "emprestimo de " in title_hay
+                and ("milhoes" in title_hay or "banco" in title_hay)):
+            scores["mercado"] = max(0, scores["mercado"] - 12)
+        if any(t in title_hay for t in (" ceo ", "diretor financeiro",
+                                        "vaga para", "linkedin")):
+            scores["mercado"] = 0
+        if not scores["mercado"]:
+            del scores["mercado"]
+
+    categories = [m for m in MODULE_IDS if scores.get(m, 0) >= 6]
+    categories += [m for m in INTERNAL_CATEGORIES if scores.get(m, 0) >= 6]
+    categories.sort(key=lambda m: -scores.get(m, 0))
+    module_candidates = [m for m in categories if m in MODULE_IDS]
+    module = max(module_candidates,
+                 key=lambda m: (scores[m], _TIE_PRIORITY.get(m, 0)),
+                 default="ultimas")
+
+    hay_all = " ".join(h for h, _ in fields)
+    other_sport = any(_phrase_in(t, title_hay) for t in _OTHER_SPORT_TERMS)
+    foreign = any(_phrase_in(t, hay_all) for t in _FOREIGN_TERMS)
+    br_context = any(_phrase_in(t, hay_all) for t in _BR_CONTEXT_TERMS)
+    relevant = bool(categories or clubs or br_context)
+    in_scope = relevant
+    if other_sport and not categories and "selecao" not in categories:
+        in_scope = False
+    if foreign and not clubs and not br_context \
+            and "selecao" not in categories:
+        in_scope = False
+    if not relevant:
+        in_scope = False
+    return {"module": module, "categories": categories, "clubs": clubs,
+            "scores": scores, "in_scope": in_scope}
 
 # ------------------------------------------------------------------- rede
 def fetch(url: str, accept: str) -> tuple[bytes, int]:
@@ -259,7 +610,9 @@ def parse_feed(body: bytes, source: dict) -> list[dict]:
         published = parse_date(child_text(item, ("pubdate", "published", "updated", "date")))
         if published is None:
             continue  # sem data confiavel, nao publica
-        clubs = detect_clubs(norm(title), norm(" ".join(feed_cats)) + " " + norm(link))
+        result = classify(title, summary, link, feed_cats)
+        if not result["in_scope"]:
+            continue  # fora do escopo: so futebol brasileiro e Selecao
         out.append({
             "id": hashlib.sha1(canonical_link(link).encode()).hexdigest()[:16],
             "title": title,
@@ -268,8 +621,9 @@ def parse_feed(body: bytes, source: dict) -> list[dict]:
             "source": source["name"],
             "source_id": source["id"],
             "published_at": published.isoformat().replace("+00:00", "Z"),
-            "categories": classify(title, summary, link, feed_cats),
-            "clubs": clubs,
+            "module": result["module"],
+            "categories": result["categories"],
+            "clubs": result["clubs"],
         })
     return out
 
@@ -431,6 +785,13 @@ def main() -> int:
     candidates = sorted(fresh, key=lambda i: i["published_at"], reverse=True) + \
         sorted(prev_items, key=lambda i: i.get("published_at", ""), reverse=True)
     for item in candidates:
+        result = classify(item.get("title", ""), item.get("summary", ""),
+                          item.get("link", ""), [])
+        if not result["in_scope"]:
+            continue
+        item = {**item, "module": result["module"],
+                "categories": result["categories"],
+                "clubs": result["clubs"] or item.get("clubs", [])}
         try:
             published = datetime.fromisoformat(
                 item["published_at"].replace("Z", "+00:00"))
