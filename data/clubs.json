@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 89,
+ "count": 91,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -382,6 +382,14 @@
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-22"
   },
+  "imperatriz": {
+   "name": "Imperatriz",
+   "aliases": [
+    "imperatriz"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
   "inter-de-limeira": {
    "name": "Inter de Limeira",
    "aliases": [
@@ -451,6 +459,14 @@
     "manaus futebol clube"
    ],
    "source": "cadastro"
+  },
+  "maranhao": {
+   "name": "Maranhao",
+   "aliases": [
+    "maranhao"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
   },
   "marica": {
    "name": "Maricá",

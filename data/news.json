@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-22T23:27:27.861567Z",
+ "generated_at": "2026-12-22T23:59:34.244832Z",
  "timezone": "America/Sao_Paulo",
- "count": 122,
+ "count": 125,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cedfb027f671743f",
+   "title": "Marco Antônio comenta volta ao Náutico: \"Lugar onde fui mais feliz em toda a minha carreira\"",
+   "summary": "Náutico anuncia mais três reforços para 2027 Após a sua contratação ter sido oficializada na segunda-feira, o volante Marco Antônio se pronunciou oficialmente nesta terça sobre o seu retorno ao Náutico. + ✅Clique aqui para seguir o novo canal ge Náutico no…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/22/marco-antonio-comenta-volta-ao-nautico-lugar-onde-fui-mais-feliz-em-toda-a-minha-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:49:13Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
   {
    "id": "8cbfbef9e89f43b7",
    "title": "Técnico do Mirassol, Mozart se envolve em acidente com caminhão no Paraná",
@@ -16,7 +35,10 @@
    "categories": [],
    "clubs": [
     "mirassol"
-   ]
+   ],
+   "club_labels": {
+    "mirassol": "Mirassol"
+   }
   },
   {
    "id": "b1de2cb915bd79a4",
@@ -34,7 +56,12 @@
     "santos",
     "bahia",
     "juventude"
-   ]
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "bahia": "Bahia",
+    "juventude": "Juventude"
+   }
   },
   {
    "id": "a7f7701428c63d63",
@@ -48,7 +75,29 @@
    "categories": [
     "brasileirao-b"
    ],
-   "clubs": []
+   "clubs": [
+    "asa"
+   ],
+   "club_labels": {
+    "asa": "ASA"
+   }
+  },
+  {
+   "id": "68c40c8a98e53bae",
+   "title": "Imperatriz enfrenta Águia de Marabá em amistoso preparatório para a temporada 2027",
+   "summary": "Imperatriz intensifica ajustes táticos e planeja amistosos antes do Estadual O Imperatriz enfrenta o Águia de Marabá nesta quarta-feira (23), às 19h, em amistoso preparatório para a temporada de 2027. A partida será disputada no estádio Frei Epifânio…",
+   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/22/imperatriz-enfrenta-aguia-de-maraba-em-amistoso-preparatorio-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T23:10:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "imperatriz"
+   ],
+   "club_labels": {
+    "imperatriz": "Imperatriz"
+   }
   },
   {
    "id": "50e40254c6a71506",
@@ -64,7 +113,10 @@
    ],
    "clubs": [
     "avai"
-   ]
+   ],
+   "club_labels": {
+    "avai": "Avaí"
+   }
   },
   {
    "id": "e32637042e8ba992",
@@ -83,7 +135,30 @@
     "sao-paulo",
     "santos",
     "bahia"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "26815f5703c8671e",
+   "title": "Maranhão vai apresentar novos uniformes para a temporada de 2027",
+   "summary": "MAC confirma retorno do atacante Clessione para a próxima temporada O Maranhão realizará, nesta quarta-feira (23), o lançamento oficial dos novos uniformes para a temporada de 2027. O evento será realizado na loja oficial do clube, a partir das 18h, e será…",
+   "link": "https://ge.globo.com/ma/futebol/times/maranhao/noticia/2026/12/22/maranhao-vai-apresentar-novos-uniformes-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-22T22:48:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "maranhao"
+   ],
+   "club_labels": {
+    "maranhao": "Maranhao"
+   }
   },
   {
    "id": "652148f83f0f145e",
@@ -97,7 +172,12 @@
    "categories": [
     "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "manaus"
+   ],
+   "club_labels": {
+    "manaus": "Manaus"
+   }
   },
   {
    "id": "aed2956e2e6fb8ee",
@@ -111,7 +191,10 @@
    "categories": [],
    "clubs": [
     "fluminense"
-   ]
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
   },
   {
    "id": "a95777bf8aab406d",
@@ -125,7 +208,10 @@
    "categories": [],
    "clubs": [
     "mirassol"
-   ]
+   ],
+   "club_labels": {
+    "mirassol": "Mirassol"
+   }
   },
   {
    "id": "f21869c6a018df3b",
@@ -139,7 +225,10 @@
    "categories": [],
    "clubs": [
     "cuiaba"
-   ]
+   ],
+   "club_labels": {
+    "cuiaba": "Cuiabá"
+   }
   },
   {
    "id": "414c793b86d84ebe",
@@ -153,7 +242,10 @@
    "categories": [],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "010587ada78b46b3",
@@ -167,7 +259,12 @@
    "categories": [
     "estaduais"
    ],
-   "clubs": []
+   "clubs": [
+    "luminense"
+   ],
+   "club_labels": {
+    "luminense": "Luminense"
+   }
   },
   {
    "id": "c88ca7880fa389e2",
@@ -182,8 +279,13 @@
     "mercado"
    ],
    "clubs": [
-    "londrina"
-   ]
+    "londrina",
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "londrina": "Londrina",
+    "santa-cruz": "Santa Cruz"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
@@ -197,7 +299,10 @@
    "categories": [],
    "clubs": [
     "chapecoense"
-   ]
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense"
+   }
   },
   {
    "id": "43765b26b3bba321",
@@ -212,7 +317,8 @@
     "mercado",
     "estaduais"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "854b5223ca3ff6dc",
@@ -230,7 +336,11 @@
    "clubs": [
     "vila-nova",
     "noroeste"
-   ]
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova",
+    "noroeste": "Noroeste"
+   }
   },
   {
    "id": "b7db2c889f3c477a",
@@ -247,8 +357,14 @@
    ],
    "clubs": [
     "ceara",
-    "nautico"
-   ]
+    "nautico",
+    "humaita"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "nautico": "Náutico",
+    "humaita": "Humaitá"
+   }
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -262,7 +378,8 @@
     "mercado"
    ],
    "clubs": [],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {}
   },
   {
    "id": "106d70ee5a8aeadc",
@@ -278,7 +395,10 @@
    "clubs": [
     "santos"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "cf522695bf29d440",
@@ -292,7 +412,10 @@
    "clubs": [
     "vasco"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "028fb9ca5b44bdd7",
@@ -308,7 +431,10 @@
    ],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "4adf96f4d37aed14",
@@ -322,7 +448,10 @@
    "categories": [],
    "clubs": [
     "vasco"
-   ]
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "6805b00b1e4d78f1",
@@ -336,7 +465,12 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
   },
   {
    "id": "82c6977e65a8d6a6",
@@ -352,7 +486,12 @@
     "crb",
     "confianca",
     "sergipe"
-   ]
+   ],
+   "club_labels": {
+    "crb": "CRB",
+    "confianca": "Confiança",
+    "sergipe": "Sergipe"
+   }
   },
   {
    "id": "7ff51ea6d63f56f0",
@@ -368,7 +507,10 @@
    ],
    "clubs": [
     "fortaleza"
-   ]
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
   },
   {
    "id": "a86601afca102255",
@@ -387,7 +529,13 @@
     "sao-paulo",
     "santos"
    ],
-   "module": "estaduais"
+   "module": "estaduais",
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
   },
   {
    "id": "2a96d233ee2bbd55",
@@ -403,7 +551,10 @@
    ],
    "clubs": [
     "flamengo"
-   ]
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "1f74f47fbf486ce3",
@@ -419,7 +570,10 @@
    ],
    "clubs": [
     "sao-paulo"
-   ]
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
   },
   {
    "id": "d260f797d01436f0",
@@ -435,7 +589,10 @@
    ],
    "clubs": [
     "manauara"
-   ]
+   ],
+   "club_labels": {
+    "manauara": "Manauara"
+   }
   },
   {
    "id": "ec89ca973fa0dd0f",
@@ -451,7 +608,10 @@
    "clubs": [
     "flamengo"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "fce101c7d7372376",
@@ -467,7 +627,10 @@
    "clubs": [
     "santos"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "29e0e699b508b395",
@@ -483,7 +646,10 @@
    "clubs": [
     "santos"
    ],
-   "module": "libertadores"
+   "module": "libertadores",
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "2f2d652a65cc36da",
@@ -499,7 +665,10 @@
    ],
    "clubs": [
     "botafogo"
-   ]
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
   },
   {
    "id": "9db4460ba4154647",
@@ -513,7 +682,12 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [
+    "falcon"
+   ],
+   "club_labels": {
+    "falcon": "Falcon"
+   }
   },
   {
    "id": "e0708c4bfa054fdc",
@@ -529,7 +703,10 @@
    ],
    "clubs": [
     "crb"
-   ]
+   ],
+   "club_labels": {
+    "crb": "CRB"
+   }
   },
   {
    "id": "89a25b5a29398195",
@@ -543,7 +720,10 @@
    "categories": [],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "b5373dfd1ec1bc97",
@@ -560,7 +740,11 @@
    "clubs": [
     "santos",
     "cruzeiro"
-   ]
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
   },
   {
    "id": "88933e5196068ab7",
@@ -577,7 +761,11 @@
    "clubs": [
     "flamengo",
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "d697cdd0451a0fd4",
@@ -592,7 +780,8 @@
     "mercado",
     "estaduais"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "e70b88cc8a0098c9",
@@ -609,7 +798,10 @@
    ],
    "clubs": [
     "treze"
-   ]
+   ],
+   "club_labels": {
+    "treze": "Treze"
+   }
   },
   {
    "id": "c7b535ef4e4b0f4f",
@@ -625,7 +817,10 @@
    ],
    "clubs": [
     "sport"
-   ]
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
   },
   {
    "id": "d925d79f8cf1b559",
@@ -641,7 +836,10 @@
    ],
    "clubs": [
     "ferroviaria"
-   ]
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária"
+   }
   },
   {
    "id": "d4f6762964d0957f",
@@ -653,7 +851,8 @@
    "published_at": "2026-12-22T20:17:00Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "47682f8ad20966e4",
@@ -667,7 +866,10 @@
    "categories": [],
    "clubs": [
     "vasco"
-   ]
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "f87051ee3d804af6",
@@ -682,8 +884,13 @@
     "mercado"
    ],
    "clubs": [
-    "corinthians"
-   ]
+    "corinthians",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "atletico-pi": "Atlético-PI"
+   }
   },
   {
    "id": "f645baae4626a3e2",
@@ -701,7 +908,12 @@
     "novorizontino",
     "nautico",
     "londrina"
-   ]
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino",
+    "nautico": "Náutico",
+    "londrina": "Londrina"
+   }
   },
   {
    "id": "6c5e6245d726f15c",
@@ -719,7 +931,11 @@
    "clubs": [
     "cruzeiro",
     "capivariano"
-   ]
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "capivariano": "Capivariano"
+   }
   },
   {
    "id": "80eec72947b7143f",
@@ -735,7 +951,10 @@
    ],
    "clubs": [
     "flamengo"
-   ]
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "82295ed22ec687ae",
@@ -751,7 +970,10 @@
    ],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "5dedcfb57e1fb3ba",
@@ -765,7 +987,8 @@
    "categories": [
     "estaduais"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "084ac7d66cc201b1",
@@ -779,7 +1002,10 @@
    "categories": [],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "3d114cfa8111e4ae",
@@ -798,7 +1024,13 @@
     "athletico-pr",
     "vila-nova",
     "novorizontino"
-   ]
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "athletico-pr": "Athletico-PR",
+    "vila-nova": "Vila Nova",
+    "novorizontino": "Novorizontino"
+   }
   },
   {
    "id": "14510831d349d9ba",
@@ -814,7 +1046,10 @@
    "clubs": [
     "botafogo"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
   },
   {
    "id": "598c5c72e14edfdb",
@@ -828,7 +1063,10 @@
    "clubs": [
     "botafogo"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
   },
   {
    "id": "1a9b04e5cf0116d4",
@@ -842,7 +1080,10 @@
    "categories": [],
    "clubs": [
     "fluminense"
-   ]
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
   },
   {
    "id": "41ee4f2c57aeb61a",
@@ -859,7 +1100,11 @@
    "clubs": [
     "athletico-pr",
     "vila-nova"
-   ]
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "vila-nova": "Vila Nova"
+   }
   },
   {
    "id": "d2811606df36b5ef",
@@ -873,7 +1118,10 @@
    "categories": [],
    "clubs": [
     "criciuma"
-   ]
+   ],
+   "club_labels": {
+    "criciuma": "Criciúma"
+   }
   },
   {
    "id": "8e61995a720f795e",
@@ -889,7 +1137,10 @@
    "clubs": [
     "corinthians"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "a3938cbb0a3fd30b",
@@ -905,7 +1156,10 @@
    ],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "6700fffaff150770",
@@ -919,7 +1173,10 @@
    "categories": [],
    "clubs": [
     "sergipe"
-   ]
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe"
+   }
   },
   {
    "id": "dc410660c1fe77e9",
@@ -935,7 +1192,10 @@
    ],
    "clubs": [
     "guarani"
-   ]
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
+   }
   },
   {
    "id": "6a3e1af3f5adc183",
@@ -949,7 +1209,10 @@
    "categories": [],
    "clubs": [
     "sao-paulo"
-   ]
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
   },
   {
    "id": "de0e837f2ea9e45e",
@@ -965,7 +1228,10 @@
    ],
    "clubs": [
     "amazonas"
-   ]
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
   },
   {
    "id": "e2eb5a3101aafacd",
@@ -979,7 +1245,10 @@
    "categories": [],
    "clubs": [
     "fluminense"
-   ]
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
   },
   {
    "id": "c8648bb2d6d500d7",
@@ -995,7 +1264,10 @@
    ],
    "clubs": [
     "csa"
-   ]
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
   },
   {
    "id": "70e8cbed5eebc3f1",
@@ -1011,7 +1283,10 @@
    ],
    "clubs": [
     "sport"
-   ]
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
   },
   {
    "id": "863c6a84add99698",
@@ -1023,7 +1298,8 @@
    "published_at": "2026-12-22T19:05:00Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "39ca44716fc31ca5",
@@ -1040,7 +1316,11 @@
    "clubs": [
     "botafogo",
     "botafogo-sp"
-   ]
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
   },
   {
    "id": "c982ff1342861335",
@@ -1056,7 +1336,10 @@
    ],
    "clubs": [
     "ceara"
-   ]
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
   },
   {
    "id": "f20ee35c5e7fe3e1",
@@ -1073,7 +1356,11 @@
    "clubs": [
     "internacional",
     "crb"
-   ]
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "crb": "CRB"
+   }
   },
   {
    "id": "35612651398e632b",
@@ -1091,7 +1378,12 @@
     "santos",
     "cruzeiro",
     "guarani"
-   ]
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro",
+    "guarani": "Guarani"
+   }
   },
   {
    "id": "a74720aeaa5a1511",
@@ -1106,7 +1398,11 @@
    "clubs": [
     "abc",
     "santa-cruz-rn"
-   ]
+   ],
+   "club_labels": {
+    "abc": "ABC",
+    "santa-cruz-rn": "Santa Cruz-RN"
+   }
   },
   {
    "id": "b6b6c686c70101ba",
@@ -1120,12 +1416,15 @@
    "categories": [],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "927cdb58a01281b9",
    "title": "Richardson expõe dívida do Ceará, revela nove meses de imagem atrasados e cobra reciprocidade",
-   "summary": "100% recuperado, goleiro do Ceará, Igor Bohn comenta recuperação de lesão Fora dos planos do Ceará para a temporada de 2027, o volante e ídolo do clube, Richardson, abriu o jogo sobre as dívidas que o Alvinegro tem com ele. O jogador revelou que o clube não…",
+   "summary": "Richardson expõe dívida do Ceará, revela nove meses de direitos de imagem atrasados Fora dos planos do Ceará para a temporada de 2027, o volante e ídolo do clube, Richardson, abriu o jogo sobre as dívidas que o Alvinegro tem com ele. O jogador revelou que o…",
    "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/22/richardson-expoe-divida-do-ceara-revela-nove-meses-de-imagem-atrasados-e-cobra-reciprocidade.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -1134,7 +1433,10 @@
    "categories": [],
    "clubs": [
     "ceara"
-   ]
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
   },
   {
    "id": "aa34be7429e1243b",
@@ -1148,7 +1450,10 @@
    "categories": [],
    "clubs": [
     "america-rn"
-   ]
+   ],
+   "club_labels": {
+    "america-rn": "América-RN"
+   }
   },
   {
    "id": "b8fe644d50a1651e",
@@ -1163,7 +1468,11 @@
    "clubs": [
     "avai",
     "hercilio-luz"
-   ]
+   ],
+   "club_labels": {
+    "avai": "Avaí",
+    "hercilio-luz": "Hercílio Luz"
+   }
   },
   {
    "id": "286ca52368fd3203",
@@ -1180,7 +1489,11 @@
    "clubs": [
     "novorizontino",
     "mirassol"
-   ]
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino",
+    "mirassol": "Mirassol"
+   }
   },
   {
    "id": "8d406a0ced5c1b2f",
@@ -1196,7 +1509,10 @@
    ],
    "clubs": [
     "ponte-preta"
-   ]
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
   },
   {
    "id": "d0304a6d8a0b55fc",
@@ -1214,7 +1530,12 @@
     "botafogo",
     "botafogo-pb",
     "treze"
-   ]
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze"
+   }
   },
   {
    "id": "d7c71e55d5aa6fcc",
@@ -1228,7 +1549,10 @@
    "categories": [],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "511d9d1897fa3dd4",
@@ -1244,7 +1568,10 @@
    ],
    "clubs": [
     "bragantino"
-   ]
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino"
+   }
   },
   {
    "id": "13d1ba3a1c57edb5",
@@ -1261,7 +1588,11 @@
    "clubs": [
     "gremio",
     "bahia"
-   ]
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "bahia": "Bahia"
+   }
   },
   {
    "id": "965c32d412463218",
@@ -1277,7 +1608,12 @@
     "corinthians",
     "cruzeiro",
     "cuiaba"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "cruzeiro": "Cruzeiro",
+    "cuiaba": "Cuiabá"
+   }
   },
   {
    "id": "9f3d1ca756e8f460",
@@ -1295,7 +1631,12 @@
     "ceara",
     "sport",
     "america-rn"
-   ]
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "sport": "Sport",
+    "america-rn": "América-RN"
+   }
   },
   {
    "id": "cd5d5490a1d8de76",
@@ -1312,7 +1653,11 @@
    "clubs": [
     "internacional",
     "goias"
-   ]
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "goias": "Goiás"
+   }
   },
   {
    "id": "e8ddfcc792929b38",
@@ -1326,7 +1671,10 @@
    "categories": [],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "18dea172c12b4d8d",
@@ -1340,7 +1688,10 @@
    "categories": [],
    "clubs": [
     "hercilio-luz"
-   ]
+   ],
+   "club_labels": {
+    "hercilio-luz": "Hercílio Luz"
+   }
   },
   {
    "id": "8610df6aa373b265",
@@ -1355,7 +1706,11 @@
    "clubs": [
     "santos",
     "portuguesa-santista"
-   ]
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "portuguesa-santista": "Portuguesa Santista"
+   }
   },
   {
    "id": "ad61f199d5e9a8be",
@@ -1371,7 +1726,10 @@
    ],
    "clubs": [
     "palmeiras"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "9c8de3827bbccaf6",
@@ -1388,7 +1746,11 @@
    "clubs": [
     "flamengo",
     "brusque"
-   ]
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "brusque": "Brusque"
+   }
   },
   {
    "id": "7546bfc682e25ed4",
@@ -1402,7 +1764,10 @@
    "clubs": [
     "fluminense"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
   },
   {
    "id": "067b30158e3d4e33",
@@ -1418,7 +1783,10 @@
    ],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "c465994fca6822e1",
@@ -1437,7 +1805,13 @@
     "sao-paulo",
     "santos"
    ],
-   "module": "estaduais"
+   "module": "estaduais",
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
   },
   {
    "id": "2bc6cf06aabdb6b4",
@@ -1454,7 +1828,11 @@
     "flamengo",
     "palmeiras"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "b976f75ec7308c03",
@@ -1470,7 +1848,10 @@
    ],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "8eb3b35a58e197ce",
@@ -1484,7 +1865,10 @@
    "clubs": [
     "palmeiras"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "4395bc070ff05650",
@@ -1500,8 +1884,13 @@
     "estaduais"
    ],
    "clubs": [
-    "sao-paulo"
-   ]
+    "sao-paulo",
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "comercial-sp": "Comercial-SP"
+   }
   },
   {
    "id": "ed57b8e565aaf1f0",
@@ -1518,7 +1907,11 @@
    "clubs": [
     "ituano",
     "capivariano"
-   ]
+   ],
+   "club_labels": {
+    "ituano": "Ituano",
+    "capivariano": "Capivariano"
+   }
   },
   {
    "id": "07a243713b699d15",
@@ -1532,7 +1925,10 @@
    "categories": [],
    "clubs": [
     "confianca"
-   ]
+   ],
+   "club_labels": {
+    "confianca": "Confiança"
+   }
   },
   {
    "id": "17b0ffa18c44333c",
@@ -1549,7 +1945,11 @@
     "santos",
     "avai"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "santos": "Santos",
+    "avai": "Avaí"
+   }
   },
   {
    "id": "0384c4c80ca3d7af",
@@ -1566,7 +1966,11 @@
     "sao-paulo",
     "sport"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   }
   },
   {
    "id": "1d7861b4fa2f2c3c",
@@ -1582,7 +1986,10 @@
    "clubs": [
     "abc"
    ],
-   "module": "estaduais"
+   "module": "estaduais",
+   "club_labels": {
+    "abc": "ABC"
+   }
   },
   {
    "id": "0dad0ec6659acabd",
@@ -1599,7 +2006,11 @@
     "flamengo",
     "palmeiras"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "f89bb82e31115847",
@@ -1615,7 +2026,10 @@
    "clubs": [
     "internacional"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "internacional": "Internacional"
+   }
   },
   {
    "id": "25f7e68659f094c3",
@@ -1632,7 +2046,11 @@
     "vasco",
     "mirassol"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "vasco": "Vasco",
+    "mirassol": "Mirassol"
+   }
   },
   {
    "id": "32b28ade2a022272",
@@ -1648,7 +2066,10 @@
    "clubs": [
     "america-rn"
    ],
-   "module": "estaduais"
+   "module": "estaduais",
+   "club_labels": {
+    "america-rn": "América-RN"
+   }
   },
   {
    "id": "5727088568b1b885",
@@ -1662,7 +2083,8 @@
     "mercado"
    ],
    "clubs": [],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {}
   },
   {
    "id": "6bae10fa827c5645",
@@ -1675,8 +2097,13 @@
    "categories": [
     "mercado"
    ],
-   "clubs": [],
-   "module": "mercado"
+   "clubs": [
+    "atletico-pi"
+   ],
+   "module": "mercado",
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
   },
   {
    "id": "f479a956b4db17b5",
@@ -1692,7 +2119,10 @@
    "clubs": [
     "athletico-pr"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
   },
   {
    "id": "1b0a4f264402d0fd",
@@ -1706,7 +2136,10 @@
    "clubs": [
     "flamengo"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "650d17bb54f45511",
@@ -1720,7 +2153,10 @@
    "clubs": [
     "flamengo"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "0f68bd885a3479b8",
@@ -1734,7 +2170,10 @@
    "clubs": [
     "flamengo"
    ],
-   "module": "ultimas"
+   "module": "ultimas",
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "9059829ddef22871",
@@ -1748,7 +2187,8 @@
     "selecao"
    ],
    "clubs": [],
-   "module": "selecao"
+   "module": "selecao",
+   "club_labels": {}
   },
   {
    "id": "e79f1448a2b26aa5",
@@ -1764,7 +2204,10 @@
    ],
    "clubs": [
     "santos"
-   ]
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "150821e28ca81786",
@@ -1780,7 +2223,10 @@
    "clubs": [
     "gremio"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
   },
   {
    "id": "82921ba6904c8914",
@@ -1797,7 +2243,11 @@
     "palmeiras",
     "gremio"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "gremio": "Grêmio"
+   }
   },
   {
    "id": "8afcf1bb56fe7741",
@@ -1814,7 +2264,11 @@
     "flamengo",
     "gremio"
    ],
-   "module": "mercado"
+   "module": "mercado",
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   }
   },
   {
    "id": "d5cd76f0f6801d34",
@@ -1826,7 +2280,8 @@
    "published_at": "2026-12-21T18:56:00Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "3679c37e3d4dbd8e",
@@ -1840,7 +2295,8 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "29131e2a48a8b40d",
@@ -1858,7 +2314,12 @@
     "palmeiras",
     "vitoria",
     "ferroviaria"
-   ]
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "vitoria": "Vitória",
+    "ferroviaria": "Ferroviária"
+   }
   },
   {
    "id": "a8c177dfd8281e32",
@@ -1872,7 +2333,10 @@
    "categories": [],
    "clubs": [
     "corinthians"
-   ]
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "2f8117a107982dc9",
@@ -1886,7 +2350,8 @@
    "categories": [
     "mercado"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "62542f03cb15e609",
@@ -1900,7 +2365,8 @@
    "categories": [
     "mundial"
    ],
-   "clubs": []
+   "clubs": [],
+   "club_labels": {}
   }
  ]
 }
