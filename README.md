@@ -13,7 +13,7 @@ depender do seu computador ligado, sem servidor pago e sem mensalidade.
 ## Como funciona (arquitetura)
 
 ```
-GitHub Actions (cron a cada 5 min, grátis em repo público)
+GitHub Actions (cron a cada 5 min em minutos quebrados — 2,7,12,… — grátis em repo público)
         │  roda scripts/update.py (Python, só biblioteca padrão)
         ▼
   Coleta RSS: ESPN Brasil · CNN Brasil · Metrópoles
@@ -47,7 +47,8 @@ Não há banco de dados nem servidor: os JSONs versionados no repositório são 
 | `data/matches.json` | Tabela/resultados/próximos jogos (gerado) |
 | `data/status.json` | Saúde de cada fonte (gerado) |
 | `data/blocklist.json` | **Edite aqui** para bloquear links/títulos ou desligar fontes |
-| `.github/workflows/update.yml` | Automação: cron de 5 em 5 min + execução manual |
+| `.github/workflows/update.yml` | Automação: cron de 5 em 5 min (minutos quebrados) + execução manual |
+| `data/clubs.json` | Cadastro persistente de clubes: inicial + aprendidos automaticamente pela URL das fontes (nunca apaga clube aprendido) |
 
 ---
 
@@ -179,6 +180,30 @@ URL/categorias do feed (peso 2) e resumo (peso 1), com acentos normalizados:
 - ♻️ Resiliência: retry com backoff, timeout, deduplicação por link e
   título, preservação das últimas notícias válidas se uma fonte cair,
   registro de falhas em `data/status.json`
+
+
+## Clubes dinâmicos (cadastro que aprende)
+
+O filtro "Todos os clubes" não é uma lista fixa. O coletor mantém
+`data/clubs.json` (cadastro persistente, versionado junto com os dados):
+começa com os clubes cadastrados e **aprende clube novo sozinho** quando uma
+notícia do GE vem de `ge.globo.com/<uf>/futebol/times/<slug>/` com slug
+desconhecido (ex.: ASA, Atlético-PI, Comercial-SP, Falcon, Humaitá,
+Luminense). Em ESPN/CNN (`/futebol/<slug>/`) só entra slug já conhecido,
+para não aprender clube estrangeiro nem seção genérica (mercado-da-bola,
+campeonato-paulista etc. são ignorados). Clube aprendido nunca é apagado do
+cadastro. O São José EC (São José dos Campos) está cadastrado com aliases
+específicos ("São José EC", "Águia do Vale", slug de URL `sao-jose-sp`);
+a cidade "São José dos Campos" citada numa notícia **não** marca o clube.
+
+## Horários e fontes no site
+
+O topo distingue **"Última coleta"** (quando o robô coletou no servidor,
+a cada 5 minutos — menor intervalo do GitHub Actions, que pode atrasar) de
+**"página verificou às HH:MM"** (a página aberta busca dados novos e
+atualiza os horários relativos a cada 1 minuto). O rodapé público lista
+somente os nomes das fontes, sem status; o estado de cada fonte
+(ok/erro/contagem) fica no painel `admin.html`, para o dono.
 
 ## Limitações honestas
 
