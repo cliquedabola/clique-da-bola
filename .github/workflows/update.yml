@@ -1,16 +1,19 @@
 name: Atualizar Clique da Bola
 
-# Coleta noticias (RSS) + Brasileirao (TheSportsDB) a cada 5 minutos (menor intervalo do GitHub Actions) e
-# commita os JSONs em data/ somente se algo mudou. O GitHub Pages republica
-# o site automaticamente a cada commit na branch main.
-# Observacao: o cron do GitHub Actions pode atrasar alguns minutos em
-# horarios de pico e e desativado apos 60 dias sem atividade no repositorio
+# Coleta noticias (RSS) + Brasileirao (TheSportsDB) a cada 5 minutos (menor
+# intervalo do GitHub Actions) e commita os JSONs em data/ somente se algo
+# mudou. O GitHub Pages republica o site automaticamente a cada commit na
+# branch main.
+# O cron usa minutos quebrados (2,7,12,...) para fugir do pico do minuto
+# cheio (0,5,10,...), quando o GitHub mais atrasa/descarta agendamentos.
+# Mesmo assim, o schedule e "best effort": pode atrasar alguns minutos e e
+# desativado apos 60 dias sem atividade no repositorio
 # (os commits automaticos contam como atividade; se parar, reative na aba
 # Actions). Em repositorio PUBLICO, Actions e Pages sao gratuitos.
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -35,7 +38,7 @@ jobs:
         run: |
           git config user.name "Clique da Bola Bot"
           git config user.email "actions@github.com"
-          git add data/news.json data/matches.json data/status.json
+          git add data/news.json data/matches.json data/status.json data/clubs.json
           if git diff --cached --quiet; then
             echo "Nada mudou; nenhum commit necessario."
           else
