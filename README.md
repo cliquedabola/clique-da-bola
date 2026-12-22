@@ -1,12 +1,12 @@
 # ⚽ Clique da Bola — Portal de Futebol Autônomo 24/7 (custo zero)
 
-Portal profissional de futebol brasileiro e internacional, **totalmente
+Portal profissional **exclusivo sobre futebol brasileiro e Seleção
+Brasileira**, **totalmente
 autônomo**: coleta notícias de feeds RSS públicos, tabela/resultados do
 Brasileirão de API gratuita, e se atualiza sozinho a cada 5 minutos — sem
 depender do seu computador ligado, sem servidor pago e sem mensalidade.
 
-**URL após publicar:** `https://jvffb2802.github.io/clique-da-bola/`
-(troque `jvffb2802` pelo seu usuário do GitHub)
+**URL publicada:** https://jvffb2802.github.io/clique-da-bola/
 
 ---
 
@@ -19,7 +19,8 @@ GitHub Actions (cron a cada 5 min, grátis em repo público)
   Coleta RSS: ESPN Brasil · CNN Brasil · Metrópoles
               (+ GE, Folha e Agência Brasil como tentativa opcional)
   Coleta TheSportsDB: tabela, últimos resultados, próximos jogos
-        │  deduplica, classifica (categoria/clube), valida, registra status
+        │  deduplica, classifica por módulo/clube, filtra o escopo
+              brasileiro, valida, registra status
         ▼
   Commita data/news.json · data/matches.json · data/status.json
         │  (somente se algo mudou)
@@ -84,7 +85,7 @@ Você precisa de uma **conta gratuita no GitHub**. Depois:
    - Em "Build and deployment": Source = **Deploy from a branch**,
      Branch = **main**, pasta = **/ (root)** → **Save**
    - Em 1–2 minutos o site estará em
-     `https://jvffb2802.github.io/clique-da-bola/`
+     `https://SEU-jvffb2802.github.io/clique-da-bola/`
 
 5. **Ative e teste a automação**
    - Aba **Actions** → se aparecer um aviso, clique em
@@ -121,13 +122,53 @@ o uso a fins pessoais/não comerciais.
 
 ---
 
+## Escopo e classificação inteligente por módulo
+
+O portal é **exclusivo de futebol brasileiro e Seleção Brasileira**:
+Brasileirão A/B/C/D, os **27 estaduais** (Paulistão, Carioca, Mineiro,
+Gaúcho, Paranaense, Catarinense, Baiano, Pernambucano, Cearense, Goiano,
+Candangão, Capixaba, Parazão, Amazonense, Maranhense, Potiguar, Paraibano,
+Alagoano, Sergipano, Piauiense, Mato-Grossense, Sul-Mato-Grossense,
+Tocantinense, Rondoniense, Acreano, Amapaense e Roraimense), Copa do
+Brasil, Copas Estaduais/regionais (Copa Paulista, Copa Rio, Copa Santa
+Catarina, Copa Paraná, Copa FGF, Copa Espírito Santo, Copa Alagoas, Copa
+Pernambuco, **Copa do Nordeste e Copa Verde** neste módulo), clubes
+brasileiros em Libertadores, Sul-Americana e torneios mundiais
+(Mundial de Clubes/Intercontinental entram em Últimas Notícias, sem item
+de menu próprio), mercado da bola/janela de transferências e Seleção
+Brasileira (compromissos, convocações e notícias).
+
+Na coleta, cada notícia é pontuada por palavras-chave em título (peso 3),
+URL/categorias do feed (peso 2) e resumo (peso 1), com acentos normalizados:
+
+- **Competição explícita vence termo genérico** (ex.: "Campeonato
+  Piauiense" > "piauiense" solto; "Série B do Brasileirão" não conta como
+  Série A).
+- **Verbo forte de transferência vence competição citada de passagem**
+  (ex.: "anuncia zagueiro para o Campeonato Piauiense" vai para Mercado da
+  Bola e também aparece em Estaduais). Empréstimo bancário e cargos
+  administrativos (CEO etc.) não contam como mercado.
+- **Seleção não cai em Mercado** por convocação; transferência de jogador
+  da Seleção para clube brasileiro vai para Mercado da Bola.
+- Cada notícia guarda `module` (principal) e `categories` (todos os
+  módulos aplicáveis), então ela aparece no módulo principal e nos demais
+  módulos pertinentes.
+- **Filtro de escopo:** outros esportes (F1, NBA, tênis, vôlei, surfe,
+  esqui etc.) e ligas/clubes estrangeiros sem envolvimento brasileiro
+  (Premier League, La Liga, Champions League etc.) são descartados, assim
+  como notícias sem nenhuma relevância brasileira detectável.
+
 ## Funcionalidades
 
 - 📰 Últimas notícias com destaque principal e cards (fonte, horário
   relativo/absoluto em Brasília, link original)
-- 🏷️ Filtros por categoria: Últimas, Brasileirão, Mercado da Bola,
-  Internacional, Seleção e Copas
-- 🛡️ Filtro por clube (20 principais clubes brasileiros) e busca por texto
+- ☰ **Menu** (hambúrguer) com gaveta lateral e os 12 módulos, nesta ordem:
+  Mercado da Bola · Campeonato Brasileiro · Campeonato Brasileiro B ·
+  Campeonato Brasileiro C · Campeonato Brasileiro D · Estaduais ·
+  Libertadores · Sul-Americana · Copas Estaduais · Copa do Brasil ·
+  Últimas Notícias · Seleção Brasileira (com contador de notícias por módulo)
+- 🛡️ Filtro por clube (clubes brasileiros reconhecidos, incluindo Série
+  B/C e tradicionais estaduais) e busca por texto, combináveis com o módulo
 - 🏆 Tabela do Brasileirão (top 5 na API gratuita, rotulado com honestidade),
   últimos resultados e próximos jogos
 - 🌙 Modo claro/escuro (lembra sua escolha), responsivo, acessível
@@ -146,8 +187,13 @@ o uso a fins pessoais/não comerciais.
   Nunca apresentamos dado velho como "ao vivo".
 - **Tabela parcial (top 5)** e poucos resultados recentes: limitação da
   chave gratuita da TheSportsDB, exibida com transparência no site.
-- **GE / UOL / Lance não confirmados:** sem RSS público confirmado acessível;
-  GE/Folha/Agência Brasil estão como tentativa opcional com falha graciosa.
+- **Módulos podem ficar vazios no recesso:** em dezembro, Série C/D, Copa do
+  Brasil e Sul-Americana têm pouca ou nenhuma notícia nos feeds; o módulo
+  mostra mensagem honesta em vez de conteúdo inventado. Estaduais menores
+  dependem do volume que os feeds publicam sobre eles.
+- **Classificação é automática e pode errar** em títulos ambíguos (ex.:
+  jogador brasileiro em clube estrangeiro só entra se houver envolvimento
+  de clube brasileiro ou da Seleção).
 - **Cron pode atrasar** alguns minutos (limitação do GitHub Actions).
 - **GitHub Pages** não é indicado para uso comercial pesado (termos do
   GitHub). Se o portal crescer, o caminho gratuito natural é migrar o mesmo

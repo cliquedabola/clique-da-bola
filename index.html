@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clique da Bola — Notícias de futebol, Brasileirão, mercado da bola</title>
-<meta name="description" content="Portal de futebol atualizado automaticamente: últimas notícias com fonte e link original, tabela do Brasileirão, últimos resultados e próximos jogos.">
+<title>Clique da Bola — Futebol brasileiro e Seleção Brasileira</title>
+<meta name="description" content="Portal exclusivo de futebol brasileiro e Seleção Brasileira: Brasileirão A, B, C e D, estaduais, Copa do Brasil, Libertadores, Sul-Americana e mercado da bola, atualizado automaticamente com fonte e link original.">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clique da Bola">
 <meta property="og:title" content="Clique da Bola — Portal de futebol">
-<meta property="og:description" content="Notícias de futebol atualizadas automaticamente, tabela do Brasileirão, resultados e próximos jogos.">
+<meta property="og:description" content="Futebol brasileiro e Seleção Brasileira: campeonatos, copas, mercado da bola e tabela do Brasileirão, atualizado automaticamente.">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#063d20">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -25,7 +25,7 @@
       <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#ffffff22"/><circle cx="32" cy="32" r="19" fill="#fff"/><path d="M32 21l8.5 6.2-3.2 10H26.7l-3.2-10z" fill="#063d20"/><path d="M32 13v8M50 26l-9.5 1.2M43 47l-5.8-9.8M21 47l5.8-9.8M14 26l9.5 1.2" stroke="#063d20" stroke-width="3" fill="none"/></svg>
       <span>
         <h1>Clique <span>da Bola</span></h1>
-        <p>Futebol brasileiro e internacional, atualizado automaticamente</p>
+        <p>Futebol brasileiro e Seleção Brasileira, atualizado automaticamente</p>
       </span>
     </a>
     <div class="top-actions">
@@ -35,9 +35,12 @@
   </div>
 </header>
 
-<nav class="nav" aria-label="Categorias e busca">
+<nav class="nav" aria-label="Menu de módulos e busca">
   <div class="wrap">
-    <div id="cat-nav" role="group" aria-label="Filtrar por categoria" style="display:contents"></div>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false"
+      aria-controls="drawer" aria-haspopup="true">
+      <span class="menu-icon" aria-hidden="true">☰</span> Menu</button>
+    <span class="nav-module" id="nav-module" aria-hidden="true"></span>
     <div class="search">
       <label class="sr-only" for="club-filter" style="position:absolute;left:-9999px">Filtrar por clube</label>
       <select id="club-filter" aria-label="Filtrar por clube"></select>
@@ -47,18 +50,31 @@
   </div>
 </nav>
 
+<div class="drawer-overlay" id="drawer-overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Módulos do portal" aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Clique da Bola</strong>
+    <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu">✕</button>
+  </div>
+  <p class="drawer-sub">Futebol brasileiro e Seleção Brasileira</p>
+  <ul class="menu-list" id="menu-list"></ul>
+</aside>
+
 <main class="wrap" id="conteudo">
-  <h2 class="section-title">Principais notícias</h2>
-  <p class="lead">Títulos e resumos curtos vindos dos feeds RSS das fontes, sempre com
-    identificação e link para a matéria completa no site original.
+  <h2 class="section-title" id="module-title">Últimas Notícias</h2>
+  <p class="lead"><span id="module-lead">Todas as notícias de futebol brasileiro e da Seleção,
+    classificadas automaticamente por módulo.</span>
     <span id="result-count" aria-live="polite"></span></p>
+  <p class="lead selecao-note" id="selecao-note" hidden>Este módulo reúne as notícias da
+    Seleção Brasileira publicadas pelas fontes: próximos compromissos, convocações e
+    bastidores. Não exibimos agenda inventada — só o que as fontes publicarem.</p>
   <div id="hero"></div>
   <div class="grid" id="news-grid" style="margin-top:1rem"></div>
   <div class="empty" id="news-empty" hidden>
-    Nenhuma notícia encontrada para esse filtro no momento. Tente outra categoria,
-    clube ou termo de busca — o portal atualiza automaticamente a cada 5 minutos.
+    Nenhuma notícia encontrada para esse filtro no momento.
   </div>
 
+  <div id="matches-section">
   <div class="two-col">
     <section aria-labelledby="table-title">
       <h2 class="section-title" id="table-title">Tabela do Brasileirão</h2>
@@ -81,13 +97,14 @@
     </div>
   </div>
   <p class="lead" id="matches-note"></p>
+  </div>
 </main>
 
 <footer>
   <div class="wrap cols">
     <div>
       <h2>Clique da Bola</h2>
-      <p>Portal autônomo e gratuito de futebol. As notícias são coletadas
+      <p>Portal autônomo e gratuito, exclusivo sobre futebol brasileiro e Seleção Brasileira. As notícias são coletadas
         automaticamente dos feeds RSS públicos das fontes; exibimos apenas título,
         resumo curto do próprio feed, fonte, horário e link para a matéria original.
         Nenhum texto integral de terceiros é reproduzido.</p>
