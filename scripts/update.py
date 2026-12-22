@@ -18,6 +18,9 @@ Gera:
   data/news.json    - noticias deduplicadas e classificadas
   data/matches.json - tabela, ultimos resultados e proximos jogos
   data/status.json  - saude de cada fonte (ok/erro, quantidade, horario)
+  data/clubs.json   - cadastro persistente de clubes (semeado + aprendidos
+                      automaticamente pelo padrao de URL das fontes; nunca
+                      apaga clube ja aprendido)
 
 Respeita data/blocklist.json. Se uma fonte falhar, as noticias anteriores
 dela sao preservadas (merge com o ultimo news.json valido) e o erro e
@@ -198,6 +201,10 @@ CLUBS = [
     ("sergipe", "Sergipe", ["club sportivo sergipe", "sergipe futebol"]),
     ("santa-cruz-rn", "Santa Cruz-RN", ["santa cruz de natal", "santa cruz rn"]),
     ("manauara", "Manauara", ["manauara esporte clube", "manauara"]),
+    # Sao Jose EC (Sao Jose dos Campos): aliases especificos apenas.
+    # "Sao Jose dos Campos" (cidade) NAO marca o clube.
+    ("sao-jose-ec", "São José EC",
+     ["sao jose ec", "sao jose e c", "sao jose esporte clube", "aguia do vale"]),
 ]
 # nomes simples que tambem sao palavras/cidades/estados: exigem contexto de futebol
 _CLUB_SIMPLE = {"santos": "santos", "bahia": "bahia", "vasco": "vasco",
@@ -448,8 +455,176 @@ def detect_clubs(title_norm: str, extra_norm: str = "") -> list[str]:
     order = [c[0] for c in CLUBS]
     return sorted(set(found), key=order.index)
 
+
+# ------------------------------------------------------- clubes dinamicos
+# O cadastro de clubes aprende sozinho: quando uma noticia do GE vem de
+# ge.globo.com/<uf>/[regiao/]futebol/times/<slug>/ e o slug nao esta
+# cadastrado, o
+# clube entra no cadastro persistente (data/clubs.json) e passa a aparecer
+# no filtro do portal. ESPN/CNN usam /futebol/<slug>/ misturando clube e
+# secao generica, entao nelas so aceitamos slug ja conhecido.
+_UFS = {"ac","al","ap","am","ba","ce","df","es","go","ma","mt","ms","mg",
+        "pa","pb","pr","pe","pi","rj","rn","rs","ro","rr","sc","sp","se","to"}
+_GENERIC_URL_SLUGS = {
+    "mercado-da-bola", "brasileirao", "campeonato-brasileiro", "serie-a",
+    "serie-b", "serie-c", "serie-d", "copa-do-brasil", "libertadores",
+    "sul-americana", "selecao", "selecao-brasileira", "estaduais",
+    "campeonato-paulista", "campeonato-carioca", "campeonato-mineiro",
+    "campeonato-gaucho", "paulista", "carioca", "mineiro", "gaucho",
+    "futebol", "noticias", "ultimas-noticias", "agenda", "tabela",
+    "tabelas", "jogos", "resultados", "mercado", "transferencias",
+    "copas-estaduais", "copa-do-nordeste", "copa-verde", "supercopa",
+    "mundial-de-clubes", "copa-do-mundo", "eliminatorias", "amistosos",
+    "futebol-feminino", "categorias-de-base", "arbitragem", "var",
+}
+# slug de URL -> slug canonico do cadastro
+_URL_CLUB_ALIASES = {
+    "amazonas-fc": "amazonas", "sao-jose-sp": "sao-jose-ec",
+    "atletico-mineiro": "atletico-mg", "america-mineiro": "america-mg",
+    "red-bull-bragantino": "bragantino", "vasco-da-gama": "vasco",
+    "athletico": "athletico-pr", "atletico-paranaense": "athletico-pr",
+    "sport-recife": "sport", "santos-fc": "santos",
+    "sao-paulo-fc": "sao-paulo", "gremio-fbpa": "gremio",
+    "internacional-rs": "internacional", "botafogo-rj": "botafogo",
+    "fluminense-fc": "fluminense", "ec-bahia": "bahia",
+    "ec-vitoria": "vitoria", "ceara-sc": "ceara", "fortaleza-ec": "fortaleza",
+    "goias-ec": "goias", "cuiaba-ec": "cuiaba", "avai-fc": "avai",
+    "chapecoense-af": "chapecoense", "coritiba-fc": "coritiba",
+}
+# nomes de exibicao conhecidos para clubes aprendidos pelo slug
+_LEARNED_LABELS = {
+    "asa": "ASA", "atletico-pi": "Atlético-PI", "comercial-sp": "Comercial-SP",
+    "falcon": "Falcon", "humaita": "Humaitá", "luminense": "Luminense",
+    "sao-jose-ec": "São José EC",
+}
+# aliases de texto para clubes aprendidos (evitar palavra comum solta)
+_LEARNED_ALIASES = {
+    "asa": ["asa de arapiraca"],
+    "atletico-pi": ["atletico pi", "atletico piauiense"],
+    "comercial-sp": ["comercial de ribeirao preto", "comercial sp"],
+    "falcon": ["falcon futebol clube", "falcon de barra dos coqueiros"],
+    "humaita": ["humaita futebol clube", "humaita do acre"],
+    "luminense": ["luminense atletico clube", "luminense"],
+}
+_ACRONYMS = {"asa", "crb", "csa", "abc", "ec", "fc", "sc", "af", "se", "aa"}
+
+def label_from_slug(slug: str) -> str:
+    if slug in _LEARNED_LABELS:
+        return _LEARNED_LABELS[slug]
+    parts = slug.split("-")
+    words = []
+    for i, part in enumerate(parts):
+        if part in _UFS and i == len(parts) - 1 and len(parts) > 1:
+            words.append(part.upper())
+        elif part in _ACRONYMS:
+            words.append(part.upper())
+        elif part in ("de", "da", "do", "das", "dos", "e") and i > 0:
+            words.append(part)
+        else:
+            words.append(part.capitalize())
+    label = " ".join(words)
+    # sufixo de UF com hifen: "Comercial SP" -> "Comercial-SP"
+    if len(parts) > 1 and parts[-1] in _UFS:
+        label = label.rsplit(" ", 1)[0] + "-" + parts[-1].upper()
+    return label
+
+def seed_club_registry() -> dict:
+    return {slug: {"name": name, "aliases": list(aliases), "source": "cadastro"}
+            for slug, name, aliases in CLUBS}
+
+def load_club_registry(path: Path) -> dict:
+    """Cadastro persistente mesclado com a semente; nunca apaga aprendidos."""
+    registry = seed_club_registry()
+    saved = load_json(path, {})
+    clubs = saved.get("clubs", {}) if isinstance(saved, dict) else {}
+    if isinstance(clubs, dict):
+        for slug, entry in clubs.items():
+            if not isinstance(entry, dict) or not re.fullmatch(r"[a-z0-9-]+", slug or ""):
+                continue
+            if slug in registry:
+                # mantem nome/aliases da semente, preserva metadados salvos
+                for key in ("first_seen",):
+                    if entry.get(key):
+                        registry[slug][key] = entry[key]
+                continue
+            name = entry.get("name") or label_from_slug(slug)
+            aliases = [a for a in entry.get("aliases", []) if isinstance(a, str)]
+            registry[slug] = {"name": name, "aliases": aliases,
+                              "source": entry.get("source", "aprendido")}
+            if entry.get("first_seen"):
+                registry[slug]["first_seen"] = entry["first_seen"]
+    return registry
+
+def save_club_registry(path: Path, registry: dict) -> None:
+    save_json(path, {
+        "note": "Cadastro persistente de clubes do Clique da Bola: clubes do "
+                "cadastro inicial + clubes aprendidos automaticamente pelo "
+                "padrao de URL das fontes. Nunca apaga clube ja aprendido.",
+        "count": len(registry),
+        "clubs": {slug: registry[slug] for slug in sorted(registry)},
+    })
+
+def _valid_club_slug(slug: str) -> bool:
+    if not slug or slug in _GENERIC_URL_SLUGS or len(slug) > 32:
+        return False
+    parts = slug.split("-")
+    if len(parts) > 4 or any(p.isdigit() for p in parts):
+        return False
+    return bool(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug))
+
+def club_slugs_from_url(link: str, registry: dict) -> list[str]:
+    """Detecta clube pelo padrao de URL; aprende clube novo do GE.
+
+    Retorna slugs canonicos. Clube novo so e aprendido do padrao forte
+    ge.globo.com/<uf>/futebol/times/<slug>/ (edicoes regionais brasileiras).
+    Em ESPN/CNN (/futebol/<slug>/) so retorna slug ja conhecido, para nao
+    aprender clube estrangeiro nem secao generica.
+    """
+    path = urllib.parse.urlsplit(link or "").path.lower()
+    found: list[str] = []
+    m = re.match(r"^/([a-z]{2})/(?:[a-z0-9-]+/)?futebol/times/([a-z0-9-]+)/", path)
+    if m and m.group(1) in _UFS:
+        raw = m.group(2)
+        slug = _URL_CLUB_ALIASES.get(raw, raw)
+        if _valid_club_slug(raw):
+            if slug not in registry:
+                registry[slug] = {
+                    "name": label_from_slug(slug),
+                    "aliases": _LEARNED_ALIASES.get(
+                        slug, [slug.replace("-", " ")] if len(slug) >= 4 else []),
+                    "source": "aprendido-url-ge",
+                    "first_seen": datetime.now(timezone.utc).date().isoformat(),
+                }
+                print(f"[clube novo] {slug} ({registry[slug]['name']}) aprendido de {link}")
+            found.append(slug)
+        return found
+    for pattern in (r"^/esportes/futebol/([a-z0-9-]+)/",
+                    r"^/futebol/([a-z0-9-]+)/artigo/"):
+        m = re.match(pattern, path)
+        if m:
+            raw = m.group(1)
+            slug = _URL_CLUB_ALIASES.get(raw, raw)
+            if _valid_club_slug(raw) and slug in registry:
+                found.append(slug)
+            break
+    return found
+
+def detect_registry_clubs(title: str, extra: str, registry: dict) -> list[str]:
+    """Clubes aprendidos citados pelo nome/alias no texto."""
+    hay = _hay(title + " " + extra)
+    seed = {c[0] for c in CLUBS}
+    found = []
+    for slug, entry in registry.items():
+        if slug in seed:
+            continue
+        for alias in entry.get("aliases", []):
+            if alias and _phrase_in(norm(alias), hay):
+                found.append(slug)
+                break
+    return found
+
 def classify(title: str, summary: str, link: str,
-             feed_cats: list[str]) -> dict:
+             feed_cats: list[str], registry: dict | None = None) -> dict:
     """Classifica a noticia: modulo principal, categorias e escopo.
 
     Retorna dict com module, categories, clubs, scores e in_scope.
@@ -461,6 +636,11 @@ def classify(title: str, summary: str, link: str,
               (_hay(summary), 1)]
     title_hay = fields[0][0]
     clubs = detect_clubs(title, summary + " " + link + " " + " ".join(feed_cats))
+    if registry is not None:
+        for slug in club_slugs_from_url(link, registry) + \
+                detect_registry_clubs(title, summary, registry):
+            if slug not in clubs:
+                clubs.append(slug)
     scores: dict[str, int] = {}
     serie_bcd_explicit = any(
         _phrase_in(p, title_hay)
@@ -590,7 +770,7 @@ def child_text(item: ET.Element, names: tuple[str, ...]) -> str:
             return child.get("href", "").strip()
     return ""
 
-def parse_feed(body: bytes, source: dict) -> list[dict]:
+def parse_feed(body: bytes, source: dict, registry: dict) -> list[dict]:
     if b"<!ENTITY" in body[:20000].upper():
         raise ValueError("feed com ENTITY recusado por seguranca")
     root = ET.fromstring(body)
@@ -610,7 +790,7 @@ def parse_feed(body: bytes, source: dict) -> list[dict]:
         published = parse_date(child_text(item, ("pubdate", "published", "updated", "date")))
         if published is None:
             continue  # sem data confiavel, nao publica
-        result = classify(title, summary, link, feed_cats)
+        result = classify(title, summary, link, feed_cats, registry)
         if not result["in_scope"]:
             continue  # fora do escopo: so futebol brasileiro e Selecao
         out.append({
@@ -624,6 +804,8 @@ def parse_feed(body: bytes, source: dict) -> list[dict]:
             "module": result["module"],
             "categories": result["categories"],
             "clubs": result["clubs"],
+            "club_labels": {c: registry[c]["name"] for c in result["clubs"]
+                            if c in registry},
         })
     return out
 
@@ -750,6 +932,7 @@ def main() -> int:
     blocked_titles = [norm(t) for t in blocklist.get("titles_contains", []) if t]
     disabled = set(blocklist.get("sources_disabled", []))
 
+    registry = load_club_registry(DATA / "clubs.json")
     previous = load_json(DATA / "news.json", {})
     prev_items = previous.get("items", []) if isinstance(previous, dict) else []
 
@@ -768,7 +951,7 @@ def main() -> int:
         try:
             body, http_status = fetch(source["url"],
                                       "application/rss+xml, application/xml, text/xml")
-            items = parse_feed(body, source)
+            items = parse_feed(body, source, registry)
             fresh.extend(items)
             entry.update(status="ok", items=len(items), http_status=http_status)
             print(f"[ok]   {source['name']}: {len(items)} noticias de futebol")
@@ -786,12 +969,18 @@ def main() -> int:
         sorted(prev_items, key=lambda i: i.get("published_at", ""), reverse=True)
     for item in candidates:
         result = classify(item.get("title", ""), item.get("summary", ""),
-                          item.get("link", ""), [])
+                          item.get("link", ""), [], registry)
         if not result["in_scope"]:
             continue
+        clubs = list(result["clubs"])
+        for slug in item.get("clubs", []):
+            if slug in registry and slug not in clubs:
+                clubs.append(slug)
         item = {**item, "module": result["module"],
                 "categories": result["categories"],
-                "clubs": result["clubs"] or item.get("clubs", [])}
+                "clubs": clubs,
+                "club_labels": {c: registry[c]["name"] for c in clubs
+                                if c in registry}}
         try:
             published = datetime.fromisoformat(
                 item["published_at"].replace("Z", "+00:00"))
@@ -831,6 +1020,7 @@ def main() -> int:
         print("[aviso] TheSportsDB indisponivel; matches.json anterior preservado",
               file=sys.stderr)
 
+    save_club_registry(DATA / "clubs.json", registry)
     save_json(DATA / "status.json", {
         "generated_at": now.isoformat().replace("+00:00", "Z"),
         "generated_at_br": now.astimezone(TZ_BR).strftime("%d/%m/%Y %H:%M") + " (Brasília)",
