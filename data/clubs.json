@@ -1,0 +1,717 @@
+{
+ "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
+ "count": 89,
+ "clubs": {
+  "abc": {
+   "name": "ABC",
+   "aliases": [
+    "abc futebol clube",
+    "abc de natal"
+   ],
+   "source": "cadastro"
+  },
+  "agua-santa": {
+   "name": "Água Santa",
+   "aliases": [
+    "agua santa de diadema"
+   ],
+   "source": "cadastro"
+  },
+  "amazonas": {
+   "name": "Amazonas",
+   "aliases": [
+    "amazonas fc",
+    "amazonas futebol clube"
+   ],
+   "source": "cadastro"
+  },
+  "america-mg": {
+   "name": "América-MG",
+   "aliases": [
+    "america mg",
+    "america mineiro"
+   ],
+   "source": "cadastro"
+  },
+  "america-rn": {
+   "name": "América-RN",
+   "aliases": [
+    "america rn",
+    "america de natal"
+   ],
+   "source": "cadastro"
+  },
+  "anapolis": {
+   "name": "Anápolis",
+   "aliases": [
+    "anapolis futebol clube"
+   ],
+   "source": "cadastro"
+  },
+  "asa": {
+   "name": "ASA",
+   "aliases": [
+    "asa de arapiraca"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "athletic": {
+   "name": "Athletic",
+   "aliases": [
+    "athletic club de sao joao del rei",
+    "athletic mg"
+   ],
+   "source": "cadastro"
+  },
+  "athletico-pr": {
+   "name": "Athletico-PR",
+   "aliases": [
+    "athletico",
+    "atletico pr",
+    "atletico paranaense",
+    "furacao"
+   ],
+   "source": "cadastro"
+  },
+  "atletico-go": {
+   "name": "Atlético-GO",
+   "aliases": [
+    "atletico go",
+    "atletico goianiense",
+    "dragao goiano"
+   ],
+   "source": "cadastro"
+  },
+  "atletico-mg": {
+   "name": "Atlético-MG",
+   "aliases": [
+    "atletico mg",
+    "atletico mineiro",
+    "galo mineiro"
+   ],
+   "source": "cadastro"
+  },
+  "atletico-pi": {
+   "name": "Atlético-PI",
+   "aliases": [
+    "atletico pi",
+    "atletico piauiense"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "avai": {
+   "name": "Avaí",
+   "aliases": [
+    "avai"
+   ],
+   "source": "cadastro"
+  },
+  "bahia": {
+   "name": "Bahia",
+   "aliases": [
+    "esporte clube bahia",
+    "esquadrao de aco"
+   ],
+   "source": "cadastro"
+  },
+  "botafogo": {
+   "name": "Botafogo",
+   "aliases": [
+    "botafogo de futebol e regatas",
+    "glorioso carioca"
+   ],
+   "source": "cadastro"
+  },
+  "botafogo-pb": {
+   "name": "Botafogo-PB",
+   "aliases": [
+    "botafogo pb",
+    "botafogo da paraiba",
+    "belo paraibano"
+   ],
+   "source": "cadastro"
+  },
+  "botafogo-sp": {
+   "name": "Botafogo-SP",
+   "aliases": [
+    "botafogo sp",
+    "botafogo de ribeirao preto"
+   ],
+   "source": "cadastro"
+  },
+  "bragantino": {
+   "name": "Bragantino",
+   "aliases": [
+    "bragantino",
+    "red bull bragantino",
+    "massa bruta"
+   ],
+   "source": "cadastro"
+  },
+  "brasil-de-pelotas": {
+   "name": "Brasil de Pelotas",
+   "aliases": [
+    "brasil de pelotas",
+    "xavante"
+   ],
+   "source": "cadastro"
+  },
+  "brusque": {
+   "name": "Brusque",
+   "aliases": [
+    "brusque futebol clube"
+   ],
+   "source": "cadastro"
+  },
+  "capivariano": {
+   "name": "Capivariano",
+   "aliases": [
+    "capivariano"
+   ],
+   "source": "cadastro"
+  },
+  "caxias": {
+   "name": "Caxias",
+   "aliases": [
+    "ser caxias",
+    "caxias do sul futebol"
+   ],
+   "source": "cadastro"
+  },
+  "ceara": {
+   "name": "Ceará",
+   "aliases": [
+    "ceara sporting",
+    "vozao"
+   ],
+   "source": "cadastro"
+  },
+  "chapecoense": {
+   "name": "Chapecoense",
+   "aliases": [
+    "chapecoense",
+    "chape"
+   ],
+   "source": "cadastro"
+  },
+  "comercial-sp": {
+   "name": "Comercial-SP",
+   "aliases": [
+    "comercial de ribeirao preto",
+    "comercial sp"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "confianca": {
+   "name": "Confiança",
+   "aliases": [
+    "confianca de aracaju",
+    "dragao sergipano"
+   ],
+   "source": "cadastro"
+  },
+  "corinthians": {
+   "name": "Corinthians",
+   "aliases": [
+    "corinthians",
+    "timao"
+   ],
+   "source": "cadastro"
+  },
+  "coritiba": {
+   "name": "Coritiba",
+   "aliases": [
+    "coritiba",
+    "coxa"
+   ],
+   "source": "cadastro"
+  },
+  "crb": {
+   "name": "CRB",
+   "aliases": [
+    "crb",
+    "clube de regatas brasil"
+   ],
+   "source": "cadastro"
+  },
+  "criciuma": {
+   "name": "Criciúma",
+   "aliases": [
+    "criciuma"
+   ],
+   "source": "cadastro"
+  },
+  "cruzeiro": {
+   "name": "Cruzeiro",
+   "aliases": [
+    "cruzeiro esporte clube",
+    "raposa mineira"
+   ],
+   "source": "cadastro"
+  },
+  "csa": {
+   "name": "CSA",
+   "aliases": [
+    "csa",
+    "centro sportivo alagoano"
+   ],
+   "source": "cadastro"
+  },
+  "cuiaba": {
+   "name": "Cuiabá",
+   "aliases": [
+    "cuiaba esporte clube",
+    "dourado cuiabano"
+   ],
+   "source": "cadastro"
+  },
+  "falcon": {
+   "name": "Falcon",
+   "aliases": [
+    "falcon futebol clube",
+    "falcon de barra dos coqueiros"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "ferroviaria": {
+   "name": "Ferroviária",
+   "aliases": [
+    "ferroviaria de araraquara",
+    "ferroviaria futebol"
+   ],
+   "source": "cadastro"
+  },
+  "ferroviario": {
+   "name": "Ferroviário",
+   "aliases": [
+    "ferroviario atletico clube",
+    "tubarao da barra"
+   ],
+   "source": "cadastro"
+  },
+  "figueirense": {
+   "name": "Figueirense",
+   "aliases": [
+    "figueirense",
+    "figueira catarinense"
+   ],
+   "source": "cadastro"
+  },
+  "flamengo": {
+   "name": "Flamengo",
+   "aliases": [
+    "flamengo",
+    "mengao",
+    "rubro negro carioca",
+    "fla"
+   ],
+   "source": "cadastro"
+  },
+  "floresta": {
+   "name": "Floresta",
+   "aliases": [
+    "floresta esporte clube"
+   ],
+   "source": "cadastro"
+  },
+  "fluminense": {
+   "name": "Fluminense",
+   "aliases": [
+    "fluminense",
+    "tricolor carioca",
+    "fluzao",
+    "flu"
+   ],
+   "source": "cadastro"
+  },
+  "fortaleza": {
+   "name": "Fortaleza",
+   "aliases": [
+    "fortaleza esporte clube",
+    "leao do pici"
+   ],
+   "source": "cadastro"
+  },
+  "goias": {
+   "name": "Goiás",
+   "aliases": [
+    "goias esporte clube",
+    "esmeraldino"
+   ],
+   "source": "cadastro"
+  },
+  "goiatuba": {
+   "name": "Goiatuba",
+   "aliases": [
+    "goiatuba esporte clube"
+   ],
+   "source": "cadastro"
+  },
+  "gremio": {
+   "name": "Grêmio",
+   "aliases": [
+    "gremio"
+   ],
+   "source": "cadastro"
+  },
+  "guarani": {
+   "name": "Guarani",
+   "aliases": [
+    "guarani de campinas",
+    "bugre campineiro"
+   ],
+   "source": "cadastro"
+  },
+  "hercilio-luz": {
+   "name": "Hercílio Luz",
+   "aliases": [
+    "hercilio luz"
+   ],
+   "source": "cadastro"
+  },
+  "humaita": {
+   "name": "Humaitá",
+   "aliases": [
+    "humaita futebol clube",
+    "humaita do acre"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "inter-de-limeira": {
+   "name": "Inter de Limeira",
+   "aliases": [
+    "inter de limeira",
+    "internacional de limeira"
+   ],
+   "source": "cadastro"
+  },
+  "internacional": {
+   "name": "Internacional",
+   "aliases": [
+    "internacional de porto alegre",
+    "colorado gaucho",
+    "inter de porto alegre"
+   ],
+   "source": "cadastro"
+  },
+  "itabaiana": {
+   "name": "Itabaiana",
+   "aliases": [
+    "itabaiana"
+   ],
+   "source": "cadastro"
+  },
+  "ituano": {
+   "name": "Ituano",
+   "aliases": [
+    "ituano"
+   ],
+   "source": "cadastro"
+  },
+  "juventude": {
+   "name": "Juventude",
+   "aliases": [
+    "esporte clube juventude",
+    "juventude de caxias"
+   ],
+   "source": "cadastro"
+  },
+  "londrina": {
+   "name": "Londrina",
+   "aliases": [
+    "londrina esporte clube"
+   ],
+   "source": "cadastro"
+  },
+  "luminense": {
+   "name": "Luminense",
+   "aliases": [
+    "luminense atletico clube",
+    "luminense"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-22"
+  },
+  "manauara": {
+   "name": "Manauara",
+   "aliases": [
+    "manauara esporte clube",
+    "manauara"
+   ],
+   "source": "cadastro"
+  },
+  "manaus": {
+   "name": "Manaus",
+   "aliases": [
+    "manaus futebol clube"
+   ],
+   "source": "cadastro"
+  },
+  "marica": {
+   "name": "Maricá",
+   "aliases": [
+    "marica futebol clube"
+   ],
+   "source": "cadastro"
+  },
+  "maringa": {
+   "name": "Maringá",
+   "aliases": [
+    "maringa futebol clube",
+    "maringa fc"
+   ],
+   "source": "cadastro"
+  },
+  "mirassol": {
+   "name": "Mirassol",
+   "aliases": [
+    "mirassol"
+   ],
+   "source": "cadastro"
+  },
+  "nautico": {
+   "name": "Náutico",
+   "aliases": [
+    "nautico",
+    "timbu"
+   ],
+   "source": "cadastro"
+  },
+  "noroeste": {
+   "name": "Noroeste",
+   "aliases": [
+    "noroeste de bauru"
+   ],
+   "source": "cadastro"
+  },
+  "novorizontino": {
+   "name": "Novorizontino",
+   "aliases": [
+    "novorizontino"
+   ],
+   "source": "cadastro"
+  },
+  "operario-pr": {
+   "name": "Operário-PR",
+   "aliases": [
+    "operario pr",
+    "operario ferroviario",
+    "fantasma de ponta grossa"
+   ],
+   "source": "cadastro"
+  },
+  "palmeiras": {
+   "name": "Palmeiras",
+   "aliases": [
+    "palmeiras",
+    "verdao"
+   ],
+   "source": "cadastro"
+  },
+  "paysandu": {
+   "name": "Paysandu",
+   "aliases": [
+    "paysandu",
+    "papao da curuzu"
+   ],
+   "source": "cadastro"
+  },
+  "ponte-preta": {
+   "name": "Ponte Preta",
+   "aliases": [
+    "ponte preta",
+    "macaca campineira"
+   ],
+   "source": "cadastro"
+  },
+  "portuguesa": {
+   "name": "Portuguesa",
+   "aliases": [
+    "portuguesa de desportos",
+    "lusa do caninde"
+   ],
+   "source": "cadastro"
+  },
+  "portuguesa-santista": {
+   "name": "Portuguesa Santista",
+   "aliases": [
+    "portuguesa santista"
+   ],
+   "source": "cadastro"
+  },
+  "remo": {
+   "name": "Remo",
+   "aliases": [
+    "clube do remo",
+    "leao azul paraense"
+   ],
+   "source": "cadastro"
+  },
+  "retro": {
+   "name": "Retrô",
+   "aliases": [
+    "retro futebol clube brasil",
+    "retro fc"
+   ],
+   "source": "cadastro"
+  },
+  "sampaio-correa": {
+   "name": "Sampaio Corrêa",
+   "aliases": [
+    "sampaio correa"
+   ],
+   "source": "cadastro"
+  },
+  "santa-cruz": {
+   "name": "Santa Cruz",
+   "aliases": [
+    "santa cruz futebol clube",
+    "santa cruz do recife",
+    "tricolor do arruda"
+   ],
+   "source": "cadastro"
+  },
+  "santa-cruz-rn": {
+   "name": "Santa Cruz-RN",
+   "aliases": [
+    "santa cruz de natal",
+    "santa cruz rn"
+   ],
+   "source": "cadastro"
+  },
+  "santo-andre": {
+   "name": "Santo André",
+   "aliases": [
+    "esporte clube santo andre"
+   ],
+   "source": "cadastro"
+  },
+  "santos": {
+   "name": "Santos",
+   "aliases": [
+    "santos fc",
+    "peixe da vila"
+   ],
+   "source": "cadastro"
+  },
+  "sao-bernardo": {
+   "name": "São Bernardo",
+   "aliases": [
+    "sao bernardo futebol clube",
+    "sao bernardo fc"
+   ],
+   "source": "cadastro"
+  },
+  "sao-caetano": {
+   "name": "São Caetano",
+   "aliases": [
+    "sao caetano futebol",
+    "azulao do abc"
+   ],
+   "source": "cadastro"
+  },
+  "sao-jose-ec": {
+   "name": "São José EC",
+   "aliases": [
+    "sao jose ec",
+    "sao jose e c",
+    "sao jose esporte clube",
+    "aguia do vale"
+   ],
+   "source": "cadastro"
+  },
+  "sao-jose-rs": {
+   "name": "São José-RS",
+   "aliases": [
+    "sao jose de porto alegre",
+    "sao jose rs"
+   ],
+   "source": "cadastro"
+  },
+  "sao-paulo": {
+   "name": "São Paulo",
+   "aliases": [
+    "sao paulo fc",
+    "sao paulo futebol clube",
+    "tricolor paulista",
+    "spfc"
+   ],
+   "source": "cadastro"
+  },
+  "sergipe": {
+   "name": "Sergipe",
+   "aliases": [
+    "club sportivo sergipe",
+    "sergipe futebol"
+   ],
+   "source": "cadastro"
+  },
+  "sport": {
+   "name": "Sport",
+   "aliases": [
+    "sport recife",
+    "sport club do recife",
+    "leao da ilha"
+   ],
+   "source": "cadastro"
+  },
+  "tombense": {
+   "name": "Tombense",
+   "aliases": [
+    "tombense"
+   ],
+   "source": "cadastro"
+  },
+  "treze": {
+   "name": "Treze",
+   "aliases": [
+    "treze futebol clube",
+    "galo da borborema"
+   ],
+   "source": "cadastro"
+  },
+  "vasco": {
+   "name": "Vasco",
+   "aliases": [
+    "vasco da gama",
+    "cruzmaltino"
+   ],
+   "source": "cadastro"
+  },
+  "vila-nova": {
+   "name": "Vila Nova",
+   "aliases": [
+    "vila nova"
+   ],
+   "source": "cadastro"
+  },
+  "vitoria": {
+   "name": "Vitória",
+   "aliases": [
+    "esporte clube vitoria",
+    "leao da barra"
+   ],
+   "source": "cadastro"
+  },
+  "volta-redonda": {
+   "name": "Volta Redonda",
+   "aliases": [
+    "volta redonda futebol clube",
+    "voltaço"
+   ],
+   "source": "cadastro"
+  },
+  "ypiranga": {
+   "name": "Ypiranga",
+   "aliases": [
+    "ypiranga de erechim"
+   ],
+   "source": "cadastro"
+  }
+ }
+}
