@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T21:42:33.701669Z",
+ "generated_at": "2026-12-23T21:47:28.531043Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7772e510f8006f57",
+   "title": "Cobrado pelo Criciúma por Benevenuto, Fortaleza corre risco de novo transfer ban",
+   "summary": "Jeff é convidado para jogar no Fortaleza, e Benevenuto faz surpresa O Fortaleza corre risco de sofrer mais um transfer ban antes do ano virar. O clube cearense recebeu notificação da Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF), nesta…",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/23/cobrado-pelo-criciuma-por-benevenuto-fortaleza-corre-risco-de-novo-transfer-ban.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:42:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fortaleza",
+    "criciuma"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza",
+    "criciuma": "Criciúma"
+   }
+  },
   {
    "id": "d9488260c6e3a838",
    "title": "Botafogo-SP vence Sertãozinho em jogo-treino preparatório para 2027",
@@ -2634,25 +2655,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "f7b73723b83f7db8",
-   "title": "Pelo segundo ano seguido, Meia-Noite vai disputar Copinha com média de idade inferior a 17 anos",
-   "summary": "Jogador da base do Meia Noite vai defender a seleção da Áustria Pelo segundo ano seguido, o Meia-Noite, SAF de Patrocínio Paulista (SP), aposta em um elenco jovem para a disputa da Copa São Paulo de Futebol Júnior. O time, que estreia na competição em 3 de…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/pelo-segundo-ano-seguido-meia-noite-vai-disputar-copinha-com-media-de-idade-inferior-a-17-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T12:10:01Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
