@@ -1,17 +1,38 @@
 {
- "generated_at": "2026-12-23T20:42:30.366406Z",
+ "generated_at": "2026-12-23T20:47:15.485441Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "eb8ebb908595e42b",
+   "title": "Grêmio negocia saída de Ronald para o Fortaleza",
+   "summary": "Veja como foi a chegada de Ronald no Fortaleza O Grêmio negocia a permanência de Ronald no Fortaleza. O volante de 23 anos estava emprestado até o final desta temporada, e o clube cearense manifestou interesse em seguir com o atleta em 2027. O jogador pode…",
+   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/23/gremio-negocia-saida-de-ronald-para-o-fortaleza.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:43:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "fortaleza"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
    "id": "c7b535ef4e4b0f4f",
-   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e se sagra campeão da competição",
-   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as finalistas da competição garantiram vaga Maria Bonita Cup Petrobras 2027",
+   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e conquista título da competição",
+   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as duas finalistas garantiram vaga na Maria Bonita Cup Petrobras 2027",
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T20:35:38Z",
+   "published_at": "2026-12-23T20:40:22Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +42,25 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "7f62ab536c3c59a9",
+   "title": "Ítalo veste a 9 do Remo e manda recado sobre gol no Re-Pa: \"Vou comemorar muito\"",
+   "summary": "Ítalo se apresenta no Remo Apresentado oficialmente na última terça-feira, dia 22, o atacante Ítalo Carvalho chega ao Remo após realizar a travessia, já que veio do maior rival, Paysandu. Camisa 9 do Leão Azul em 2027, o centroavante afirmou que está…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/italo-veste-a-9-do-remo-e-manda-recado-sobre-gol-no-re-pa-vou-comemorar-muito.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:39:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu",
+    "remo"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu",
+    "remo": "Remo"
    }
   },
   {
@@ -2612,42 +2652,6 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "69c5ef107563c2c6",
-   "title": "“Feliz Ano Novo”: Campinense lança camisa especial de réveillon; confira detalhes e valores",
-   "summary": "Campinense contrata novo lateral-direito O ano de 2026 está chegando ao fim, e muitas pessoas estão se programando para saber com qual roupa irão “entrar” em 2027. Para os torcedores do Campinense, essa dúvida já pode ter sido sanada, isso porque o clube…",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/23/feliz-ano-novo-campinense-lanca-camisa-especial-de-reveillon-confira-detalhes-e-valores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:36:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "campinense"
-   ],
-   "club_labels": {
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
