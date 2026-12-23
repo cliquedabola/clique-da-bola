@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T16:02:32.060713Z",
+ "generated_at": "2026-12-23T16:07:26.613071Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e87937c488264b5a",
+   "title": "Cria do Vasco, Riquelme mira retomada na carreira no CRB para voltar a jogar depois de dois anos",
+   "summary": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César O lateral Riquelme foi anunciado como reforço do CRB nesta semana e mira o novo desafio como uma chance de retomada na carreira para voltar a atuar depois de dois anos. Cria do…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/cria-do-vasco-riquelme-mira-retomada-na-carreira-no-crb-para-voltar-a-jogar-depois-de-dois-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:02:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco",
+    "crb"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "da8671e88ecc9bfd",
    "title": "Kaio Jorge, Jonathan Jesus, Arroyo… Dono do Cruzeiro revela se atletas têm proposta",
@@ -2539,25 +2560,6 @@
    ],
    "club_labels": {
     "manauara": "Manauara"
-   }
-  },
-  {
-   "id": "ec89ca973fa0dd0f",
-   "title": "Vini Jr. revela desejo de retornar ao Flamengo: \"Meu maior sonho\"",
-   "summary": "Com vínculo no Real Madrid até 2032, o atacante afirmou que pretende retribuir o apoio da torcida carioca e levantar taças pelo Flamengo",
-   "link": "https://www.metropoles.com/esportes/vini-jr-revela-desejo-de-retornar-ao-flamengo-meu-maior-sonho",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-22T21:02:55Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
