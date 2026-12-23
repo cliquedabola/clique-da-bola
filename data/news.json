@@ -1,9 +1,84 @@
 {
- "generated_at": "2026-12-23T20:02:18.380226Z",
+ "generated_at": "2026-12-23T20:07:15.976412Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3fe62bec434613ba",
+   "title": "Treze é derrotado por Retrô e Decisão em primeiros testes para temporada 2027",
+   "summary": "Treze apresenta reforço para 2027 O Treze deu sequência à preparação para a temporada 2027 com os primeiros amistosos da pré-temporada. Nesta quarta-feira (23), o Galo enfrentou Retrô e Decisão, em jogos-treino realizados no Estádio Cláudio Rodrigues Correia…",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/23/treze-e-derrotado-por-retro-e-decisao-em-primeiros-testes-para-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:02:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "treze"
+   ],
+   "club_labels": {
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:01:15Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "9596c0c73bbe9566",
+   "title": "Empereur será o 33 no ano de aniversário de 30 anos do fim do tabu do Remo; relembre donos da camisa",
+   "summary": "Com a camisa 33, Alan Empereur é apresentado como novo zagueiro do Remo O zagueiro Alan Empereur, anunciado como o primeiro reforço do Remo para a temporada de 2027, será o novo dono da icônica camisa 33. A escolha do número coincide com o ano em que o clube…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/empereur-sera-o-33-no-ano-de-aniversario-de-30-anos-do-fim-do-tabu-do-remo-relembre-donos-da-camisa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
+  {
+   "id": "127eb12cf8482ec3",
+   "title": "Renan Pereira é reprovado em exames, e Campinense contrata novo goleiro para Paraibano 2027",
+   "summary": "Campinense contrata novo lateral-direito O Campinense sofreu uma baixa no elenco em meio à preparação visando ao Campeonato Paraibano 2027. O ge apurou que o goleiro Renan Pereira, anunciado no último dia 13, foi reprovado nos exames médicos e não seguirá na…",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/23/renan-pereira-e-reprovado-em-exames-e-campinense-contrata-novo-goleiro-para-paraibano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "campinense"
+   ],
+   "club_labels": {
+    "campinense": "Campinense"
+   }
+  },
   {
    "id": "d6080cbc3fef85a7",
    "title": "Capitã da seleção brasileira de ginástica rítmica, Duda Arakaki é destaque em revista nacional",
@@ -18,25 +93,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:56:23Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
   },
   {
    "id": "2bb01cd8f01b9957",
@@ -75,7 +131,7 @@
   {
    "id": "1de77ab8a64e71ad",
    "title": "Anresf considera conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na SAF",
-   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do…",
+   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2572,63 +2628,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "b9bade6f360b2c57",
-   "title": "União Corinthians x Mogi pelo NBB: horário e onde assistir ao vivo",
-   "summary": "Mogi Basquete vence o Caxias fora de casa pelo NBB União Corinthians e Mogi se enfrentam pelo primeiro turno da temporada regular do NBB 2026/27 nesta quarta-feira (23), às 19h30, no Ginásio Arnão, em Santa Cruz do Sul, no Rio Grande do SuO duelo terá…",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/uniao-corinthians-x-mogi-pelo-nbb-horario-e-onde-assistir-ao-vivo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "caxias"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "caxias": "Caxias"
-   }
-  },
-  {
-   "id": "4bb4314ab350b9a7",
-   "title": "Grêmio inicia treinos para o Gauchão com lateral alvo do Flamengo; veja a lista",
-   "summary": "Aos 19 anos, Pedrinho, é uma das revelações do Grêmio O Grêmio vai iniciar o Gauchão com um time de garotos e, entre eles, jogadores que estiveram no elenco principal em 2026. O lateral-esquerdo Pedro Gabriel, envolvido em negociação com o Flamengo por Luiz…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-inicia-treinos-para-o-gauchao-com-lateral-alvo-do-flamengo-veja-a-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T08:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "55e6bc81d8a0e4b0",
-   "title": "Em alta na Ásia, Matheus Frizzo conta bastidor da saída do Coritiba e revela memória do Couto Pereira",
-   "summary": "Matheus Frizzo faz golaço chutando do campo de defesa Matheus Frizzo vive uma fase produtiva no futebol sul-coreano logo na primeira temporada pelo Suwon FC. Durante as férias no Paraná, o jogador revelou que acompanha de longe o Coritiba, clube pelo qual…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/23/em-alta-na-asia-matheus-frizzo-conta-bastidor-da-saida-do-coritiba-e-revela-memoria-do-couto-pereira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
    }
   },
   {
