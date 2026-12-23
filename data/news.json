@@ -1,9 +1,61 @@
 {
- "generated_at": "2026-12-23T15:22:17.497544Z",
+ "generated_at": "2026-12-23T15:27:26.994371Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T15:37:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T15:37:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia a contratação de Pezzolano para a Série B",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T15:36:03Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "bbd9901e98a6f7ad",
    "title": "João Pedro, Gerson e mais: veja quanto o Fluminense arrecadou com mecanismo de solidariedade em 2026",
@@ -87,7 +139,7 @@
   {
    "id": "ea2fdca11ec848c6",
    "title": "Andrew define ano como mágico, projeta mais chances no Flamengo e comemora: \"Conquista familiar e pessoal\"",
-   "summary": "Andrew sentou-se para dar entrevista na entrada do Ninho do Urubu. Enquanto falava, Dyogo Alves e Rossi chegaram para o treino buzinando e brincando com o companheiro. Apesar da disputa por posição, os três mantiveram uma relação próxima em 2026, mesmo com…",
+   "summary": "Andrew define ano como mágico e diz o que contaria aos pais sobre o Flamengo Andrew sentou-se para dar entrevista na entrada do Ninho do Urubu. Enquanto falava, Dyogo Alves e Rossi chegaram para o treino buzinando e brincando com o companheiro. Apesar da…",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/andrew-define-ano-como-magico-projeta-mais-chances-no-flamengo-e-comemora-conquista-familiar-e-pessoal.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -142,21 +194,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:35:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico-PR quer Felipe Anderson; veja bastidores",
    "summary": "",
@@ -173,23 +210,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:35:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2560,106 +2580,44 @@
    }
   },
   {
-   "id": "f87051ee3d804af6",
-   "title": "Atlético-PI anuncia zagueira Carol Pardal, ex-Corinthians, para a temporada 2027",
-   "summary": "Assista à entrevista com Juliana Mojeszcyk, técnica do Atlético-PI O Atlético-PI anunciou a zagueira tricampeã da Libertadores Carol Pardal, de 33 anos, para a temporada de 2027. A atleta foi o segundo reforço contratado para integrar a equipe que vai…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/22/atletico-pi-anuncia-zagueira-carol-pardal-ex-corinthians-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:07:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "f645baae4626a3e2",
-   "title": "Londrina acerta com atacante do Novorizontino para 2027",
-   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina anunciou a contratação do atacante Pedro Zenatti, de 20 anos, para a temporada 2027. O jogador chega por empréstimo do Novorizontino, com vínculo até o fim do ano, e reforça o elenco para as…",
-   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/22/londrina-acerta-com-atacante-do-novorizontino-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:06:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "novorizontino",
-    "nautico",
-    "londrina"
-   ],
-   "club_labels": {
-    "novorizontino": "Novorizontino",
-    "nautico": "Náutico",
-    "londrina": "Londrina"
-   }
-  },
-  {
-   "id": "6c5e6245d726f15c",
-   "title": "Capivariano chega a 20 contratações anunciadas com campeão da Série B pelo Cruzeiro",
-   "summary": "Élio Sizenando retorna para comandar o Capivariano em 2027 O Capivariano chegou a 20 contratações anunciadas para 2027 ao oficializar o meia João Paulo, campeão da Série B do Brasileiro pelo Cruzeiro em 2022. Aos 36 anos, ele será um dos principais nomes do…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/22/capivariano-chega-a-20-contratacoes-anunciadas-com-campeao-da-serie-b-pelo-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:05:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "capivariano"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "capivariano": "Capivariano"
-   }
-  },
-  {
-   "id": "80eec72947b7143f",
-   "title": "Vini Jr revela como quer ser lembrado e admite: \"Meu maior sonho é voltar para o Flamengo\"",
-   "summary": "Vini Jr. é tietado por rivais em jogo do Real; Endrick pede pra sair Cria do Ninho do Urubu, o atacante Vini Jr se declarou para o Flamengo e afirmou que seu maior sonho é retornar ao clube em algum momento da carreira. Em entrevista ao canal #ABtalks, o…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/22/vini-jr-revela-como-quer-ser-lembrado-e-admite-meu-maior-sonho-e-poder-voltar-para-o-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:01:03Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "106d70ee5a8aeadc",
-   "title": "Santos esbarra em 'jogo duro' do Al Sadd por Claudinho",
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
    "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668541/santos-esbarra-jogo-duro-al-sadd-claudinho-danilo-continua-radar-neymar",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-22T19:59:57Z",
-   "module": "mercado",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
    "categories": [
-    "mercado"
+    "estaduais"
    ],
    "clubs": [
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
     "santos"
    ],
    "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
     "santos": "Santos"
    }
   },
@@ -2694,6 +2652,23 @@
    }
   },
   {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2711,6 +2686,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
