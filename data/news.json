@@ -1,9 +1,76 @@
 {
- "generated_at": "2026-12-23T22:57:14.258856Z",
+ "generated_at": "2026-12-23T23:02:16.704311Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "85db018ac84af9e6",
+   "title": "Resumo da Central: Vini Jr sonha com o Flamengo, Pezzolano no Botafogo e Palmeiras fecha com joia do Cruzeiro",
+   "summary": "Danilo fica no Botafogo pra Série B? Central do Mercado atualiza situação do jogador A quarta-feira foi de revelações no mercado de transferências. O Palmeiras não só decidiu manter peça importante do seu ataque para 2027, apesar da queda de rendimento, como…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:00:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras",
+    "cruzeiro",
+    "botafogo",
+    "central"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "49776180bb100228",
+   "title": "FERJ confirma jogos de Flamengo e Vasco no Kleber Andrade pelo Carioca 2027",
+   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A Federação de Futebol do Estado do Rio de Janeiro (FERJ) confirmou as datas e os horários dos jogos de Flamengo e Vasco no Espírito Santo pelo Campeonato Carioca de 2027. Os dois clubes…",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/23/ferj-confirma-jogos-de-flamengo-e-vasco-no-kleber-andrade-pelo-carioca-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:58:47Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo",
+    "vasco",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vasco": "Vasco",
+    "espirito-santo": "Espirito Santo"
+   }
+  },
+  {
+   "id": "7f131e6c1342c485",
+   "title": "João Paulo Sanches descarta desespero em reformulação do Atlético-GO",
+   "summary": "De volta ao Atlético-GO, João Paulo Sanches foi apresentado oficialmente como o novo gerente de futebol do clube. Ao lado do técnico Ricardo Catalá, o dirigente detalhou que sua função será fazer a ponte entre a comissão técnica e o presidente Adson Batista…",
+   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/23/joao-paulo-sanches-descarta-desespero-em-reformulacao-do-atletico-go.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:58:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-go"
+   ],
+   "club_labels": {
+    "atletico-go": "Atlético-GO"
+   }
+  },
   {
    "id": "d74828c4b4b49bcd",
    "title": "Flamengo-PI goleia Tiradentes sub-20 no primeiro amistoso preparatório da pré-temporada",
@@ -2629,59 +2696,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "23f7fe2927256979",
-   "title": "Rafael Vaz destaca motivação e promete dedicação na chegada ao IAPE: “Não vim para cá para brincar”",
-   "summary": "Zagueiro Rafael Vaz, do Iape, participa de entrevista no Bom Dia Mirante O IAPE segue se reforçando para a temporada 2027 e aposta na experiência de um nome conhecido do futebol brasileiro. O zagueiro Rafael Vaz, de 38 anos, é uma das principais contratações…",
-   "link": "https://ge.globo.com/ma/futebol/times/iape/noticia/2026/12/23/rafael-vaz-destaca-motivacao-e-promete-dedicacao-na-chegada-ao-iape-nao-vim-para-ca-para-brincar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:22:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
-   }
-  },
-  {
-   "id": "323d831128b62f87",
-   "title": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
-   "summary": "Partidas vão confirmar as últimas três vagas para o Mundial do ano que vem, que será disputado no Brasil",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-define-sede-da-repescagem-para-a-copa-do-mundo-feminina-de-2027-veja/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T13:21:09Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "e81a163216cdeb26",
-   "title": "Mirassol 2.0? Novorizontino contrata trio de jogadores do maior rival",
-   "summary": "Novorizontino oficializa contratação do volante Neto Moura, ex-Mirassol Estreante na elite nacional em 2027, a Furia Novorizontino tem se movimentado no mercado da bola para reforçar o elenco. Dos seis jogadores já anunciados pelo clube, um fato chama a…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/23/mirassol-20-novorizontino-contrata-trio-de-jogadores-do-maior-rival.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:20:46Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "novorizontino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "novorizontino": "Novorizontino",
-    "mirassol": "Mirassol"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
