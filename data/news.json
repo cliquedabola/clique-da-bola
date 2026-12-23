@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-23T12:59:57.117798Z",
+ "generated_at": "2026-12-23T13:02:17.076285Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3590645194bab32b",
+   "title": "Fabinho reforça fome de jogar aos 40 anos e assume papel de liderança no América-RN",
+   "summary": "Fabinho é apresentado oficialmente pelo América-RN Apresentado oficialmente pelo América-RN, o volante Fabinho chega aos 40 anos para sua segunda passagem pelo clube, 12 temporadas depois de deixar Natal. Com experiência acumulada em equipes como…",
+   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/fabinho-reforca-fome-de-jogar-aos-40-anos-e-assume-papel-de-lideranca-no-america-rn.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:00:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "america-rn"
+   ],
+   "club_labels": {
+    "america-rn": "América-RN"
+   }
+  },
   {
    "id": "b5a32a22028ec728",
    "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
@@ -2694,21 +2711,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T23:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
