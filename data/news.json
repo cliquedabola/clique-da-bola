@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T14:42:15.112084Z",
+ "generated_at": "2026-12-23T14:47:14.758815Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4e1b00953a14e522",
+   "title": "Hercílio Luz anuncia duas contratações por empréstimo junto à Chapecoense",
+   "summary": "Hercílio Luz corre para deixar o estádio pronto para estreia no Estadual 2027 O Hercílio Luz anunciou as contratações de Kainã, goleiro, e Kassio, atacante, ambos por empréstimo junto à Chapecoense, para a disputa do Catarinense 2027. Kassio estreou no…",
+   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/23/hercilio-luz-anuncia-duas-contratacoes-por-emprestimo-junto-a-chapecoense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:41:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "hercilio-luz"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "hercilio-luz": "Hercílio Luz"
+   }
+  },
   {
    "id": "c1bfbcc068800b6f",
    "title": "Brayann consegue rescisão na CNRD e deixa o Goiás",
@@ -630,7 +651,7 @@
   {
    "id": "6a2c39dd1102474a",
    "title": "Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians",
-   "summary": "Veja as informações do Mercado da Bola do Corinthians O Erzurumspor, da Turquia, prepara uma oferta ao Corinthians pelo centroavante Gui Negão. A proposta está com os empresários do jogador e deve ser apresentada ao clube paulista nos próximos dias. A ideia…",
+   "summary": "Erzurumspor, da Turquia, entra na lista de interessados por Gui Negão O Erzurumspor, da Turquia, prepara uma oferta ao Corinthians pelo centroavante Gui Negão. A proposta está com os empresários do jogador e deve ser apresentada ao clube paulista nos próximos…",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/time-da-turquia-entra-na-disputa-para-contratar-o-atacante-gui-negao-do-corinthians.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -1359,7 +1380,7 @@
   {
    "id": "70c0d7d2f47e8ea3",
    "title": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? Especialistas explicam",
-   "summary": "Veja as informações do Mercado da Bola do Corinthians O acordo entre Corinthians e Yuri Alberto para o encerramento antecipado do contrato pode fazer o Zenit, da Rússia, acionar o clube na Fifa para pleitear uma indenização, mas isso não necessariamente…",
+   "summary": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? O acordo entre Corinthians e Yuri Alberto para o encerramento antecipado do contrato pode fazer o Zenit, da Rússia, acionar o clube na Fifa para pleitear uma indenização, mas isso não…",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/zenit-pode-processar-o-corinthians-por-acordo-com-yuri-alberto-especialistas-explicam.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2648,23 +2669,6 @@
    "categories": [
     "mercado"
    ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "598c5c72e14edfdb",
-   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "ultimas",
-   "categories": [],
    "clubs": [
     "botafogo"
    ],
