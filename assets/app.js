@@ -14,6 +14,7 @@ const MODULES = [
   ["copinha", "Copa São Paulo de Futebol Jr"],
   ["ultimas", "Últimas Notícias"],
   ["selecao", "Seleção Brasileira"],
+  ["futebol-feminino", "Futebol Feminino"],
   ["jogue-conosco", "Jogue Conosco"],
 ];
 const MODULE_LABEL = Object.fromEntries(MODULES);
@@ -33,6 +34,7 @@ const MODULE_LEAD = {
   "copinha": "A Copinha: notícias da Copa São Paulo de Futebol Júnior, a maior vitrine das categorias de base do Brasil.",
   "ultimas": "Todas as notícias de futebol brasileiro e da Seleção, classificadas automaticamente por módulo.",
   "selecao": "Seleção Brasileira: próximos compromissos, convocações e notícias, conforme publicado pelas fontes.",
+  "futebol-feminino": "Futebol feminino brasileiro: Brasileirão Feminino, Copa do Brasil Feminina, estaduais, Libertadores Feminina e Seleção Brasileira Feminina.",
   "jogue-conosco": "A liga do Clique da Bola no Fantasy do Catimba (antigo Cartola FC).",
 };
 const CLUB_LABEL = {"flamengo": "Flamengo", "palmeiras": "Palmeiras", "corinthians": "Corinthians", "sao-paulo": "São Paulo", "santos": "Santos", "gremio": "Grêmio", "internacional": "Internacional", "atletico-mg": "Atlético-MG", "cruzeiro": "Cruzeiro", "botafogo": "Botafogo", "fluminense": "Fluminense", "vasco": "Vasco", "bahia": "Bahia", "fortaleza": "Fortaleza", "athletico-pr": "Athletico-PR", "bragantino": "Bragantino", "coritiba": "Coritiba", "vitoria": "Vitória", "ceara": "Ceará", "sport": "Sport", "atletico-go": "Atlético-GO", "goias": "Goiás", "vila-nova": "Vila Nova", "america-mg": "América-MG", "ponte-preta": "Ponte Preta", "guarani": "Guarani", "botafogo-sp": "Botafogo-SP", "novorizontino": "Novorizontino", "mirassol": "Mirassol", "cuiaba": "Cuiabá", "juventude": "Juventude", "criciuma": "Criciúma", "chapecoense": "Chapecoense", "avai": "Avaí", "figueirense": "Figueirense", "paysandu": "Paysandu", "remo": "Remo", "amazonas": "Amazonas", "operario-pr": "Operário-PR", "crb": "CRB", "csa": "CSA", "nautico": "Náutico", "santa-cruz": "Santa Cruz", "abc": "ABC", "america-rn": "América-RN", "londrina": "Londrina", "maringa": "Maringá", "brusque": "Brusque", "ituano": "Ituano", "sao-bernardo": "São Bernardo", "ferroviaria": "Ferroviária", "botafogo-pb": "Botafogo-PB", "confianca": "Confiança", "noroeste": "Noroeste", "capivariano": "Capivariano", "treze": "Treze", "portuguesa": "Portuguesa", "portuguesa-santista": "Portuguesa Santista", "sao-caetano": "São Caetano", "santo-andre": "Santo André", "inter-de-limeira": "Inter de Limeira", "agua-santa": "Água Santa", "hercilio-luz": "Hercílio Luz", "ypiranga": "Ypiranga", "brasil-de-pelotas": "Brasil de Pelotas", "sampaio-correa": "Sampaio Corrêa", "ferroviario": "Ferroviário", "manaus": "Manaus", "volta-redonda": "Volta Redonda", "tombense": "Tombense", "athletic": "Athletic", "retro": "Retrô", "anapolis": "Anápolis", "caxias": "Caxias", "sao-jose-rs": "São José-RS", "floresta": "Floresta", "itabaiana": "Itabaiana", "marica": "Maricá", "goiatuba": "Goiatuba", "sergipe": "Sergipe", "santa-cruz-rn": "Santa Cruz-RN", "manauara": "Manauara"};
@@ -115,6 +117,10 @@ function normalizeItem(item) {
   return { ...item, module: categories[0] || "ultimas", categories };
 }
 function inModule(item, moduleId) {
+  // Futebol feminino so aparece na propria aba, nunca nas principais.
+  const feminino = item.module === "futebol-feminino" ||
+    (item.categories || []).includes("futebol-feminino");
+  if (feminino) return moduleId === "futebol-feminino";
   return moduleId === "ultimas" || item.module === moduleId ||
     (item.categories || []).includes(moduleId);
 }
