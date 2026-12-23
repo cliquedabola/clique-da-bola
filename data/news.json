@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T23:37:13.926829Z",
+ "generated_at": "2026-12-23T23:42:14.496024Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "885b48848b95981f",
+   "title": "Corinthians desliga supervisor, preparador de goleiros e observador técnico",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians iniciou uma reformulação no departamento de futebol para a temporada 2027 e decidiu desligar o supervisor Julio Manso, o preparador de goleiros Marcelo Carpes e o…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:35:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
+   }
+  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -2660,21 +2679,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a3a1775bf6b052e8",
