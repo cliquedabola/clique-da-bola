@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T20:52:17.021261Z",
+ "generated_at": "2026-12-23T20:57:24.773274Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e conquista título da competição",
+   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as duas finalistas garantiram vaga na Maria Bonita Cup Petrobras 2027",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:53:10Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "eb8ebb908595e42b",
    "title": "Grêmio negocia saída de Ronald para o Fortaleza",
@@ -23,25 +42,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e conquista título da competição",
-   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as duas finalistas garantiram vaga na Maria Bonita Cup Petrobras 2027",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:40:22Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
@@ -2652,6 +2652,25 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
