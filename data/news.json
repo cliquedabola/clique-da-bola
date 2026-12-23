@@ -1,9 +1,79 @@
 {
- "generated_at": "2026-12-23T18:22:17.709098Z",
+ "generated_at": "2026-12-23T18:27:15.731002Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2fa87e1bb7746892",
+   "title": "Três clubes procuram Pedro Lima, mas lateral quer seguir no São Paulo",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O lateral-direito Pedro Lima foi procurado por três clubes brasileiros, mas deseja permanecer no São Paulo. O jogador está emprestado pelo Wolverhampton, da Inglaterra, até o meio do ano…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/tres-clubes-procuram-pedro-lima-mas-lateral-quer-seguir-no-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:21:16Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "d24b3068511c8a13",
+   "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
+   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Detentor de 50% dos direitos econômicos de Yuri Alberto, o Zenit cogita processar o Corinthians na Fifa e, se necessário, recorrer ao CAS (Corte Arbitral do Esporte) caso se comprove a existência de…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:18:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "770c3fdac177a191",
+   "title": "Anatomia da queda: veja os contrapontos do CEO do Inter sobre dívida e redução de receitas",
+   "summary": "A gestão do Inter, por meio do ex-CEO Giovane Zanardo, apresentou a posição oficial e contrapontos a dados apresentados nas três partes do especial sobre o rebaixamento. Veja abaixo as justificativas. 🔍 Adicione o ge nas suas fontes favoritas do Google…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/anatomia-da-queda-veja-os-contrapontos-do-ceo-do-inter-sobre-divida-e-reducao-de-receitas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:18:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "67984216debb6ac7",
+   "title": "Anatomia da queda: as dificuldades do Inter com os CTs e a degradação da estrutura",
+   "summary": "Anatomia da Queda: elenco desequilibrado e maus resultados em campo O Beira-Rio é um dos maiores orgulhos do torcedor colorado. Inaugurado em 1969 e reformado para a Copa do Mundo de 2014, o estádio representa a grandeza de um clube que, 10 anos depois do…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/anatomia-da-queda-as-dificuldades-do-inter-com-a-degradacao-da-estrutura-e-os-cts.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:17:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "9d2ea2793aabe3b1",
    "title": "Fluminense renova contrato de Patrícia Sochor, artilheira da equipe em 2026",
@@ -83,7 +153,7 @@
   {
    "id": "91aa1ad717026b90",
    "title": "Recopa Paraibana 2027 entre Botafogo-PB e Treze será disputada no Almeidão",
-   "summary": "Botafogo-PB e Treze disputam 1ª taça de 2027 na Recopa Paraibana O Botafogo-PB será o mandante da Recopa Paraibana 2027. O sorteio foi realizado na tarde desta quarta-feira (23), na sede da Federação Paraibana de Futebol (FPF-PB), em João Pessoa, e definiu o…",
+   "summary": "Botafogo-PB e Treze disputam 1ª taça de 2027 na Recopa Paraibana O Botafogo-PB será o mandante da Recopa Paraibana 2027. O sorteio foi realizado na tarde desta quarta-feira (23), na sede da Federação Paraibana de Futebol (FPF-PB), em João Pessoa, e definiu…",
    "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/23/recopa-paraibana-2027-entre-botafogo-pb-e-treze-sera-disputada-no-almeidao.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -142,7 +212,7 @@
   {
    "id": "f7a4886560acdde7",
    "title": "Cristiano Ronaldo marca 992º gol e sai sentindo dores na coxa esquerda",
-   "summary": "Todos os gols de Cristiano Ronaldo na carreira Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, na vitória do Al-Nassr sobre o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro precisou sair de campo, sentindo dores na…",
+   "summary": "Cristiano Ronaldo marca o gol 992 e sai mancando na final da Supercopa Saudita Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, na vitória do Al-Nassr sobre o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro precisou sair…",
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/noticia/2026/12/23/cristiano-ronaldo-marca-992o-gol-e-sai-sentindo-dores-na-coxa-esquerda.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2544,75 +2614,6 @@
    ],
    "club_labels": {
     "brusque": "Brusque"
-   }
-  },
-  {
-   "id": "8e9d036ce0acc9ad",
-   "title": "Fernando Akaoui é reeleito presidente do Conselho no Santos",
-   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar Fernando Akaoui, desembargador do Tribunal de Justiça de São Paulo, foi reeleito presidente do Conselho Deliberativo do Santos em votação realizada na Vila Belmiro, nesta…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/22/fernando-akaoui-e-reeleito-presidente-do-conselho-no-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T00:52:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "c48c0566344ea240",
-   "title": "Copinha Potiguar Sub-13: 17 clubes demonstram interesse em edição de estreia",
-   "summary": "Primeiro Conselho Técnico da Copinha Potiguar Sub-13 reuniu representantes de 17 clubes Divulgação Dezessete clubes manifestaram interesse em participar da inédita Copinha Potiguar Sub-13, novidade proposta pela Federação Norte-rio-grandense de Futebol (FNF)…",
-   "link": "https://ge.globo.com/rn/noticia/2026/12/22/copinha-potiguar-sub-13-17-clubes-demonstram-interesse-em-edicao-de-estreia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T00:17:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "bc170adc16ef982f",
-   "title": "Jair se despede do Vasco e elogia torcida: \"Algo que vai muito além do futebol\"",
-   "summary": "Lescano, do Vasco, distribui cestas básicas em comunidade Jair se despediu do Vasco em postagem nas redes sociais publicada na noite desta terça-feira. O volante de 32 anos não chegou a um consenso com o clube quanto a renovação de contrato. + Vasco encaminha…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/jair-se-despede-do-vasco-e-elogia-torcida-algo-que-vai-muito-alem-do-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T00:02:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "7b40e071f0d260b9",
-   "title": "Copa Gazetinha chega à sua 52ª edição em 2027 e oficializa parceria com a Rede Gazeta",
-   "summary": "Lançamento da Copa Gazetinha 2027 Perto de sua 52ª edição, a Copa Gazetinha segue contribuindo para a formação de jovens atletas e cidadãos no Espírito Santo e no Brasil. Criada em 1975, a competição de base contempla crianças e jovens, com categorias dos 5…",
-   "link": "https://ge.globo.com/es/futebol/times/espirito-santo/noticia/2026/12/22/copa-gazetinha-chega-a-sua-52a-edicao-em-2027-e-oficializa-parceria-com-a-rede-gazeta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T00:01:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "espirito-santo": "Espirito Santo"
    }
   },
   {
