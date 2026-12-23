@@ -45,7 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-USER_AGENT = "CliqueDaBola/1.0 (portal de futebol; +https://github.com/jvffb2802/clique-da-bola)"
+USER_AGENT = "CliqueDaBola/1.0 (portal de futebol; +https://github.com/cliquedabola/clique-da-bola)"
 TIMEOUT = 20
 MAX_BYTES = 6_000_000
 MAX_NEWS = 150
