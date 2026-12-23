@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T23:22:17.038239Z",
+ "generated_at": "2026-12-23T23:27:14.679993Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c821cc92517fe7bb",
+   "title": "FERJ confirma jogos de Flamengo e Vasco em Manaus pelo Cariocão 2027",
+   "summary": "Flamengo joga mal, mas vence o Amazonas e segue na Copa do Brasil A Federação de Futebol do Estado do Rio de Janeiro (FERJ) divulgou, nesta quarta-feira (23), a tabela detalhada do Campeonato Carioca de 2027 e confirmou dois jogos na Arena da Amazônia, em…",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/23/ferj-confirma-jogos-de-flamengo-e-vasco-em-manaus-pelo-cariocao-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:18:53Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo",
+    "vasco"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "85dea383bf41b008",
    "title": "Craques da pescaria? Conheça o reduto de Matheus Pereira e do elenco do Cruzeiro fora de campo",
@@ -2668,30 +2689,6 @@
    "club_labels": {
     "brusque": "Brusque",
     "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "a98f5fcb163178e8",
-   "title": "Serra Branca contrata atacante Talisson e volante formado na base de Fortaleza e CRB para Paraibano",
-   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca confirmou, nos últimos dias, a contratação de mais dois reforços visando à disputa do Campeonato Paraibano 2027. O atacante Talisson e o volante Lucas Kallyel, formado nas categorias de…",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/23/serra-branca-contrata-atacante-talisson-e-volante-formado-na-base-de-fortaleza-e-crb-para-paraibano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:33:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "fortaleza",
-    "crb",
-    "serra-branca"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza",
-    "crb": "CRB",
-    "serra-branca": "Serra Branca"
    }
   },
   {
