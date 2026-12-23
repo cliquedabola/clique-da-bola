@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:37:14.030142Z",
+ "generated_at": "2026-12-23T16:42:17.014910Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -375,24 +375,18 @@
   {
    "id": "ebbdba2e2352513e",
    "title": "Com golaço de Veneno, Atlético-MG empata jogo-treino com time comandado por ex-Real Madrid",
-   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Atlético-MG empatou com o North Esporte por 1 a 1 em jogo-treino, nesta quarta-feira, na Arena MRV. Os gols foram marcados por Naninho, que abriu placar para o time de Montes Claros, e por Gabriel…",
+   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North O Atlético-MG empatou com o North Esporte por 1 a 1 em jogo-treino, nesta quarta-feira, na Arena MRV. Os gols foram marcados por Naninho, que abriu placar para o time de Montes Claros, e por…",
    "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/com-golaco-de-veneno-atletico-mg-empata-jogo-treino-com-time-comandado-por-ex-real-madrid.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T15:06:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "santos",
-    "atletico-mg",
-    "juventude"
+    "atletico-mg"
    ],
    "club_labels": {
-    "santos": "Santos",
-    "atletico-mg": "Atlético-MG",
-    "juventude": "Juventude"
+    "atletico-mg": "Atlético-MG"
    }
   },
   {
