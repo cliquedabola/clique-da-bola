@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T18:42:31.836664Z",
+ "generated_at": "2026-12-23T18:47:16.172871Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:43:33Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "2c9bce1cab762283",
    "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
@@ -59,25 +78,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "central": "Central"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:39:21Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
