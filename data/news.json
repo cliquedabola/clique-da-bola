@@ -1,9 +1,81 @@
 {
- "generated_at": "2026-12-23T13:22:15.710358Z",
+ "generated_at": "2026-12-23T13:27:15.399964Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "23f7fe2927256979",
+   "title": "Rafael Vaz destaca motivação e promete dedicação na chegada ao IAPE: “Não vim para cá para brincar”",
+   "summary": "Zagueiro Rafael Vaz, do Iape, participa de entrevista no Bom Dia Mirante O IAPE segue se reforçando para a temporada 2027 e aposta na experiência de um nome conhecido do futebol brasileiro. O zagueiro Rafael Vaz, de 38 anos, é uma das principais contratações…",
+   "link": "https://ge.globo.com/ma/futebol/times/iape/noticia/2026/12/23/rafael-vaz-destaca-motivacao-e-promete-dedicacao-na-chegada-ao-iape-nao-vim-para-ca-para-brincar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:22:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "iape"
+   ],
+   "club_labels": {
+    "iape": "Iape"
+   }
+  },
+  {
+   "id": "323d831128b62f87",
+   "title": "Fifa define sede da repescagem para a Copa do Mundo Feminina de 2027; veja",
+   "summary": "Partidas vão confirmar as últimas três vagas para o Mundial do ano que vem, que será disputado no Brasil",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-define-sede-da-repescagem-para-a-copa-do-mundo-feminina-de-2027-veja/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T13:21:09Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "e81a163216cdeb26",
+   "title": "Mirassol 2.0? Novorizontino contrata trio de jogadores do maior rival",
+   "summary": "Novorizontino oficializa contratação do volante Neto Moura, ex-Mirassol Estreante na elite nacional em 2027, a Furia Novorizontino tem se movimentado no mercado da bola para reforçar o elenco. Dos seis jogadores já anunciados pelo clube, um fato chama a…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/23/mirassol-20-novorizontino-contrata-trio-de-jogadores-do-maior-rival.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:20:46Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "novorizontino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino",
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "f07b2952921779b6",
+   "title": "Confira os resultados dos quatro catarinenses na 4ª rodada da Superliga B Feminina",
+   "summary": "Brusque 1 x 3 Sesi-Bauru | melhores momentos | 9ª rodada | Superliga Feminina de Vôlei Todos os clubes catarinenses entraram em quadra na terça-feira pela 4ª rodada da Superliga B Feminina, na última partida deles no ano. Dos quatro, Caçador e Criciúma foram…",
+   "link": "https://ge.globo.com/sc/volei/noticia/2026/12/23/confira-os-resultados-dos-quatro-catarinenses-na-4a-rodada-da-superliga-b-feminina.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:18:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "criciuma",
+    "brusque"
+   ],
+   "club_labels": {
+    "criciuma": "Criciúma",
+    "brusque": "Brusque"
+   }
+  },
   {
    "id": "24a13e81355f0f2f",
    "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
@@ -22,6 +94,25 @@
    ],
    "club_labels": {
     "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "0dd117b4f58c6053",
+   "title": "Presidente do Santos abre o jogo sobre Gabigol: “Temos uma boa relação com o Cruzeiro”",
+   "summary": "Presidente Marcelo Teixeira expressa otimismo, mas negociação pelo atacante, artilheiro do Alvinegro, enfrenta barreiras financeiras entre os clubes",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T13:14:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2580,109 +2671,6 @@
    ],
    "club_labels": {
     "ponte-preta": "Ponte Preta"
-   }
-  },
-  {
-   "id": "d0304a6d8a0b55fc",
-   "title": "Sorteio que definirá mando de campo da Recopa Paraibana será realizado nesta quarta-feira",
-   "summary": "Botafogo-PB e Treze disputam 1ª taça de 2027 na Recopa Paraibana A Federação Paraibana de Futebol (FPF-PB) vai realizar, nesta quarta-feira (23), às 14h30, o sorteio que vai definir o mando de campo na Recopa Paraibana, decisão que colocará Botafogo-PB e…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/22/sorteio-que-definira-mando-de-campo-da-recopa-paraibana-sera-realizado-nesta-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:27:28Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "d7c71e55d5aa6fcc",
-   "title": "Corinthians muda data de reapresentação para 2027; entenda o motivo",
-   "summary": "Decisão foi tomada por Ricardinho, Julio César e comissão técnica de Seedorf, após avaliação de desgaste em 2026",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-muda-data-de-reapresentacao-para-2027-entenda-o-motivo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T18:16:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "511d9d1897fa3dd4",
-   "title": "Paulistão 2027: veja as datas, os horários e onde assistir aos jogos do Bragantino",
-   "summary": "Bragantino renova contrato do técnico Vagner Mancini A Federação Paulista de Futebol (FPF) detalhou datas, horários e locais das rodadas da primeira fase do Campeonato Paulista de 2027. A competição terá início no sábado, dia 9 de janeiro e final prevista…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/22/paulistao-2027-veja-as-datas-os-horarios-e-onde-assistir-aos-jogos-do-bragantino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:12:36Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "bragantino"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "13d1ba3a1c57edb5",
-   "title": "Grêmio procura Dodi para tratar de renovação",
-   "summary": "Central do Mercado: Grêmio quer reforçar o meio-campo e libera zagueiro para o Bahia O Grêmio procurou o estafe de Dodi para tratar da renovação para 2027. O jogador tem contrato apenas até o final deste mês e está livre para assinar com outro clube. + Alô…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/22/gremio-procura-dodi-para-tratar-de-renovacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:03:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "965c32d412463218",
-   "title": "Cristiano Dresch rebate presidente do Corinthians: \"Daqui uns dias ele vai desaparecer\"",
-   "summary": "Cruzeiro negocia com Lorenzo, do Cuiabá O presidente do Cuiabá, Cristiano Dresch, rebateu nesta terça-feira as declarações do presidente em exercício do Corinthians, Armando Mendonça, e voltou a fazer críticas ao clube paulista pela dívida referente à…",
-   "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/22/cristiano-dresch-rebate-presidente-do-corinthians-daqui-uns-dias-ele-vai-desaparecer.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:54:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "cruzeiro",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "cruzeiro": "Cruzeiro",
-    "cuiaba": "Cuiabá"
    }
   },
   {
