@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-23T13:07:16.616919Z",
+ "generated_at": "2026-12-23T13:12:20.176055Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e21a31046f9ca96c",
+   "title": "Genus apresenta elenco, comissão técnica e projeta briga pelo topo no Rondoniense 2027",
+   "summary": "Durante Esporte no JRO1, Juan Rodrigues traz os detalhes sobre o Genus e também sobre a inauguração do Ginásio Lourival Becão O Genus realizou, na segunda-feira (22), uma coletiva de imprensa para apresentar o elenco, a comissão técnica, os novos dirigentes e…",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/23/genus-apresenta-elenco-comissao-tecnica-e-projeta-briga-pelo-topo-no-rondoniense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:06:53Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "6523075486b8756d",
+   "title": "Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O meia Gustavo França é o novo reforço do Barra para a temporada 2027. O jogador de 28 anos teve passagem marcante no Figueirense em Santa Catarina e estava no futebol da Indonésia. O atleta é a 19ª…",
+   "link": "https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/12/23/barra-anuncia-a-contratacao-de-meia-cria-do-corinthians-e-ex-figueirense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:03:28Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "figueirense",
+    "barra-sc"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "figueirense": "Figueirense",
+    "barra-sc": "Barra-SC"
+   }
+  },
   {
    "id": "6a2c39dd1102474a",
    "title": "Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians",
@@ -2640,42 +2678,6 @@
    "club_labels": {
     "internacional": "Internacional",
     "goias": "Goiás"
-   }
-  },
-  {
-   "id": "14510831d349d9ba",
-   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "598c5c72e14edfdb",
-   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
