@@ -1,13 +1,49 @@
 {
- "generated_at": "2026-12-23T22:22:16.759078Z",
+ "generated_at": "2026-12-23T22:27:14.724218Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "a7dbee8f11f82d71",
+   "title": "América-RN empata com Cruzeiro-PB em jogo-treino",
+   "summary": "O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o ge Rio Grande do Norte no Instagram 🔍 Adicione o ge nas…",
+   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/america-rn-empata-com-cruzeiro-pb-em-jogo-treino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:26:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "america-rn"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "america-rn": "América-RN"
+   }
+  },
+  {
+   "id": "05cebb64f2bded30",
+   "title": "Vica conhece novo CT do ASA e se declara: \"Foi um clube que marcou minha carreira\"",
+   "summary": "Vica volta a Arapiraca e conhece novo CT do ASA O ASA recebeu uma visita ilustre nesta quarta-feira. Ex-técnico e ídolo do clube, Vica voltou a Arapiraca e foi conhecer a estrutura do CT Noel Alves. Pode onde anda? Técnico que marcou época no ASA, Vica pensa…",
+   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/23/vica-conhece-novo-ct-do-asa-e-se-declara-foi-um-clube-que-marcou-minha-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:25:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "asa"
+   ],
+   "club_labels": {
+    "asa": "ASA"
+   }
+  },
+  {
    "id": "08f572842a060bb8",
    "title": "Santos renova com Arthur",
-   "summary": "Veja anúncio da renovação de contrato de Arthur com o Santos O Santos renovou o contrato do volante Arthur por mais duas temporadas. O jogador agora tem vínculo com o clube até o fim de 2028. Ele é considerado peça importante no elenco comandado pelo técnico…",
+   "summary": "Veja anúncio da renovação de contrato de Arthur com o Santos O Santos anunciou nesta quarta-feira a renovação do contrato do volante Arthur por mais duas temporadas. O jogador agora tem vínculo com o clube até o fim de 2028. Ele é considerado uma peça-chave…",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-renova-com-arthur.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2646,46 +2682,6 @@
     "central"
    ],
    "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
-   "id": "e21a31046f9ca96c",
-   "title": "Genus apresenta elenco, comissão técnica e projeta briga pelo topo no Rondoniense 2027",
-   "summary": "Durante Esporte no JRO1, Juan Rodrigues traz os detalhes sobre o Genus e também sobre a inauguração do Ginásio Lourival Becão O Genus realizou, na segunda-feira (22), uma coletiva de imprensa para apresentar o elenco, a comissão técnica, os novos dirigentes e…",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/23/genus-apresenta-elenco-comissao-tecnica-e-projeta-briga-pelo-topo-no-rondoniense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:06:53Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "6523075486b8756d",
-   "title": "Barra anuncia a contratação de meia cria do Corinthians e ex-Figueirense",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O meia Gustavo França é o novo reforço do Barra para a temporada 2027. O jogador de 28 anos teve passagem marcante no Figueirense em Santa Catarina e estava no futebol da Indonésia. O atleta é a 19ª…",
-   "link": "https://ge.globo.com/sc/futebol/times/barra-sc/noticia/2026/12/23/barra-anuncia-a-contratacao-de-meia-cria-do-corinthians-e-ex-figueirense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:03:28Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "figueirense",
-    "barra-sc",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "figueirense": "Figueirense",
-    "barra-sc": "Barra-SC",
     "central": "Central"
    }
   },
