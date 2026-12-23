@@ -1,9 +1,66 @@
 {
- "generated_at": "2026-12-23T20:22:17.727503Z",
+ "generated_at": "2026-12-23T20:27:14.110104Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:24:15Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "72402120fca942d7",
+   "title": "Corinthians paga vale-alimentação de Natal aos funcionários com cinco dias de atraso",
+   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube O Corinthians pagou na tarde desta quarta-feira o vale-alimentação de Natal aos seus funcionários. O benefício, no valor de R$ 300 por pessoa, deveria ter sido pago na semana passada conforme acordo…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:24:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "25d759bf8dea72be",
+   "title": "João Burse vê ABC em evolução e valoriza grupo: \"Mais do que um time, temos um elenco\"",
+   "summary": "João Burse avalia ABC após vitória sobre Santa Cruz de Natal João Burse avaliou de forma positiva a vitória do ABC por 6 a 1 sobre o Santa Cruz de Natal, nesta quarta-feira, no segundo amistoso da pré-temporada. O treinador destacou a importância de voltar a…",
+   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/23/joao-burse-ve-abc-em-evolucao-e-valoriza-grupo-mais-do-que-um-time-temos-um-elenco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:22:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "abc",
+    "santa-cruz-rn"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "abc": "ABC",
+    "santa-cruz-rn": "Santa Cruz-RN"
+   }
+  },
   {
    "id": "44833f64e98dad92",
    "title": "Gestor da futura SAF do Comercial exalta campanha na Paulista Cup e projeta boa Copinha",
@@ -23,25 +80,6 @@
    ],
    "club_labels": {
     "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:14:28Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
@@ -192,8 +230,8 @@
   },
   {
    "id": "1de77ab8a64e71ad",
-   "title": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF",
-   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco…",
+   "title": "Anresf dá 10 dias úteis para Vasco apresentar plano sobre conflito de interesses na venda da SAF",
+   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) deu ao Vasco 10 dias úteis para apresentar medidas para afastar o conflito de interesses apontado…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2602,43 +2640,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "76e1c3db9b6e950a",
-   "title": "Palmeiras prepara jovens para Campeonato Paulista e deve usar time da Copinha",
-   "summary": "Técnico Abel Ferreira prepara pré-temporada e usará Estadual como laboratório para atletas promissores",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-prepara-jovens-para-campeonato-paulista-e-deve-usar-time-da-copinha/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T10:21:04Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "copinha"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "bec678c170d01094",
-   "title": "Volante paraguaio desponta como chance de grande venda do São Paulo na janela",
-   "summary": "Meio-campista paraguaio, valorizado após Copa do Mundo, é alvo de equipes europeias mesmo com lesões passadas",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/volante-paraguaio-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T09:32:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
