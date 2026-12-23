@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T20:27:14.110104Z",
+ "generated_at": "2026-12-23T20:32:17.968101Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
    "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - globoesporte.com",
+   "summary": "",
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T20:24:15Z",
+   "published_at": "2026-12-23T20:28:49Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -80,6 +80,25 @@
    ],
    "club_labels": {
     "comercial-sp": "Comercial-SP"
+   }
+  },
+  {
+   "id": "71d6bc1de25897c9",
+   "title": "Palmeiras: Conmebol revela valor da premiação da Libertadores",
+   "summary": "Clube paulista arrecadou mais de R$ 193 milhões pela campanha vitoriosa; valor é o dobro do recebido pelo Boca Juniors na Sul-Americana",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-conmebol-revela-valor-da-premiacao-da-libertadores/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T20:16:05Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2622,25 +2641,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "119f818a4313cc0b",
-   "title": "Flamengo projeta janela discreta e prioriza renovações de Pedro e Léo Pereira",
-   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira Com uma projeção de investimentos discretos na janela de transferências, o Flamengo tem como prioridade, neste momento, as renovações de contratos, especialmente de Léo…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/flamengo-projeta-janela-discreta-e-prioriza-renovacoes-de-pedro-e-leo-pereira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
