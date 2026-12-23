@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:32:15.626419Z",
+ "generated_at": "2026-12-23T17:37:13.680898Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -38,6 +38,42 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "ce369f6b3e06e3df",
+   "title": "Conmebol divulga premiação de R$ 193 milhões ao Palmeiras por título da Libertadores",
+   "summary": "Palmeiras comemora o tetra na Libertadores A Conmebol divulgou os valores finais das premiações pelas competições de 2026. Entre elas, a do Palmeiras, que receberá US$ 34,27 milhões pela campanha de campeão da Libertadores. Ou seja, cerca de R$ 193,8 milhões…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/conmebol-divulga-premiacao-de-r-193-milhoes-ao-palmeiras-por-titulo-da-libertadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:33:05Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "edf4e64e9e26a1bf",
+   "title": "Atlético-PI goleia o Teresina por 5 a 1 em segundo amistoso entre as equipes na pré-temporada",
+   "summary": "Jerson Testoni avalia desempenho do Atlético-PI nos amistosos de pré-temporada O Atlético-PI goleou o Teresina por 5 a 1 na manhã desta quarta-feira, no campo da Universidade Federal do Piauí (UFPI), na zona Leste de Teresina. Foi o segundo jogo-teste entre…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/23/atletico-pi-goleia-o-teresina-por-5-a-1-em-segundo-amistoso-entre-as-equipes-na-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:32:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
    }
   },
   {
@@ -2601,48 +2637,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
    }
   },
   {
