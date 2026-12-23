@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T21:52:15.188180Z",
+ "generated_at": "2026-12-23T21:57:16.728272Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "82a8f1041ec1dcd6",
+   "title": "Atlético-PI anuncia goleira Michelle Lopes, ex-Botafogo, para a temporada 2027",
+   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a goleira Michelle Lopes, de 37 anos, para a temporada de 2027. A atleta foi o quarto reforço contratado para integrar a equipe que vai disputar o…",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/23/atletico-pi-anuncia-goleira-michelle-lopes-ex-botafogo-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:54:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "2ff7ec97c56061a1",
    "title": "Vitória é notificado pela ANRESF e tem dez dias para evitar transfer ban",
@@ -2659,23 +2680,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b3733ab83da29c31",
-   "title": "Landim revela por que Jorge Jesus não voltou ao Flamengo e aprova retorno de Gabigol: 'É justo'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669033/landim-jorge-jesus-flamengo-retorno-gabigol-justo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:24:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
