@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:02:18.310071Z",
+ "generated_at": "2026-12-23T19:07:13.473609Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T18:58:22Z",
+   "published_at": "2026-12-23T19:05:21Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +21,80 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "fd956658ab597505",
+   "title": "ANRESF analisa movimento de oito clubes da Série B sobre gastos do Remo; vice da CBF explica fiscalização",
+   "summary": "Ítalo se apresenta no Remo O Remo está no centro de um movimento de oito clubes da Série B que pediram atenção da Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF) às movimentações do clube paraense no mercado. Com a camisa 33, Alan…",
+   "link": "https://ge.globo.com/pa/futebol/brasileirao-serie-b/noticia/2026/12/23/anresf-analisa-movimento-de-oito-clubes-da-serie-b-sobre-gastos-do-remo-vice-da-cbf-explica-fiscalizacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:05:07Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fa5ef57ea69fb6a6",
+   "title": "Altos x Lago Verde: veja valor e onde comprar ingressos para amistoso no estádio Felipão",
+   "summary": "Altos empata com o IAPE em teste de preparação O Altos vai enfrentar o Lago Verde em mais um amistoso preparatório para a temporada 2027. A partida será disputada no dia 27 de dezembro, às 16h, no estádio Felipão, em Altos. Os ingressos antecipados estão à…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/23/altos-x-lago-verde-veja-valor-e-onde-comprar-ingressos-para-amistoso-no-estadio-felipao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:02:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "iape"
+   ],
+   "club_labels": {
+    "iape": "Iape"
+   }
+  },
+  {
+   "id": "5121c0f2a6b2401f",
+   "title": "Náutico se livra de 1º transfer ban aplicado por Agência que regula Fair Play Financeiro no Brasil",
+   "summary": "Confira as últimas novidades de Sport e Náutico na Central do Mercado O Náutico está livre do transfer ban que recebeu no final de novembro da Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf), e com isso poderá inscrever normalmente os…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/23/nautico-se-livra-de-1o-transfer-ban-aplicado-por-agencia-que-regula-fair-play-financeiro-no-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:00:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "nautico",
+    "central"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "dec836ff9a3b56a8",
+   "title": "ABC vence Santa Cruz de Natal em segundo amistoso da pré-temporada",
+   "summary": "ABC vence Santa Cruz de Natal em amistoso Guilherme Drovas/ABC O ABC venceu o Santa Cruz de Natal por 6 a 1 em jogo-treino realizado na manhã desta quarta-feira, no Estádio Frasqueirão, em Natal. As duas equipes se preparam para a estreia no Campeonato…",
+   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/23/abc-vence-santa-cruz-de-natal-em-segundo-amistoso-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:59:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "abc",
+    "santa-cruz-rn"
+   ],
+   "club_labels": {
+    "abc": "ABC",
+    "santa-cruz-rn": "Santa Cruz-RN"
    }
   },
   {
@@ -2573,88 +2647,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "50516cbaa0240676",
-   "title": "Pré-temporada 2027: 6 clubes do Paraibano realizam amistosos nesta quarta-feira; confira detalhes",
-   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! Nesta quarta-feira (23), seis clubes que disputarão o Campeonato Paraibano 2027 entram em campo para realizar amistosos durante as suas respectivas pré-temporadas. Botafogo-PB, Sousa, Serra Branca, Treze e…",
-   "link": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2026/12/23/pre-temporada-2027-6-clubes-do-paraibano-realizam-amistosos-nesta-quarta-feira-confira-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze",
-    "serra-branca"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze",
-    "serra-branca": "Serra Branca"
-   }
-  },
-  {
-   "id": "adced78226a8c70f",
-   "title": "Qual foi o melhor jogo do Cruzeiro na temporada? Veja as opções e vote",
-   "summary": "Três posições e jovens: Cruzeiro define estratégia no mercado A temporada 2026 chegou ao fim há alguns dias, mas antes de recomeçar um novo ano, é hora de relembrar o que o Cruzeiro viveu. O time celeste teve troca no comando, saiu da lanterna para a 3ª…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/23/qual-foi-o-melhor-jogo-do-cruzeiro-na-temporada-veja-as-opcoes-e-vote.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "bc6487d97d1eccc6",
-   "title": "Flamengo busca tetracampeonato da Supercopa Rei contra o Palmeiras no DF",
-   "summary": "Flamengo reencontra o Palmeiras na decisão da Supercopa Rei em 2027; duelo acontece em Brasília, no dia 24 de janeiro, às 16h",
-   "link": "https://www.metropoles.com/esportes/flamengo-busca-tetracampeonato-da-supercopa-rei-contra-o-palmeiras-no-df",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T05:00:40Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
