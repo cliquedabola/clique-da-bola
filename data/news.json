@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-23T13:17:15.425651Z",
+ "generated_at": "2026-12-23T13:22:15.710358Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "24a13e81355f0f2f",
+   "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
+   "summary": "Noroeste anuncia contratação do goleiro Arthur Vellasque para o Paulistão O Noroeste acertou a contratação do atacante Fabrício Daniel, de 29 anos, para a disputa do Campeonato Paulista de 2027. Com contrato até o fim deste ano com o São Bernardo, o jogador…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/23/noroeste-acerta-o-retorno-do-atacante-fabricio-daniel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:16:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "97432b900661574a",
+   "title": "Veja imagens dos novos uniformes do Central para a temporada 2027",
+   "summary": "AB Esporte: Central aposta em reforços experientes e autódromo de Caruaru será reformado O Central divulgou nas redes sociais as imagens dos uniformes da temporada 2027. A Patativa vai utilizar os padrões na disputa do Campeonato Pernambucano, previsto para…",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/23/veja-imagens-dos-novos-uniformes-do-central-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:13:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
   {
    "id": "e21a31046f9ca96c",
    "title": "Genus apresenta elenco, comissão técnica e projeta briga pelo topo no Rondoniense 2027",
@@ -34,12 +71,14 @@
    "clubs": [
     "corinthians",
     "figueirense",
-    "barra-sc"
+    "barra-sc",
+    "central"
    ],
    "club_labels": {
     "corinthians": "Corinthians",
     "figueirense": "Figueirense",
-    "barra-sc": "Barra-SC"
+    "barra-sc": "Barra-SC",
+    "central": "Central"
    }
   },
   {
@@ -1229,13 +1268,15 @@
     "corinthians",
     "sao-paulo",
     "santos",
-    "bahia"
+    "bahia",
+    "central"
    ],
    "club_labels": {
     "corinthians": "Corinthians",
     "sao-paulo": "São Paulo",
     "santos": "Santos",
-    "bahia": "Bahia"
+    "bahia": "Bahia",
+    "central": "Central"
    }
   },
   {
@@ -2003,10 +2044,12 @@
     "selecao"
    ],
    "clubs": [
-    "palmeiras"
+    "palmeiras",
+    "central"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
+    "palmeiras": "Palmeiras",
+    "central": "Central"
    }
   },
   {
@@ -2114,11 +2157,13 @@
    ],
    "clubs": [
     "athletico-pr",
-    "vila-nova"
+    "vila-nova",
+    "central"
    ],
    "club_labels": {
     "athletico-pr": "Athletico-PR",
-    "vila-nova": "Vila Nova"
+    "vila-nova": "Vila Nova",
+    "central": "Central"
    }
   },
   {
@@ -2376,11 +2421,13 @@
    ],
    "clubs": [
     "internacional",
-    "crb"
+    "crb",
+    "central"
    ],
    "club_labels": {
     "internacional": "Internacional",
-    "crb": "CRB"
+    "crb": "CRB",
+    "central": "Central"
    }
   },
   {
@@ -2608,11 +2655,13 @@
    ],
    "clubs": [
     "gremio",
-    "bahia"
+    "bahia",
+    "central"
    ],
    "club_labels": {
     "gremio": "Grêmio",
-    "bahia": "Bahia"
+    "bahia": "Bahia",
+    "central": "Central"
    }
   },
   {
@@ -2634,50 +2683,6 @@
     "corinthians": "Corinthians",
     "cruzeiro": "Cruzeiro",
     "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "9f3d1ca756e8f460",
-   "title": "Fabinho é apresentado pelo América-RN e se emociona ao lembrar mãe e título de 2012",
-   "summary": "Fabinho se emociona ao lembrar a mãe e título pelo América-RN O volante Fabinho foi apresentado oficialmente pelo América-RN. Aos 40 anos, o ex-jogador de Internacional, Ceará e Sport está pronto para escrever novos capítulos na sua história com a camisa…",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/22/fabinho-e-apresentado-pelo-america-rn-e-se-emociona-ao-lembrar-mae-e-titulo-de-2012.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:51:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ceara",
-    "sport",
-    "america-rn"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "sport": "Sport",
-    "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "cd5d5490a1d8de76",
-   "title": "Tadeu abre mão de R$ 1,3 milhão para trocar o Goiás pelo Inter",
-   "summary": "Tadeu deve deixar o Goiás e vestir a camisa do Internacional O goleiro Tadeu vai abrir mão de R$ 1,3 milhão que tinha a receber do Goiás para facilitar a rescisão de contrato e encaminhar a transferência para o Inter. Conforme apurou o ge junto a um dos…",
-   "link": "https://ge.globo.com/go/futebol/noticia/2026/12/22/tadeu-abre-mao-de-r-13-milhao-para-trocar-o-goias-pelo-inter.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:47:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional",
-    "goias"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "goias": "Goiás"
    }
   },
   {
