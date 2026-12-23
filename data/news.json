@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-23T20:07:15.976412Z",
+ "generated_at": "2026-12-23T20:12:16.215751Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:08:27Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "3ff78784cd8c77a5",
+   "title": "Supercopa: venda de ingressos terá início às 14h da segunda-feira (28/12)",
+   "summary": "A compra dos ingressos só será possível após a realização do reconhecimento facial. Flamengo e Palmeiras jogam no dia 24 de janeiro, às 16h",
+   "link": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-tera-inicio-as-14h-da-segunda-feira-28-12",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T20:06:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "3f8641378880f7ec",
+   "title": "Goleiro aciona Justiça contra a Ponte Preta e fica livre para fechar com o Criciúma",
+   "summary": "'Do auge à incerteza': o passado e o presente da Ponte Preta O goleiro Vinicius Ferrari é mais um jogador a deixar a Ponte Preta por causa das pendências financeiras. Com uma proposta do Criciúma, ele acionou a Justiça contra o clube campineiro e conseguiu…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/23/goleiro-aciona-justica-contra-a-ponte-preta-e-fica-livre-para-fechar-com-o-criciuma.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:04:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta",
+    "criciuma"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta",
+    "criciuma": "Criciúma"
+   }
+  },
   {
    "id": "3fe62bec434613ba",
    "title": "Treze é derrotado por Retrô e Decisão em primeiros testes para temporada 2027",
@@ -19,25 +79,6 @@
    ],
    "club_labels": {
     "treze": "Treze"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:01:15Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
@@ -130,7 +171,7 @@
   },
   {
    "id": "1de77ab8a64e71ad",
-   "title": "Anresf considera conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na SAF",
+   "title": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF",
    "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2594,40 +2635,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "2b5c8b35eae9a5eb",
-   "title": "Vôlei São José encara Suzano em jogo para definir confronto na Copa Brasil",
-   "summary": "Minas 3 X 2 São José | Melhores momentos | 10a rodada | Superliga Masculina de Vôlei O Vôlei São José faz nesta quarta-feira, 23, a última partida do ano. Os joseenses encaram o Suzano, às 18h30, na Farma Conde Arena, pela última rodada do primeiro turno da…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/volei/noticia/2026/12/23/volei-sao-jose-encara-suzano-em-jogo-para-definir-confronto-na-copa-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T09:00:00Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "c7de5b0759373804",
-   "title": "Como o Inter planeja encarar o Gauchão com reformulação em andamento",
-   "summary": "\"Não dá para esquecer a importância do estadual\", diz Julio sobre preparação do Inter O Inter pretende iniciar o Campeonato Gaúcho de 2027 com força máxima, mas a reformulação do elenco e as dificuldades para registrar reforços podem afetar a arrancada do…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/como-o-inter-planeja-encarar-o-gauchao-com-reformulacao-em-andamento.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T08:00:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
    }
   },
   {
