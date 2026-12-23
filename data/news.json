@@ -1,9 +1,66 @@
 {
- "generated_at": "2026-12-23T22:07:14.439993Z",
+ "generated_at": "2026-12-23T22:12:14.947025Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8f6a474e08a81fef",
+   "title": "Alvo antigo, Brey é apresentado e declara que sempre desejou atuar no Remo",
+   "summary": "Ítalo se apresenta no Remo Alvo antigo do Remo, o lateral-esquerdo Patrick Brey foi apresentado oficialmente nesta quarta-feira, dia 23, e revelou que foi sondado pelo clube há cerca de três anos, mais precisamente no início da temporada de 2024. Finalmente…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/alvo-antigo-brey-e-apresentado-e-declara-que-sempre-desejou-atuar-no-remo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:10:45Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
+  {
+   "id": "9ed61f903b7fe1ac",
+   "title": "Porto Vitória vence Tombense no último jogo-treino de 2026",
+   "summary": "Porto Vitória, campeão do Campeonato Capixaba 2026 Em preparação para a temporada de 2027, o Porto Vitória venceu o Tombense por 2 a 1, nesta quarta-feira, no último jogo-treino da equipe em 2026. Matheus Bambu e Mike marcaram os gols do time capixaba. Veja…",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/23/porto-vitoria-vence-tombense-no-ultimo-jogo-treino-de-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:08:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "tombense"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "tombense": "Tombense"
+   }
+  },
+  {
+   "id": "3733c2b88f5a4472",
+   "title": "Sampaio goleia Americano em terceiro jogo-treino da pré-temporada",
+   "summary": "Sampaio enfrenta o Americano hoje em teste da pré-temporada O Sampaio Corrêa conquistou mais uma vitória na preparação para a temporada de 2027. O Tricolor goleou o Americano por 6 a 0, no CT José Carlos Macieira, em São Luís. Esse foi o terceiro jogo-treino…",
+   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/23/sampaio-goleia-americano-em-terceiro-jogo-treino-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:07:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "sampaio-correa"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "sampaio-correa": "Sampaio Corrêa"
+   }
+  },
   {
    "id": "c07f42fc95dfef82",
    "title": "River-PI vence o Piauí por 1 a 0 em amistoso preparatório para temporada 2027",
@@ -2630,60 +2687,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "3590645194bab32b",
-   "title": "Fabinho reforça fome de jogar aos 40 anos e assume papel de liderança no América-RN",
-   "summary": "Fabinho é apresentado oficialmente pelo América-RN Apresentado oficialmente pelo América-RN, o volante Fabinho chega aos 40 anos para sua segunda passagem pelo clube, 12 temporadas depois de deixar Natal. Com experiência acumulada em equipes como…",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/fabinho-reforca-fome-de-jogar-aos-40-anos-e-assume-papel-de-lideranca-no-america-rn.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:00:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-rn"
-   ],
-   "club_labels": {
-    "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "c0fd42523ef43495",
-   "title": "Novo técnico do sub-20 do Bahia se apresenta e analisa grupo na Copinha",
-   "summary": "Novo técnico do sub-20 do Bahia analisa grupo na Copinha Anunciado em novembro, Gustavo Almeida, novo treinador da categoria sub-20 do Bahia, se apresentou para a torcida no centro de treinamento Evaristo de Macedo e falou sobre o principal desafio da…",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/23/novo-tecnico-do-sub-20-do-bahia-se-apresenta-e-analisa-grupo-na-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T12:44:03Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "mercado"
-   ],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
