@@ -13,6 +13,7 @@ const MODULES = [
   ["copa-do-brasil", "Copa do Brasil"],
   ["ultimas", "Últimas Notícias"],
   ["selecao", "Seleção Brasileira"],
+  ["jogue-conosco", "Jogue Conosco"],
 ];
 const MODULE_LABEL = Object.fromEntries(MODULES);
 const CAT_LABEL = { ...MODULE_LABEL, "mundial": "Mundial de Clubes",
@@ -30,6 +31,7 @@ const MODULE_LEAD = {
   "copa-do-brasil": "Notícias da Copa do Brasil.",
   "ultimas": "Todas as notícias de futebol brasileiro e da Seleção, classificadas automaticamente por módulo.",
   "selecao": "Seleção Brasileira: próximos compromissos, convocações e notícias, conforme publicado pelas fontes.",
+  "jogue-conosco": "A liga do Clique da Bola no Fantasy do Catimba (antigo Cartola FC).",
 };
 const CLUB_LABEL = {"flamengo": "Flamengo", "palmeiras": "Palmeiras", "corinthians": "Corinthians", "sao-paulo": "São Paulo", "santos": "Santos", "gremio": "Grêmio", "internacional": "Internacional", "atletico-mg": "Atlético-MG", "cruzeiro": "Cruzeiro", "botafogo": "Botafogo", "fluminense": "Fluminense", "vasco": "Vasco", "bahia": "Bahia", "fortaleza": "Fortaleza", "athletico-pr": "Athletico-PR", "bragantino": "Bragantino", "coritiba": "Coritiba", "vitoria": "Vitória", "ceara": "Ceará", "sport": "Sport", "atletico-go": "Atlético-GO", "goias": "Goiás", "vila-nova": "Vila Nova", "america-mg": "América-MG", "ponte-preta": "Ponte Preta", "guarani": "Guarani", "botafogo-sp": "Botafogo-SP", "novorizontino": "Novorizontino", "mirassol": "Mirassol", "cuiaba": "Cuiabá", "juventude": "Juventude", "criciuma": "Criciúma", "chapecoense": "Chapecoense", "avai": "Avaí", "figueirense": "Figueirense", "paysandu": "Paysandu", "remo": "Remo", "amazonas": "Amazonas", "operario-pr": "Operário-PR", "crb": "CRB", "csa": "CSA", "nautico": "Náutico", "santa-cruz": "Santa Cruz", "abc": "ABC", "america-rn": "América-RN", "londrina": "Londrina", "maringa": "Maringá", "brusque": "Brusque", "ituano": "Ituano", "sao-bernardo": "São Bernardo", "ferroviaria": "Ferroviária", "botafogo-pb": "Botafogo-PB", "confianca": "Confiança", "noroeste": "Noroeste", "capivariano": "Capivariano", "treze": "Treze", "portuguesa": "Portuguesa", "portuguesa-santista": "Portuguesa Santista", "sao-caetano": "São Caetano", "santo-andre": "Santo André", "inter-de-limeira": "Inter de Limeira", "agua-santa": "Água Santa", "hercilio-luz": "Hercílio Luz", "ypiranga": "Ypiranga", "brasil-de-pelotas": "Brasil de Pelotas", "sampaio-correa": "Sampaio Corrêa", "ferroviario": "Ferroviário", "manaus": "Manaus", "volta-redonda": "Volta Redonda", "tombense": "Tombense", "athletic": "Athletic", "retro": "Retrô", "anapolis": "Anápolis", "caxias": "Caxias", "sao-jose-rs": "São José-RS", "floresta": "Floresta", "itabaiana": "Itabaiana", "marica": "Maricá", "goiatuba": "Goiatuba", "sergipe": "Sergipe", "santa-cruz-rn": "Santa Cruz-RN", "manauara": "Manauara"};
 let NEWS = [], state = { module: "ultimas", club: "", q: "" };
@@ -208,10 +210,12 @@ function renderMenu() {
   const list = $("#menu-list");
   list.innerHTML = MODULES.map(([id, label]) => {
     const count = NEWS.filter((item) => inModule(item, id)).length;
+    const countHTML = id === "jogue-conosco" ? "" :
+      `<span class="menu-count" aria-label="${count} notícias">${count}</span>`;
     return `<li><button type="button" class="menu-item" data-module="${id}"
       aria-current="${state.module === id ? "true" : "false"}">
       <span>${label}</span>
-      <span class="menu-count" aria-label="${count} notícias">${count}</span>
+      ${countHTML}
       <span class="menu-arrow" aria-hidden="true">›</span></button></li>`;
   }).join("");
 }
@@ -222,6 +226,12 @@ function selectModule(id) {
   $("#module-lead").textContent = MODULE_LEAD[id];
   $("#matches-section").hidden = !(id === "ultimas" || id === "brasileirao-a");
   $("#selecao-note").hidden = id !== "selecao";
+  const jogue = id === "jogue-conosco";
+  $("#jogue-section").hidden = !jogue;
+  $("#hero").hidden = jogue;
+  $("#news-grid").hidden = jogue;
+  $("#news-empty").hidden = jogue || filtered().length > 0;
+  $("#result-count").textContent = jogue ? "" : $("#result-count").textContent;
   renderMenu();
   renderNews();
 }
@@ -262,7 +272,7 @@ function renderClubFilter() {
     labels[state.club] = CLUB_LABEL[state.club] || formatSlug(state.club);
   const ids = Object.keys(labels)
     .sort((a, b) => labels[a].localeCompare(labels[b], "pt-BR"));
-  sel.innerHTML = `<option value="">Todos os clubes</option>` +
+  sel.innerHTML = `<option value="">Meu time</option>` +
     ids.map((id) => `<option value="${esc(id)}">${esc(labels[id])}</option>`).join("");
   sel.value = state.club || "";
 }

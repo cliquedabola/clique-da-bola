@@ -163,3 +163,13 @@ html[data-theme="dark"] .drawer-head strong{color:var(--accent)}
 .menu-arrow{color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1}
 .selecao-note{border-left:5px solid var(--gold);padding-left:.7rem}
 @media(prefers-reduced-motion:reduce){.drawer{transition:none}}
+
+/* Jogue Conosco */
+.jogue-card{max-width:720px;margin:1rem auto;padding:1.6rem;border-radius:16px;
+  background:var(--card,#0d2818);border:1px solid var(--border,#1e4d2e);text-align:center}
+.jogue-card h3{margin:.4rem 0 1rem;font-size:1.6rem}
+.jogue-card p{line-height:1.6;margin:.8rem 0}
+.jogue-btn{display:inline-block;margin-top:1rem;padding:.9rem 1.6rem;border-radius:999px;
+  background:#25d366;color:#062b16;font-weight:700;text-decoration:none;font-size:1.05rem}
+.jogue-btn:hover{filter:brightness(1.08)}
+.jogue-note{opacity:.75;font-size:.9rem}
