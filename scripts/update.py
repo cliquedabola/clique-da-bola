@@ -733,7 +733,7 @@ def classify(title: str, summary: str, link: str,
     in_scope = relevant
     if other_sport and not categories and "selecao" not in categories:
         in_scope = False
-    if other_sport and not clubs and "futebol" not in title_hay \
+    if other_sport and "futebol" not in title_hay \
             and "selecao" not in categories:
         in_scope = False  # ex.: Superliga Feminina (volei) nao e futebol
     if foreign and not clubs and not br_context \
