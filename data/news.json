@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T19:32:35.200348Z",
+ "generated_at": "2026-12-23T19:37:14.148095Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:29:22Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "6acdc2972f5a41d1",
    "title": "Cristiano Ronaldo faz o 992º gol, mas deixa o campo com dores na coxa",
@@ -19,25 +38,6 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:22:53Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
