@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:37:24.313713Z",
+ "generated_at": "2026-12-23T18:42:31.836664Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T18:37:24.415652Z",
+   "published_at": "2026-12-23T18:42:31.915607Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -28,7 +28,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T18:37:24.415268Z",
+   "published_at": "2026-12-23T18:42:31.915219Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -41,13 +41,34 @@
    }
   },
   {
+   "id": "ab7623ac27488481",
+   "title": "Como está a negociação do Grêmio para renovar com Amuzu",
+   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio O Grêmio ainda trabalha para renovar com Amuzu para 2027. Nesta quarta-feira, os termos do contrato seguem em negociação após divergências entre os valores pretendidos pelo clube e pelo…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/como-esta-a-negociacao-do-gremio-para-renovar-com-amuzu.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:39:56Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
+  {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
    "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T18:32:46Z",
+   "published_at": "2026-12-23T18:39:21Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -57,6 +78,27 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "759d3be74a20f804",
+   "title": "Acreano de Futsal Sub-13 tem marca de 100 gols e campeão com melhor ataque; veja os números",
+   "summary": "O Fluminense da Bahia sagrou-se campeão do Campeonato Acreano de Futsal Sub-13 no último sábado (19), ao vencer o Amigos do Gerson por 4 a 3 nos pênaltis, após empate por 2 a 2 no tempo normal e na prorrogação. A decisão foi disputada no Ginásio do…",
+   "link": "https://ge.globo.com/ac/noticia/2026/12/23/acreano-de-futsal-sub-13-tem-marca-de-100-gols-e-campeao-com-melhor-ataque-veja-os-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:37:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "fluminense",
+    "bahia"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bahia": "Bahia"
    }
   },
   {
@@ -2533,40 +2575,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0eddba65ea8cea7b",
-   "title": "\"O tênis de mesa me tirou do quarto\": Hugo Lima avalia experiência no Brasileirão de Verão após viagem de Rolim de Moura a Blumenau",
-   "summary": "A participação no Brasileirão de Verão Interclubes Olímpico e Paralímpico, em Blumenau, marcou uma virada na trajetória do mesa-tenista Hugo Lima, de 16 anos. Natural de Rolim de Moura, o atleta encarou a disputa nacional nas categorias Sub-17, Sub-19 e…",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/23/o-tenis-de-mesa-me-tirou-do-quarto-hugo-lima-avalia-experiencia-no-brasileirao-de-verao-apos-viagem-de-rolim-de-moura-a-blumenau.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T05:00:01Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "dd1e29e317a405c1",
-   "title": "Rescisão entre São Paulo e Arboleda trava por exigência de ex-empresário do zagueiro",
-   "summary": "Arboleda e São Paulo negociam a rescisão de contrato",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17669354/rescisao-sao-paulo-arboleda-trava-exigencia-empresario",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
