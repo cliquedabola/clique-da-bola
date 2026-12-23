@@ -1,13 +1,47 @@
 {
- "generated_at": "2026-12-23T15:57:15.147641Z",
+ "generated_at": "2026-12-23T16:02:32.060713Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "da8671e88ecc9bfd",
+   "title": "Kaio Jorge, Jonathan Jesus, Arroyo… Dono do Cruzeiro revela se atletas têm proposta",
+   "summary": "Gabigol volta para o Cruzeiro? Entenda os planos do clube para o atacante O fim de temporada do Cruzeiro valorizou alguns jogadores. A reação do time no segundo turno do Campeonato Brasileiro - a equipe terminou em terceiro lugar - deixou atletas na mira do…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/23/kaio-jorge-jonathan-jesus-arroyo-dono-do-cruzeiro-revela-se-atletas-tem-proposta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:59:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "3f90c98c2a66577b",
+   "title": "Partidas do Campeonato Cearense sofrem alterações de horário e data; veja",
+   "summary": "Quais contratações o torcedor cearense quer nesse fim de ano? A Federação Cearense de Futebol (FCF) informou, nesta quarta-feira (23), que nove partidas do Campeonato Cearense de 2027 sofreram alterações de horário. Um dos confrontos também teve a data…",
+   "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/23/partidas-do-campeonato-cearense-sofrem-alteracoes-de-horario-e-data-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:58:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "287f6c0704004f41",
    "title": "Brusque anuncia a contratação do zagueiro Léo Gobo, ex-Ypiranga",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O zagueiro Léo Gobo, ex-Ypiranga, é o novo reforço do Brusque para 2027. O jogador disputou a Série C nesta temporada e chega para jogar o Catarinense e Brasileiro pelo Quadricolor. O atleta tem…",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O zagueiro Léo Gobo, ex-Ypiranga, é o novo reforço do Brusque para 2027. O jogador disputou a Série C nesta temporada e chega para jogar o Catarinense e Brasileiro pelo Quadricolor. + Brusque 2027…",
    "link": "https://ge.globo.com/sc/futebol/times/brusque/noticia/2026/12/23/brusque-anuncia-a-contratacao-do-zagueiro-leo-gobo-ex-ypiranga.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -98,6 +132,40 @@
    "club_labels": {}
   },
   {
+   "id": "8132ba1e0f6878b6",
+   "title": "Pedrinho cita”dificuldade” na relação Cruzeiro e Mineirão após fim das bets",
+   "summary": "Dono da SAF do Cruzeiro, Pedro Lourenço revela conversas para adaptar valores do aluguel do estádio à nova realidade financeira do futebol.",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/pedrinho-citadificuldade-na-relacao-cruzeiro-e-mineirao-apos-fim-das-bets/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T15:42:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "19a68ab6a3d7926b",
+   "title": "Pedrinho, dono do Cruzeiro, descarta gastos e prevê vendas para 2027",
+   "summary": "Presidente do Cruzeiro, Pedro Lourenço, detalha estratégia de mercado para 2027, com foco em oportunidades para a base e saídas de jogadores",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/pedrinho-dono-do-cruzeiro-descarta-gastos-e-preve-vendas-para-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T15:38:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
    "id": "5e4441853c589e1e",
    "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
    "summary": "",
@@ -182,6 +250,27 @@
     "botafogo"
    ],
    "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "d90419543e35bc44",
+   "title": "Paulo Pezzolano, ex-Cruzeiro, é o novo técnico do Botafogo",
+   "summary": "Com vínculo até dezembro de 2027, uruguaio de 43 anos assume com o objetivo de levar o Glorioso de volta à Série A após rebaixamento",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/paulo-pezzolano-ex-cruzeiro-e-o-novo-tecnico-do-botafogo/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T15:32:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "botafogo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
     "botafogo": "Botafogo"
    }
   },
@@ -2472,120 +2561,6 @@
    }
   },
   {
-   "id": "29e0e699b508b395",
-   "title": "Neymar na Libertadores 2027: como astro do Santos se saiu quando disputou o maior torneio das Américas",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17666795/neymar-libertadores-como-se-saiu-quando-disputou",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:02:41Z",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "module": "libertadores",
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2f2d652a65cc36da",
-   "title": "Saiba quais jogadores ficaram fora da lista de atletas negociáveis enviada pelo Botafogo à Justiça",
-   "summary": "Botafogo quer Rodrigo Caetano para cargo de CEO do futebol Na última semana, o Botafogo pediu autorização à Justiça para negociar até 23 jogadores durante o período de recesso judicial, que se estende até o dia 6 de janeiro de 2027. O clube carioca, no…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/22/saiba-quais-jogadores-ficaram-fora-da-lista-de-atletas-negociaveis-enviada-pelo-botafogo-a-justica.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T21:01:38Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "9db4460ba4154647",
-   "title": "Falcon renova contrato com defensores Carlos Henrique e Murilo para 2027",
-   "summary": "O Falcon segue na sua montagem de elenco para a temporada 2027. Nesta terça-feira (22), o clube confirmou duas renovações de contrato: os defensores Carlos Henrique e Murilo seguem no Carcará em 2027. + Leia mais notícias do Falcon no ge Carlos Henrique atuou…",
-   "link": "https://ge.globo.com/se/futebol/times/falcon/noticia/2026/12/22/falcon-renova-contrato-com-defensores-carlos-henrique-e-murilo-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:44:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "falcon"
-   ],
-   "club_labels": {
-    "falcon": "Falcon"
-   }
-  },
-  {
-   "id": "e0708c4bfa054fdc",
-   "title": "CRB fecha com novo técnico, mas só deve anunciar nos próximos dias",
-   "summary": "O CRB deve anunciar nos próximos dias o nome do novo técnico. O clube já fechou com o substituto de Fábio Matias para a temporada 2027 e espera acertar, apenas, os detalhes burocráticos para divulgar oficialmente a contratação. CRB define perfil para novo…",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/22/crb-fecha-com-novo-tecnico-mas-so-deve-anunciar-nos-proximos-dias.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:39:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "89a25b5a29398195",
-   "title": "Capitão de Endrick e Estêvão na base, ex-Palmeiras terá missão de frear CR7 na busca pelo gol mil",
-   "summary": "Gol do Palmeiras! Após cruzamento, Gabriel Vareta desvia para o meio da área, Benedetti pega sobra e amplia, aos 2 do 2º tempo Capitão de uma geração do Palmeiras que revelou nomes como Endrick e Estêvão, Gabriel Vareta terá uma missão das mais difíceis neste…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/capitao-de-endrick-e-estevao-na-base-ex-palmeiras-tera-missao-de-frear-cr7-na-busca-pelo-gol-mil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:39:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "b5373dfd1ec1bc97",
-   "title": "Santos resiste a comprar Gabigol, e Cruzeiro define posição antes de reunião",
-   "summary": "Clubes negociam futuro do jogador, que tem reapresentação marcada no dia 2 de janeiro com a Raposa; contrato vai até 2028",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-resiste-a-comprar-gabigol-e-cruzeiro-define-posicao-antes-de-reuniao/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T20:26:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
    "id": "88933e5196068ab7",
    "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
    "summary": "Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará frente a frente os…",
@@ -2607,58 +2582,45 @@
    }
   },
   {
-   "id": "d697cdd0451a0fd4",
-   "title": "Com reforços de Capital e Bela Vista, Tocantinense 2027 chega a 73 jogadores confirmados",
-   "summary": "Bela Vista anunciou Wilker para a temporada 2027 Reprodução/Rede social Bela Vista Com os nomes anunciados entre o último fim de semana e o início desta semana, o Campeonato Tocantinense de 2027 — previsto para começar em 16 de janeiro — atingiu a marca de 73…",
-   "link": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/12/22/com-reforcos-de-capital-e-bela-vista-tocantinense-2027-chega-a-73-jogadores-confirmados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:24:41Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "e70b88cc8a0098c9",
-   "title": "Reforço do Treze, Renato Henrique estabelece conquista do Paraibano 2027 como meta",
-   "summary": "Com calendário cheio em 2027, Treze começa a pré-temporada Único reforço anunciado pelo Treze após o título da Copa Paraíba 2026, Renato Henrique foi apresentado na tarde desta terça-feira (22), no Presidente Vargas. O atacante de 33 anos não escondeu a…",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/22/reforco-do-treze-renato-henrique-estabelece-conquista-do-paraibano-2027-como-meta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:22:07Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "treze"
+    "vasco"
    ],
    "club_labels": {
-    "treze": "Treze"
+    "vasco": "Vasco"
    }
   },
   {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:19:16Z",
-   "module": "copas-estaduais",
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
    "categories": [
-    "copas-estaduais"
+    "estaduais"
    ],
    "clubs": [
-    "sport"
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
+    "santos"
    ],
    "club_labels": {
-    "sport": "Sport"
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
    }
   },
   {
@@ -2692,6 +2654,23 @@
    }
   },
   {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2709,6 +2688,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
