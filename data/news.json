@@ -1,19 +1,168 @@
 {
- "generated_at": "2026-12-23T14:22:19.609583Z",
+ "generated_at": "2026-12-23T14:27:32.186959Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T14:35:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico-PR quer Felipe Anderson; veja bastidores",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T14:35:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T14:35:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "c242c917090e2125",
+   "title": "Tanabi confirma dois garotos da base e anuncia mais dois reforços para a Série A4",
+   "summary": "O Tanabi anunciou mais quatro nomes que integrarão o elenco do clube na disputa da Série A4 do Campeonato Paulista de 2027: os meias Alex Azambuja, Nicolas Rios e Daniel David, além do atacante Othávio Bizoni. Aos 20 anos, Alex é cria das categorias de base…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/tanabi/noticia/2026/12/23/tanabi-confirma-dois-garotos-da-base-e-anuncia-mais-dois-reforcos-para-a-serie-a4.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:25:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "tanabi"
+   ],
+   "club_labels": {
+    "tanabi": "Tanabi"
+   }
+  },
+  {
+   "id": "6040eaa3f90c9458",
+   "title": "Botafogo anuncia contratação de Paulo Pezzolano como novo treinador",
+   "summary": "",
+   "link": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T14:23:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "21b43ec22eeec6ef",
+   "title": "O Inter recomeça bem",
+   "summary": "Jair Ventura promete aos colorados um time forte dentro de casa Reconhecer o fundo do poço era a medida mais urgente para o Inter depois do rebaixamento à Série B. E isso vem sendo feito pela nova diretoria, eleita logo após a confirmação da queda. Desde a…",
+   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/23/o-inter-recomeca-bem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:19:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "fa3244462ed2e2e6",
+   "title": "Concórdia vence o Azuriz em jogo-treino em preparação para o Catarinense",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia entrou em campo em jogo-treino nessa terça-feira contra o Azuriz, do Paraná. Jogando fora de casa, no CT Gralha Azul, o Galo do Oeste bateu os paranaenses por 2 a 1. Os gols foram…",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/23/concordia-vence-o-azuriz-em-jogo-treino-em-preparacao-para-o-catarinense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:17:13Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "concordia",
+    "central"
+   ],
+   "club_labels": {
+    "concordia": "Concordia",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "321480ae75013dc7",
+   "title": "Amapaense pode superar recorde histórico da Copinha que já pertenceu a Neymar",
+   "summary": "Afonso Lionel pode se tornar o jogador mais jovem da história da Copinha Redes sociais Um jovem talento do futebol amapaense pode entrar para a história da Copa São Paulo de Futebol Júnior. Aos 15 anos e 22 dias, Afonso Lionel, atacante do Esporte Clube…",
+   "link": "https://ge.globo.com/ap/noticia/2026/12/23/amapaense-pode-superar-recorde-historico-da-copinha-que-ja-pertenceu-a-neymar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:16:33Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "estaduais"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
    "id": "4e3148a8d64058ce",
-   "title": "Botafogo anuncia Pezzolano como técnico",
-   "summary": "O Botafogo anunciou a contratação de Paulo Pezzolano como técnico. + ✅Clique aqui para seguir o canal ge Botafogo no WhatsApp 🗞️ Leia mais notícias do Botafogo 🎧 Ouça o podcast ge Botafogo 🎧 Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+   "title": "Botafogo anuncia Paulo Pezzolano como técnico para 2027",
+   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes O Botafogo anunciou a contratação do técnico Paulo Pezzolano. O contrato é até dezembro de 2027, com cláusula de renovação automática por um ano se o clube carioca conseguir o…",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/botafogo-anuncia-pezzolano-como-tecnico.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T14:14:09Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "botafogo"
    ],
@@ -130,57 +279,6 @@
    "module": "copa-do-brasil",
    "categories": [
     "copa-do-brasil",
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:42:25.318999Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico-PR quer Felipe Anderson; veja bastidores",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:42:25.318674Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:42:25.318259Z",
-   "module": "mercado",
-   "categories": [
     "mercado"
    ],
    "clubs": [],
@@ -2459,124 +2557,6 @@
    }
   },
   {
-   "id": "3d114cfa8111e4ae",
-   "title": "Athletico encaminha empréstimo de Renan Peixoto para o Vila Nova",
-   "summary": "Renan Peixoto entra no lugar do Viveros no jogo do Athletico contra o Vasco O atacante Renan Peixoto deve deixar o Athletico e acertar com o Vila Nova. O clube goiano avançou nas negociações e superou a concorrência do Novorizontino, que também tinha…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/22/athletico-encaminha-emprestimo-de-renan-peixoto-para-o-vila-nova.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:46:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "athletico-pr",
-    "vila-nova",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "athletico-pr": "Athletico-PR",
-    "vila-nova": "Vila Nova",
-    "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "1a9b04e5cf0116d4",
-   "title": "Marcão comenta polêmica entre Cano e Thiago Silva sobre áudio enviado por engano: \"Resolvemos olho no olho\"",
-   "summary": "Comandado por Fred, Fluminense sub-20 é campeão da Copa Xerém Marcão, técnico do Fluminense, se pronunciou pela primeira vez sobre áudio errado de Thiago Silva, que teria o treinador como destino, mas acabou sendo enviado de forma equivocada para o grupo de…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/marcao-comenta-polemica-entre-cano-e-thiago-silva-sobre-audio-enviado-por-engano-resolvemos-olho-no-olho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:44:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "41ee4f2c57aeb61a",
-   "title": "Vila Nova encaminha contratação de atacante que estava no Athletico-PR",
-   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O Vila Nova encaminhou a contratação por empréstimo do atacante Renan Peixoto para a temporada de 2027. O jogador pertence ao Athletico-PR e deve assinar com o Tigre até…",
-   "link": "https://ge.globo.com/go/futebol/noticia/2026/12/22/vila-nova-encaminha-contratacao-de-atacante-que-estava-no-athletico-pr.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:43:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr",
-    "vila-nova",
-    "central"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "vila-nova": "Vila Nova",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "d2811606df36b5ef",
-   "title": "Criciúma pode cortar investimento do futebol feminino para 2027",
-   "summary": "Umberto Louzer fala com exclusividade sobre as metas do Criciúma em 2027 As Meninas Carvoeiras, equipe de futebol feminino do Criciúma, podem não receber nenhum investimento do time catarinense em 2027. Visando uma readequação financeira, o clube busca com…",
-   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/22/criciuma-pode-cortar-investimento-do-futebol-feminino-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:43:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "criciuma"
-   ],
-   "club_labels": {
-    "criciuma": "Criciúma"
-   }
-  },
-  {
-   "id": "a3938cbb0a3fd30b",
-   "title": "Corinthians paga transfer bans, mas burocracia atrasa baixa dos processos na Fifa",
-   "summary": "Valores quitados envolvem comissão de Vítor Pereira e empresário de Carrillo; entenda o trâmite na entidade",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-paga-transfer-bans-mas-burocracia-atrasa-baixa-dos-processos-na-fifa/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T19:42:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "6700fffaff150770",
-   "title": "Técnico do Sergipe prega necessidade de diferentes esquemas para o time na temporada",
-   "summary": "Sergipe empata com Coruripe em amistoso de pré-temporada A menos de um mês do início da temporada 2027, o Sergipe segue em sua preparação visando o ano que vem. E para isso, o técnico Paulo Massaro visa, dentre várias questões, um time com esquemas diferentes…",
-   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/22/tecnico-do-sergipe-prega-necessidade-de-diferentes-esquemas-para-o-time-na-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:37:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sergipe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe"
-   }
-  },
-  {
    "id": "a86601afca102255",
    "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
    "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
@@ -2602,61 +2582,6 @@
    }
   },
   {
-   "id": "dc410660c1fe77e9",
-   "title": "Apresentados pelo Guarani, zagueiro e volante destacam retorno à cidade natal",
-   "summary": "Veja a apresentação de Ericson e Vinicius Balieiro no Guarani Uma coincidência marcou a apresentação do zagueiro Ericson e do volante Vinicius Balieiro no Guarani, nesta terça-feira. Os dois são naturais de Campinas e destacaram a importância do retorno à…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/22/apresentados-pelo-guarani-zagueiro-e-volante-destacam-retorno-a-cidade-natal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:30:16Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "6a3e1af3f5adc183",
-   "title": "São Paulo anuncia vaga para CEO no LinkedIn; veja requisitos",
-   "summary": "Voz do Setorista: São Paulo agenda reunião com Lucas para discutir renovação A Page Executive, empresa de recrutamento de profissionais de liderança contratada pelo São Paulo, postou no LinkedIn a vaga para CEO do clube. O anúncio não coloca o nome…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/22/sao-paulo-anuncia-vaga-para-ceo-no-linkedin-veja-requisitos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:19:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "de0e837f2ea9e45e",
-   "title": "Amazonas contrata meia Bruno Pará, de 24 anos, para temporada 2027",
-   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Amazonas acertou a contratação do meia Wanderson Bruno Rodrigues de Sousa, de 24 anos, conhecido como Bruno Pará, para a temporada 2027. Revelado nas categorias de base do Paulista-SP, o…",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/22/amazonas-contrata-meia-bruno-para-de-24-anos-para-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:15:10Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "amazonas"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas"
-   }
-  },
-  {
    "id": "863c6a84add99698",
    "title": "Os novos tempos do futebol",
    "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
@@ -2668,6 +2593,42 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "14510831d349d9ba",
+   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "598c5c72e14edfdb",
+   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
   },
   {
    "id": "07a243713b699d15",
@@ -2684,6 +2645,23 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -2704,6 +2682,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
