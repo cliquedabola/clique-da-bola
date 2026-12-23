@@ -1,9 +1,110 @@
 {
- "generated_at": "2026-12-22T23:59:34.244832Z",
+ "generated_at": "2026-12-23T01:50:27.498933Z",
  "timezone": "America/Sao_Paulo",
- "count": 125,
+ "count": 131,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ac82ca05dec29d55",
+   "title": "Goleiros potiguares são convocados para a seleção brasileira sub-20 de beach soccer",
+   "summary": "Girlian Sousa foi campeão da Liga Evolução de beach soccer 2025 Divulgação Os goleiros potiguares Girlian, de Tibau do Sul, e Pedrinho, de Galinhos, foram convocados para defender a seleção brasileira sub-20 de beach soccer na final da Liga Evolução 2026…",
+   "link": "https://ge.globo.com/rn/noticia/2026/12/22/goleiros-potiguares-sao-convocados-para-a-selecao-brasileira-sub-20-de-beach-soccer.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T01:14:34Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d084bb67d252f645",
+   "title": "Bauru vence o Brusque em jogo atrasado pela 9ª rodada da Superliga Feminina",
+   "summary": "Brusque 1 x 3 Sesi-Bauru | melhores momentos | 9ª rodada | Superliga Feminina de Vôlei Em partida atrasada pela 9ª rodada da Superliga Feminina, disputada em Santa Catarina, o Bauru venceu o Brusque por 3 sets a 1, com as parciais de 25/20, 22/25, 25/13 e…",
+   "link": "https://ge.globo.com/sc/volei/noticia/2026/12/22/bauru-vence-o-brusque-em-jogo-atrasado-pela-9a-rodada-da-superliga-feminina.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T01:10:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "brusque"
+   ],
+   "club_labels": {
+    "brusque": "Brusque"
+   }
+  },
+  {
+   "id": "8e9d036ce0acc9ad",
+   "title": "Fernando Akaoui é reeleito presidente do Conselho no Santos",
+   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar Fernando Akaoui, desembargador do Tribunal de Justiça de São Paulo, foi reeleito presidente do Conselho Deliberativo do Santos em votação realizada na Vila Belmiro, nesta…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/22/fernando-akaoui-e-reeleito-presidente-do-conselho-no-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T00:52:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "c48c0566344ea240",
+   "title": "Copinha Potiguar Sub-13: 17 clubes demonstram interesse em edição de estreia",
+   "summary": "Primeiro Conselho Técnico da Copinha Potiguar Sub-13 reuniu representantes de 17 clubes Divulgação Dezessete clubes manifestaram interesse em participar da inédita Copinha Potiguar Sub-13, novidade proposta pela Federação Norte-rio-grandense de Futebol (FNF)…",
+   "link": "https://ge.globo.com/rn/noticia/2026/12/22/copinha-potiguar-sub-13-17-clubes-demonstram-interesse-em-edicao-de-estreia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T00:17:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "bc170adc16ef982f",
+   "title": "Jair se despede do Vasco e elogia torcida: \"Algo que vai muito além do futebol\"",
+   "summary": "Lescano, do Vasco, distribui cestas básicas em comunidade Jair se despediu do Vasco em postagem nas redes sociais publicada na noite desta terça-feira. O volante de 32 anos não chegou a um consenso com o clube quanto a renovação de contrato. + Vasco encaminha…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/jair-se-despede-do-vasco-e-elogia-torcida-algo-que-vai-muito-alem-do-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T00:02:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "7b40e071f0d260b9",
+   "title": "Copa Gazetinha chega à sua 52ª edição em 2027 e oficializa parceria com a Rede Gazeta",
+   "summary": "Lançamento da Copa Gazetinha 2027 Perto de sua 52ª edição, a Copa Gazetinha segue contribuindo para a formação de jovens atletas e cidadãos no Espírito Santo e no Brasil. Criada em 1975, a competição de base contempla crianças e jovens, com categorias dos 5…",
+   "link": "https://ge.globo.com/es/futebol/times/espirito-santo/noticia/2026/12/22/copa-gazetinha-chega-a-sua-52a-edicao-em-2027-e-oficializa-parceria-com-a-rede-gazeta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T00:01:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "espirito-santo": "Espirito Santo"
+   }
+  },
   {
    "id": "cedfb027f671743f",
    "title": "Marco Antônio comenta volta ao Náutico: \"Lugar onde fui mais feliz em toda a minha carreira\"",
