@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T13:02:17.076285Z",
+ "generated_at": "2026-12-23T13:07:16.616919Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6a2c39dd1102474a",
+   "title": "Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians",
+   "summary": "Veja as informações do Mercado da Bola do Corinthians O Erzurumspor, da Turquia, prepara uma oferta ao Corinthians pelo centroavante Gui Negão. A proposta está com os empresários do jogador e deve ser apresentada ao clube paulista nos próximos dias. A ideia…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/time-da-turquia-entra-na-disputa-para-contratar-o-atacante-gui-negao-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:02:07Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "3590645194bab32b",
    "title": "Fabinho reforça fome de jogar aos 40 anos e assume papel de liderança no América-RN",
@@ -2674,23 +2693,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
