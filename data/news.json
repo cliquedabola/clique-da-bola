@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-23T14:57:16.399382Z",
+ "generated_at": "2026-12-23T15:02:17.944757Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b1d011e42568758d",
+   "title": "Uso de tradutor, gosto pelo açaí e 'boa praça': entenda a adaptação do 1º japonês no futebol do Acre",
+   "summary": "Meia japonês fala sobre primeiras impressões no Acre e brinca: \"Comida muito gostosa\" O meia-atacante japonês Rikuto Matsui virou uma atração à parte na pré-temporada do Atlético-AC para o Campeonato Acreano Série A de 2027. A dedicação em campo aliada à…",
+   "link": "https://ge.globo.com/ac/futebol/times/atletico-ac/noticia/2026/12/23/uso-de-tradutor-gosto-pelo-acai-e-boa-praca-entenda-a-adaptacao-do-1o-japones-no-futebol-do-acre.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:00:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-ac"
+   ],
+   "club_labels": {
+    "atletico-ac": "Atletico-AC"
+   }
+  },
+  {
+   "id": "ea2fdca11ec848c6",
+   "title": "Andrew define ano como mágico, projeta mais chances no Flamengo e comemora: \"Conquista familiar e pessoal\"",
+   "summary": "Andrew sentou-se para dar entrevista na entrada do Ninho do Urubu. Enquanto falava, Dyogo Alves e Rossi chegaram para o treino buzinando e brincando com o companheiro. Apesar da disputa por posição, os três mantiveram uma relação próxima em 2026, mesmo com…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/andrew-define-ano-como-magico-projeta-mais-chances-no-flamengo-e-comemora-conquista-familiar-e-pessoal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "4e1b00953a14e522",
    "title": "Hercílio Luz anuncia duas contratações por empréstimo junto à Chapecoense",
@@ -2620,31 +2654,6 @@
    "club_labels": {}
   },
   {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "863c6a84add99698",
    "title": "Os novos tempos do futebol",
    "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
@@ -2656,25 +2665,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14510831d349d9ba",
-   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
   },
   {
    "id": "07a243713b699d15",
