@@ -6,7 +6,7 @@ autônomo**: coleta notícias de feeds RSS públicos, tabela/resultados do
 Brasileirão de API gratuita, e se atualiza sozinho a cada 5 minutos — sem
 depender do seu computador ligado, sem servidor pago e sem mensalidade.
 
-**URL publicada:** https://jvffb2802.github.io/clique-da-bola/
+**URL publicada:** https://cliquedabola.github.io/clique-da-bola/
 
 ---
 
@@ -41,7 +41,7 @@ Não há banco de dados nem servidor: os JSONs versionados no repositório são 
 | `index.html` | Página inicial do portal |
 | `admin.html` | Painel de status (somente leitura) + atalhos administrativos |
 | `assets/style.css` / `assets/app.js` / `assets/admin.js` | Visual e comportamento (vanilla, sem build) |
-| `assets/config.js` | **Edite aqui** o nome do seu repositório (`jvffb2802/clique-da-bola`) |
+| `assets/config.js` | **Edite aqui** o nome do seu repositório (`cliquedabola/clique-da-bola`) |
 | `scripts/update.py` | Coletor automático (RSS + TheSportsDB, só stdlib) |
 | `data/news.json` | Notícias publicadas (gerado automaticamente) |
 | `data/matches.json` | Tabela/resultados/próximos jogos (gerado) |
@@ -77,7 +77,7 @@ Você precisa de uma **conta gratuita no GitHub**. Depois:
 
 3. **Configure seu usuário no site**
    - Abra `assets/config.js`, clique no lápis (editar) e troque
-     `jvffb2802/clique-da-bola` pelo seu, ex.: `joaoexemplo/clique-da-bola`
+     `cliquedabola/clique-da-bola` pelo seu, ex.: `joaoexemplo/clique-da-bola`
    - (Opcional, para SEO) faça a mesma troca em `robots.txt` e `sitemap.xml`
    - **Commit changes**
 
@@ -86,7 +86,7 @@ Você precisa de uma **conta gratuita no GitHub**. Depois:
    - Em "Build and deployment": Source = **Deploy from a branch**,
      Branch = **main**, pasta = **/ (root)** → **Save**
    - Em 1–2 minutos o site estará em
-     `https://SEU-jvffb2802.github.io/clique-da-bola/`
+     `https://SEU-USUARIO.github.io/clique-da-bola/`
 
 5. **Ative e teste a automação**
    - Aba **Actions** → se aparecer um aviso, clique em

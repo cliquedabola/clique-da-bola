@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Troque USUARIO pelo seu usuario do GitHub apos publicar. -->
+<!-- Troque cliquedabola pelo seu usuario do GitHub apos publicar. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jvffb2802.github.io/clique-da-bola/</loc>
+    <loc>https://cliquedabola.github.io/clique-da-bola/</loc>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
