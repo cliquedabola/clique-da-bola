@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T18:17:17.631841Z",
+ "generated_at": "2026-12-23T18:22:17.709098Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9d2ea2793aabe3b1",
+   "title": "Fluminense renova contrato de Patrícia Sochor, artilheira da equipe em 2026",
+   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras O Fluminense anunciou a renovação do contrato de Patrícia Sochor, atacante de 32 anos que foi a artilheira da equipe na temporada. O contrato foi renovado por dois anos e, agora…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/fluminense-renova-contrato-de-patricia-sochor-artilheira-da-equipe-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:13:51Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "fluminense"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "4b92157f3d7bc0e1",
    "title": "Bragantino Feminino renova com mais três jogadoras para a temporada 2027",
@@ -2592,25 +2613,6 @@
    ],
    "club_labels": {
     "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "cedfb027f671743f",
-   "title": "Marco Antônio comenta volta ao Náutico: \"Lugar onde fui mais feliz em toda a minha carreira\"",
-   "summary": "Náutico anuncia mais três reforços para 2027 Após a sua contratação ter sido oficializada na segunda-feira, o volante Marco Antônio se pronunciou oficialmente nesta terça sobre o seu retorno ao Náutico. + ✅Clique aqui para seguir o novo canal ge Náutico no…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/22/marco-antonio-comenta-volta-ao-nautico-lugar-onde-fui-mais-feliz-em-toda-a-minha-carreira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:49:13Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
    }
   },
   {
