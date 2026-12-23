@@ -7,7 +7,7 @@
  "note": "Dados da API gratuita TheSportsDB (limite de 30 requisições/min). Sem placar ao vivo: resultados e tabela refletem a última atualização da API. A chave gratuita retorna apenas os 5 primeiros colocados da tabela e poucos resultados recentes; nao completamos com dados inventados.",
  "season": "2026",
  "table_complete": false,
- "generated_at": "2026-12-23T13:37:14.646305Z",
+ "generated_at": "2026-12-23T13:42:25.216945Z",
  "table": [
   {
    "rank": 1,

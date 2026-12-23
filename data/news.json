@@ -1,9 +1,60 @@
 {
- "generated_at": "2026-12-23T13:37:14.646305Z",
+ "generated_at": "2026-12-23T13:42:25.216945Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:42:25.318999Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico-PR quer Felipe Anderson; veja bastidores",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:42:25.318674Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:42:25.318259Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "ce20228d3ee33567",
    "title": "Santa Cruz oficializa contratação de atacante Renan Henrique, ex-Brusque",
@@ -137,6 +188,25 @@
    "club_labels": {
     "novorizontino": "Novorizontino",
     "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "b5a32a22028ec728",
+   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -288,25 +358,6 @@
    ],
    "club_labels": {
     "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:59:57.190246Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2173,21 +2224,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:59:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "106d70ee5a8aeadc",
    "title": "Santos esbarra em 'jogo duro' do Al Sadd por Claudinho",
    "summary": "",
@@ -2564,121 +2600,39 @@
    }
   },
   {
-   "id": "c982ff1342861335",
-   "title": "Nicolas Careca pede apoio da torcida na reconstrução do Ceará, e Igor Bohn garante estar 100% recuperado",
-   "summary": "100% recuperado, goleiro do Ceará, Igor Bohn comenta recuperação de lesão O atacante Nicolas Careca e o goleiro Igor Bohn foram apresentados oficialmente pelo Ceará na manhã desta terça-feira (22), em Porangabuçu. Os jogadores integram a lista de 10 reforços…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/22/nicolas-careca-pede-apoio-da-torcida-na-reconstrucao-do-ceara-e-igor-bohn-garante-estar-100percent-recuperado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:01:46Z",
+   "id": "14510831d349d9ba",
+   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "ceara"
+    "botafogo"
    ],
    "club_labels": {
-    "ceara": "Ceará"
+    "botafogo": "Botafogo"
    }
   },
   {
-   "id": "f20ee35c5e7fe3e1",
-   "title": "Inter encaminha contratação de Dadá Belmonte, do CRB",
-   "summary": "Central do Mercado: Inter anuncia retorno de preparador físico e negocia com volante O Inter encaminhou a contratação do atacante Dadá Belmonte, de 29 anos, que pertence ao CRB. O jogador deve assinar por empréstimo de uma temporada, com oção de compra. + O…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/22/inter-encaminha-contratacao-de-dada-belmonte-do-crb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:59:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional",
-    "crb",
-    "central"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "crb": "CRB",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "35612651398e632b",
-   "title": "Santos vai estrear no Paulistão em São José dos Campos e fará pré-temporada em Atibaia",
-   "summary": "Artilheiro do Santos em 2024, Gabigol aguarda negociação do clube com o Cruzeiro O Santos vai estrear no Campeonato Paulista no estádio Martins Pereira, em São José dos Campos. O Peixe enfrenta o Guarani, dia 10 de janeiro, às 16h. A pré-temporada também será…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/22/santos-deve-estrear-no-paulistao-em-sao-jose-dos-campos-e-fazer-pre-temporada-em-atibaia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:56:16Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santos",
-    "cruzeiro",
-    "guarani"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro",
-    "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "a74720aeaa5a1511",
-   "title": "ABC faz amistoso contra o Santa Cruz de Natal nesta quarta-feira",
-   "summary": "João Burse analisa empate do ABC com o Retrô O ABC vai enfrentar o Santa Cruz de Natal em amistoso nesta quarta-feira, às 9h. A partida será disputada com portões fechados no Estádio Frasqueirão, em Natal. 📲 Clique aqui para seguir o canal do ge RN no…",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/22/abc-faz-amistoso-contra-o-santa-cruz-de-natal-nesta-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:54:38Z",
+   "id": "598c5c72e14edfdb",
+   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "abc",
-    "santa-cruz-rn"
+    "botafogo"
    ],
    "club_labels": {
-    "abc": "ABC",
-    "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "b6b6c686c70101ba",
-   "title": "Jefté, do Palmeiras, decide ir ao CAS para reduzir suspensão de dois anos por doping; entenda o caso",
-   "summary": "Jefté vai à Corte Arbitral do Esporte para recorrer da suspensão por testar positivo em exame antidoping. O lateral-esquerdo do Palmeiras foi punido por dois anos pelo Tribunal de Justiça Desportiva Antidopagem (TJD-AD) e entrará com ação no órgão que fica na…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/jefte-do-palmeiras-decide-ir-ao-cas-para-reduzir-suspensao-de-dois-anos-por-doping-entenda-o-caso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:44:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "927cdb58a01281b9",
-   "title": "Richardson expõe dívida do Ceará, revela nove meses de imagem atrasados e cobra reciprocidade",
-   "summary": "Richardson expõe dívida do Ceará, revela nove meses de direitos de imagem atrasados Fora dos planos do Ceará para a temporada de 2027, o volante e ídolo do clube, Richardson, abriu o jogo sobre as dívidas que o Alvinegro tem com ele. O jogador revelou que o…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/22/richardson-expoe-divida-do-ceara-revela-nove-meses-de-imagem-atrasados-e-cobra-reciprocidade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:43:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
+    "botafogo": "Botafogo"
    }
   },
   {
@@ -2699,6 +2653,23 @@
    }
   },
   {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2716,6 +2687,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
