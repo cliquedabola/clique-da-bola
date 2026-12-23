@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:37:14.566756Z",
+ "generated_at": "2026-12-23T21:42:33.701669Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2656,27 +2656,22 @@
    }
   },
   {
-   "id": "adce11ec2096eabe",
-   "title": "Batalhão vai enfrentar o Fluminense no mesmo estádio onde Interporto venceu time carioca há dez anos",
-   "summary": "Interporto vence o Fluminense e conquista 1ª vitória na Copa São Paulo de Futebol Júnior O confronto entre Batalhão FC e Fluminense, pela segunda rodada da Copa São Paulo de Futebol Júnior (Copinha) de 2027, será disputado em um palco muito conhecido pelo…",
-   "link": "https://ge.globo.com/to/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/batalhao-vai-enfrentar-o-fluminense-no-mesmo-estadio-onde-interporto-venceu-time-carioca-ha-dez-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T12:00:01Z",
-   "module": "copinha",
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
    "categories": [
-    "copinha",
-    "estaduais"
+    "mercado"
    ],
    "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "vitoria"
+    "santos"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
+    "santos": "Santos"
    }
   },
   {
