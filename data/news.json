@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-23T13:57:15.145262Z",
+ "generated_at": "2026-12-23T14:02:18.151075Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d42a5108931f5fbd",
+   "title": "Multicampeão na base, Zuccarello mira profissional do Vasco em 2027: \"Vou batalhar para ganhar mais espaço\"",
+   "summary": "Vasco quer renovar com Puma Rodríguez e aceita proposta do Mirassol por Spinelli Copa Rio, Campeonato Carioca, Recopa, Campeonato Brasileiro e Supercopa. O Vasco sub-20 viveu o ano mais vitorioso da categoria no século, e Lukas Zuccarello teve participação…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/multicampeao-na-base-zuccarello-mira-profissional-do-vasco-em-2027-vou-batalhar-para-ganhar-mais-espaco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "mirassol"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "c2a8a55847ce8da3",
+   "title": "Palmeiras trará atacante da Tanzânia para período de testes no início de 2027; saiba detalhes",
+   "summary": "O Palmeiras receberá Juma Abushiri no início de 2027 para um período de testes. O atacante de 18 anos, nascido na Tanzânia, recebeu visto para viajar ao Brasil e deve chegar em fevereiro. + Siga o ge Palmeiras no WhatsApp Abushiri chamou a atenção de Douglas…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-trara-atacante-da-tanzania-para-periodo-de-testes-no-inicio-de-2027-saiba-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "99d0eb0e5962f511",
+   "title": "Concórdia anuncia a contratação de atacante e lateral-direito para o Catarinense",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia anunciou a contratação de dois novos reforços nessa terça-feira. Foram eles o atacante Vitor Hugo, de 22 anos, e o lateral-direito Vitor Manoel, de 21. O Galo do Oeste se prepara para a…",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/23/concordia-anuncia-a-contratacao-de-atacante-e-lateral-direito-para-o-catarinense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:57:28Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "concordia",
+    "central"
+   ],
+   "club_labels": {
+    "concordia": "Concordia",
+    "central": "Central"
+   }
+  },
   {
    "id": "a237df12425b97d8",
    "title": "Ji-Paraná inicia venda de ingressos para estreia na Copa do Brasil 2027 contra o Galvez",
@@ -2608,63 +2666,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "39ca44716fc31ca5",
-   "title": "Botafogo-SP no Paulistão 2027: confira datas, horários e onde assistir",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP conheceu nesta terça-feira a tabela do Paulistão 2027, com datas, horários e locais de transmissão dos oito jogos da primeira fase da competição. O time estreia fora de casa, contra o Primavera, no Estádio…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/campeonato-paulista/noticia/2026/12/22/botafogo-sp-no-paulistao-2027-confira-datas-horarios-e-onde-assistir.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:02:32Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "14510831d349d9ba",
-   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "598c5c72e14edfdb",
-   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T17:46:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
   },
   {
    "id": "07a243713b699d15",
