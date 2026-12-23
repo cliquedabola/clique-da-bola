@@ -1,9 +1,70 @@
 {
- "generated_at": "2026-12-23T17:47:16.011197Z",
+ "generated_at": "2026-12-23T17:52:18.886112Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "91aa1ad717026b90",
+   "title": "Recopa Paraibana 2027 entre Botafogo-PB e Treze será disputada no Almeidão",
+   "summary": "Botafogo-PB e Treze disputam 1ª taça de 2027 na Recopa Paraibana O Botafogo-PB será o mandante da Recopa Paraibana 2027. O sorteio foi realizado na tarde desta quarta-feira (23), na sede da Federação Paraibana de Futebol (FPF-PB), em João Pessoa, e definiu o…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/23/recopa-paraibana-2027-entre-botafogo-pb-e-treze-sera-disputada-no-almeidao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:48:45Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "125fb589a435b975",
+   "title": "Sport encaminha saída de Juan Alano, e executivo confirma negociação salarial com Sobral",
+   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O meia Juan Alano está de saída do Sport. A informação foi confirmada nesta quarta-feira pelo executivo de futebol Guilherme Sousa, durante…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/23/sport-encaminha-saida-de-juan-alano-e-executivo-confirma-negociacao-salarial-com-sobral.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:47:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:45:15Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "19724e75ce389b2d",
    "title": "Corinthians: um ano inútil e que poderia ser trágico",
@@ -22,6 +83,52 @@
    }
   },
   {
+   "id": "f7a4886560acdde7",
+   "title": "Cristiano Ronaldo marca 992º gol e sai sentindo dores na coxa esquerda",
+   "summary": "Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, em duelo do Al-Nassr contra o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro saiu sentindo dores na coxa esquerda.",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/noticia/2026/12/23/cristiano-ronaldo-marca-992o-gol-e-sai-sentindo-dores-na-coxa-esquerda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:44:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "eb1752398aa141e1",
+   "title": "Portuguesa anuncia a contratação do atacante Echaporã",
+   "summary": "Central do Mercado traz novidades de Palmeiras, Grêmio, Vasco, São Paulo e Cruzeiro A Portuguesa acertou a contratação do atacante Echaporã para a disputa do Campeonato Paulista de 2027. O jogador de 26 anos disputou a última temporada no São Bernardo.…",
+   "link": "https://ge.globo.com/futebol/times/portuguesa/noticia/2026/12/23/portuguesa-anuncia-a-contratacao-do-atacante-echapora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:44:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "sao-paulo",
+    "gremio",
+    "cruzeiro",
+    "vasco",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "sao-paulo": "São Paulo",
+    "gremio": "Grêmio",
+    "cruzeiro": "Cruzeiro",
+    "vasco": "Vasco",
+    "central": "Central"
+   }
+  },
+  {
    "id": "11378bd6638c7fc6",
    "title": "Presidente do Figueirense SAF pede desligamento nesta quarta-feira",
    "summary": "Como é a proposta para compra da SAF do Figueirense Eduardo Mafra, presidente do Conselho de Administração da SAF do Figueirense, pediu desligamento do cargo nesta quarta-feira. Ele alegou questões pessoais e familiares para tomar a decisão. Em mensagem…",
@@ -36,25 +143,6 @@
    ],
    "club_labels": {
     "figueirense": "Figueirense"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:43:40Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
@@ -2525,80 +2613,6 @@
     "santos": "Santos",
     "bahia": "Bahia",
     "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "5ea7ff07714891d7",
-   "title": "Atraso salarial faz Corinthians marcar reapresentação do elenco para uma semana antes da estreia no Paulistão",
-   "summary": "Corinthians anunciou que a reapresentação do elenco irá acontecer apenas no dia 2 de janeiro",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T23:16:23Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "8e61995a720f795e",
-   "title": "Corinthians encaminha renovação de zagueiro com redução salarial a pedido de Seedorf",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T23:16:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "a7f7701428c63d63",
-   "title": "Com dois acessos à Série B, Michel Douglas projeta o terceiro pelo ASA",
-   "summary": "Michel Douglas, de cabeça, marca o quarto do ASA contra o Ivinhema O atacante Michel Douglas foi um dos destaques do acesso do ASA à Série C. De contrato renovado com o clube arapiraquense, ele projeta agora mais uma conquista: levar o Alvinegro novamente à…",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/22/com-dois-acessos-a-serie-b-michel-douglas-projeta-o-terceiro-pelo-asa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:14:04Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "asa"
-   ],
-   "club_labels": {
-    "asa": "ASA"
-   }
-  },
-  {
-   "id": "68c40c8a98e53bae",
-   "title": "Imperatriz enfrenta Águia de Marabá em amistoso preparatório para a temporada 2027",
-   "summary": "Imperatriz intensifica ajustes táticos e planeja amistosos antes do Estadual O Imperatriz enfrenta o Águia de Marabá nesta quarta-feira (23), às 19h, em amistoso preparatório para a temporada de 2027. A partida será disputada no estádio Frei Epifânio…",
-   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/22/imperatriz-enfrenta-aguia-de-maraba-em-amistoso-preparatorio-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:10:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "imperatriz"
-   ],
-   "club_labels": {
-    "imperatriz": "Imperatriz"
    }
   },
   {
