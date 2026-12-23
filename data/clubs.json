@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 96,
+ "count": 97,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -706,6 +706,14 @@
     "sergipe futebol"
    ],
    "source": "cadastro"
+  },
+  "serra-branca": {
+   "name": "Serra Branca",
+   "aliases": [
+    "serra branca"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-23"
   },
   "sport": {
    "name": "Sport",

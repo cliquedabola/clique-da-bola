@@ -1,9 +1,91 @@
 {
- "generated_at": "2026-12-23T13:27:15.399964Z",
+ "generated_at": "2026-12-23T13:37:14.646305Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ce20228d3ee33567",
+   "title": "Santa Cruz oficializa contratação de atacante Renan Henrique, ex-Brusque",
+   "summary": "Com 30 saídas confirmadas, Santa Cruz muda time inteiro para 2027 O Santa Cruz oficializou nesta quarta-feira mais uma contratação para 2027. O atacante Renan Henrique, de 29 anos, que estava no Brusque. O jogador também pode atuar como meia ofensivo no…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/23/santa-cruz-oficializa-contratacao-de-atacante-renan-henrique-ex-brusque.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:34:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "brusque",
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "brusque": "Brusque",
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "a98f5fcb163178e8",
+   "title": "Serra Branca contrata atacante Talisson e volante formado na base de Fortaleza e CRB para Paraibano",
+   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca confirmou, nos últimos dias, a contratação de mais dois reforços visando à disputa do Campeonato Paraibano 2027. O atacante Talisson e o volante Lucas Kallyel, formado nas categorias de…",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/23/serra-branca-contrata-atacante-talisson-e-volante-formado-na-base-de-fortaleza-e-crb-para-paraibano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:33:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "fortaleza",
+    "crb",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza",
+    "crb": "CRB",
+    "serra-branca": "Serra Branca"
+   }
+  },
+  {
+   "id": "b2397b68e46939e4",
+   "title": "Palmeiras busca bicampeonato da Supercopa Rei contra o Flamengo no DF",
+   "summary": "Título conquistado pela equipe de Abel Ferreira foi justamente contra o Flamengo, no Mané Garrincha, em 2023",
+   "link": "https://www.metropoles.com/esportes/palmeiras-busca-bicampeonato-da-supercopa-rei-contra-o-flamengo-no-df",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T13:29:08Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "1fae9150268cc8b2",
+   "title": "Paulista anuncia a contratação do goleiro Gustavo para a Série A3",
+   "summary": "Paulista confirma contratação do zagueiro Geninho para a Série A3 O Paulista anunciou a contratação do goleiro Gustavo, de 37 anos, para a disputa da Série A3 do Campeonato Paulista de 2027. Nascido em Campinas-SP, o goleiro de 1,94 m acumula passagens por…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/paulista/noticia/2026/12/23/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:26:16Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "23f7fe2927256979",
    "title": "Rafael Vaz destaca motivação e promete dedicação na chegada ao IAPE: “Não vim para cá para brincar”",
@@ -952,12 +1034,14 @@
    "clubs": [
     "botafogo",
     "botafogo-pb",
-    "treze"
+    "treze",
+    "serra-branca"
    ],
    "club_labels": {
     "botafogo": "Botafogo",
     "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze"
+    "treze": "Treze",
+    "serra-branca": "Serra Branca"
    }
   },
   {
@@ -2595,82 +2679,6 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "aa34be7429e1243b",
-   "title": "América-RN premia atletas de 12 modalidades no \"Melhores do Ano\"",
-   "summary": "Goleiro Anderson Rapadura recebe homenagem do América-RN O América-RN realizou na noite de segunda-feira a primeira edição do evento Melhores do Ano no Esporte. Atletas de 12 modalidades receberam premiações individuais em reconhecimento ao trabalho e à…",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/22/america-rn-premia-atletas-de-12-modalidades-no-melhores-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:39:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-rn"
-   ],
-   "club_labels": {
-    "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "b8fe644d50a1651e",
-   "title": "Hercílio Luz realiza jogo-treino com sub-20 do Avaí",
-   "summary": "Hercílio Luz reforma o estádio para o Catarinense de 2027 Hercílio Luz e o sub-20 do Avaí realizaram um jogo-treino na manhã desta terça-feira, no CFA do Avaí, em Florianópolis. O placar da atividade não foi divulgado pelas equipes. Hercílio Luz x Avaí sub-20…",
-   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/22/hercilio-luz-realiza-jogo-treino-com-sub-20-do-avai.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:39:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "avai",
-    "hercilio-luz"
-   ],
-   "club_labels": {
-    "avai": "Avaí",
-    "hercilio-luz": "Hercílio Luz"
-   }
-  },
-  {
-   "id": "286ca52368fd3203",
-   "title": "Novorizontino anuncia a contratação de Eduardo, ex-Mirassol",
-   "summary": "Novorizontino oficializa contratação do volante Neto Moura, ex-Mirassol O Novorizontino oficializou nesta terça-feira a contratação do meia Eduardo, ex-Mirassol. O acordo havia sido adiantado pelo ge na última semana e será válido até dezembro de 2027. Com…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/22/novorizontino-anuncia-a-contratacao-de-eduardo-ex-mirassol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "novorizontino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "novorizontino": "Novorizontino",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "8d406a0ced5c1b2f",
-   "title": "Ponte Preta renova contrato de atacante com apenas três jogos em 2026",
-   "summary": "'Do auge à incerteza': o passado e o presente da Ponte Preta O Boletim Informativo Diário (BID) da CBF informou a renovação contratual da Ponte Preta com o atacante Vitor Ribeiro. + ge Ponte Preta tem canal no WhatsApp; clique aqui para seguir! + Veja mais…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/22/ponte-preta-renova-contrato-de-atacante-com-apenas-tres-jogos-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T18:37:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ponte-preta"
-   ],
-   "club_labels": {
-    "ponte-preta": "Ponte Preta"
    }
   },
   {
