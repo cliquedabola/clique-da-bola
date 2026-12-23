@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:42:25.216945Z",
+ "generated_at": "2026-12-23T13:47:14.483897Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -48,6 +48,21 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-23T13:42:25.318259Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:40:43Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -2687,21 +2702,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T23:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
