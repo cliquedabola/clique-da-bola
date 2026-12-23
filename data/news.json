@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-23T18:07:16.815292Z",
+ "generated_at": "2026-12-23T18:12:17.590364Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a199581e00d9e461",
+   "title": "Santos avança por renovações de Arthur e Philippe Coutinho",
+   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar O Santos avançou nas negociações para as renovações contratuais do volante Arthur e do meia Philippe Coutinho. Os jogadores devem ficar no clube por pelo menos mais uma temporada…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-avanca-por-renovacoes-de-arthur-e-philippe-coutinho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:08:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
@@ -2592,29 +2609,6 @@
    ],
    "club_labels": {
     "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "b1de2cb915bd79a4",
-   "title": "Juventude desiste da contratação do volante Rezende, ex-Bahia; entenda",
-   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude desistiu da contratação do volante Júlio Rezende. Os exames de pré-temporada identificaram lesão que levaria de 60 a 90 dias para a recuperação. Rezende chegou a se apresentar na última…",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/22/juventude-desiste-da-contratacao-do-volante-rezende-ex-bahia-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:19:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "bahia",
-    "juventude"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "bahia": "Bahia",
-    "juventude": "Juventude"
    }
   },
   {
