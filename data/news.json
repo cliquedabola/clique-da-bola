@@ -1,9 +1,139 @@
 {
- "generated_at": "2026-12-23T17:37:13.680898Z",
+ "generated_at": "2026-12-23T17:42:34.421126Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:43:20Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "2db557065d91439c",
+   "title": "Santos traça plano para Gabigol e tem dois nomes para zaga",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:43:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano para a Série B",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:43:20Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "029e8e711efc3b04",
+   "title": "Tottenham e clube italiano entram na disputa por Arthur Dias; Al Hilal tem proposta recusada",
+   "summary": "O Tottenham voltou para a disputa para contratar Arthur Dias nesta janela de transferências. O clube inglês acirra a disputa com o Newcastle e tem a concorrência ainda de um gigante italiano que prometeu apresentar proposta em breve. O Al Hilal, da Arábia…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/tottenham-e-clube-italiano-entram-na-disputa-por-arthur-dias-al-hilal-tem-proposta-recusada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:39:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "22eb25d1f54f205f",
+   "title": "Maria Clara Pacheco entra na lista da Forbes Under 30 após temporada histórica no taekwondo",
+   "summary": "Maria Clara Pacheco conquista oitavo título do ano no Taekwondo Aos 20 anos, a brasileira Maria Clara Pacheco, de São Vicente, no litoral de São Paulo, ganhou mais um reconhecimento importante na carreira. A atleta de taekwondo foi incluída na lista Forbes…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/taekwondo/noticia/2026/12/23/maria-clara-pacheco-entra-na-lista-da-forbes-under-30-apos-temporada-historica-no-taekwondo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:39:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "520a479477f8af66",
+   "title": "Decisão confirma saída de Goiana e vai mudar de cidade pela décima vez",
+   "summary": "AB Esporte: Central e Maguary fazem amistosos de pré-temporada e marcam novos compromissos O clube mais nômade do futebol pernambucano vai mudar de sede mais uma vez. O Decisão, que esteve em Goiana em 2026, emitiu um comunicado em que confirma a saída da…",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/noticia/2026/12/23/decisao-confirma-saida-de-goiana-e-vai-mudar-de-cidade-pela-decima-vez.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:34:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
+  {
+   "id": "ea51f4bdded7e42a",
+   "title": "Briosa contrata goleiro do Santos FC por empréstimo e anuncia mais três reforços para a temporada",
+   "summary": "Portuguesa Santista se apresenta no Estádio Ulrico Mursa e se prepara para 2027 A Portuguesa Santista chegou a 21 reforços para a disputa do Campeonato Paulista da Série A2 de 2027. Os últimos quatro nomes anunciados pela Briosa foram o goleiro João…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/portuguesa-santista/noticia/2026/12/23/briosa-contrata-goleiro-do-santos-fc-por-emprestimo-e-anuncia-mais-tres-reforcos-para-a-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:34:41Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "portuguesa-santista"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "portuguesa-santista": "Portuguesa Santista"
+   }
+  },
   {
    "id": "5e4441853c589e1e",
    "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
@@ -94,58 +224,6 @@
    "club_labels": {
     "sport": "Sport"
    }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano para a Série B",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:27:27.572701Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano para Gabigol e tem dois nomes para zaga",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:27:27.572278Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:27:27.570896Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "2c9bce1cab762283",
@@ -2452,156 +2530,6 @@
    }
   },
   {
-   "id": "50e40254c6a71506",
-   "title": "Após um ano parado, Nathan chega ao Avaí apto fisicamente para o retorno aos gramados: \"Não deixei de treinar, me sinto bem\"",
-   "summary": "Avaí apresenta os primeiros reforços para 2027 O meia Nathan foi oficialmente apresentado pelo Avaí nesta terça-feira. O jogador de 30 anos chega ao Leão após um ano longe dos gramados por motivos pessoais, mas afirma que está preparado fisicamente para a…",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/22/mesmo-um-ano-parado-nathan-chega-ao-avai-apto-fisicamente-para-o-retorno-aos-gramados-nao-deixei-de-treinar-me-sinto-bem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:05:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "avai"
-   ],
-   "club_labels": {
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "e32637042e8ba992",
-   "title": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
-   "summary": "Central do Mercado: Ana Canhedo traz detalhes da renovação de Neymar com o Santos A chegada do técnico Rafael Guanaes \"acordou\" o São Paulo na busca por reforços. O Tricolor foi um dos principais destaques dessa terça-feira na Central do Mercado, ao…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/resumo-do-central-sao-paulo-quer-barletta-prioridades-de-seedorf-no-corinthians-e-bahia-busca-ex-rival.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T23:04:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "sao-paulo",
-    "santos",
-    "bahia",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos",
-    "bahia": "Bahia",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "26815f5703c8671e",
-   "title": "Maranhão vai apresentar novos uniformes para a temporada de 2027",
-   "summary": "MAC confirma retorno do atacante Clessione para a próxima temporada O Maranhão realizará, nesta quarta-feira (23), o lançamento oficial dos novos uniformes para a temporada de 2027. O evento será realizado na loja oficial do clube, a partir das 18h, e será…",
-   "link": "https://ge.globo.com/ma/futebol/times/maranhao/noticia/2026/12/22/maranhao-vai-apresentar-novos-uniformes-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:48:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "maranhao"
-   ],
-   "club_labels": {
-    "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "652148f83f0f145e",
-   "title": "Wander avalia equipes do futebol amazonense: \"Melhorou bastante a competitividade\"",
-   "summary": "Gavião pronto para 2027: Manaus apresenta elenco O meia-atacante Wander está de volta ao Manaus oito anos depois de sua primeira passagem pelo clube. Campeão amazonense em 2018 com a camisa do Gavião, o jogador avalia que o futebol da Região Norte ganhou…",
-   "link": "https://ge.globo.com/am/futebol/times/manaus/noticia/2026/12/22/wander-avalia-equipes-do-futebol-amazonense-melhorou-bastante-a-competitividade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:43:46Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "manaus"
-   ],
-   "club_labels": {
-    "manaus": "Manaus"
-   }
-  },
-  {
-   "id": "aed2956e2e6fb8ee",
-   "title": "Fluminense-PI disputa amistoso contra equipe sub-20 e faz pausa na preparação para o Natal",
-   "summary": "Técnico do Fluminense-PI, Édson Leivinha avalia pré-temporada do clube para 2027 O Fluminense-PI realizou um amistoso contra a equipe sub-20 nesta terça-feira, no Clube dos Comerciários, na zona Leste de Teresina. A atividade marcou o último compromisso do…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/22/fluminense-pi-disputa-amistoso-contra-equipe-sub-20-e-faz-pausa-na-preparacao-para-o-natal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:43:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "a95777bf8aab406d",
-   "title": "Mozart, técnico do Mirassol, sofre acidente de carro em rodovia do Paraná",
-   "summary": "Técnico Mozart sofre acidente no Paraná O técnico Mozart, recentemente anunciado pelo Mirassol, sofreu um acidente automobilístico, nesta terça-feira, no Paraná. Ele não se feriu. O carro que o treinador dirigia foi um dos veículos envolvidos em um…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/22/mozart-tecnico-do-mirassol-sofre-acidente-de-carro-em-rodovia-do-parana.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:38:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "f21869c6a018df3b",
-   "title": "Cuiabá prevê orçamento de R$ 60 milhões para 2027 e mantém investimento elevado na base",
-   "summary": "Cuiabá planeja nova reformulação para 2027 O Cuiabá prevê um orçamento de R$ 60 milhões para a temporada 2027. O planejamento financeiro foi apresentado à Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF), dentro das exigências do Fair Play…",
-   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/22/cuiaba-preve-orcamento-de-r-60-milhoes-para-2027-e-mantem-investimento-elevado-na-base.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:28:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cuiaba"
-   ],
-   "club_labels": {
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "414c793b86d84ebe",
-   "title": "Jogadores do Corinthians não queriam reapresentação neste ano devido a atrasos salariais",
-   "summary": "Veja as informações do Mercado da Bola do Corinthians Os jogadores do Corinthians não queriam se reapresentar no dia 26 de dezembro para iniciar a pré-temporada, como estava inicialmente previsto, devido aos constantes atrasos salariais. Nesta terça-feira, o…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/corinthians-muda-data-da-reapresentacao-elenco-queria-voltar-so-em-2027-devido-a-atrasos-salariais.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:26:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "a3a1775bf6b052e8",
    "title": "Projeto usa IA para simular final entre Chapecoense e Atlético Nacional em homenagem às vítimas",
    "summary": "Dez anos após a tragédia da Chapecoense , a inteligência artificial (IA) recriará a final da Copa Sul-Americana que a equipe brasileira nunca disputou contra o Atlético Nacional, da Colômbia , em um projeto que arrecadará fundos em apoio às famílias das…",
@@ -2640,6 +2568,48 @@
    }
   },
   {
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "863c6a84add99698",
    "title": "Os novos tempos do futebol",
    "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
@@ -2670,6 +2640,23 @@
    }
   },
   {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2687,6 +2674,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
