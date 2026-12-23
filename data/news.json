@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-23T18:27:15.731002Z",
+ "generated_at": "2026-12-23T18:32:17.428811Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5e8681c330f15f48",
+   "title": "Amigo de Ronaldo e três acessos: quem é Paulo Pezzolano, novo técnico do Botafogo",
+   "summary": "Central do Mercado: Botafogo anuncia Paulo Pezzolano como novo técnico para 2027 O Botafogo escolheu Paulo Pezzolano para ajudar na reconstrução do clube, na montagem do elenco e no projeto de retorno à elite do Brasileirão. O jovem uruguaio, de 43 anos, terá…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/amigo-de-ronaldo-e-tres-acessos-quem-e-paulo-pezzolano-novo-tecnico-do-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:30:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "central"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "89effc1625e386b3",
+   "title": "América-MG anuncia contratação de meia-atacante do Vitória por empréstimo até o fim da Série C de 2027",
+   "summary": "Moacir Junior revela promessas da nova diretoria e diz prioridades do América no mercado O América-MG anunciou a contratação, por empréstimo, do meia-atacante Pablo Alcântara para a temporada de 2027. O jogador de 23 anos chega ao Coelho para a disputa do…",
+   "link": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/23/america-mg-anuncia-contratacao-de-meia-atacante-do-vitoria-por-emprestimo-ate-o-fim-da-serie-c-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:27:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "vitoria",
+    "america-mg"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "america-mg": "América-MG"
+   }
+  },
   {
    "id": "2fa87e1bb7746892",
    "title": "Três clubes procuram Pedro Lima, mas lateral quer seguir no São Paulo",
@@ -2582,38 +2625,6 @@
    ],
    "club_labels": {
     "manauara": "Manauara"
-   }
-  },
-  {
-   "id": "ac82ca05dec29d55",
-   "title": "Goleiros potiguares são convocados para a seleção brasileira sub-20 de beach soccer",
-   "summary": "Girlian Sousa foi campeão da Liga Evolução de beach soccer 2025 Divulgação Os goleiros potiguares Girlian, de Tibau do Sul, e Pedrinho, de Galinhos, foram convocados para defender a seleção brasileira sub-20 de beach soccer na final da Liga Evolução 2026…",
-   "link": "https://ge.globo.com/rn/noticia/2026/12/22/goleiros-potiguares-sao-convocados-para-a-selecao-brasileira-sub-20-de-beach-soccer.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T01:14:34Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d084bb67d252f645",
-   "title": "Bauru vence o Brusque em jogo atrasado pela 9ª rodada da Superliga Feminina",
-   "summary": "Brusque 1 x 3 Sesi-Bauru | melhores momentos | 9ª rodada | Superliga Feminina de Vôlei Em partida atrasada pela 9ª rodada da Superliga Feminina, disputada em Santa Catarina, o Bauru venceu o Brusque por 3 sets a 1, com as parciais de 25/20, 22/25, 25/13 e…",
-   "link": "https://ge.globo.com/sc/volei/noticia/2026/12/22/bauru-vence-o-brusque-em-jogo-atrasado-pela-9a-rodada-da-superliga-feminina.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T01:10:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "brusque"
-   ],
-   "club_labels": {
-    "brusque": "Brusque"
    }
   },
   {
