@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T14:37:13.236546Z",
+ "generated_at": "2026-12-23T14:42:15.112084Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c1bfbcc068800b6f",
+   "title": "Brayann consegue rescisão na CNRD e deixa o Goiás",
+   "summary": "O meia Brayann, de 29 anos, conseguiu a rescisão de contrato com o Goiás por falta de pagamento e não faz mais parte do elenco esmeraldino. O jogador havia acionado o clube na Câmara Nacional de Resolução de Disputas (CNRD) da CBF para obter a liberação.…",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/23/brayann-consegue-rescisao-na-cnrd-e-deixa-o-goias.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:35:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "goias"
+   ],
+   "club_labels": {
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
@@ -174,7 +193,7 @@
   {
    "id": "321480ae75013dc7",
    "title": "Amapaense pode superar recorde histórico da Copinha que já pertenceu a Neymar",
-   "summary": "Afonso Lionel pode se tornar o jogador mais jovem da história da Copinha Redes sociais Um jovem talento do futebol amapaense pode entrar para a história da Copa São Paulo de Futebol Júnior. Aos 15 anos e 22 dias, Afonso Lionel, atacante do Esporte Clube…",
+   "summary": "Afonso Lionel, atacante Macapá, pode se tornar o jogador mais jovem de todos os tempos a disputar uma partida da Copinha Redes sociais Um jovem talento do futebol amapaense pode entrar para a história da Copa São Paulo de Futebol Júnior. Aos 15 anos e 22…",
    "link": "https://ge.globo.com/ap/noticia/2026/12/23/amapaense-pode-superar-recorde-historico-da-copinha-que-ja-pertenceu-a-neymar.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2668,23 +2687,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
