@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T20:17:16.382798Z",
+ "generated_at": "2026-12-23T20:22:17.727503Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "44833f64e98dad92",
+   "title": "Gestor da futura SAF do Comercial exalta campanha na Paulista Cup e projeta boa Copinha",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial Sócio da Alliance Football e futuro gestor da SAF do Comercial, Caian Oliveira valorizou o desempenho da equipe sub-20 do Leão do Norte na Paulista Cup. Mesmo após a derrota nos pênaltis por 4 a 2 para…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/23/gestor-da-futura-saf-do-comercial-exalta-campanha-na-paulista-cup-e-projeta-boa-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:18:50Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais",
+    "copinha",
+    "estaduais"
+   ],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
@@ -11,7 +32,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T20:13:16Z",
+   "published_at": "2026-12-23T20:14:28Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -26,7 +47,7 @@
   {
    "id": "3ff78784cd8c77a5",
    "title": "Supercopa: venda de ingressos terá início às 14h da segunda-feira (28/12)",
-   "summary": "A compra dos ingressos só será possível após a realização do reconhecimento facial. Flamengo e Palmeiras jogam no dia 24 de janeiro, às 16h",
+   "summary": "A compra dos ingressos só será possível após a realização do reconhecimento facial. Flamengo e Palmeiras medem forças dia 24 de janeiro",
    "link": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-tera-inicio-as-14h-da-segunda-feira-28-12",
    "source": "Metrópoles",
    "source_id": "metropoles",
@@ -2618,23 +2639,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "0893bcb76a04b53d",
-   "title": "Brasil vai ao pódio 15 vezes em Mundiais e termina 2026 em 17º no \"ranking olímpico\"; veja medalhas",
-   "summary": "Guilherme Costa contou o diferencial de Alison dos Santos! O Brasil foi ao pódio 15 vezes em grandes competições dos esportes olímpicos de verão em 2026. Já na metade final do ciclo dos Jogos de Los Angeles, que serão realizados em 2028, o país teve cinco…",
-   "link": "https://ge.globo.com/olimpiadas/blogs/brasil-em-los-angeles/noticia/2026/12/23/brasil-vai-ao-podio-15-vezes-em-mundiais-e-termina-2026-em-17o-no-ranking-olimpico-veja-medalhas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T09:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
