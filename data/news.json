@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-23T16:27:14.368684Z",
+ "generated_at": "2026-12-23T16:32:16.214245Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "31c8e04b8e465216",
+   "title": "Roberto Fonseca comenta chegada de ex-Santos e avalia pré-temporada do Mixto",
+   "summary": "De volta a MT, Roberto Fonseca vai comandar o Mixto em 2027 Com quatro competições em 2027, o Mixto trabalha na preparação do elenco para um ano de calendário cheio. O técnico Roberto Fonseca acompanha a evolução dos jogadores durante a pré-temporada e vê…",
+   "link": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/noticia/2026/12/23/roberto-fonseca-comenta-chegada-de-ex-santos-e-avalia-pre-temporada-do-mixto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:26:38Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "e87937c488264b5a",
    "title": "Cria do Vasco, Riquelme mira retomada na carreira no CRB para voltar a jogar depois de dois anos",
@@ -2690,21 +2710,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T23:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
