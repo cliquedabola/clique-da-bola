@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-23T19:12:15.023069Z",
+ "generated_at": "2026-12-23T19:17:14.102861Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "df354efe7f86e964",
+   "title": "Paulista Série A2 2027: veja datas, horários e onde assistir aos jogos",
+   "summary": "FPF divulga tabela básica da Série A2 do Campeonato Paulista de 2027 A Federação Paulista de Futebol (FPF) divulgou na tarde desta quarta-feira, 23, a tabela detalhada do Campeonato Paulista da Série A2 de 2027. A competição começa 15 de janeiro, com a…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/paulista-serie-a2/noticia/2026/12/23/paulista-serie-a2-2027-veja-datas-horarios-e-onde-assistir-aos-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:12:37Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
@@ -11,7 +26,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T19:08:17Z",
+   "published_at": "2026-12-23T19:11:40Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -24,8 +39,44 @@
    }
   },
   {
+   "id": "f3b5ca22553f7485",
+   "title": "Goleiro do Operário-PR, Elias sofre lesão em treino e precisa passar por cirurgia",
+   "summary": "Operário-PR derruba setor do estádio Germano Krüger O goleiro Elias, do Operário-PR, vai perder o começo da temporada 2027. O jogador sofreu lesão no ombro esquerdo após um choque durante o treinamento da equipe no último domingo e precisou passar por…",
+   "link": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/12/23/goleiro-do-operario-pr-elias-sofre-lesao-em-treino-e-precisa-passar-por-cirurgia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:09:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "operario-pr"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR"
+   }
+  },
+  {
+   "id": "be503741cec34aaf",
+   "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
+   "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2026-12-23T19:07:00Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
    "id": "fd956658ab597505",
-   "title": "ANRESF analisa movimento de oito clubes da Série B sobre gastos do Remo; vice da CBF explica fiscalização",
+   "title": "ANRESF analisa pedido de oito clubes da Série B sobre gastos do Remo; vice da CBF explica fiscalização",
    "summary": "Ítalo se apresenta no Remo O Remo está no centro de um movimento de oito clubes da Série B que pediram atenção da Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF) às movimentações do clube paraense no mercado. Com a camisa 33, Alan…",
    "link": "https://ge.globo.com/pa/futebol/brasileirao-serie-b/noticia/2026/12/23/anresf-analisa-movimento-de-oito-clubes-da-serie-b-sobre-gastos-do-remo-vice-da-cbf-explica-fiscalizacao.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2596,57 +2647,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8d5e0ad9ae6276fa",
-   "title": "\"Primeiro campeão do milênio\": Athletico completa 25 anos do título brasileiro; veja a campanha",
-   "summary": "Baú do Esporte mostra título do Atlético-PR no Brasileirão de 2001 O Athletico e seu torcedor comemoram, nesta quarta-feira, 25 anos do maior título da história do clube. Em 23 de dezembro de 2001, o Furacão vencia o São Caetano por 1 a 0 no estádio Anacleto…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/primeiro-campeao-do-milenio-athletico-completa-25-anos-do-titulo-brasileiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "7d5b93dd56c33592",
-   "title": "Joia 2027 do Atlético-MG: Índio é versátil no meio e tem grande poder de finalização; conheça",
-   "summary": "Meia do Atlético-MG faz gol do meio de campo na final do Mineiro Sub-20 O meio-campista Índio, de 18 anos, é a joia do Atlético-MG para 2027. O jogador já estreou pelo profissional, mas em 2026 ainda integrou o Sub-20 e foi destaque na conquista do título da…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/joia-2027-do-atletico-mg-indio-e-versatil-no-meio-e-tem-grande-poder-de-finalizacao-conheca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "70c0d7d2f47e8ea3",
-   "title": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? Especialistas explicam",
-   "summary": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? O acordo entre Corinthians e Yuri Alberto para o encerramento antecipado do contrato pode fazer o Zenit, da Rússia, acionar o clube na Fifa para pleitear uma indenização, mas isso não…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/zenit-pode-processar-o-corinthians-por-acordo-com-yuri-alberto-especialistas-explicam.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
