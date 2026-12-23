@@ -844,6 +844,124 @@ def canonical_link(link: str) -> str:
 def title_key(title: str) -> str:
     return re.sub(r"[^a-z0-9 ]", "", norm(title)).strip()
 
+
+# ------------------------------------------------------- GE (tabela completa)
+GE_TABLE_URL = "https://ge.globo.com/futebol/brasileirao-serie-a/"
+
+def _extract_const_json(script: str, name: str):
+    marker = f"const {name}"
+    i = script.index(marker)
+    j = script.index("{", i)
+    depth, instr, esc = 0, False, False
+    for k in range(j, len(script)):
+        c = script[k]
+        if instr:
+            if esc:
+                esc = False
+            elif c == "\\":
+                esc = True
+            elif c == '"':
+                instr = False
+        elif c == '"':
+            instr = True
+        elif c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                return json.loads(script[j:k + 1])
+    raise ValueError(f"const {name} incompleta")
+
+def fetch_ge_matches(statuses: list[dict], now: datetime) -> dict | None:
+    """Tabela completa do Brasileirao a partir da pagina publica do GE
+    (JSON de classificacao embutido na pagina). So dados factuais da
+    tabela/jogos, com fonte e link; sem reproduzir materia."""
+    try:
+        body, _ = fetch(GE_TABLE_URL, "text/html")
+        html_text = body.decode("utf-8", "ignore")
+        m = re.search(r'<script type="text/javascript" id="scriptReact">'
+                      r'([\s\S]*?)</script>', html_text)
+        if not m:
+            raise ValueError("scriptReact nao encontrado na pagina do GE")
+        data = _extract_const_json(m.group(1), "classificacao")
+        rows = data.get("classificacao") or []
+        table = [{
+            "rank": _int(r.get("ordem")), "team": r.get("nome_popular", ""),
+            "played": _int(r.get("jogos")), "won": _int(r.get("vitorias")),
+            "drawn": _int(r.get("empates")), "lost": _int(r.get("derrotas")),
+            "goals_for": _int(r.get("gols_pro")),
+            "goals_against": _int(r.get("gols_contra")),
+            "goal_diff": _int(r.get("saldo_gols")),
+            "points": _int(r.get("pontos")),
+            "form": "".join({"v": "W", "e": "D", "d": "L"}.get(
+                str(x).lower(), "") for x in (r.get("ultimos_jogos") or [])),
+        } for r in rows if r.get("nome_popular")]
+        if len(table) < 20:
+            raise ValueError(f"tabela do GE com apenas {len(table)} times")
+        results, upcoming = [], []
+        rodada = _int((data.get("rodada") or {}).get("atual"))
+        for g in data.get("lista_jogos") or []:
+            eq = g.get("equipes") or {}
+            home = (eq.get("mandante") or {}).get("nome_popular", "")
+            away = (eq.get("visitante") or {}).get("nome_popular", "")
+            if not home or not away:
+                continue
+            when = None
+            raw = g.get("data_realizacao") or ""
+            try:
+                when = datetime.fromisoformat(raw).replace(tzinfo=TZ_BR)
+            except ValueError:
+                when = None
+            item = {
+                "home": home, "away": away,
+                "home_score": _int(g.get("placar_oficial_mandante")),
+                "away_score": _int(g.get("placar_oficial_visitante")),
+                "round": rodada,
+                "venue": (g.get("sede") or {}).get("nome_popular") or "",
+                "date": raw[:10],
+                "kickoff_at": when.astimezone(timezone.utc).isoformat().replace(
+                    "+00:00", "Z") if when else None,
+                "status": "",
+            }
+            if item["home_score"] is not None and g.get("jogo_ja_comecou"):
+                results.append(item)
+            else:
+                upcoming.append(item)
+        edition = (data.get("edicao") or {}).get("nome", "")
+        season_match = re.search(r"(20\d\d)", edition)
+        statuses.append({
+            "id": "ge-tabela", "name": "GE (tabela do Brasileirão)",
+            "url": GE_TABLE_URL, "enabled": True, "optional": False,
+            "status": "ok", "items": len(table),
+            "checked_at": now.isoformat().replace("+00:00", "Z"),
+            "error": None,
+            "detail": f"tabela completa {len(table)} times, rodada {rodada}, "
+                      f"{len(results)} resultados, {len(upcoming)} próximos jogos",
+        })
+        return {
+            "source": "GE (Globo Esporte)", "source_url": GE_TABLE_URL,
+            "league": "Brasileirão Série A", "league_id": "ge-serie-a",
+            "live": False,
+            "note": "Tabela completa do Brasileirão a partir da página "
+                    "pública do GE, atualizada a cada coleta. Sem placar "
+                    "ao vivo garantido: vale a última coleta.",
+            "season": season_match.group(1) if season_match else None,
+            "table_complete": True,
+            "generated_at": now.isoformat().replace("+00:00", "Z"),
+            "table": table, "results": results[:20],
+            "upcoming": upcoming[:20],
+        }
+    except Exception as e:
+        statuses.append({
+            "id": "ge-tabela", "name": "GE (tabela do Brasileirão)",
+            "url": GE_TABLE_URL, "enabled": True, "optional": False,
+            "status": "erro", "items": 0,
+            "checked_at": now.isoformat().replace("+00:00", "Z"),
+            "error": f"{type(e).__name__}: {e}"[:400],
+            "detail": "fallback TheSportsDB (top 5)",
+        })
+        return None
+
 # -------------------------------------------------------------- TheSportsDB
 def _int(value) -> int | None:
     try:
@@ -1045,7 +1163,7 @@ def main() -> int:
         print("[aviso] nenhuma noticia valida; news.json anterior preservado",
               file=sys.stderr)
 
-    matches = fetch_matches(statuses, now)
+    matches = fetch_ge_matches(statuses, now) or fetch_matches(statuses, now)
     if matches:
         save_json(DATA / "matches.json", matches)
     else:
