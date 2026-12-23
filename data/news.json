@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-23T15:47:18.209231Z",
+ "generated_at": "2026-12-23T15:52:17.434914Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7e74e30fc8221fce",
+   "title": "Amapaense Nilso Júnior vai integrar as categorias de base do Vasco",
+   "summary": "Nilso Júnior foi artilheiro na Iberleague jogando pela equipe da Talentus Redes sociais O futebol amapaense terá mais um representante nas categorias de base de um dos principais clubes do país. O jovem Nilso Júnior, de 12 anos, vai integrar a base do Vasco…",
+   "link": "https://ge.globo.com/ap/noticia/2026/12/23/amapaense-nilso-junior-vai-integrar-as-categorias-de-base-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:50:12Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "dacfa614d049eb92",
+   "title": "Vila Nova paga 14º salário a funcionários como prêmio pelo acesso à Série A",
+   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O Vila Nova pagou o 14º salário a funcionários dos setores operacional e das categorias de base como forma de premiação pela conquista do acesso à Série A do Campeonato…",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/23/vila-nova-paga-14o-salario-a-funcionarios-como-premio-pelo-acesso-a-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:45:47Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "vila-nova",
+    "central"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova",
+    "central": "Central"
+   }
+  },
   {
    "id": "b9052c5220fa99e3",
    "title": "FAF divulga calendário do futebol amazonense para 2027; veja datas das competições",
@@ -2614,40 +2654,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "47682f8ad20966e4",
-   "title": "Vasco anuncia saída de CEO e chegada de novo diretor financeiro",
-   "summary": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César O Vasco anunciou, em comunicado divulgado na tarde desta terça-feira, mudanças no organograma financeiro para 2027. Fred Luz e Gabriel Souza deixam os cargos de CEO e CFO…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-anuncia-saida-de-ceo-e-chegada-de-novo-diretor-financeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:16:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
   },
   {
    "id": "863c6a84add99698",
