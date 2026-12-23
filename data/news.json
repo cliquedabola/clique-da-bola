@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T21:07:16.926514Z",
+ "generated_at": "2026-12-23T21:10:12.640843Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 148,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -790,27 +790,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "central": "Central"
-   }
-  },
-  {
-   "id": "759d3be74a20f804",
-   "title": "Acreano de Futsal Sub-13 tem marca de 100 gols e campeão com melhor ataque; veja os números",
-   "summary": "O Fluminense da Bahia sagrou-se campeão do Campeonato Acreano de Futsal Sub-13 no último sábado (19), ao vencer o Amigos do Gerson por 4 a 3 nos pênaltis, após empate por 2 a 2 no tempo normal e na prorrogação. A decisão foi disputada no Ginásio do…",
-   "link": "https://ge.globo.com/ac/noticia/2026/12/23/acreano-de-futsal-sub-13-tem-marca-de-100-gols-e-campeao-com-melhor-ataque-veja-os-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:37:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "fluminense",
-    "bahia"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "bahia": "Bahia"
    }
   },
   {
@@ -2361,27 +2340,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "f07b2952921779b6",
-   "title": "Confira os resultados dos quatro catarinenses na 4ª rodada da Superliga B Feminina",
-   "summary": "Brusque 1 x 3 Sesi-Bauru | melhores momentos | 9ª rodada | Superliga Feminina de Vôlei Todos os clubes catarinenses entraram em quadra na terça-feira pela 4ª rodada da Superliga B Feminina, na última partida deles no ano. Dos quatro, Caçador e Criciúma foram…",
-   "link": "https://ge.globo.com/sc/volei/noticia/2026/12/23/confira-os-resultados-dos-quatro-catarinenses-na-4a-rodada-da-superliga-b-feminina.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:18:35Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "criciuma",
-    "brusque"
-   ],
-   "club_labels": {
-    "criciuma": "Criciúma",
-    "brusque": "Brusque"
    }
   },
   {
