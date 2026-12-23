@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-23T22:52:14.616150Z",
+ "generated_at": "2026-12-23T22:57:14.258856Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d74828c4b4b49bcd",
+   "title": "Flamengo-PI goleia Tiradentes sub-20 no primeiro amistoso preparatório da pré-temporada",
+   "summary": "Flamengo-PI goleia em 1º jogo-treino da pré-temporada para o Piauiense 2027 O Flamengo-PI goleou o Tiradentes sub-20 por 5 a 0, na tarde desta quarta-feira, no campo do CFAP, localizado na zona sul de Teresina, no primeiro amistoso preparatório do clube…",
+   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/23/flamengo-pi-goleia-tiradentes-sub-20-no-primeiro-amistoso-preparatorio-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:55:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI"
+   }
+  },
+  {
+   "id": "ba392cfafed8e2b1",
+   "title": "Santos oficializa a renovação de contrato do volante Arthur",
+   "summary": "Contratado em agosto de 2026 com a ajuda de Neymar, jogador de 30 anos terá vínculo com o Peixe até o final de 2028",
+   "link": "https://www.metropoles.com/esportes/santos-oficializa-a-renovacao-de-contrato-do-volante-arthur",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T22:52:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "9de88ea07fffa5a8",
+   "title": "Flamengo terá jogo do Campeonato Carioca no dia seguinte à Supercopa",
+   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 A Federação de Futebol do Rio de Janeiro (Ferj) divulgou nesta quarta-feira a tabela detalhada do Campeonato Carioca 2027. Um detalhe curioso: o Flamengo tem um jogo marcado para o dia seguinte à…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/flamengo-tera-jogo-do-campeonato-carioca-no-dia-seguinte-a-supercopa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:48:28Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "d40cc7dbf0e7ce34",
    "title": "Inter atrasa pagamentos ao futebol feminino e prevê corte de mais de 50% no orçamento para 2027",
@@ -172,7 +228,7 @@
   {
    "id": "eb9d6f2c94beaaa9",
    "title": "Grêmio sofrerá transfer ban se não pagar dívidas por Wagner Leonardo e com Willian; entenda",
-   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) comunicou, nesta quarta-feira, que poderá transfer ban ao Grêmio em função de denúncias de atrasos de pagamentos.…",
+   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) comunicou, nesta quarta-feira, que poderá aplicar transfer ban ao Grêmio em função de denúncias de atrasos de…",
    "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-sofrera-transfer-ban-se-nao-pagar-credores-apos-denuncias-entenda.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -660,7 +716,7 @@
   },
   {
    "id": "d6080cbc3fef85a7",
-   "title": "Capitã da seleção brasileira de ginástica rítmica, Duda Arakaki é destaque em revista nacional",
+   "title": "Capitã da seleção brasileira de ginástica rítmica, Duda Arakaki é destaque em revista internacional",
    "summary": "Carona do ge: capitã da seleção de ginástica rítmica, Duda Arakaki é a nova personagem A alagoana Duda Arakaki voltou a ser destaque no cenário nacional. Capitã da seleção brasileira de ginástica rítmica, ela foi uma dos seis esportistas brasileiros indicados…",
    "link": "https://ge.globo.com/al/noticia/2026/12/23/capita-da-selecao-brasileira-de-ginastica-ritmica-duda-arakaki-e-destaque-em-revista-nacional.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2625,64 +2681,6 @@
    "club_labels": {
     "novorizontino": "Novorizontino",
     "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "24a13e81355f0f2f",
-   "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
-   "summary": "Noroeste anuncia contratação do goleiro Arthur Vellasque para o Paulistão O Noroeste acertou a contratação do atacante Fabrício Daniel, de 29 anos, para a disputa do Campeonato Paulista de 2027. Com contrato até o fim deste ano com o São Bernardo, o jogador…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/23/noroeste-acerta-o-retorno-do-atacante-fabricio-daniel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:16:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "0dd117b4f58c6053",
-   "title": "Presidente do Santos abre o jogo sobre Gabigol: “Temos uma boa relação com o Cruzeiro”",
-   "summary": "Presidente Marcelo Teixeira expressa otimismo, mas negociação pelo atacante, artilheiro do Alvinegro, enfrenta barreiras financeiras entre os clubes",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/presidente-do-santos-abre-o-jogo-sobre-gabigol-temos-uma-boa-relacao-com-o-cruzeiro/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T13:14:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
