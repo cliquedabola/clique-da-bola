@@ -188,3 +188,9 @@ img,svg,video{max-width:100%}
 }
 
 .topbar,.nav,main,footer{width:100%}
+
+/* a tabela (min-width 520px) nao pode alargar a pagina no celular:
+   filhos de grade precisam poder encolher e a rolagem fica dentro da caixa */
+.two-col>*,.grid>*,footer .cols>*,.admin-cards>*{min-width:0}
+.table-box{max-width:100%}
+@media(max-width:560px){table{min-width:480px}}
