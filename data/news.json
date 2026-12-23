@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T17:02:16.728123Z",
+ "generated_at": "2026-12-23T17:07:15.785106Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "907d731cea90eed4",
+   "title": "Athletico empata jogo-treino de olho no Paranaense 2027; veja quem marcou e quem jogou",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O time de aspirantes do Athletico empatou jogo-treino com o Patriotas em 1 a 1 nesta quarta-feira, no CT do Caju, em preparação para o Campeonato Paranaense 2027. O atacante Kauê Sestrem…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/athletico-empata-jogo-treino-de-olho-no-paranaense-2027-veja-quem-marcou-e-quem-jogou.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:58:04Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "2c9bce1cab762283",
    "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
@@ -2625,23 +2644,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
