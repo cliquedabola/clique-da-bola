@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-23T15:52:17.434914Z",
+ "generated_at": "2026-12-23T15:57:15.147641Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "287f6c0704004f41",
+   "title": "Brusque anuncia a contratação do zagueiro Léo Gobo, ex-Ypiranga",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O zagueiro Léo Gobo, ex-Ypiranga, é o novo reforço do Brusque para 2027. O jogador disputou a Série C nesta temporada e chega para jogar o Catarinense e Brasileiro pelo Quadricolor. O atleta tem…",
+   "link": "https://ge.globo.com/sc/futebol/times/brusque/noticia/2026/12/23/brusque-anuncia-a-contratacao-do-zagueiro-leo-gobo-ex-ypiranga.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:54:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "brusque",
+    "central"
+   ],
+   "club_labels": {
+    "brusque": "Brusque",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "5d56b51412240558",
+   "title": "CSA vence o Sporting por 2 a 0 em jogo-treino; veja os gols",
+   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting De olho na próxima temporada, o CSA venceu o primeiro teste contra uma equipe profissional. Jogando no CT Gustavo Paiva, o Azulão superou o Sporting, caçulinha do Campeonato Alagoano…",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/23/csa-vence-o-sporting-por-2-a-0-em-jogo-treino-veja-os-gols.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:54:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
   {
    "id": "7e74e30fc8221fce",
    "title": "Amapaense Nilso Júnior vai integrar as categorias de base do Vasco",
@@ -2622,38 +2660,6 @@
    "club_labels": {
     "sport": "Sport"
    }
-  },
-  {
-   "id": "d925d79f8cf1b559",
-   "title": "Ferroviária no Paulistão 2027: confira datas, horários e onde assistir",
-   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária, que está de volta à elite após três anos, conheceu, nesta terça-feira, a tabela do Paulistão 2027, com datas, horários e locais de transmissão dos oito jogos…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/22/ferroviaria-no-paulistao-2027-confira-datas-horarios-e-onde-assistir.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:17:08Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "d4f6762964d0957f",
-   "title": "Curtinha: FFAC inicia recesso nesta terça-feira e retoma atividades no dia 4 de janeiro",
-   "summary": "A Federação de Futebol do Acre (FFAC) iniciou, a partir das 12h desta terça-feira (22), o seu recesso de fim de ano. As atividades administrativas da entidade serão retomadas no dia 4 de janeiro, já com foco total na abertura da temporada de 2027. O pontapé…",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/22/curtinha-ffac-inicia-recesso-nesta-terca-feira-e-retoma-atividades-no-dia-4-de-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T20:17:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "863c6a84add99698",
