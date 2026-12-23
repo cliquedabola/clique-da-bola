@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T22:37:15.095825Z",
+ "generated_at": "2026-12-23T22:42:15.787209Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d40cc7dbf0e7ce34",
+   "title": "Inter atrasa pagamentos ao futebol feminino e prevê corte de mais de 50% no orçamento para 2027",
+   "summary": "CAMPEÃS! Gurias coloradas erguem a taça da Copa do Brasil feminina 2026 O Inter enfrenta dificuldades financeiras que também atingem o futebol feminino. O clube tem pagamentos pendentes com as jogadoras, incluindo a segunda parcela do 13º salário, valores…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-atrasa-pagamentos-ao-futebol-feminino-e-preve-corte-de-mais-de-50percent-no-orcamento-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:36:42Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "cd477f81ab325778",
    "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
@@ -24,7 +43,7 @@
   {
    "id": "a7dbee8f11f82d71",
    "title": "América-RN empata com Cruzeiro-PB em jogo-treino",
-   "summary": "O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o ge Rio Grande do Norte no Instagram 🔍 Adicione o ge nas…",
+   "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o…",
    "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/america-rn-empata-com-cruzeiro-pb-em-jogo-treino.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2664,23 +2683,6 @@
    "club_labels": {
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "97432b900661574a",
-   "title": "Veja imagens dos novos uniformes do Central para a temporada 2027",
-   "summary": "AB Esporte: Central aposta em reforços experientes e autódromo de Caruaru será reformado O Central divulgou nas redes sociais as imagens dos uniformes da temporada 2027. A Patativa vai utilizar os padrões na disputa do Campeonato Pernambucano, previsto para…",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/23/veja-imagens-dos-novos-uniformes-do-central-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:13:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
    }
   },
   {
