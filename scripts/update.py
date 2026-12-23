@@ -111,6 +111,7 @@ MODULES = [
     ("sul-americana", "Sul-Americana"),
     ("copas-estaduais", "Copas Estaduais"),
     ("copa-do-brasil", "Copa do Brasil"),
+    ("copinha", "Copa São Paulo de Futebol Jr"),
     ("ultimas", "Últimas Notícias"),
     ("selecao", "Seleção Brasileira"),
 ]
@@ -345,6 +346,19 @@ MODULE_RULES = {
     "copa-do-brasil": [
         ("copa do brasil", 5), ("copa brasil", 3),
     ],
+    "copinha": [
+        ("copa sao paulo de futebol junior", 5),
+        ("copa sao paulo junior", 5), ("copa sao paulo de futebol jr", 5), ("copa sp de futebol junior", 5),
+        ("copa sp junior", 5), ("copa sao paulo de juniores", 5),
+        ("copa sao paulo", 4),
+        # "Copinha" sozinha e a Copa SP Jr; com adjetivo regional e outra
+        # competicao (ex.: Copinha Potiguar Sub-13) e nao entra.
+        ("re:copinha(?! (potiguar|mineira|carioca|gaucha|paranaense|baiana|"
+         "cearense|pernambucana|goiana|paraense|amazonense|maranhense|"
+         "paraibana|alagoana|sergipana|piauiense|catarinense|capixaba|"
+         "brasiliense|tocantinense|rondoniense|acreana|amapaense|"
+         "roraimense|mato grossense|sul mato grossense))", 4),
+    ],
     "selecao": [
         ("selecao brasileira", 5), ("selecao de futebol do brasil", 5),
         ("convocacao", 4), ("convocados", 4), ("convocado", 3),
@@ -371,7 +385,7 @@ MODULE_RULES = {
 _TIE_PRIORITY = {"selecao": 9, "mercado": 8, "copa-do-brasil": 7,
                  "libertadores": 7, "sul-americana": 7, "brasileirao-a": 6,
                  "brasileirao-b": 6, "brasileirao-c": 6, "brasileirao-d": 6,
-                 "copas-estaduais": 5, "estaduais": 5}
+                 "copas-estaduais": 5, "estaduais": 5, "copinha": 7}
 
 _OTHER_SPORT_TERMS = (
     "formula 1", "formula e", "grand prix", "nba", "nfl", "tenis",
