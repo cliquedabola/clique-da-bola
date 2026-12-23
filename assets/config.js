@@ -1,7 +1,7 @@
 // CLIQUE DA BOLA - configuracao do site.
-// Troque USUARIO pelo seu usuario do GitHub depois de publicar.
+// Troque cliquedabola pelo seu usuario do GitHub depois de publicar.
 // Exemplo: repo: "joaoexemplo/clique-da-bola"
 window.CLIQUE_CONFIG = {
-  repo: "jvffb2802/clique-da-bola",
+  repo: "cliquedabola/clique-da-bola",
   siteName: "Clique da Bola",
 };
