@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-23T21:22:16.483407Z",
+ "generated_at": "2026-12-23T21:27:15.294279Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3a1e554aabef7d02",
+   "title": "Arena das Dunas passa a dar nome ao Campeonato Potiguar 2027",
+   "summary": "Arena das Dunas adquire direitos do nome do Campeonato Potiguar Salve Run/Divulgação O Campeonato Potiguar terá um novo nome em 2027. A Arena das Dunas fechou parceria com a Federação Norte-rio-grandense de Futebol (FNF) e passa a dar nome à competição. O…",
+   "link": "https://ge.globo.com/rn/blogs/augustox/post/2026/12/23/arena-das-dunas-passa-a-dar-nome-ao-campeonato-potiguar-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:19:38Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "ef8af25da3b8cb37",
    "title": "Botafogo-PB perde para QFC em jogo-treino com lei do ex",
@@ -425,7 +440,7 @@
   {
    "id": "1de77ab8a64e71ad",
    "title": "Anresf dá 10 dias úteis para Vasco apresentar plano sobre conflito de interesses na venda da SAF",
-   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) deu ao Vasco 10 dias úteis para apresentar medidas para afastar o conflito de interesses apontado…",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) deu ao Vasco 10 dias úteis para apresentar medidas para afastar o conflito de interesses apontado em…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
