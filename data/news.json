@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-23T16:47:13.124762Z",
+ "generated_at": "2026-12-23T16:52:19.196489Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a3cf2b16e0f34c32",
+   "title": "Míchel Salgado elogia Atlético e Arena MRV: “Tão lindo”",
+   "summary": "Ex-Real Madrid, Míchel Salgado esteve na Arena MRV para jogo-treino do North contra o Atlético",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/michel-salgado-elogia-atletico-e-arena-mrv-tao-lindo/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T16:48:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "27c81b0e867db035",
+   "title": "São Paulo libera Maik para time da Ucrânia; clube mantém porcentagem",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo liberou o lateral-direito Maik para acertar com o Karpaty, da Ucrânia. O jogador de 21 anos estava emprestado ao Dukla, da Eslováquia, que ainda precisa dar o aval para que o…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-libera-maik-para-time-da-ucrania-clube-mantem-porcentagem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:42:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "5727088568b1b885",
    "title": "Mercado da Bola 2027",
@@ -2615,31 +2651,6 @@
    }
   },
   {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "863c6a84add99698",
    "title": "Os novos tempos do futebol",
    "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
@@ -2667,23 +2678,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
