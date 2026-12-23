@@ -1,9 +1,60 @@
 {
- "generated_at": "2026-12-23T20:57:24.773274Z",
+ "generated_at": "2026-12-23T21:02:16.349456Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bbb3dc26c4fc9e46",
+   "title": "Clubes do TO chegam à Copa do Brasil com aproveitamento inferior a 25% na história",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 Os clubes do Tocantins continuam a preparação física e tática para estrear na Copa do Brasil 2027 carregando o desafio de melhorar o retrospecto do futebol do estado na história do torneio, que registra um…",
+   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/23/clubes-do-to-chegam-a-copa-do-brasil-com-aproveitamento-inferior-a-25percent-na-historia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:59:44Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "eb610b42dc7667ea",
+   "title": "Veja os destaques do esporte no Diário TV 1ª Edição desta quarta-feira, 23 de dezembro",
+   "summary": "Com novo técnico, IAC se prepara para a Copinha 2027 Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina Ecus e União Suzano conhecem tabela básica da Série A4 Mogi Basquete encara o União Corinthians fora de casa pelo NBB + Leia…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/23/veja-os-destaques-do-esporte-no-diario-tv-1a-edicao-desta-quarta-feira-23-de-dezembro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:57:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "dbac02d86994aec8",
+   "title": "Patrick destaca preparação do Moto Club para 2027: \"Estamos trabalhando forte\"",
+   "summary": "Moto Club vence time sub-20 do São José em jogo-treino de pré-temporada O Moto Club está na terceira semana de pré-temporada visando as competições de 2027. Neste domingo, o Papão do Norte disputa seu segundo amistoso preparatório, contra o Luminense, no CT…",
+   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/23/patrick-destaca-preparacao-do-moto-club-para-2027-estamos-trabalhando-forte.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "moto-club",
+    "luminense"
+   ],
+   "club_labels": {
+    "moto-club": "Moto Club",
+    "luminense": "Luminense"
+   }
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport goleia Piripiri na final da Copa Maria Bonita e conquista título da competição",
@@ -2620,57 +2671,6 @@
    ],
    "club_labels": {
     "csa": "CSA"
-   }
-  },
-  {
-   "id": "0b7a1b58699b9a34",
-   "title": "Supercopa: torcedores já podem realizar o reconhecimento facial para comprar ingresso para o jogo",
-   "summary": "Reconhecimento facial já pode ser realizado por todos os torcedores e é obrigatório para todos que forem ao jogo",
-   "link": "https://www.metropoles.com/esportes/supercopa-torcedores-ja-podem-realizar-o-reconhecimento-facial-para-o-jogo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T11:57:50Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "c1af58a018f0c4f8",
-   "title": "Richardson se despede do Ceará e desabafa: \"Ninguém apaga o que foi construído\"",
-   "summary": "Richardson se despede do Ceará em meio à pendências financeiras do clube com o jogador O volante Richardson se despediu do Ceará após passagens que totalizam oito anos pelo clube alvinegro. Em vídeo publicado nas redes sociais, o jogador revela que chegou ao…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/23/richardson-se-despede-do-ceara-e-desabafa-ninguem-apaga-o-que-foi-construido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:39:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
