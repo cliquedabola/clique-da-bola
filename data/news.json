@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:57:13.761389Z",
+ "generated_at": "2026-12-23T18:02:16.872873Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -85,7 +85,7 @@
   {
    "id": "f7a4886560acdde7",
    "title": "Cristiano Ronaldo marca 992º gol e sai sentindo dores na coxa esquerda",
-   "summary": "Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, em duelo do Al-Nassr contra o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro precisou sair de campo, sentindo dores na coxa esquerda, aos 31 minutos do segundo tempo. Ele…",
+   "summary": "Todos os gols de Cristiano Ronaldo na carreira Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, na vitória do Al-Nassr sobre o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro precisou sair de campo, sentindo dores na…",
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/noticia/2026/12/23/cristiano-ronaldo-marca-992o-gol-e-sai-sentindo-dores-na-coxa-esquerda.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -93,10 +93,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "coritiba"
+    "coritiba",
+    "vitoria"
    ],
    "club_labels": {
-    "coritiba": "Coritiba"
+    "coritiba": "Coritiba",
+    "vitoria": "Vitória"
    }
   },
   {
