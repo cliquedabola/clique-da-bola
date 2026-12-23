@@ -1,9 +1,133 @@
 {
- "generated_at": "2026-12-23T17:22:16.984912Z",
+ "generated_at": "2026-12-23T17:27:27.425366Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
+   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:34:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "6f9fec4efc177e2a",
+   "title": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:34:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "botafogo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano para a Série B",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:27:27.572701Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "2db557065d91439c",
+   "title": "Santos traça plano para Gabigol e tem dois nomes para zaga",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:27:27.572278Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:27:27.570896Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "2c9bce1cab762283",
+   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:26:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "d822a4a27f533b42",
+   "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão por até R$ 22 milhões",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T17:26:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "9ce47d34d30b2486",
    "title": "Santos formaliza proposta por Jacy; Coritiba avalia e aguarda resposta sobre renovação",
@@ -62,130 +186,6 @@
    "club_labels": {
     "athletico-pr": "Athletico-PR"
    }
-  },
-  {
-   "id": "2c9bce1cab762283",
-   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.627284Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "d822a4a27f533b42",
-   "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão por até R$ 22 milhões",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.626896Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "6f9fec4efc177e2a",
-   "title": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.626521Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "botafogo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
-   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.626095Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano para a Série B",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.625745Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano para Gabigol e tem dois nomes para zaga",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.625329Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T16:57:18.623889Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "5466291f94db6111",
@@ -2528,46 +2528,6 @@
    }
   },
   {
-   "id": "010587ada78b46b3",
-   "title": "Luminense anuncia retorno de Tony Love para o Campeonato Maranhense de 2027",
-   "summary": "Luminense chega à segunda semana de pré-temporada em Paço do Lumiar O Luminense anunciou o retorno do atacante Tony Love para a disputa do Campeonato Maranhense de 2027. O jogador de 38 anos chega como mais uma opção para o setor ofensivo do Leão de Paço do…",
-   "link": "https://ge.globo.com/ma/futebol/times/luminense/noticia/2026/12/22/luminense-anuncia-retorno-de-tony-love-para-o-campeonato-maranhense-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:23:20Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "luminense"
-   ],
-   "club_labels": {
-    "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "c88ca7880fa389e2",
-   "title": "Santa Cruz encaminha acerto com volante e negocia com mais um zagueiro",
-   "summary": "No mesmo dia, Santa Cruz perde goleiro e ganha outro O Santa Cruz espera o resultado dos exames médicos para assinar com o volante João Vitor, titular do Londrina na atual edição da Série B. O jogador já chegou no Recife e espera a aprovação nos testes para…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/22/santa-cruz-encaminha-acerto-com-volante-e-negocia-com-mais-um-zagueiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:18:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "londrina",
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "londrina": "Londrina",
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
    "id": "a3a1775bf6b052e8",
    "title": "Projeto usa IA para simular final entre Chapecoense e Atlético Nacional em homenagem às vítimas",
    "summary": "Dez anos após a tragédia da Chapecoense , a inteligência artificial (IA) recriará a final da Copa Sul-Americana que a equipe brasileira nunca disputou contra o Atlético Nacional, da Colômbia , em um projeto que arrecadará fundos em apoio às famílias das…",
@@ -2582,44 +2542,6 @@
    ],
    "club_labels": {
     "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "43765b26b3bba321",
-   "title": "Flamengo-PI anuncia zagueiro Ítalo Cutrim, ex-Ipojuca, para o Campeonato Piauiense 2027",
-   "summary": "Flamengo-PI segue a pré-temporada e faz treino sob comando do técnico Fernando Tonet O Flamengo-PI acertou a contratação do zagueiro Ítalo Cutrim para a disputa do Campeonato Piauiense de 2027. O Rubro-Negro será o primeiro clube piauiense na carreira do…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/22/flamengo-pi-anuncia-zagueiro-italo-cutrim-ex-ipojuca-para-o-campeonato-piauiense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:02:35Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "854b5223ca3ff6dc",
-   "title": "Noroeste anuncia o atacante Emerson Urso, ex-Vila Nova, para o Paulistão",
-   "summary": "Noroeste anuncia contratação do goleiro Arthur Vellasque para o Paulistão O Noroeste anunciou a contratação do atacante Emerson Urso para a disputa do Paulistão. O jogador de 25 anos chega ao Alvirrubro após conquistar o acesso à Série A do Campeonato…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/22/noroeste-anuncia-o-atacante-emerson-urso-ex-vila-nova-para-o-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:00:13Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "vila-nova",
-    "noroeste"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova",
-    "noroeste": "Noroeste"
    }
   },
   {
@@ -2641,6 +2563,48 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
    }
   },
   {
@@ -2674,6 +2638,23 @@
    }
   },
   {
+   "id": "1b0a4f264402d0fd",
+   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
+   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T12:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2691,6 +2672,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
