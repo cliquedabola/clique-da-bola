@@ -1,12 +1,29 @@
 {
- "generated_at": "2026-12-23T23:02:16.704311Z",
+ "generated_at": "2026-12-23T23:07:16.024427Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "1fd76f52f5017e60",
+   "title": "Paysandu avança na estrutura do CT e inicia plantio de campo exclusivo para a base",
+   "summary": "Paysandu apresenta melhorias para base com plantio do gramado no terceiro campo do CT O Paysandu deu mais um passo nas obras de seu Centro de Treinamento, em Belém, ao iniciar nesta quarta-feira (23) o plantio do gramado do terceiro campo do complexo. O…",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/23/paysandu-avanca-na-estrutura-do-ct-e-inicia-plantio-de-campo-exclusivo-para-a-base.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:03:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
+  {
    "id": "85db018ac84af9e6",
-   "title": "Resumo da Central: Vini Jr sonha com o Flamengo, Pezzolano no Botafogo e Palmeiras fecha com joia do Cruzeiro",
+   "title": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
    "summary": "Danilo fica no Botafogo pra Série B? Central do Mercado atualiza situação do jogador A quarta-feira foi de revelações no mercado de transferências. O Palmeiras não só decidiu manter peça importante do seu ataque para 2027, apesar da queda de rendimento, como…",
    "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2680,22 +2697,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "1fae9150268cc8b2",
-   "title": "Paulista anuncia a contratação do goleiro Gustavo para a Série A3",
-   "summary": "Paulista confirma contratação do zagueiro Geninho para a Série A3 O Paulista anunciou a contratação do goleiro Gustavo, de 37 anos, para a disputa da Série A3 do Campeonato Paulista de 2027. Nascido em Campinas-SP, o goleiro de 1,94 m acumula passagens por…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/paulista/noticia/2026/12/23/paulista-anuncia-a-contratacao-do-goleiro-gustavo-para-a-serie-a3.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:26:16Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a3a1775bf6b052e8",
