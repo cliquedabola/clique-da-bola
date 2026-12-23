@@ -114,6 +114,7 @@ MODULES = [
     ("copinha", "Copa São Paulo de Futebol Jr"),
     ("ultimas", "Últimas Notícias"),
     ("selecao", "Seleção Brasileira"),
+    ("futebol-feminino", "Futebol Feminino"),
 ]
 MODULE_IDS = [m[0] for m in MODULES if m[0] != "ultimas"]
 # categorias internas sem item de menu (clube brasileiro em torneio mundial etc.)
@@ -371,6 +372,15 @@ MODULE_RULES = {
         ("re:(brasil|selecao)[^.]{0,40}copa do mundo", 4),
         ("re:cbf[^.]{0,40}selecao", 4),
     ],
+    "futebol-feminino": [
+        ("futebol feminino", 5), ("brasileirao feminino", 5),
+        ("campeonato brasileiro feminino", 5),
+        ("copa do brasil feminina", 5), ("libertadores feminina", 5),
+        ("selecao brasileira feminina", 5), ("selecao feminina", 5),
+        ("copa do mundo feminina", 4), ("mundial de clubes feminino", 5),
+        ("brabas", 4), ("jogadoras", 3), ("jogadora", 3),
+        ("feminino", 3), ("feminina", 3),
+    ],
     "mundial": [
         ("mundial de clubes", 5), ("copa do mundo de clubes", 5),
         ("copa intercontinental", 5), ("intercontinental da fifa", 5),
@@ -382,7 +392,7 @@ MODULE_RULES = {
 }
 # desempate quando dois modulos empatam em pontos: selecao e mercado (verbo
 # forte de transferencia) vencem competicao citada de passagem.
-_TIE_PRIORITY = {"selecao": 9, "mercado": 8, "copa-do-brasil": 7,
+_TIE_PRIORITY = {"futebol-feminino": 10, "selecao": 9, "mercado": 8, "copa-do-brasil": 7,
                  "libertadores": 7, "sul-americana": 7, "brasileirao-a": 6,
                  "brasileirao-b": 6, "brasileirao-c": 6, "brasileirao-d": 6,
                  "copas-estaduais": 5, "estaduais": 5, "copinha": 7}
@@ -392,7 +402,8 @@ _OTHER_SPORT_TERMS = (
     "volei", "basquete", "surfe", "surf", "skate", "ginastica",
     "natacao", "atletismo", "ciclismo", "golfe", "mma", "ufc", "boxe",
     "esqui", "olimpiadas", "paralimpiadas", "futsal", "handebol",
-    "rugby", "beisebol", "hoquei", "motogp", "stock car",
+    "rugby", "beisebol", "hoquei", "motogp", "stock car", "superliga",
+    "jungle fight",
 )
 _FOREIGN_TERMS = (
     "premier league", "la liga", "champions league", "liga dos campeoes",
@@ -701,6 +712,11 @@ def classify(title: str, summary: str, link: str,
         if not scores["mercado"]:
             del scores["mercado"]
 
+    # Futebol feminino fica isolado na propria aba (pedido de Joao em
+    # 2026-12-23): nao entra em Mercado, Estaduais, Selecao nem nas
+    # principais/Ultimas.
+    if scores.get("futebol-feminino", 0) >= 6:
+        scores = {"futebol-feminino": scores["futebol-feminino"]}
     categories = [m for m in MODULE_IDS if scores.get(m, 0) >= 6]
     categories += [m for m in INTERNAL_CATEGORIES if scores.get(m, 0) >= 6]
     categories.sort(key=lambda m: -scores.get(m, 0))
@@ -717,6 +733,9 @@ def classify(title: str, summary: str, link: str,
     in_scope = relevant
     if other_sport and not categories and "selecao" not in categories:
         in_scope = False
+    if other_sport and not clubs and "futebol" not in title_hay \
+            and "selecao" not in categories:
+        in_scope = False  # ex.: Superliga Feminina (volei) nao e futebol
     if foreign and not clubs and not br_context \
             and "selecao" not in categories:
         in_scope = False
