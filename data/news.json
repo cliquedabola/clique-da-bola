@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T21:27:15.294279Z",
+ "generated_at": "2026-12-23T21:32:17.519646Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e2c659fcd8088bb3",
+   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
+   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Luis Paulo Rosenberg, ex-vice-presidente e ex-diretor de marketing do Corinthians, morreu nesta quarta-feira, aos 82 anos, em São Paulo. O dirigente estava internado tratando de uma pneumonia. +…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:28:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "3a1e554aabef7d02",
    "title": "Arena das Dunas passa a dar nome ao Campeonato Potiguar 2027",
@@ -2656,25 +2675,6 @@
    ],
    "club_labels": {
     "hercilio-luz": "Hercílio Luz"
-   }
-  },
-  {
-   "id": "16129728574e6283",
-   "title": "Harlei revela bastidores da escolha de técnico do Noroeste e afirma: “Nome certo”",
-   "summary": "Noroeste anuncia contratação do goleiro Arthur Vellasque para o Paulistão Um dos responsáveis pela montagem do elenco do Noroeste para o Paulistão de 2027, o executivo de futebol Harlei Menezes revelou os bastidores da escolha de Eduardo Souza para comandar o…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/23/harlei-revela-bastidores-da-escolha-de-tecnico-do-noroeste-e-afirma-nome-certo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T12:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
    }
   },
   {
