@@ -205,7 +205,7 @@ function renderMatches(data) {
     ? upcoming.slice(0, 10).map((m) => matchHTML(m, false)).join("")
     : `<div class="empty">Nenhum próximo jogo agendado na fonte no momento — pode ser recesso entre temporadas. Assim que houver jogos, eles aparecem aqui.</div>`;
   $("#matches-note").textContent =
-    `${data.note || ""} Última coleta: ${fmtDate(data.generated_at)} (Brasília). Fonte: TheSportsDB.`;
+    `${data.note || ""} Última coleta: ${fmtDate(data.generated_at)} (Brasília). Fonte: ${data.source || "TheSportsDB"}.`;
 }
 
 function renderMenu() {
