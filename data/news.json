@@ -1,28 +1,9 @@
 {
- "generated_at": "2026-12-23T23:42:14.496024Z",
+ "generated_at": "2026-12-23T23:46:31.266913Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "885b48848b95981f",
-   "title": "Corinthians desliga supervisor, preparador de goleiros e observador técnico",
-   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians iniciou uma reformulação no departamento de futebol para a temporada 2027 e decidiu desligar o supervisor Julio Manso, o preparador de goleiros Marcelo Carpes e o…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T23:35:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "central": "Central"
-   }
-  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -30,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.483039Z",
+   "published_at": "2026-12-23T23:46:31.400308Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -49,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.482663Z",
+   "published_at": "2026-12-23T23:46:31.399924Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -66,7 +47,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.481818Z",
+   "published_at": "2026-12-23T23:46:31.399084Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -87,7 +68,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.481404Z",
+   "published_at": "2026-12-23T23:46:31.398681Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -104,7 +85,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.480963Z",
+   "published_at": "2026-12-23T23:46:31.398254Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -123,7 +104,7 @@
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.480525Z",
+   "published_at": "2026-12-23T23:46:31.397817Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -142,7 +123,7 @@
    "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.480092Z",
+   "published_at": "2026-12-23T23:46:31.397399Z",
    "module": "mercado",
    "categories": [
     "mercado",
@@ -162,7 +143,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.479683Z",
+   "published_at": "2026-12-23T23:46:31.396991Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -179,7 +160,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:32:28.479273Z",
+   "published_at": "2026-12-23T23:46:31.396575Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -189,6 +170,25 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "885b48848b95981f",
+   "title": "Corinthians desliga supervisor, preparador de goleiros e observador técnico",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians iniciou uma reformulação no departamento de futebol para a temporada 2027 e decidiu desligar o supervisor Julio Manso, o preparador de goleiros Marcelo Carpes e o…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/supervisor-preparador-de-goleiros-e-observador-tecnico-sao-desligados-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:35:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
    }
   },
   {
@@ -2605,46 +2605,6 @@
    }
   },
   {
-   "id": "5ddd39ac394514b4",
-   "title": "Palco da estreia no Paulistão, estádio Martins Pereira foi casa do Santos na Copa de 2014; relembre",
-   "summary": "Santos se despede da temporada de treinos em São José dos Campos O Santos escolheu o estádio Martins Pereira, em São José dos Campos, para receber a partida de estreia no Campeonato Paulista de 2027. O jogo contra o Guarani, marcado para 10 de janeiro, será a…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/campeonato-paulista/noticia/2026/12/23/palco-da-estreia-no-paulistao-estadio-martins-pereira-foi-casa-do-santos-na-copa-de-2014-relembre.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:28:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santos",
-    "guarani"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "c242c917090e2125",
-   "title": "Tanabi confirma dois garotos da base e anuncia mais dois reforços para a Série A4",
-   "summary": "O Tanabi anunciou mais quatro nomes que integrarão o elenco do clube na disputa da Série A4 do Campeonato Paulista de 2027: os meias Alex Azambuja, Nicolas Rios e Daniel David, além do atacante Othávio Bizoni. Aos 20 anos, Alex é cria das categorias de base…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/tanabi/noticia/2026/12/23/tanabi-confirma-dois-garotos-da-base-e-anuncia-mais-dois-reforcos-para-a-serie-a4.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:25:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "tanabi"
-   ],
-   "club_labels": {
-    "tanabi": "Tanabi"
-   }
-  },
-  {
    "id": "b5a32a22028ec728",
    "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
    "summary": "",
@@ -2678,6 +2638,40 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
