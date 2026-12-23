@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:57:18.522614Z",
+ "generated_at": "2026-12-23T17:02:16.728123Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -127,6 +127,61 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "5466291f94db6111",
+   "title": "Lateral volta ao Brasil depois de oito anos para atuar pelo Guarani",
+   "summary": "'Do auge à incerteza': o passado e o presente do Guarani O lateral-direito Ruan Teixeira é a sexta contratação anunciada pelo Guarani para 2027. O acordo com o clube campineiro marca o retorno do jogador ao Brasil depois de oito anos atuando no exterior. +…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/23/lateral-volta-ao-brasil-depois-de-oito-anos-para-atuar-pelo-guarani.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:55:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
+   }
+  },
+  {
+   "id": "b098f069ee42083a",
+   "title": "Ídolo do Real Madrid se “rende” a Gabriel Veneno, do Atlético-MG, e faz convite: “Pago”",
+   "summary": "O ex-jogador do Real Madrid, hoje técnico do North, se impressionou com o atacante de 17 anos em jogo-treino em BH",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/idolo-do-real-madrid-se-rende-a-gabriel-veneno-do-atletico-mg-e-faz-convite-pago/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T16:55:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "dbebd4dd8f09fe61",
+   "title": "Corinthians oficializa saída de Iris Sesso do comando do futebol feminino",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians formalizou nesta quarta-feira a saída de Iris Sesso do cargo de diretora do futebol feminino. Em nota divulgada à imprensa, o clube do Parque São Jorge agradeceu…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-oficializa-saida-de-iris-sesso-do-comando-do-futebol-feminino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T16:54:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
+   }
   },
   {
    "id": "a3cf2b16e0f34c32",
@@ -2590,31 +2645,6 @@
    }
   },
   {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "863c6a84add99698",
    "title": "Os novos tempos do futebol",
    "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
@@ -2645,23 +2675,6 @@
    }
   },
   {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
    "id": "e79f1448a2b26aa5",
    "title": "Neymar renova com o Santos até o fim de 2027",
    "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
@@ -2679,21 +2692,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T23:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
