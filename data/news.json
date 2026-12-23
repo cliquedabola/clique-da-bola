@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:32:18.581702Z",
+ "generated_at": "2026-12-23T15:37:16.159526Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -48,6 +48,25 @@
    "categories": [
     "mercado",
     "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Botafogo anuncia Paulo Pezzolano como técnico para 2027. Time da Turquia entra na disputa por Gui…",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:33:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
    ],
    "clubs": [
     "botafogo"
@@ -493,21 +512,6 @@
    "module": "copa-do-brasil",
    "categories": [
     "copa-do-brasil",
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:40:43Z",
-   "module": "mercado",
-   "categories": [
     "mercado"
    ],
    "clubs": [],
