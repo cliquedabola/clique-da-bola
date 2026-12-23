@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T17:17:16.426275Z",
+ "generated_at": "2026-12-23T17:22:16.984912Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9ce47d34d30b2486",
+   "title": "Santos formaliza proposta por Jacy; Coritiba avalia e aguarda resposta sobre renovação",
+   "summary": "Santos faz proposta oficial por Jacy O Coritiba recebeu nesta quarta-feira a proposta oficial sinalizada pelo Santos pelo zagueiro Jacy. O jogador tem sido alvo do time paulista, que formalizou o interesse. Depois de Neymar ligar para o zagueiro, foi a vez do…",
+   "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/23/santos-formaliza-proposta-por-jacy-coritiba-avalia-e-aguarda-resposta-sobre-renovacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:12:22Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "coritiba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "82b6b9c00738fadb",
    "title": "Ex-galático do Real Madrid elogia joia do Atlético-MG e brinca sobre contratação: \"Pago um dinheiro\"",
@@ -2599,30 +2620,6 @@
    "club_labels": {
     "vila-nova": "Vila Nova",
     "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "b7db2c889f3c477a",
-   "title": "Humaitá confirma mais três contratações para o Campeonato Acreano de 2027",
-   "summary": "Rede Amazônica e FFAC fecham acordo de 5 anos para transmissão do Campeonato Acreano O Humaitá confirmou mais três contratações para o Campeonato Acreano Série A de 2027: o zagueiro Miguel Batista, ex-Náutico e Audax Rio, o volante Juan Fernandes, ex-Ceará, e…",
-   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/22/humaita-confirma-mais-tres-contratacoes-para-campeonato-acreano-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T22:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "ceara",
-    "nautico",
-    "humaita"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "nautico": "Náutico",
-    "humaita": "Humaitá"
    }
   },
   {
