@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:37:12.982358Z",
+ "generated_at": "2026-12-23T20:42:30.366406Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2632,20 +2632,22 @@
    }
   },
   {
-   "id": "6ef483dd7a865a3d",
-   "title": "Yuri Alberto busca retomar fase artilheira de 2024 em novo clube; veja números ano a ano",
-   "summary": "Sergio Janikian, presidente eleito, critica postura de Yuri Alberto Após uma temporada difícil na busca pela permanência do Corinthians na Série A, Yuri Alberto chegou a um acordo para deixar o clube em busca de retomar, quem sabe, o desempenho que alcançou…",
-   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/23/yuri-alberto-busca-retomar-fase-artilheira-de-2024-em-novo-clube-veja-numeros-ano-a-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:00:00Z",
-   "module": "ultimas",
-   "categories": [],
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
-    "corinthians"
+    "santos"
    ],
    "club_labels": {
-    "corinthians": "Corinthians"
+    "santos": "Santos"
    }
   },
   {
