@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T20:32:17.968101Z",
+ "generated_at": "2026-12-23T20:37:12.982358Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
    "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - globoesporte.com",
-   "summary": "",
+   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e se sagra campeão da competição",
+   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as finalistas da competição garantiram vaga Maria Bonita Cup Petrobras 2027",
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T20:28:49Z",
+   "published_at": "2026-12-23T20:35:38Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +21,27 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "506009768f02fe4c",
+   "title": "Goiás oficializa a contratação do lateral Igor Cariús para a temporada 2027",
+   "summary": "Jean Lucas chega e assume a responsabilidade de usar a camisa 10 do Goiás O Goiás anunciou oficialmente a contratação do lateral Igor Cariús para reforçar o elenco esmeraldino na temporada de 2027. O jogador chega ao Verdão com contrato definitivo até o fim…",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/23/goias-oficializa-a-contratacao-do-lateral-igor-carius-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T20:29:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "goias"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "goias": "Goiás"
    }
   },
   {
@@ -2626,21 +2647,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "0c5d3e76962bcbf4",
-   "title": "Seleção brasileira feminina jogará torneio com quatro seleções em abril de 2027",
-   "summary": "Seleção brasileira feminina jogará torneio de seleções em abril de 2027 A seleção brasileira feminina disputará um torneio de seleções na Data Fifa de abril de 2027. A competição é organizada pela própria CBF, em formato semelhante ao que acontece no Fifa…",
-   "link": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/23/selecao-brasileira-feminina-jogara-torneio-com-quatro-selecoes-em-abril-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:00:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a3a1775bf6b052e8",
