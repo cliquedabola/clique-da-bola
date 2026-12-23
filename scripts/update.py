@@ -760,7 +760,7 @@ def clean_text(raw: str, limit: int = 260) -> str:
         text = text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
     return text
 
-def parse_date(raw: str) -> datetime | None:
+def parse_date(raw: str, source_id: str = "") -> datetime | None:
     raw = (raw or "").strip()
     if not raw:
         return None
@@ -771,9 +771,20 @@ def parse_date(raw: str) -> datetime | None:
             dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
         except ValueError:
             return None
-    if dt.tzinfo is None:
+    if source_id == "espn":
+        # O RSS da ESPN Brasil carimba o horario de Brasilia com rotulo
+        # "EST" (UTC-5): confiar no rotulo joga a noticia 2h para o futuro.
+        # Reinterpretar o relogio de parede como America/Sao_Paulo.
+        dt = dt.replace(tzinfo=TZ_BR)
+    elif dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
-    return dt.astimezone(timezone.utc)
+    dt = dt.astimezone(timezone.utc)
+    # Nenhuma noticia pode estar no futuro: carimbo adiantado da fonte
+    # (ex.: materia programada) e limitado ao momento da coleta.
+    now = datetime.now(timezone.utc)
+    if dt > now + timedelta(minutes=15):
+        dt = now
+    return dt
 
 def child_text(item: ET.Element, names: tuple[str, ...]) -> str:
     for child in item:
@@ -801,7 +812,7 @@ def parse_feed(body: bytes, source: dict, registry: dict) -> list[dict]:
         if not source["filter"](link, norm(title), norm(" ".join(feed_cats))):
             continue
         summary = clean_text(child_text(item, ("description", "summary")))
-        published = parse_date(child_text(item, ("pubdate", "published", "updated", "date")))
+        published = parse_date(child_text(item, ("pubdate", "published", "updated", "date")), source["id"])
         if published is None:
             continue  # sem data confiavel, nao publica
         result = classify(title, summary, link, feed_cats, registry)
@@ -998,6 +1009,13 @@ def main() -> int:
         try:
             published = datetime.fromisoformat(
                 item["published_at"].replace("Z", "+00:00"))
+            if published > now + timedelta(minutes=15):
+                # carimbo no futuro (ex.: rotulo EST da ESPN em coleta
+                # antiga): limitar ao agora; itens ainda no feed sao
+                # substituidos pela versao fresca ja corrigida na origem.
+                published = now
+                item["published_at"] = published.isoformat().replace(
+                    "+00:00", "Z")
         except Exception:
             continue
         if published < cutoff or published > now + timedelta(hours=6):
