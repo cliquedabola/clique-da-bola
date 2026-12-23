@@ -1,12 +1,33 @@
 {
- "generated_at": "2026-12-23T21:47:28.531043Z",
+ "generated_at": "2026-12-23T21:52:15.188180Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "2ff7ec97c56061a1",
+   "title": "Vitória é notificado pela ANRESF e tem dez dias para evitar transfer ban",
+   "summary": "Em entrevista exclusiva, Marinho se declara ao Vitória A Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF) notificou o Vitória por uma dívida com o Críciuma e deu dez dias para o Rubro-Negro regularizar a pendência. Caso o prazo não seja…",
+   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/23/vitoria-e-notificado-pela-anresf-e-tem-dez-dias-para-evitar-transfer-ban.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:48:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "criciuma"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "criciuma": "Criciúma"
+   }
+  },
+  {
    "id": "7772e510f8006f57",
-   "title": "Cobrado pelo Criciúma por Benevenuto, Fortaleza corre risco de novo transfer ban",
+   "title": "Cobrado pelo Criciúma por zagueiro, Fortaleza corre risco de novo transfer ban",
    "summary": "Jeff é convidado para jogar no Fortaleza, e Benevenuto faz surpresa O Fortaleza corre risco de sofrer mais um transfer ban antes do ano virar. O clube cearense recebeu notificação da Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF), nesta…",
    "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/23/cobrado-pelo-criciuma-por-benevenuto-fortaleza-corre-risco-de-novo-transfer-ban.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2655,25 +2676,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
