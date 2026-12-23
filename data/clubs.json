@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 99,
+ "count": 100,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -100,6 +100,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-22"
+  },
+  "atletico-santa-rita": {
+   "name": "Atletico Santa Rita",
+   "aliases": [
+    "atletico santa rita"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-23"
   },
   "avai": {
    "name": "Avaí",
