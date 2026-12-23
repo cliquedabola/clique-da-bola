@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:37:16.159526Z",
+ "generated_at": "2026-12-23T15:42:14.735617Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -54,6 +54,23 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "4e23e55e2cd25ec6",
+   "title": "Sem eventos no ES em 2026, Jungle Fight pode voltar ao estado em março",
+   "summary": "Melhores Momentos Jungle Fight 140 Maior evento de MMA da América Latina, o Jungle Fight teve edição memorável no Espírito Santo em 2025, com as semifinais do GP peso-mosca feminino do Fight do Milhão dispostas no Ginásio do Tartarugão, em Vila Velha. Longe…",
+   "link": "https://ge.globo.com/es/noticia/2026/12/23/sem-eventos-no-es-em-2026-jungle-fight-pode-voltar-ao-estado-em-marco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "espirito-santo": "Espirito Santo"
    }
   },
   {
@@ -2670,23 +2687,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
