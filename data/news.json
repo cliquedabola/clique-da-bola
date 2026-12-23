@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:57:15.280032Z",
+ "generated_at": "2026-12-23T19:02:18.310071Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T18:50:08Z",
+   "published_at": "2026-12-23T18:58:22Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +21,25 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "5da96c6fc5ab6de0",
+   "title": "Técnico Fábio Matias justifica troca do CRB pelo Sport: \"Camisa muito pesada\"",
+   "summary": "Em entrevista pelo Sport, Fábio Matias comenta passagem no CRB Na apresentação oficial pelo Sport, o técnico Fábio Matias comentou a saída surpreendente do CRB. Primeiro, agradeceu a oportunidade de trabalhar no clube alagoano e destacou que assumiu a equipe…",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/23/tecnico-fabio-matias-justifica-troca-do-crb-pelo-sport-camisa-muito-pesada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:55:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport",
+    "crb"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "crb": "CRB"
    }
   },
   {
@@ -2792,21 +2811,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "2f8117a107982dc9",
-   "title": "Após saída de Vasseur, Ferrari perde seu engenheiro-chefe",
-   "summary": "A Ferrari anunciou nesta sexta-feira (18) a saída de seu engenheiro-chefe de corrida, o italiano Matteo Togninalli. A mudança acontece dias após a saída do diretor da equipe de Fórmula 1 , o francês Frédéric Vasseur. Leia mais (12/18/2026 - 15h59)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/apos-saida-de-vasseur-ferrari-perde-seu-engenheiro-chefe.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-18T18:59:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   }
  ]
 }
