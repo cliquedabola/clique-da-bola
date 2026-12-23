@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-23T12:42:16.613905Z",
+ "generated_at": "2026-12-23T12:47:13.157029Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c0fd42523ef43495",
+   "title": "Novo técnico do sub-20 do Bahia se apresenta e analisa grupo na Copinha",
+   "summary": "Novo técnico do sub-20 do Bahia analisa grupo na Copinha Anunciado em novembro, Gustavo Almeida, novo treinador da categoria sub-20 do Bahia, se apresentou para a torcida no centro de treinamento Evaristo de Macedo e falou sobre o principal desafio da…",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/23/novo-tecnico-do-sub-20-do-bahia-se-apresenta-e-analisa-grupo-na-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T12:44:03Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "mercado"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "b47cf2d2711883c0",
    "title": "Abel revela que Leila renovou contrato após eliminação para o Corinthians",
@@ -2667,25 +2687,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "b976f75ec7308c03",
-   "title": "Seedorf pede ao Corinthians prioridade na renovação de contrato de quatro jogadores",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Seedorf pediu à diretoria do Corinthians a renovação dos contratos do zagueiro André Ramalho, do lateral Fabrizio Angileri, do meia-atacante Vitinho e do atacante Kaio César para a temporada de…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/seedorf-pede-ao-corinthians-prioridade-na-renovacao-de-quarteto-veja-os-nomes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:07:52Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
