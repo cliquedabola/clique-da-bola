@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T21:10:12.640843Z",
+ "generated_at": "2026-12-23T21:12:15.631162Z",
  "timezone": "America/Sao_Paulo",
- "count": 148,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ef8af25da3b8cb37",
+   "title": "Botafogo-PB perde para QFC em jogo-treino com lei do ex",
+   "summary": "Igor Maduro foca em recuperação para jogar pelo Botafogo-PB O Botafogo-PB foi derrotado pelo QFC por 2 a 1, em jogo-treino realizado nesta quarta-feira (23), na Maravilha do Contorno, em João Pessoa. O confronto marcou o segundo teste do Belo na preparação…",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/23/botafogo-pb-perde-qfc-jogo-treino-com-lei-do-ex.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:06:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
   {
    "id": "ea2e89ef21c46a89",
    "title": "Coruripe vence o Sergipe em amistoso; veja gols e escalações",
