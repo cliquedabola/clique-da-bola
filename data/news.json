@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T22:17:15.778974Z",
+ "generated_at": "2026-12-23T22:22:16.759078Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "08f572842a060bb8",
+   "title": "Santos renova com Arthur",
+   "summary": "Veja anúncio da renovação de contrato de Arthur com o Santos O Santos renovou o contrato do volante Arthur por mais duas temporadas. O jogador agora tem vínculo com o clube até o fim de 2028. Ele é considerado peça importante no elenco comandado pelo técnico…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-renova-com-arthur.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T22:15:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "8f6a474e08a81fef",
    "title": "Alvo antigo, Brey é apresentado e declara que sempre desejou atuar no Remo",
@@ -26,7 +45,7 @@
   {
    "id": "9ed61f903b7fe1ac",
    "title": "Porto Vitória vence Tombense no último jogo-treino de 2026",
-   "summary": "Porto Vitória, campeão do Campeonato Capixaba 2026 Em preparação para a temporada de 2027, o Porto Vitória venceu o Tombense por 2 a 1, nesta quarta-feira, no último jogo-treino da equipe em 2026. Matheus Bambu e Mike marcaram os gols do time capixaba. Veja…",
+   "summary": "Porto Vitória, campeão do Campeonato Capixaba 2026 Em preparação para a temporada de 2027, o Porto Vitória venceu o Tombense por 2 a 1, nesta quarta-feira, no último jogo-treino da equipe em 2026, dividido em 3 partes de 30 minutos. Matheus Bambu e Mike…",
    "link": "https://ge.globo.com/es/futebol/noticia/2026/12/23/porto-vitoria-vence-tombense-no-ultimo-jogo-treino-de-2026.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -80,7 +99,7 @@
   },
   {
    "id": "eb9d6f2c94beaaa9",
-   "title": "Grêmio sofrerá transfer ban se não pagar credores após denúncias; entenda",
+   "title": "Grêmio sofrerá transfer ban se não pagar dívidas por Wagner Leonardo e com Willian; entenda",
    "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) comunicou, nesta quarta-feira, que poderá transfer ban ao Grêmio em função de denúncias de atrasos de pagamentos.…",
    "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-sofrera-transfer-ban-se-nao-pagar-credores-apos-denuncias-entenda.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2668,25 +2687,6 @@
     "figueirense": "Figueirense",
     "barra-sc": "Barra-SC",
     "central": "Central"
-   }
-  },
-  {
-   "id": "6a2c39dd1102474a",
-   "title": "Time da Turquia entra na disputa para contratar o atacante Gui Negão, do Corinthians",
-   "summary": "Erzurumspor, da Turquia, entra na lista de interessados por Gui Negão O Erzurumspor, da Turquia, prepara uma oferta ao Corinthians pelo centroavante Gui Negão. A proposta está com os empresários do jogador e deve ser apresentada ao clube paulista nos próximos…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/time-da-turquia-entra-na-disputa-para-contratar-o-atacante-gui-negao-do-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:02:07Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
