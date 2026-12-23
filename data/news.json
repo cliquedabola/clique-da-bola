@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T17:12:16.777513Z",
+ "generated_at": "2026-12-23T17:17:16.426275Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "82b6b9c00738fadb",
+   "title": "Ex-galático do Real Madrid elogia joia do Atlético-MG e brinca sobre contratação: \"Pago um dinheiro\"",
+   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North Ex-galático do Real Madrid e atualmente técnico do North Esporte, Michel Salgado não mediu elogios ao atacante Gabriel Veneno, do Atlético-MG, autor de gol no empate entre os times em…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/ex-galatico-do-real-madrid-elogia-joia-do-atletico-mg-e-brinca-sobre-contratacao-pago-um-dinheiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T17:10:03Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "907d731cea90eed4",
    "title": "Athletico empata jogo-treino de olho no Paranaense 2027; veja quem marcou e quem jogou",
@@ -2604,25 +2623,6 @@
     "ceara": "Ceará",
     "nautico": "Náutico",
     "humaita": "Humaitá"
-   }
-  },
-  {
-   "id": "028fb9ca5b44bdd7",
-   "title": "Kate Tapia diz que deixa Palmeiras de cabeça erguida: \"Não apago uma história\"",
-   "summary": "Kate Tapia não ficará no Palmeiras para temporada de 2027 Kate Tapia se despediu do Palmeiras nesta terça-feira. Depois de quatro anos no clube, a goleira de 33 anos não renovou o contrato e diz que deixa a equipe de cabeça erguida. A atleta vinha como…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/kate-tapia-diz-que-deixa-palmeiras-de-cabeca-erguida-nao-apago-uma-historia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T21:52:31Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
