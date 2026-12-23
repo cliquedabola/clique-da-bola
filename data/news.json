@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:37:14.148095Z",
+ "generated_at": "2026-12-23T19:42:17.203697Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T19:29:22Z",
+   "published_at": "2026-12-23T19:38:53Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +21,80 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "9b2ee30b09c3ce67",
+   "title": "Sorocaba Futsal anuncia a saída de Kauê após duas temporadas",
+   "summary": "Sorocaba futsal fecha temporada em 'ano dourado' O Sorocaba Futsal anunciou mais duas saídas do elenco para a próxima temporada: o pivô Kauê e o goleiro Pedro Rueckl não seguem no time em 2027. Bicampeão Paulista, campeão da Supercopa do Brasil e da Liga…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/23/sorocaba-futsal-anuncia-a-saida-de-kaue-apos-duas-temporadas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:38:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "be27cf5bbe85a71d",
+   "title": "William Assmann vê América-RN forte para buscar acesso e pentacampeonato em 2027",
+   "summary": "William Assmann demonstra confiança no elenco do América-RN e mira acesso à Série C O goleiro William Assmann está confiante nos objetivos do América-RN para a temporada 2027. Recém-contratado pelo Alvirrubro, o jogador de 28 anos destacou a qualidade do…",
+   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/william-assmann-ve-america-rn-forte-para-buscar-acesso-e-pentacampeonato-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:38:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "america-rn",
+    "confianca"
+   ],
+   "club_labels": {
+    "america-rn": "América-RN",
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "5c6ad4112f1a3a3e",
+   "title": "Estádio sede da Copinha alaga, e FPF muda local de jogos da primeira fase",
+   "summary": "Relembre como ficou o estádio do Comercial no início do ano A Federação Paulista de Futebol tirou os jogos da primeira fase da Copa São Paulo de Futebol Júnior do estádio José Ferreira Alves, em Tietê, por conta do alagamento do campo. Além do anfitrião, o…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/estadio-sede-da-copinha-alaga-e-fpf-muda-local-de-jogos-da-primeira-fase.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:33:28Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "9c9154d58a8f22bc",
+   "title": "Santos é condenado por fair-play e tem 10 dias para pagar dívidas",
+   "summary": "Peixe precisa acertar valores com Cuiabá e Coritiba em até 10 dias úteis para evitar mais um impedimento de registrar atletas.",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-e-condenado-por-fair-play-e-tem-10-dias-para-pagar-dividas/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T19:26:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "coritiba",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "coritiba": "Coritiba",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -2566,46 +2640,6 @@
    }
   },
   {
-   "id": "01bb15ac23ac50a1",
-   "title": "Sport x Piripiri: onde assistir ao vivo, horário e escalações da final da Copa Maria Bonita 2026",
-   "summary": "Sport vence o Sampaio Corrêa e está na final da Copa Maria Bonita Sport e Piripiri entram em campo nesta quarta-feira, às 15h30, no estádio da Ilha do Retiro, no Recife, para disputar a grande final da Copa Maria Bonita 2026. A decisão do torneio regional…",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/noticia/2026/12/23/sport-x-piripiri-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-maria-bonita-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport",
-    "sampaio-correa"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "sampaio-correa": "Sampaio Corrêa"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "a3a1775bf6b052e8",
    "title": "Projeto usa IA para simular final entre Chapecoense e Atlético Nacional em homenagem às vítimas",
    "summary": "Dez anos após a tragédia da Chapecoense , a inteligência artificial (IA) recriará a final da Copa Sul-Americana que a equipe brasileira nunca disputou contra o Atlético Nacional, da Colômbia , em um projeto que arrecadará fundos em apoio às famílias das…",
@@ -2641,48 +2675,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
    }
   },
   {
