@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:32:28.396916Z",
+ "generated_at": "2026-12-23T23:37:13.926829Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -170,6 +170,25 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "49d7e6c86efa9c6a",
+   "title": "Série A3 do Paulista 2027: veja datas e horários dos jogos da primeira fase",
+   "summary": "Portuguesa Santista e Marília fizeram a final da Série A3 de 2026 A Federação Paulista de Futebol (FPF) divulgou nesta quarta-feira a tabela detalhada da primeira fase da Série A3 do Campeonato Paulista de 2027. A competição começa em 23 de janeiro, com seis…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/paulista-serie-a3/noticia/2026/12/23/serie-a3-do-paulista-2027-veja-datas-e-horarios-dos-jogos-da-primeira-fase.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:31:33Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "portuguesa-santista"
+   ],
+   "club_labels": {
+    "portuguesa-santista": "Portuguesa Santista"
    }
   },
   {
@@ -2656,25 +2675,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
