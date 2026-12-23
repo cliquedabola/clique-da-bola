@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-23T19:57:14.283942Z",
+ "generated_at": "2026-12-23T20:02:18.380226Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d6080cbc3fef85a7",
+   "title": "Capitã da seleção brasileira de ginástica rítmica, Duda Arakaki é destaque em revista nacional",
+   "summary": "Carona do ge: capitã da seleção de ginástica rítmica, Duda Arakaki é a nova personagem A alagoana Duda Arakaki voltou a ser destaque no cenário nacional. Capitã da seleção brasileira de ginástica rítmica, ela foi uma dos seis esportistas brasileiros indicados…",
+   "link": "https://ge.globo.com/al/noticia/2026/12/23/capita-da-selecao-brasileira-de-ginastica-ritmica-duda-arakaki-e-destaque-em-revista-nacional.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:57:36Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "c7b535ef4e4b0f4f",
+   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
+   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:56:23Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "2bb01cd8f01b9957",
    "title": "Elenco do Bragantino realiza treinos remotos durante festas do fim de ano",
@@ -19,25 +53,6 @@
    ],
    "club_labels": {
     "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
-   "summary": "Copa Maria Bonita 2026 no globoesporte.com - acompanhe tudo sobre Sport x Piripiri: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:51:37Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
@@ -60,7 +75,7 @@
   {
    "id": "1de77ab8a64e71ad",
    "title": "Anresf considera conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na SAF",
-   "summary": "A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco para a Almirante Participações, empresa de Marcos Lamacchia. Pedrinho com Marcos…",
+   "summary": "Fabrício Bruno, Nino, Matheus Gonçalves: João Gabriel Guerra detalha interesses do Vasco A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2614,23 +2629,6 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "a0d0f3925d057c1a",
-   "title": "Com a volta de Rodrigo Caio, Flamengo desenha nova comissão técnica para descentralizar poderes",
-   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica permanente do clube. O ge já havia noticiado a possibilidade, que avançou nas últimas semanas e…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/com-a-volta-de-rodrigo-caio-flamengo-desenha-nova-comissao-tecnica-para-descentralizar-poderes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
