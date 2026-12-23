@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:27:32.186959Z",
+ "generated_at": "2026-12-23T14:32:33.234357Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -56,6 +56,27 @@
    }
   },
   {
+   "id": "5ddd39ac394514b4",
+   "title": "Palco da estreia no Paulistão, estádio Martins Pereira foi casa do Santos na Copa de 2014; relembre",
+   "summary": "Santos se despede da temporada de treinos em São José dos Campos O Santos escolheu o estádio Martins Pereira, em São José dos Campos, para receber a partida de estreia no Campeonato Paulista de 2027. O jogo contra o Guarani, marcado para 10 de janeiro, será a…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/campeonato-paulista/noticia/2026/12/23/palco-da-estreia-no-paulistao-estadio-martins-pereira-foi-casa-do-santos-na-copa-de-2014-relembre.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:28:25Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santos",
+    "guarani"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "guarani": "Guarani"
+   }
+  },
+  {
    "id": "c242c917090e2125",
    "title": "Tanabi confirma dois garotos da base e anuncia mais dois reforços para a Série A4",
    "summary": "O Tanabi anunciou mais quatro nomes que integrarão o elenco do clube na disputa da Série A4 do Campeonato Paulista de 2027: os meias Alex Azambuja, Nicolas Rios e Daniel David, além do atacante Othávio Bizoni. Aos 20 anos, Alex é cria das categorias de base…",
@@ -76,8 +97,8 @@
   },
   {
    "id": "6040eaa3f90c9458",
-   "title": "Botafogo anuncia contratação de Paulo Pezzolano como novo treinador",
-   "summary": "",
+   "title": "Botafogo anuncia a contratação de Paulo Pezzolano como novo treinador",
+   "summary": "Aos 43 anos, Paulo Pezzolano treinará o Botafogo na disputa da Série B 2027",
    "link": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador",
    "source": "Metrópoles",
    "source_id": "metropoles",
@@ -2538,23 +2559,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "084ac7d66cc201b1",
-   "title": "Matheus Bidu acelera processo e inicia fisioterapia nas férias para ficar à disposição do Corinthians",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Matheus Bidu acelerou o processo de recuperação da cirurgia de correção de hérnia inguinal e iniciou a fisioterapia com Amil Henrique durante as férias. Nas redes sociais, o lateral do Corinthians…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/22/matheus-bidu-acelera-processo-e-inicia-fisioterapia-nas-ferias-para-ficar-a-disposicao-do-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:48:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
   },
   {
    "id": "a86601afca102255",
