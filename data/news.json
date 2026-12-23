@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-23T19:22:19.011923Z",
+ "generated_at": "2026-12-23T19:27:12.841137Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6acdc2972f5a41d1",
+   "title": "Cristiano Ronaldo faz o 992º gol, mas deixa o campo com dores na coxa",
+   "summary": "Cristiano Ronaldo marcou o segundo gol do Al-Nassr pela final da Supercopa da Liga Saudita, com a conquista do título por 3 x 1",
+   "link": "https://www.metropoles.com/esportes/cristiano-ronaldo-faz-o-992o-gol-mas-deixa-o-campo-com-dores-na-coxa",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T19:25:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
@@ -11,7 +28,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T19:17:06Z",
+   "published_at": "2026-12-23T19:22:53Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +38,42 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "619f463f02012b9b",
+   "title": "São José x Taubaté: veja data, horário e onde assistir ao clássico pela Série A2 de 2027",
+   "summary": "Paulista Série A2: clássico entre São José e Taubaté tem local definido pela FPF A Federação Paulista de Futebol (FPF) divulgou na tarde desta quarta-feira, 23, a tabela detalhada do Campeonato Paulista da Série A2 de 2027. Com isso, foi definido a data e o…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/paulista-serie-a2/noticia/2026/12/23/sao-jose-x-taubate-veja-data-horario-e-onde-assistir-ao-classico-pela-serie-a2-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:21:23Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "bf60380f66630d98",
+   "title": "Zico revela situação inusitada da rivalidade Gre-Nal: \"Proibiram de comer tomate\"",
+   "summary": "Zico fala sobre rivalidade entre Grêmio e Inter! A rivalidade entre Grêmio e Internacional foi assunto de Zico durante o programa Redação SporTV desta quarta-feira. O ídolo do Flamengo relembrou situações curiosas que viveu em Porto Alegre pelo clube e…",
+   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/23/zico-revela-situacao-inusitada-da-rivalidade-gre-nal-proibiram-de-comer-tomate.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "gremio",
+    "internacional"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio",
+    "internacional": "Internacional"
    }
   },
   {
@@ -2590,63 +2643,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "7abdcfdd0f8edb7d",
-   "title": "Gabigol entre Santos e Cruzeiro: veja como está a situação do atacante",
-   "summary": "Artilheiro do Santos em 2026, Gabigol aguarda negociação do clube com o Cruzeiro\" O futuro de Gabigol pode ser definido somente em 2027. O jogador, que está emprestado ao Santos até 31 de dezembro, tem contrato com o Cruzeiro até 2028 e ainda não sabe qual…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/gabigol-entre-santos-e-cruzeiro-veja-como-esta-a-situacao-do-atacante.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "7d000fd9c1774b86",
-   "title": "Ataque do Fluminense teve a maior participação nos gols da equipe entre os times da Série A; veja os números",
-   "summary": "Comandado por Fred, Fluminense sub-20 é campeão da Copa Xerém O Fluminense viveu uma temporada de altos e baixos no setor ofensivo ao longo de 2026. O ano começou com destaque de John Kennedy, passou por um bom momento de Hulk, mas acabou com todo ataque…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/ataque-do-fluminense-teve-a-maior-participacao-nos-gols-da-equipe-entre-os-times-da-serie-a-veja-os-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "3d090f22abdc6318",
-   "title": "Palmeiras descarta vender Vitor Roque e quer recuperar o atacante",
-   "summary": "Palmeiras descarta negociar Vitor Roque e quer recuperar atacante em 2027 Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento. Tanto que ele classificou 2026 como um ano de desafios no Palmeiras. O atacante de 21 anos, contudo, está…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
