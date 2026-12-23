@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T20:47:15.485441Z",
+ "generated_at": "2026-12-23T20:52:17.021261Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2790,23 +2790,6 @@
     "palmeiras": "Palmeiras",
     "vitoria": "Vitória",
     "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "a8c177dfd8281e32",
-   "title": "Justiça autoriza posse provisória de presidente eleito do Corinthians",
-   "summary": "O TJ-SP (Tribunalo de Justiça de São Paulo), em decisão do desembargador Luciano Franchi Lemes, liberou nesta sexta-feira (18) a posse de Sergio Janikian , presidente eleito do Corinthians , e também dos 200 conselheiros que venceram a eleição realizada no…",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/justica-autoriza-posse-provisoria-de-janikian-presidente-eleito-do-corinthians.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-18T20:48:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   }
  ]
