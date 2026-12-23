@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-23T15:07:15.014989Z",
+ "generated_at": "2026-12-23T15:12:17.036123Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "37611e6f41de8b57",
+   "title": "Sport confirma sondagem do São Paulo por Barletta e explica por que negócio travou",
+   "summary": "Executivo do Sport confirma procura do São Paulo por Barletta O executivo de futebol do Sport, Guilherme Sousa, confirmou, nesta quarta-feira, que o São Paulo realizou uma sondagem pela contratação do atacante Chrystian Barletta, mas não avançou nas…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/sport-confirma-sondagem-do-sao-paulo-por-barletta-e-explica-por-que-negocio-travou.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:08:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "ebbdba2e2352513e",
+   "title": "Com golaço de Veneno, Atlético-MG empata jogo-treino com time comandado por ex-Real Madrid",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Atlético-MG empatou com o North Esporte por 1 a 1 em jogo-treino, nesta quarta-feira, na Arena MRV. Os gols foram marcados por Naninho, que abriu placar para o time de Montes Claros, e por Gabriel…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/com-golaco-de-veneno-atletico-mg-empata-jogo-treino-com-time-comandado-por-ex-real-madrid.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:06:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "atletico-mg",
+    "juventude"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG",
+    "juventude": "Juventude"
+   }
+  },
   {
    "id": "b1d011e42568758d",
    "title": "Uso de tradutor, gosto pelo açaí e 'boa praça': entenda a adaptação do 1º japonês no futebol do Acre",
@@ -2620,38 +2664,6 @@
     "palmeiras": "Palmeiras",
     "central": "Central"
    }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "5dedcfb57e1fb3ba",
-   "title": "Campeonato Cearense 2027 é lançado com nova fórmula de disputa",
-   "summary": "Campeonato Cearense conta com novidades com SVM Menos de duas semanas para a bola rolar, o Campeonato Cearense de 2027 foi lançado, nesta terça-feira (22), de forma oficial pela Federação Cearense de Futebol (FCF). A cerimônia reuniu dirigentes e…",
-   "link": "https://ge.globo.com/ce/futebol/campeonato-cearense/noticia/2026/12/22/campeonato-cearense-2027-e-lancado-com-nova-formula-de-disputa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:50:19Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "863c6a84add99698",
