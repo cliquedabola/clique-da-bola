@@ -1,9 +1,690 @@
 {
- "generated_at": "2026-12-23T05:40:03.454928Z",
+ "generated_at": "2026-12-23T12:34:52.462849Z",
  "timezone": "America/Sao_Paulo",
- "count": 133,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b47cf2d2711883c0",
+   "title": "Abel revela que Leila renovou contrato após eliminação para o Corinthians",
+   "summary": "Abel Ferreira revela bastidores da última renovação de contrato com o Palmeiras após eliminação para o Corinthians na Copa do Brasil de 2025",
+   "link": "https://www.metropoles.com/esportes/abel-revela-que-leila-renovou-contrato-apos-eliminacao-para-o-corinthians",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T12:28:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "f7b73723b83f7db8",
+   "title": "Pelo segundo ano seguido, Meia-Noite vai disputar Copinha com média de idade inferior a 17 anos",
+   "summary": "Jogador da base do Meia Noite vai defender a seleção da Áustria Pelo segundo ano seguido, o Meia-Noite, SAF de Patrocínio Paulista (SP), aposta em um elenco jovem para a disputa da Copa São Paulo de Futebol Júnior. O time, que estreia na competição em 3 de…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/pelo-segundo-ano-seguido-meia-noite-vai-disputar-copinha-com-media-de-idade-inferior-a-17-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T12:10:01Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "adce11ec2096eabe",
+   "title": "Batalhão vai enfrentar o Fluminense no mesmo estádio onde Interporto venceu time carioca há dez anos",
+   "summary": "Interporto vence o Fluminense e conquista 1ª vitória na Copa São Paulo de Futebol Júnior O confronto entre Batalhão FC e Fluminense, pela segunda rodada da Copa São Paulo de Futebol Júnior (Copinha) de 2027, será disputado em um palco muito conhecido pelo…",
+   "link": "https://ge.globo.com/to/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/batalhao-vai-enfrentar-o-fluminense-no-mesmo-estadio-onde-interporto-venceu-time-carioca-ha-dez-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T12:00:01Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "estaduais"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "69565d90135a5c99",
+   "title": "Com atraso na obra do Aníbal Costa, Hercílio Luz só joga em casa na 5ª rodada do Catarinense",
+   "summary": "Hercílio Luz reforma o estádio para o Catarinense de 2027 O Hercílio Luz não vai poder usar o estádio Aníbal Costa, a casa do Leão do Sul, na estreia como mandante no Campeonato Catarinense em 2027. Devido a um atraso na chegada do gramado sintético, o campo…",
+   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/23/com-atraso-na-obra-do-anibal-costa-hercilio-luz-so-joga-em-casa-na-5a-rodada-do-catarinense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T12:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "hercilio-luz"
+   ],
+   "club_labels": {
+    "hercilio-luz": "Hercílio Luz"
+   }
+  },
+  {
+   "id": "16129728574e6283",
+   "title": "Harlei revela bastidores da escolha de técnico do Noroeste e afirma: “Nome certo”",
+   "summary": "Noroeste anuncia contratação do goleiro Arthur Vellasque para o Paulistão Um dos responsáveis pela montagem do elenco do Noroeste para o Paulistão de 2027, o executivo de futebol Harlei Menezes revelou os bastidores da escolha de Eduardo Souza para comandar o…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/23/harlei-revela-bastidores-da-escolha-de-tecnico-do-noroeste-e-afirma-nome-certo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T12:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "f2009efa048ae119",
+   "title": "Sob 'avalanche dos ídolos', CSA quase dobra quadro de sócios; veja números",
+   "summary": "Edinho e Jonatan Gómez são apresentados pelo CSA Edinho e Jonatan Gómez são apresentados pelo CSA O CSA está tentando reconquistar o apoio dos torcedores. A nova diretoria, encabeçada pelo presidente Christiano Mendonça, promoveu uma campanha de renegociação…",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/23/sob-avalanche-dos-idolos-csa-quase-dobra-quadro-de-socios-veja-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:58:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "0b7a1b58699b9a34",
+   "title": "Supercopa: torcedores já podem realizar o reconhecimento facial para o jogo",
+   "summary": "Reconhecimento facial já pode ser realizado por todos os torcedores e é obrigatório para todos que forem ao jogo",
+   "link": "https://www.metropoles.com/esportes/supercopa-torcedores-ja-podem-realizar-o-reconhecimento-facial-para-o-jogo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T11:57:50Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "c1af58a018f0c4f8",
+   "title": "Richardson se despede do Ceará e desabafa: \"Ninguém apaga o que foi construído\"",
+   "summary": "Richardson se despede do Ceará em meio à pendências financeiras do clube com o jogador O volante Richardson se despediu do Ceará após passagens que totalizam oito anos pelo clube alvinegro. Em vídeo publicado nas redes sociais, o jogador revela que chegou ao…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/23/richardson-se-despede-do-ceara-e-desabafa-ninguem-apaga-o-que-foi-construido.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:39:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "69c5ef107563c2c6",
+   "title": "“Feliz Ano Novo”: Campinense lança camisa especial de réveillon; confira detalhes e valores",
+   "summary": "Campinense contrata novo lateral-direito O ano de 2026 está chegando ao fim, e muitas pessoas estão se programando para saber com qual roupa irão “entrar” em 2027. Para os torcedores do Campinense, essa dúvida já pode ter sido sanada, isso porque o clube…",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/23/feliz-ano-novo-campinense-lanca-camisa-especial-de-reveillon-confira-detalhes-e-valores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:36:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "campinense"
+   ],
+   "club_labels": {
+    "campinense": "Campinense"
+   }
+  },
+  {
+   "id": "6ef483dd7a865a3d",
+   "title": "Yuri Alberto busca retomar fase artilheira de 2024 em novo clube; veja números ano a ano",
+   "summary": "Sergio Janikian, presidente eleito, critica postura de Yuri Alberto Após uma temporada difícil na busca pela permanência do Corinthians na Série A, Yuri Alberto chegou a um acordo para deixar o clube em busca de retomar, quem sabe, o desempenho que alcançou…",
+   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/23/yuri-alberto-busca-retomar-fase-artilheira-de-2024-em-novo-clube-veja-numeros-ano-a-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "0c5d3e76962bcbf4",
+   "title": "Seleção brasileira feminina jogará torneio com quatro seleções em abril de 2027",
+   "summary": "Seleção brasileira feminina jogará torneio de seleções em abril de 2027 A seleção brasileira feminina disputará um torneio de seleções na Data Fifa de abril de 2027. A competição é organizada pela própria CBF, em formato semelhante ao que acontece no Fifa…",
+   "link": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/23/selecao-brasileira-feminina-jogara-torneio-com-quatro-selecoes-em-abril-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:00:00Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "119f818a4313cc0b",
+   "title": "Flamengo projeta janela discreta e prioriza renovações de Pedro e Léo Pereira",
+   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira Com uma projeção de investimentos discretos na janela de transferências, o Flamengo tem como prioridade, neste momento, as renovações de contratos, especialmente de Léo…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/flamengo-projeta-janela-discreta-e-prioriza-renovacoes-de-pedro-e-leo-pereira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "76e1c3db9b6e950a",
+   "title": "Palmeiras prepara jovens para Campeonato Paulista e deve usar time da Copinha",
+   "summary": "Técnico Abel Ferreira prepara pré-temporada e usará Estadual como laboratório para atletas promissores",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-prepara-jovens-para-campeonato-paulista-e-deve-usar-time-da-copinha/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T10:21:04Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "copinha"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "bec678c170d01094",
+   "title": "Volante paraguaio desponta como chance de grande venda do São Paulo na janela",
+   "summary": "Meio-campista paraguaio, valorizado após Copa do Mundo, é alvo de equipes europeias mesmo com lesões passadas",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/volante-paraguaio-desponta-como-chance-de-grande-venda-do-sao-paulo-na-janela/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T09:32:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "0893bcb76a04b53d",
+   "title": "Brasil vai ao pódio 15 vezes em Mundiais e termina 2026 em 17º no \"ranking olímpico\"; veja medalhas",
+   "summary": "Guilherme Costa contou o diferencial de Alison dos Santos! O Brasil foi ao pódio 15 vezes em grandes competições dos esportes olímpicos de verão em 2026. Já na metade final do ciclo dos Jogos de Los Angeles, que serão realizados em 2028, o país teve cinco…",
+   "link": "https://ge.globo.com/olimpiadas/blogs/brasil-em-los-angeles/noticia/2026/12/23/brasil-vai-ao-podio-15-vezes-em-mundiais-e-termina-2026-em-17o-no-ranking-olimpico-veja-medalhas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T09:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "2b5c8b35eae9a5eb",
+   "title": "Vôlei São José encara Suzano em jogo para definir confronto na Copa Brasil",
+   "summary": "Minas 3 X 2 São José | Melhores momentos | 10a rodada | Superliga Masculina de Vôlei O Vôlei São José faz nesta quarta-feira, 23, a última partida do ano. Os joseenses encaram o Suzano, às 18h30, na Farma Conde Arena, pela última rodada do primeiro turno da…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/volei/noticia/2026/12/23/volei-sao-jose-encara-suzano-em-jogo-para-definir-confronto-na-copa-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T09:00:00Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "c7de5b0759373804",
+   "title": "Como o Inter planeja encarar o Gauchão com reformulação em andamento",
+   "summary": "\"Não dá para esquecer a importância do estadual\", diz Julio sobre preparação do Inter O Inter pretende iniciar o Campeonato Gaúcho de 2027 com força máxima, mas a reformulação do elenco e as dificuldades para registrar reforços podem afetar a arrancada do…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/como-o-inter-planeja-encarar-o-gauchao-com-reformulacao-em-andamento.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T08:00:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "b9bade6f360b2c57",
+   "title": "União Corinthians x Mogi pelo NBB: horário e onde assistir ao vivo",
+   "summary": "Mogi Basquete vence o Caxias fora de casa pelo NBB União Corinthians e Mogi se enfrentam pelo primeiro turno da temporada regular do NBB 2026/27 nesta quarta-feira (23), às 19h30, no Ginásio Arnão, em Santa Cruz do Sul, no Rio Grande do SuO duelo terá…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/uniao-corinthians-x-mogi-pelo-nbb-horario-e-onde-assistir-ao-vivo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "caxias"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "caxias": "Caxias"
+   }
+  },
+  {
+   "id": "4bb4314ab350b9a7",
+   "title": "Grêmio inicia treinos para o Gauchão com lateral alvo do Flamengo; veja a lista",
+   "summary": "Aos 19 anos, Pedrinho, é uma das revelações do Grêmio O Grêmio vai iniciar o Gauchão com um time de garotos e, entre eles, jogadores que estiveram no elenco principal em 2026. O lateral-esquerdo Pedro Gabriel, envolvido em negociação com o Flamengo por Luiz…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-inicia-treinos-para-o-gauchao-com-lateral-alvo-do-flamengo-veja-a-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T08:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "55e6bc81d8a0e4b0",
+   "title": "Em alta na Ásia, Matheus Frizzo conta bastidor da saída do Coritiba e revela memória do Couto Pereira",
+   "summary": "Matheus Frizzo faz golaço chutando do campo de defesa Matheus Frizzo vive uma fase produtiva no futebol sul-coreano logo na primeira temporada pelo Suwon FC. Durante as férias no Paraná, o jogador revelou que acompanha de longe o Coritiba, clube pelo qual…",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/23/em-alta-na-asia-matheus-frizzo-conta-bastidor-da-saida-do-coritiba-e-revela-memoria-do-couto-pereira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "a0d0f3925d057c1a",
+   "title": "Com a volta de Rodrigo Caio, Flamengo desenha nova comissão técnica para descentralizar poderes",
+   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica permanente do clube. O ge já havia noticiado a possibilidade, que avançou nas últimas semanas e…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/com-a-volta-de-rodrigo-caio-flamengo-desenha-nova-comissao-tecnica-para-descentralizar-poderes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "971dc75c5ef09a0e",
+   "title": "Como o Santa Cruz se prepara para reabrir o Arruda? Veja etapas",
+   "summary": "No mesmo dia, Santa Cruz perde goleiro e ganha outro O Santa Cruz avançou etapas para reabrir o estádio do Arruda, depois de mais de um ano fechado ao público. A estreia do clube como mandante contra o Maguary, no dia 9 de janeiro, pela terceira rodada do…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/23/como-o-santa-cruz-se-prepara-para-reabrir-o-arruda-veja-etapas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "e3068a4a83de1cd1",
+   "title": "Punido com 10 jogos, Jean Carlos poderá defender o Náutico no Pernambucano 2027; entenda",
+   "summary": "Náutico anuncia mais três reforços para 2027 Principal nome do elenco do Náutico, o meia Jean Carlos poderá jogar normalmente o Campeonato Pernambucano de 2027, apesar de ter sido punido com 10 jogos de suspensão na competição pela expulsão na final do…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/23/punido-com-10-jogos-jean-carlos-podera-defender-o-nautico-no-pernambucano-2027-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "9e747465a0205f02",
+   "title": "Sob nova direção, São Paulo muda perfil e prioriza o mercado nacional",
+   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 As primeiras movimentações do São Paulo no mercado de transferências revelam a estratégia da nova gestão para a temporada 2027: contratações pontuais, sem grandes nomes e…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sob-nova-direcao-sao-paulo-muda-perfil-e-prioriza-o-mercado-nacional.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "13b7b9ecbf617e66",
+   "title": "Entenda o que falta para o Botafogo oficializar Rodrigo Caetano como CEO do futebol",
+   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. Faltam pequenos detalhes, mas assinatura do contrato e o anúncio da chegada do executivo…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/entenda-o-que-falta-para-o-botafogo-oficializar-rodrigo-caetano-como-ceo-do-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "01bb15ac23ac50a1",
+   "title": "Sport x Piripiri: onde assistir ao vivo, horário e escalações da final da Copa Maria Bonita 2026",
+   "summary": "Sport vence o Sampaio Corrêa e está na final da Copa Maria Bonita Sport e Piripiri entram em campo nesta quarta-feira, às 15h30, no estádio da Ilha do Retiro, em Recife, para disputar a grande final da Copa Maria Bonita 2026. A decisão do torneio regional…",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/noticia/2026/12/23/sport-x-piripiri-onde-assistir-ao-vivo-horario-e-escalacoes-da-final-da-copa-maria-bonita-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "copas-estaduais",
+   "categories": [
+    "copas-estaduais"
+   ],
+   "clubs": [
+    "sport",
+    "sampaio-correa"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "sampaio-correa": "Sampaio Corrêa"
+   }
+  },
+  {
+   "id": "6668764c942f0cb1",
+   "title": "Sport avança em acerto com volante colombiano Daniel Giraldo, do Deportivo Cali",
+   "summary": "Ainda sem Fábio Matias, Sport faz pré-temporada no CT O Sport avançou pela contratação do volante colombiano Daniel Giraldo, que defendeu o Deportivo Cali, do seu país natal, ao longo da temporada 2026. Clube e jogador estão em fase final para concluir a…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/23/sport-avanca-em-acerto-com-volante-colombiano-daniel-giraldo-do-deportivo-cali.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "fe097d28974055de",
+   "title": "Adriano Souza quer manter sequência de títulos e torce por Recopa no Amigão",
+   "summary": "Com calendário cheio em 2027, Treze começa a pré-temporada Treze e Botafogo-PB começam 2027 em busca do título da Recopa Paraíba. A decisão será disputada no dia 13 de janeiro, e o técnico Adriano Souza já projeta o confronto. O comandante alvinegro espera…",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/23/adriano-souza-quer-manter-sequencia-de-titulos-e-torce-por-recopa-no-amigao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "ed3a72b080ae6d93",
+   "title": "Do atacante de 46 gols ao zagueiro de R$ 100 milhões, técnico do Vasco sub-20 detalha joias: \"Base talentosa\"",
+   "summary": "Matheus Curopos faz projeção de Andrey no profissional do Vasco O 2026 do Vasco na categoria sub-20 terminou com seis títulos, incluindo a conquista inédita do Campeonato Brasileiro e a classificação para a Libertadores após a vitória na Supercopa. O sucesso…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/do-atacante-de-46-gols-ao-zagueiro-de-r-100-milhoes-tecnico-do-vasco-sub-20-detalha-joias-base-talentosa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "vitoria"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "7abdcfdd0f8edb7d",
+   "title": "Gabigol entre Santos e Cruzeiro: veja como está a situação do atacante",
+   "summary": "Artilheiro do Santos em 2026, Gabigol aguarda negociação do clube com o Cruzeiro\" O futuro de Gabigol pode ser definido somente em 2027. O jogador, que está emprestado ao Santos até 31 de dezembro, tem contrato com o Cruzeiro até 2028 e ainda não sabe qual…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/gabigol-entre-santos-e-cruzeiro-veja-como-esta-a-situacao-do-atacante.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "7d000fd9c1774b86",
+   "title": "Ataque do Fluminense teve a maior participação nos gols da equipe entre os times da Série A; veja os números",
+   "summary": "Comandado por Fred, Fluminense sub-20 é campeão da Copa Xerém O Fluminense viveu uma temporada de altos e baixos no setor ofensivo ao longo de 2026. O ano começou com destaque de John Kennedy, passou por um bom momento de Hulk, mas acabou com todo ataque…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/ataque-do-fluminense-teve-a-maior-participacao-nos-gols-da-equipe-entre-os-times-da-serie-a-veja-os-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "3d090f22abdc6318",
+   "title": "Palmeiras descarta vender Vitor Roque e quer recuperar o atacante",
+   "summary": "Palmeiras descarta negociar Vitor Roque e quer recuperar atacante em 2027 Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento. Tanto que ele classificou 2026 como um ano de desafios no Palmeiras. O atacante de 21 anos, contudo, está…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "8d5e0ad9ae6276fa",
+   "title": "\"Primeiro campeão do milênio\": Athletico completa 25 anos do título brasileiro; veja a campanha",
+   "summary": "Baú do Esporte mostra título do Atlético-PR no Brasileirão de 2001 O Athletico e seu torcedor comemoram, nesta quarta-feira, 25 anos do maior título da história do clube. Em 23 de dezembro de 2001, o Furacão vencia o São Caetano por 1 a 0 no estádio Anacleto…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/primeiro-campeao-do-milenio-athletico-completa-25-anos-do-titulo-brasileiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "7d5b93dd56c33592",
+   "title": "Joia 2027 do Atlético-MG: Índio é versátil no meio e tem grande poder de finalização; conheça",
+   "summary": "Meia do Atlético-MG faz gol do meio de campo na final do Mineiro Sub-20 O meio-campista Índio, de 18 anos, é a joia do Atlético-MG para 2027. O jogador já estreou pelo profissional, mas em 2026 ainda integrou o Sub-20 e foi destaque na conquista do título da…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/joia-2027-do-atletico-mg-indio-e-versatil-no-meio-e-tem-grande-poder-de-finalizacao-conheca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "70c0d7d2f47e8ea3",
+   "title": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? Especialistas explicam",
+   "summary": "Veja as informações do Mercado da Bola do Corinthians O acordo entre Corinthians e Yuri Alberto para o encerramento antecipado do contrato pode fazer o Zenit, da Rússia, acionar o clube na Fifa para pleitear uma indenização, mas isso não necessariamente…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/zenit-pode-processar-o-corinthians-por-acordo-com-yuri-alberto-especialistas-explicam.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "50516cbaa0240676",
+   "title": "Pré-temporada 2027: 6 clubes do Paraibano realizam amistosos nesta quarta-feira; confira detalhes",
+   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! Nesta quarta-feira (23), seis clubes que disputarão o Campeonato Paraibano 2027 entram em campo para realizar amistosos durante as suas respectivas pré-temporadas. Botafogo-PB, Sousa, Serra Branca, Treze e…",
+   "link": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2026/12/23/pre-temporada-2027-6-clubes-do-paraibano-realizam-amistosos-nesta-quarta-feira-confira-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "adced78226a8c70f",
+   "title": "Qual foi o melhor jogo do Cruzeiro na temporada? Veja as opções e vote",
+   "summary": "Três posições e jovens: Cruzeiro define estratégia no mercado A temporada 2026 chegou ao fim há alguns dias, mas antes de recomeçar um novo ano, é hora de relembrar o que o Cruzeiro viveu. O time celeste teve troca no comando, saiu da lanterna para a 3ª…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/23/qual-foi-o-melhor-jogo-do-cruzeiro-na-temporada-veja-as-opcoes-e-vote.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "bc6487d97d1eccc6",
    "title": "Flamengo busca tetracampeonato da Supercopa Rei contra o Palmeiras no DF",
@@ -2008,66 +2689,6 @@
    }
   },
   {
-   "id": "8eb3b35a58e197ce",
-   "title": "Gustavo Gómez revela atitude de Leila Pereira sobre crise em banco paraguaio",
-   "summary": "Mandatária alviverde assegurou a Gustavo Gómez e Ramón Sosa que o clube arcaria com qualquer prejuízo causado pela quebra do Ueno Bank",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/gustavo-gomez-revela-atitude-de-leila-pereira-sobre-crise-em-banco-paraguaio/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-22T17:07:33Z",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "module": "ultimas",
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "4395bc070ff05650",
-   "title": "Nacional-SP bate Comercial nos pênaltis e conquista a Paulista Cup Sub-20",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O Nacional-SP venceu o Comercial por 4 a 2 nos pênaltis, na manhã desta terça-feira, no Ceret, em São Paulo, e foi campeão da Paulista Cup, competição sub-20 preparatória à Copa São Paulo de Futebol…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/22/nacional-sp-bate-comercial-nos-penaltis-e-conquista-a-paulista-cup-sub-20.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:07:29Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais",
-    "estaduais"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "ed57b8e565aaf1f0",
-   "title": "Guilherme Xavier admite propostas, mas prorroga contrato com o Ituano até o fim de 2027",
-   "summary": "Ituano enfrentou o Capivariano em jogo-treino no Novelli Júnior O meia Guilherme Xavier anunciou que vai permanecer no Ituano até o fim de 2027. O contrato do jogador, que era válido até o meio do ano, foi prorrogado. Em entrevista ao programa Bola na Mesa…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/22/guilherme-xavier-admite-propostas-mas-prorroga-contrato-com-o-ituano-ate-o-fim-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:01:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ituano",
-    "capivariano"
-   ],
-   "club_labels": {
-    "ituano": "Ituano",
-    "capivariano": "Capivariano"
-   }
-  },
-  {
    "id": "07a243713b699d15",
    "title": "Quem é quem na equipe médica condenada pela morte de Maradona",
    "summary": "Um médico de confiança, um especialista em dependência química para desintoxicar Diego Maradona , um coordenador de enfermagem que não o viu uma única vez: estes são os profissionais da saúde considerados culpados pela morte da lenda do futebol argentino .…",
@@ -2083,266 +2704,6 @@
    "club_labels": {
     "confianca": "Confiança"
    }
-  },
-  {
-   "id": "17b0ffa18c44333c",
-   "title": "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona",
-   "summary": "Avaí chega a 12 reforços com a chegada de Victor Andrade Em 2011, Neymar já era campeão da Libertadores e uma das grandes estrelas do futebol brasileiro. Na Vila Belmiro, porém, um garoto de 16 anos, que ainda defendia o sub-17 do Santos, tinha uma multa…",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/22/reforco-do-avai-ja-teve-multa-rescisoria-maior-que-a-de-neymar-no-santos-e-foi-interesse-de-barcelona.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T17:00:00Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "avai"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "santos": "Santos",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "0384c4c80ca3d7af",
-   "title": "São Paulo demonstra interesse na contratação de Barletta, do Sport",
-   "summary": "Veja gols e lances de Chrystian Barletta, atacante na mira do São Paulo O São Paulo demonstrou interesse na contratação do atacante Chrystian Barletta, destaque do Sport na temporada de 2026. Segundo apuração do ge, o clube paulista realizou uma consulta…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/sao-paulo-demonstra-interesse-na-contratacao-de-barletta-do-sport.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:59:49Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "1d7861b4fa2f2c3c",
-   "title": "ABC lança uniforme em homenagem aos 20 anos do título estadual de 2007",
-   "summary": "ABC lança uniforme em homenagem aos 20 anos do título estadual de 2007; veja vídeo divulgado pelo ABC O ABC apresentou nesta segunda-feira a camisa número 1 para a temporada 2027. Produzido pela Diadora, o novo uniforme homenageia os 20 anos da conquista do…",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/22/abc-lanca-uniforme-em-homenagem-aos-20-anos-do-titulo-estadual-de-2007.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:55:50Z",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "abc"
-   ],
-   "module": "estaduais",
-   "club_labels": {
-    "abc": "ABC"
-   }
-  },
-  {
-   "id": "0dad0ec6659acabd",
-   "title": "Supercopa do Brasil: final entre Flamengo e Palmeiras será em Brasília",
-   "summary": "Ingressos para a Supercopa do Brasil em Brasília abrem nesta quinta-feira (15/01) A Supercopa do Brasil será no dia 24 de janeiro no Estádio Mané Garrincha, em Brasília. A CBF anunciou a decisão nesta terça-feira para o confronto entre Flamengo e Palmeiras…",
-   "link": "https://ge.globo.com/futebol/supercopa-do-brasil/noticia/2026/12/22/supercopa-do-brasil-final-entre-flamengo-e-palmeiras-sera-em-brasilia-e-tem-data-definida.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:39:59Z",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "module": "ultimas",
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "f89bb82e31115847",
-   "title": "Anatomia da queda: os bastidores dos erros do Inter em contratações e na gestão do futebol",
-   "summary": "Anatomia da Queda: o rombo financeiro colaborou com o rebaixamento? Com pouco dinheiro para investir e pressionado pela proximidade de um transfer ban, o Inter precisava encontrar um substituto para Borré, vendido em julho de 2026. A preferência era pelo…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/22/anatomia-da-queda-os-bastidores-dos-erros-do-inter-em-contratacoes-e-na-gestao-do-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:35:41Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "25f7e68659f094c3",
-   "title": "Vasco encaminha empréstimo de Spinelli ao Mirassol",
-   "summary": "Vasco quer renovar com Puma Rodríguez e aceita proposta do Mirassol por Spinelli O Vasco encaminhou o empréstimo de Claudio Spinelli ao Mirassol. O atacante, de 29 anos, será cedido até o fim de 2027. + Contratações do Vasco para 2027: veja quem chega, quem…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-encaminha-emprestimo-de-spinelli-ao-mirassol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:32:58Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "mirassol"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "vasco": "Vasco",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "32b28ade2a022272",
-   "title": "Tabela detalhada do Campeonato Potiguar 2027: veja datas, horários e locais dos jogos",
-   "summary": "América-RN é o atual tetracampeão do Campeonato Potiguar Gabriel Leite/América FC A Federação Norte-rio-grandense de Futebol publicou a tabela detalhada do Campeonato Potiguar 2027. A competição será aberta no dia 9 de janeiro, com América-RN x Alecrim e QFC…",
-   "link": "https://ge.globo.com/rn/futebol/campeonato-potiguar/noticia/2026/12/22/tabela-detalhada-do-campeonato-potiguar-2027-veja-datas-horarios-e-locais-dos-jogos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:24:29Z",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "america-rn"
-   ],
-   "module": "estaduais",
-   "club_labels": {
-    "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:22:43Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "module": "mercado",
-   "club_labels": {}
-  },
-  {
-   "id": "6bae10fa827c5645",
-   "title": "Atlético-PI anuncia meia Juana Ortegón, ex-Santa Fé, para a temporada 2027",
-   "summary": "Assista à entrevista com Juliana Mojeszcyk, técnica do Atlético-PI O Atlético-PI anunciou o primeiro reforço da equipe feminina para a temporada de 2027. Trata-se da meio-campista Juana Ortegón, de 20 anos, ex-Santa Fé. A jogadora colombiana fará sua primeira…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/22/atletico-pi-anuncia-meia-juana-ortegon-ex-santa-fe-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:22:19Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "f479a956b4db17b5",
-   "title": "Odair Hellmann recusa ofertas de times do exterior e fica no Athletico",
-   "summary": "Torcida do Athletico analisa desafios na altitude da pré-Libertadores O técnico Odair Hellmann confirmou nesta terça-feira que seguirá no comando do Athletico. Um dia após surgirem informações sobre propostas de clubes da Rússia e dos Emirados Árabes Unidos…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/22/odair-hellmann-recusa-ofertas-de-times-do-exterior-e-fica-no-athletico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T16:17:45Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T14:36:40Z",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "module": "ultimas",
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "650d17bb54f45511",
-   "title": "Landim diz que todo clube quer ser rival Flamengo e admite: 'Chamam de Malvadão com um certo ciúme...'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17666199/landim-tretas-leila-rival-flamengo-malvadao-ciume",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T14:18:19Z",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "module": "ultimas",
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "0f68bd885a3479b8",
-   "title": "Zico admite chateação com veto do Maracanã ao Jogo das Estrelas e ironiza: 'Fiz 334 gols lá. A Xuxa fez algum?'",
-   "summary": "Ídolo do Flamengo queria que o Jogo das Estrelas fosse disputado no Maracanã",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17666260/zico-chateacao-veto-maracana-jogo-das-estrelas-xuxa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T01:13:41Z",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "module": "ultimas",
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T01:08:19Z",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "module": "selecao",
-   "club_labels": {}
   },
   {
    "id": "e79f1448a2b26aa5",
@@ -2361,67 +2722,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "150821e28ca81786",
-   "title": "Grêmio faz oferta de renovação a Amuzu, que avalia futuro diante do interesse de outros clubes brasileiros",
-   "summary": "Grêmio oficializou uma proposta de renovação contratual por mais dois anos ao atacante Francis Amuzu",
-   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17665153/gremio-faz-oferta-renovacao-amuzu-avalia-futuro-diante-interesse-outros-clubes-brasileiros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T19:08:12Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "82921ba6904c8914",
-   "title": "Grêmio mira atacante da Premier League após acerto com ex-Palmeiras",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17665458/gremio-mira-atacante-da-premier-league-para-a-temporada-2027",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T19:08:11Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "gremio"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "8afcf1bb56fe7741",
-   "title": "Grêmio inclui jovem em tentativa de tirar Luiz Araújo do Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17665135/gremio-inclui-jovem-em-tentativa-de-tirar-luiz-araujo-do-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T19:08:11Z",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "module": "mercado",
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
    }
   },
   {
