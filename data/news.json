@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T21:32:17.519646Z",
+ "generated_at": "2026-12-23T21:37:14.566756Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d9488260c6e3a838",
+   "title": "Botafogo-SP vence Sertãozinho em jogo-treino preparatório para 2027",
+   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP derrotou o Sertãozinho por 3 a 0 em jogo-treino preparatório para a temporada 2027. Os gols da vitória tricolor foram marcados pelo atacante Derek, duas vezes, e o meio-campista Morelli. O teste foi…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/23/botafogo-sp-vence-sertaozinho-em-jogo-treino-preparatorio-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:32:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "vitoria",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vitoria": "Vitória",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
   {
    "id": "e2c659fcd8088bb3",
    "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
@@ -2656,25 +2677,6 @@
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "69565d90135a5c99",
-   "title": "Com atraso na obra do Aníbal Costa, Hercílio Luz só joga em casa na 5ª rodada do Catarinense",
-   "summary": "Hercílio Luz reforma o estádio para o Catarinense de 2027 O Hercílio Luz não vai poder usar o estádio Aníbal Costa, a casa do Leão do Sul, na estreia como mandante no Campeonato Catarinense em 2027. Devido a um atraso na chegada do gramado sintético, o campo…",
-   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/23/com-atraso-na-obra-do-anibal-costa-hercilio-luz-so-joga-em-casa-na-5a-rodada-do-catarinense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T12:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "hercilio-luz"
-   ],
-   "club_labels": {
-    "hercilio-luz": "Hercílio Luz"
    }
   },
   {
