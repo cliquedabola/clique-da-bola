@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-23T13:52:18.150374Z",
+ "generated_at": "2026-12-23T13:57:15.145262Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a237df12425b97d8",
+   "title": "Ji-Paraná inicia venda de ingressos para estreia na Copa do Brasil 2027 contra o Galvez",
+   "summary": "Guaporé e Ji-Paraná começam a preparação para temporada de 2027 O Ji-Paraná abriu oficialmente a venda de ingressos para a estreia na Copa do Brasil de 2027. O Galo da BR recebe o Galvez, do Acre, na quinta-feira, dia 7 de janeiro, às 20h30 (horário de…",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/23/ji-parana-inicia-venda-de-ingressos-para-estreia-na-copa-do-brasil-2027-contra-o-galvez.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T13:49:50Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil",
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "5e4441853c589e1e",
    "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
@@ -2665,23 +2681,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1b0a4f264402d0fd",
-   "title": "Flamengo teve os ingressos mais caros do futebol brasileiro em 2026; veja o ranking dos 12 grandes",
-   "summary": "Flamengo teve os ingressos mais caros do futebol b...",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T12:36:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
