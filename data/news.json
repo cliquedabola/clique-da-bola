@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:27:12.841137Z",
+ "generated_at": "2026-12-23T19:32:35.200348Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -183,6 +183,42 @@
    }
   },
   {
+   "id": "d822a4a27f533b42",
+   "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão por até R$ 22 milhões",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T18:59:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "2c9bce1cab762283",
+   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T18:59:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
    "id": "dec836ff9a3b56a8",
    "title": "ABC vence Santa Cruz de Natal em segundo amistoso da pré-temporada",
    "summary": "ABC vence Santa Cruz de Natal em amistoso Guilherme Drovas/ABC O ABC venceu o Santa Cruz de Natal por 6 a 1 em jogo-treino realizado na manhã desta quarta-feira, no Estádio Frasqueirão, em Natal. As duas equipes se preparam para a estreia no Campeonato…",
@@ -260,42 +296,6 @@
    ],
    "club_labels": {
     "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "2c9bce1cab762283",
-   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T18:42:31.915607Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "d822a4a27f533b42",
-   "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão por até R$ 22 milhões",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T18:42:31.915219Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -2587,62 +2587,22 @@
    }
   },
   {
-   "id": "6668764c942f0cb1",
-   "title": "Sport avança em acerto com volante colombiano Daniel Giraldo, do Deportivo Cali",
-   "summary": "Ainda sem Fábio Matias, Sport faz pré-temporada no CT O Sport avançou pela contratação do volante colombiano Daniel Giraldo, que defendeu o Deportivo Cali, do seu país natal, ao longo da temporada 2026. Clube e jogador estão em fase final para concluir a…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/23/sport-avanca-em-acerto-com-volante-colombiano-daniel-giraldo-do-deportivo-cali.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "sport"
+    "santos"
    ],
    "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "fe097d28974055de",
-   "title": "Adriano Souza quer manter sequência de títulos e torce por Recopa no Amigão",
-   "summary": "Com calendário cheio em 2027, Treze começa a pré-temporada Treze e Botafogo-PB começam 2027 em busca do título da Recopa Paraíba. A decisão será disputada no dia 13 de janeiro, e o técnico Adriano Souza já projeta o confronto. O comandante alvinegro espera…",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/23/adriano-souza-quer-manter-sequencia-de-titulos-e-torce-por-recopa-no-amigao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "ed3a72b080ae6d93",
-   "title": "Do atacante de 46 gols ao zagueiro de R$ 100 milhões, técnico do Vasco sub-20 detalha joias: \"Base talentosa\"",
-   "summary": "Matheus Curopos faz projeção de Andrey no profissional do Vasco O 2026 do Vasco na categoria sub-20 terminou com seis títulos, incluindo a conquista inédita do Campeonato Brasileiro e a classificação para a Libertadores após a vitória na Supercopa. O sucesso…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/do-atacante-de-46-gols-ao-zagueiro-de-r-100-milhoes-tecnico-do-vasco-sub-20-detalha-joias-base-talentosa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "vitoria"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "vitoria": "Vitória"
+    "santos": "Santos"
    }
   },
   {
@@ -2681,6 +2641,48 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
    }
   },
   {
