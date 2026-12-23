@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:57:15.987900Z",
+ "generated_at": "2026-12-23T12:59:57.117798Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T15:18:36Z",
+   "published_at": "2026-12-23T12:59:57.190246Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -21,55 +21,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "b3733ab83da29c31",
-   "title": "Landim revela por que Jorge Jesus não voltou ao Flamengo e aprova retorno de Gabigol: 'É justo'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669033/landim-jorge-jesus-flamengo-retorno-gabigol-justo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:24:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
@@ -93,6 +44,38 @@
    }
   },
   {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "b47cf2d2711883c0",
    "title": "Abel revela que Leila renovou contrato após eliminação para o Corinthians",
    "summary": "Abel Ferreira revela bastidores da última renovação de contrato com o Palmeiras após eliminação para o Corinthians na Copa do Brasil de 2025",
@@ -109,6 +92,23 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b3733ab83da29c31",
+   "title": "Landim revela por que Jorge Jesus não voltou ao Flamengo e aprova retorno de Gabigol: 'É justo'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669033/landim-jorge-jesus-flamengo-retorno-gabigol-justo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:24:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -774,66 +774,6 @@
    }
   },
   {
-   "id": "dd1e29e317a405c1",
-   "title": "Rescisão entre São Paulo e Arboleda trava por exigência de ex-empresário do zagueiro",
-   "summary": "Arboleda e São Paulo negociam a rescisão de contrato",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17669354/rescisao-sao-paulo-arboleda-trava-exigencia-empresario",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T05:36:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d27bcd3079a89618",
-   "title": "São Paulo tenta empréstimo de destaque da Série B",
-   "summary": "Atacante de 25 anos fez 14 gols na última Série B",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17668947/sao-paulo-tenta-emprestimo-destaque-sport-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T05:36:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T05:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "bc6487d97d1eccc6",
    "title": "Flamengo busca tetracampeonato da Supercopa Rei contra o Palmeiras no DF",
    "summary": "Flamengo reencontra o Palmeiras na decisão da Supercopa Rei em 2027; duelo acontece em Brasília, no dia 24 de janeiro, às 16h",
@@ -870,6 +810,66 @@
    "club_labels": {}
   },
   {
+   "id": "dd1e29e317a405c1",
+   "title": "Rescisão entre São Paulo e Arboleda trava por exigência de ex-empresário do zagueiro",
+   "summary": "Arboleda e São Paulo negociam a rescisão de contrato",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17669354/rescisao-sao-paulo-arboleda-trava-exigencia-empresario",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "d27bcd3079a89618",
+   "title": "São Paulo tenta empréstimo de destaque da Série B",
+   "summary": "Atacante de 25 anos fez 14 gols na última Série B",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17668947/sao-paulo-tenta-emprestimo-destaque-sport-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "9b66d4338f064855",
    "title": "Judá e mais cinco são registrados no BID e estão aptos para estrear pelo Manauara em 2027",
    "summary": "O Manauara teve seis reforços registrados no Boletim Informativo Diário (BID) da CBF nesta terça-feira (22). Entre os jogadores regularizados estão o volante Judá, os goleiros Bruno Pianissolla e Cláudio Vitor, o zagueiro Kaylan, o lateral-esquerdo Márcio…",
@@ -884,44 +884,6 @@
    ],
    "club_labels": {
     "manauara": "Manauara"
-   }
-  },
-  {
-   "id": "5ea7ff07714891d7",
-   "title": "Atraso salarial faz Corinthians marcar reapresentação do elenco para uma semana antes da estreia no Paulistão",
-   "summary": "Corinthians anunciou que a reapresentação do elenco irá acontecer apenas no dia 2 de janeiro",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T01:16:23Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "8e61995a720f795e",
-   "title": "Corinthians encaminha renovação de zagueiro com redução salarial a pedido de Seedorf",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T01:16:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -1082,6 +1044,44 @@
     "santos": "Santos",
     "bahia": "Bahia",
     "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "5ea7ff07714891d7",
+   "title": "Atraso salarial faz Corinthians marcar reapresentação do elenco para uma semana antes da estreia no Paulistão",
+   "summary": "Corinthians anunciou que a reapresentação do elenco irá acontecer apenas no dia 2 de janeiro",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17669438/corinthians-anuncia-reapresentacao-elenco-uma-semana-antes-estreia-paulistao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T23:16:23Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "8e61995a720f795e",
+   "title": "Corinthians encaminha renovação de zagueiro com redução salarial a pedido de Seedorf",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17668168/corinthians-atende-pedido-seedorf-encaminha-renovacao-zagueiro-reducao-salario-ataque-preocupa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T23:16:23Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    }
   },
   {
@@ -1388,57 +1388,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:59:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "106d70ee5a8aeadc",
-   "title": "Santos esbarra em 'jogo duro' do Al Sadd por Claudinho",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668541/santos-esbarra-jogo-duro-al-sadd-claudinho-danilo-continua-radar-neymar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:59:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "cf522695bf29d440",
-   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:56:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "028fb9ca5b44bdd7",
    "title": "Kate Tapia diz que deixa Palmeiras de cabeça erguida: \"Não apago uma história\"",
    "summary": "Kate Tapia não ficará no Palmeiras para temporada de 2027 Kate Tapia se despediu do Palmeiras nesta terça-feira. Depois de quatro anos no clube, a goleira de 33 anos não renovou o contrato e diz que deixa a equipe de cabeça erguida. A atleta vinha como…",
@@ -1531,31 +1480,6 @@
    ],
    "club_labels": {
     "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "a86601afca102255",
-   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
-   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
-   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T21:30:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians",
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
    }
   },
   {
@@ -1959,6 +1883,40 @@
    }
   },
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:59:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "106d70ee5a8aeadc",
+   "title": "Santos esbarra em 'jogo duro' do Al Sadd por Claudinho",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668541/santos-esbarra-jogo-duro-al-sadd-claudinho-danilo-continua-radar-neymar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:59:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "82295ed22ec687ae",
    "title": "Palmeiras é o clube com mais convocados para seleções de base do Brasil pelo décimo ano seguido",
    "summary": "O que falta para o Palmeiras fechar a contratação de Lucas Barbosa? Central explica O Palmeiras chegou ao décimo ano consecutivo como o clube que mais cedeu jogadores para as seleções de base do Brasil. Somando sub-15, sub-17 e sub-20, 23 jogadores do Verdão…",
@@ -1975,6 +1933,23 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "cf522695bf29d440",
+   "title": "Agência vê conflito de interesses entre SAF do Vasco e Leila e quer solicitar medidas ainda em 2026",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17667743/agencia-ve-conflito-interesses-entre-saf-do-vasco-leila-quer-solicitar-medidas-ainda-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:56:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
    }
   },
   {
@@ -2032,42 +2007,6 @@
     "athletico-pr": "Athletico-PR",
     "vila-nova": "Vila Nova",
     "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "14510831d349d9ba",
-   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:46:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "598c5c72e14edfdb",
-   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T19:46:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -2159,6 +2098,31 @@
    ],
    "club_labels": {
     "sergipe": "Sergipe"
+   }
+  },
+  {
+   "id": "a86601afca102255",
+   "title": "Tabela do Paulistão: datas, horários e onde assistir aos jogos de Corinthians, Palmeiras, São Paulo e Santos",
+   "summary": "Veja como ficaram as tabelas dos principais times do Estado na primeira fase do torneio",
+   "link": "https://www.espn.com.br/futebol/paulista/artigo/_/id/17668662/tabela-paulistao-datas-horarios-onde-assistir-jogos-corinthians-palmeiras-sao-paulo-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T19:30:45Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians",
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
    }
   },
   {
@@ -2643,6 +2607,42 @@
    }
   },
   {
+   "id": "14510831d349d9ba",
+   "title": "Justiça autoriza Botafogo a vender jogadores durante recesso de tribunais por valores de lista",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17668111/justica-autoriza-botafogo-vender-jogadores-durante-recesso-tribunais-valores-lista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "598c5c72e14edfdb",
+   "title": "Gatito lamenta queda do Botafogo e cobra líderes no elenco: 'Quando as coisas dão errado, é muito fácil ir embora'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17667880/gatito-lamenta-queda-botafogo-cobra-lideres-elenco-quando-coisas-dao-errado-facil-ir-embora",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-22T17:46:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
    "id": "07a243713b699d15",
    "title": "Quem é quem na equipe médica condenada pela morte de Maradona",
    "summary": "Um médico de confiança, um especialista em dependência química para desintoxicar Diego Maradona , um coordenador de enfermagem que não o viu uma única vez: estes são os profissionais da saúde considerados culpados pela morte da lenda do futebol argentino .…",
@@ -2666,7 +2666,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17665770/flamengo-ingressos-caros-futebol-brasileiro-2026-ranking",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-22T14:36:40Z",
+   "published_at": "2026-12-22T12:36:40Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2675,21 +2675,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-22T01:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "e79f1448a2b26aa5",
@@ -2709,6 +2694,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "9059829ddef22871",
+   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
+   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-21T23:08:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
