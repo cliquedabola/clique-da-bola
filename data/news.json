@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:42:17.203697Z",
+ "generated_at": "2026-12-23T19:47:17.345307Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T19:38:53Z",
+   "published_at": "2026-12-23T19:43:41Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -21,6 +21,23 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "1de77ab8a64e71ad",
+   "title": "Anresf vê conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na venda da SAF",
+   "summary": "A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco para a Almirante Participações, empresa de Marcos Lamacchia. São 10 dias úteis para a…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:41:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
    }
   },
   {
@@ -2620,23 +2637,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "13b7b9ecbf617e66",
-   "title": "Entenda o que falta para o Botafogo oficializar Rodrigo Caetano como CEO do futebol",
-   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes O Botafogo encaminhou a contratação de Rodrigo Caetano para o cargo de CEO do futebol. Faltam pequenos detalhes, mas assinatura do contrato e o anúncio da chegada do executivo…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/entenda-o-que-falta-para-o-botafogo-oficializar-rodrigo-caetano-como-ceo-do-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
