@@ -1,9 +1,245 @@
 {
- "generated_at": "2026-12-23T23:27:14.679993Z",
+ "generated_at": "2026-12-23T23:32:28.396916Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico quer Felipe Anderson, do Palmeiras",
+   "summary": "Jogador está no Alviverde desde 2024",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.483039Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "4b7f20d66c54217d",
+   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
+   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.482663Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "cb3603a198962383",
+   "title": "Wagner Leonardo no Bahia vira motivo de fúria no Vitória",
+   "summary": "Vitória acionou a CBF e a ANRESF para receber dinheiro do Grêmio em relação a transferência de Wagner Leonardo",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.481818Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "2db557065d91439c",
+   "title": "Santos traça plano por Gabigol e olha para zaga",
+   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.481404Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "d822a4a27f533b42",
+   "title": "Corinthians negocia saída de Gui Negão a clube turco",
+   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.480963Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "bdb2ba719420b597",
+   "title": "Vasco se irrita com demora para comprar Lucas Rodrigues",
+   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.480525Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
+   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.480092Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas tem reunião marcada para ficar no São Paulo",
+   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.479683Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "30c652400f1c1955",
+   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
+   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:32:28.479273Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "3b0905a7ad039e9b",
+   "title": "Dono do Cruzeiro é sincero e prevê ano difícil no futebol: 'Estão quase todos os times quebrados, não tem dinheiro'",
+   "summary": "Pedrinho BH está preocupado com o futuro dos clubes do Brasil",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17671693/dono-cruzeiro-sincero-preve-ano-dificil-futebol-estao-quase-todos-times-quebrados-nao-dinheiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:29:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "f4de31ef35fd86e6",
+   "title": "Agência Nacional de Regulação condiciona venda da SAF do Vasco à plano de remediação; entenda caso",
+   "summary": "Anresf se posicionou oficialmente sobre a venda da SAF do Vasco",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672160/vasco-saf-anresf-venda-plano-remediacao-entenda",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:29:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "2c9bce1cab762283",
+   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:24:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b3733ab83da29c31",
+   "title": "Landim revela por que Jorge Jesus não voltou ao Flamengo e aprova retorno de Gabigol: 'É justo'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669033/landim-jorge-jesus-flamengo-retorno-gabigol-justo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:22:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "c821cc92517fe7bb",
    "title": "FERJ confirma jogos de Flamengo e Vasco em Manaus pelo Cariocão 2027",
@@ -23,6 +259,25 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "6f9fec4efc177e2a",
+   "title": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T23:18:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "botafogo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo"
    }
   },
   {
@@ -87,6 +342,21 @@
    }
   },
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:59:25Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "49776180bb100228",
    "title": "FERJ confirma jogos de Flamengo e Vasco no Kleber Andrade pelo Carioca 2027",
    "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A Federação de Futebol do Estado do Rio de Janeiro (FERJ) confirmou as datas e os horários dos jogos de Flamengo e Vasco no Espírito Santo pelo Campeonato Carioca de 2027. Os dois clubes…",
@@ -124,6 +394,25 @@
    ],
    "club_labels": {
     "atletico-go": "Atlético-GO"
+   }
+  },
+  {
+   "id": "c8639b46014991e7",
+   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
+   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:58:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -1138,42 +1427,6 @@
    }
   },
   {
-   "id": "d822a4a27f533b42",
-   "title": "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão por até R$ 22 milhões",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T18:59:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "2c9bce1cab762283",
-   "title": "'Rebelião': atraso na volta de jogadores aos treinos vira destaque na Espanha",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17670744/corinthians-rebeliao-motim-atraso-volta-jogadores-treinos-vira-destaque-espanha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T18:59:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "dec836ff9a3b56a8",
    "title": "ABC vence Santa Cruz de Natal em segundo amistoso da pré-temporada",
    "summary": "ABC vence Santa Cruz de Natal em amistoso Guilherme Drovas/ABC O ABC venceu o Santa Cruz de Natal por 6 a 1 em jogo-treino realizado na manhã desta quarta-feira, no Estádio Frasqueirão, em Natal. As duas equipes se preparam para a estreia no Campeonato…",
@@ -1588,58 +1841,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:43:20Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano para Gabigol e tem dois nomes para zaga",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:43:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano para a Série B",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:43:20Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
    "id": "0216da5d94dada0d",
    "title": "Lei do Ex define jogo-treino entre Guarani e Inter de Limeira",
    "summary": "'Do auge à incerteza': o passado e o presente do Guarani Guarani e Inter de Limeira disputaram um jogo-treino nesta quarta-feira, no Brinco de Ouro. O resultado final terminou 1 a 0 para a Inter, com gol do meia Isaque, fazendo valer a Lei do Ex, já que o…",
@@ -1734,42 +1935,6 @@
    "club_labels": {
     "santos": "Santos",
     "portuguesa-santista": "Portuguesa Santista"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas Moura tem 'boa conversa' com Guanaes e reunião marcada para seguir no São Paulo",
-   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:34:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "6f9fec4efc177e2a",
-   "title": "De troca com Botafogo a Ceni: como São Paulo tentou manter Artur e Iago",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670668/como-sao-paulo-tentou-manter-artur-iago-bastidores-troca-botafogo-rogerio-ceni",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T17:34:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "botafogo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -2383,25 +2548,6 @@
    }
   },
   {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico-PR quer Felipe Anderson; veja bastidores",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T14:35:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
    "id": "d38efecb142e7cd0",
    "title": "Atlético Santa Rita vai disputar Campeonato Paraibano 2027 no Estádio Ribeirão",
    "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 O Estádio Ribeirão será a sede do Atlético Santa Rita no Campeonato Paraibano 2027. Localizada em Itapororoca, cidade onde o clube mandou seus jogos na Segundona desta temporada, a praça esportiva…",
@@ -2461,234 +2607,73 @@
    }
   },
   {
-   "id": "6040eaa3f90c9458",
-   "title": "Botafogo anuncia a contratação de Paulo Pezzolano como novo treinador",
-   "summary": "Aos 43 anos, Paulo Pezzolano treinará o Botafogo na disputa da Série B 2027",
-   "link": "https://www.metropoles.com/esportes/botafogo-anuncia-contratacao-de-paulo-pezzolano-como-novo-treinador",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T14:23:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "21b43ec22eeec6ef",
-   "title": "O Inter recomeça bem",
-   "summary": "Jair Ventura promete aos colorados um time forte dentro de casa Reconhecer o fundo do poço era a medida mais urgente para o Inter depois do rebaixamento à Série B. E isso vem sendo feito pela nova diretoria, eleita logo após a confirmação da queda. Desde a…",
-   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/23/o-inter-recomeca-bem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:19:50Z",
+   "id": "b5a32a22028ec728",
+   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:18:36Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "fa3244462ed2e2e6",
-   "title": "Concórdia vence o Azuriz em jogo-treino em preparação para o Catarinense",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia entrou em campo em jogo-treino nessa terça-feira contra o Azuriz, do Paraná. Jogando fora de casa, no CT Gralha Azul, o Galo do Oeste bateu os paranaenses por 2 a 1. Os gols foram…",
-   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/23/concordia-vence-o-azuriz-em-jogo-treino-em-preparacao-para-o-catarinense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:17:13Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "concordia",
-    "central"
-   ],
-   "club_labels": {
-    "concordia": "Concordia",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "321480ae75013dc7",
-   "title": "Amapaense pode superar recorde histórico da Copinha que já pertenceu a Neymar",
-   "summary": "Afonso Lionel, atacante Macapá, pode se tornar o jogador mais jovem de todos os tempos a disputar uma partida da Copinha Redes sociais Um jovem talento do futebol amapaense pode entrar para a história da Copa São Paulo de Futebol Júnior. Aos 15 anos e 22…",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/23/amapaense-pode-superar-recorde-historico-da-copinha-que-ja-pertenceu-a-neymar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:16:33Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "estaduais"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "4e3148a8d64058ce",
-   "title": "Botafogo anuncia Paulo Pezzolano como técnico para 2027",
-   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes O Botafogo anunciou a contratação do técnico Paulo Pezzolano. O contrato é até dezembro de 2027, com cláusula de renovação automática por um ano se o clube carioca conseguir o…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/botafogo-anuncia-pezzolano-como-tecnico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2f5a52e39281c270",
-   "title": "Fabinho se manifesta sobre rebaixamento do Inter: \"Menor folha dos grandes\"",
-   "summary": "Anatomia da Queda: o rombo financeiro colaborou com o rebaixamento? O executivo Fabinho Soldado se manifestou pela primeira vez sobre o rebaixamento do Inter. O dirigente colorado lamentou a queda para a Série B e afirmou que o clube gaúcho tinha a menor…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/fabinho-se-manifesta-sobre-rebaixamento-do-inter-menor-folha-dos-grandes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:10:35Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "5752f017835d1cb5",
-   "title": "Botafogo-SP anuncia rescisão de contrato com volante Matheus Sales",
-   "summary": "Botafogo-SP inicia preparação para 2027 O meio-campista Matheus Sales não faz mais parte do elenco do Botafogo-SP. O clube anunciou a rescisão de contrato em uma nota curta, publicada na manhã desta quarta-feira, sem o motivo da saída e apenas desejando ao…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/23/botafogo-sp-anuncia-rescisao-de-contrato-com-volante-matheus-sales.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:01:25Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "d42a5108931f5fbd",
-   "title": "Multicampeão na base, Zuccarello mira profissional do Vasco em 2027: \"Vou batalhar para ganhar mais espaço\"",
-   "summary": "Vasco quer renovar com Puma Rodríguez e aceita proposta do Mirassol por Spinelli Copa Rio, Campeonato Carioca, Recopa, Campeonato Brasileiro e Supercopa. O Vasco sub-20 viveu o ano mais vitorioso da categoria no século, e Lukas Zuccarello teve participação…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/multicampeao-na-base-zuccarello-mira-profissional-do-vasco-em-2027-vou-batalhar-para-ganhar-mais-espaco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "mirassol"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "c2a8a55847ce8da3",
-   "title": "Palmeiras trará atacante da Tanzânia para período de testes no início de 2027; saiba detalhes",
-   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras receberá Juma Abushiri no início de 2027 para um período de testes. O atacante de 18 anos, nascido na Tanzânia, recebeu visto para viajar ao Brasil e deve…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-trara-atacante-da-tanzania-para-periodo-de-testes-no-inicio-de-2027-saiba-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
+    "flamengo",
     "palmeiras"
    ],
    "club_labels": {
+    "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
   },
   {
-   "id": "99d0eb0e5962f511",
-   "title": "Concórdia anuncia a contratação de atacante e lateral-direito para o Catarinense",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia anunciou a contratação de dois novos reforços nessa terça-feira. Foram eles o atacante Vitor Hugo, de 22 anos, e o lateral-direito Vitor Manoel, de 21. O Galo do Oeste se prepara para a…",
-   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/23/concordia-anuncia-a-contratacao-de-atacante-e-lateral-direito-para-o-catarinense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:57:28Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "concordia",
-    "central"
+    "flamengo"
    ],
    "club_labels": {
-    "concordia": "Concordia",
-    "central": "Central"
+    "flamengo": "Flamengo"
    }
   },
   {
-   "id": "a237df12425b97d8",
-   "title": "Ji-Paraná inicia venda de ingressos para estreia na Copa do Brasil 2027 contra o Galvez",
-   "summary": "Guaporé e Ji-Paraná começam a preparação para temporada de 2027 O Ji-Paraná abriu oficialmente a venda de ingressos para a estreia na Copa do Brasil de 2027. O Galo da BR recebe o Galvez, do Acre, na quinta-feira, dia 7 de janeiro, às 20h30 (horário de…",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/23/ji-parana-inicia-venda-de-ingressos-para-estreia-na-copa-do-brasil-2027-contra-o-galvez.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:49:50Z",
-   "module": "copa-do-brasil",
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
    "categories": [
-    "copa-do-brasil",
-    "mercado"
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
   },
   {
-   "id": "ce20228d3ee33567",
-   "title": "Santa Cruz oficializa contratação de atacante Renan Henrique, ex-Brusque",
-   "summary": "Com 30 saídas confirmadas, Santa Cruz muda time inteiro para 2027 O Santa Cruz oficializou nesta quarta-feira mais uma contratação para 2027. O atacante Renan Henrique, de 29 anos, que estava no Brusque. O jogador também pode atuar como meia ofensivo no…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/23/santa-cruz-oficializa-contratacao-de-atacante-renan-henrique-ex-brusque.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T13:34:48Z",
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "brusque",
-    "santa-cruz"
+    "santos"
    ],
    "club_labels": {
-    "brusque": "Brusque",
-    "santa-cruz": "Santa Cruz"
+    "santos": "Santos"
    }
   },
   {
