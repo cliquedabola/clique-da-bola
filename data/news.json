@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-23T19:52:15.007365Z",
+ "generated_at": "2026-12-23T19:57:14.283942Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2bb01cd8f01b9957",
+   "title": "Elenco do Bragantino realiza treinos remotos durante festas do fim de ano",
+   "summary": "Bragantino renova contrato do técnico Vagner Mancini O elenco do Red Bull Bragantino realizou na manhã desta quarta-feira, 23, o último treino do ano no centro de treinamento do clube. A partir desta quinta-feira, 24, os atletas realizarão atividades remotas…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/23/elenco-do-bragantino-realiza-treinos-remotos-durante-festas-do-fim-de-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:51:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bragantino"
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino"
+   }
+  },
   {
    "id": "c7b535ef4e4b0f4f",
    "title": "Sport x Piripiri - Copa Maria Bonita 2026 - Ao vivo - globoesporte.com",
@@ -11,7 +28,7 @@
    "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-23T19:43:41Z",
+   "published_at": "2026-12-23T19:51:37Z",
    "module": "copas-estaduais",
    "categories": [
     "copas-estaduais"
@@ -24,9 +41,26 @@
    }
   },
   {
+   "id": "b507aa14af8c9777",
+   "title": "Grêmio tem até fevereiro para quitar dívida de R$ 6,8 milhões com Cascavel; veja detalhes",
+   "summary": "Bitello comenta ausência da Rússia na Champions: \"Mudaria o cenário\" O Grêmio tem até o dia 4 de fevereiro de 2027 para efetuar o pagamento de R$ 6.842.122,97 ao Cascavel, referente à dívida pela venda do meia Bitello ao Dínamo de Moscou, em 2023. A cobrança…",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/23/gremio-tem-ate-fevereiro-para-quitar-divida-de-r-68-milhoes-com-cascavel-veja-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T19:50:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
    "id": "1de77ab8a64e71ad",
-   "title": "Anresf vê conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na venda da SAF",
-   "summary": "A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco para a Almirante Participações, empresa de Marcos Lamacchia. São 10 dias úteis para a…",
+   "title": "Anresf considera conflito de interesses e abre prazo para o Vasco apresentar plano de remediação na SAF",
+   "summary": "A Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) concedeu prazo para para o Vasco apresentar plano de remediação para aprovar a venda da SAF do Vasco para a Almirante Participações, empresa de Marcos Lamacchia. Pedrinho com Marcos…",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -91,6 +125,23 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "1b3730eb7fb5e0b6",
+   "title": "Zenit ameaça Corinthians na Fifa por Yuri Alberto; entenda",
+   "summary": "Clube russo pode perder 50% dos direitos econômicos do atacante caso ele deixe o Timão sem custos em janeiro",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/zenit-ameaca-corinthians-na-fifa-por-yuri-alberto-entenda/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T19:31:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    }
   },
   {
@@ -2580,63 +2631,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "971dc75c5ef09a0e",
-   "title": "Como o Santa Cruz se prepara para reabrir o Arruda? Veja etapas",
-   "summary": "No mesmo dia, Santa Cruz perde goleiro e ganha outro O Santa Cruz avançou etapas para reabrir o estádio do Arruda, depois de mais de um ano fechado ao público. A estreia do clube como mandante contra o Maguary, no dia 9 de janeiro, pela terceira rodada do…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/23/como-o-santa-cruz-se-prepara-para-reabrir-o-arruda-veja-etapas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "e3068a4a83de1cd1",
-   "title": "Punido com 10 jogos, Jean Carlos poderá defender o Náutico no Pernambucano 2027; entenda",
-   "summary": "Náutico anuncia mais três reforços para 2027 Principal nome do elenco do Náutico, o meia Jean Carlos poderá jogar normalmente o Campeonato Pernambucano de 2027, apesar de ter sido punido com 10 jogos de suspensão na competição pela expulsão na final do…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/23/punido-com-10-jogos-jean-carlos-podera-defender-o-nautico-no-pernambucano-2027-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "9e747465a0205f02",
-   "title": "Sob nova direção, São Paulo muda perfil e prioriza o mercado nacional",
-   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 As primeiras movimentações do São Paulo no mercado de transferências revelam a estratégia da nova gestão para a temporada 2027: contratações pontuais, sem grandes nomes e…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sob-nova-direcao-sao-paulo-muda-perfil-e-prioriza-o-mercado-nacional.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "novorizontino": "Novorizontino"
    }
   },
   {
