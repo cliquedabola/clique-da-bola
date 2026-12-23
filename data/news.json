@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-23T21:02:16.349456Z",
+ "generated_at": "2026-12-23T21:06:25.586415Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9e3a446918c329a9",
+   "title": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
+   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras tem um acerto para contratar Cauan Baptistella, de 19 anos. Destaque na base do Cruzeiro, o meia está no FC Kharviv, da Ucrânia, e chegará ao clube por…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "gremio",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "gremio": "Grêmio",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "bbb3dc26c4fc9e46",
    "title": "Clubes do TO chegam à Copa do Brasil com aproveitamento inferior a 25% na história",
@@ -63,9 +86,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T20:53:10Z",
-   "module": "copas-estaduais",
+   "module": "futebol-feminino",
    "categories": [
-    "copas-estaduais"
+    "futebol-feminino"
    ],
    "clubs": [
     "sport"
@@ -375,21 +398,6 @@
    "club_labels": {
     "vasco": "Vasco"
    }
-  },
-  {
-   "id": "9b2ee30b09c3ce67",
-   "title": "Sorocaba Futsal anuncia a saída de Kauê após duas temporadas",
-   "summary": "Sorocaba futsal fecha temporada em 'ano dourado' O Sorocaba Futsal anunciou mais duas saídas do elenco para a próxima temporada: o pivô Kauê e o goleiro Pedro Rueckl não seguem no time em 2027. Bicampeão Paulista, campeão da Supercopa do Brasil e da Liga…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futsal/noticia/2026/12/23/sorocaba-futsal-anuncia-a-saida-de-kaue-apos-duas-temporadas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:38:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be27cf5bbe85a71d",
@@ -926,9 +934,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T18:10:49Z",
-   "module": "mercado",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
    "clubs": [
     "bragantino"
@@ -1086,9 +1094,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T17:43:23Z",
-   "module": "estaduais",
+   "module": "futebol-feminino",
    "categories": [
-    "estaduais"
+    "futebol-feminino"
    ],
    "clubs": [
     "atletico-pi"
@@ -1438,9 +1446,9 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T16:54:33Z",
-   "module": "mercado",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
    "clubs": [
     "corinthians",
@@ -1709,23 +1717,6 @@
    }
   },
   {
-   "id": "4e23e55e2cd25ec6",
-   "title": "Sem eventos no ES em 2026, Jungle Fight pode voltar ao estado em março",
-   "summary": "Melhores Momentos Jungle Fight 140 Maior evento de MMA da América Latina, o Jungle Fight teve edição memorável no Espírito Santo em 2025, com as semifinais do GP peso-mosca feminino do Fight do Milhão dispostas no Ginásio do Tartarugão, em Vila Velha. Longe…",
-   "link": "https://ge.globo.com/es/noticia/2026/12/23/sem-eventos-no-es-em-2026-jungle-fight-pode-voltar-ao-estado-em-marco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
    "id": "d90419543e35bc44",
    "title": "Paulo Pezzolano, ex-Cruzeiro, é o novo técnico do Botafogo",
    "summary": "Com vínculo até dezembro de 2027, uruguaio de 43 anos assume com o objetivo de levar o Glorioso de volta à Série A após rebaixamento",
@@ -1853,6 +1844,21 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
+  },
+  {
+   "id": "c5ca009a3e7cb9be",
+   "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
+   "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/ultimas-vagas-para-copa-feminina-serao-definidas-em-rodada-tripla-no-marrocos.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-23T14:50:00Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "4e1b00953a14e522",
@@ -2289,9 +2295,9 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-23T13:21:09Z",
-   "module": "selecao",
+   "module": "futebol-feminino",
    "categories": [
-    "selecao"
+    "futebol-feminino"
    ],
    "clubs": [],
    "club_labels": {}
@@ -2344,8 +2350,10 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T13:18:35Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
    "clubs": [
     "criciuma",
     "brusque"
@@ -2657,20 +2665,22 @@
    }
   },
   {
-   "id": "f2009efa048ae119",
-   "title": "Sob 'avalanche dos ídolos', CSA quase dobra quadro de sócios; veja números",
-   "summary": "Edinho e Jonatan Gómez são apresentados pelo CSA Edinho e Jonatan Gómez são apresentados pelo CSA O CSA está tentando reconquistar o apoio dos torcedores. A nova diretoria, encabeçada pelo presidente Christiano Mendonça, promoveu uma campanha de renegociação…",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/23/sob-avalanche-dos-idolos-csa-quase-dobra-quadro-de-socios-veja-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T11:58:28Z",
-   "module": "ultimas",
-   "categories": [],
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
-    "csa"
+    "santos"
    ],
    "club_labels": {
-    "csa": "CSA"
+    "santos": "Santos"
    }
   },
   {
@@ -2781,9 +2791,9 @@
    "source": "Folha de S.Paulo — Esporte",
    "source_id": "folha",
    "published_at": "2026-12-21T15:15:00Z",
-   "module": "mercado",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
    "clubs": [],
    "club_labels": {}
@@ -2796,9 +2806,9 @@
    "source": "Folha de S.Paulo — Esporte",
    "source_id": "folha",
    "published_at": "2026-12-20T20:40:00Z",
-   "module": "estaduais",
+   "module": "futebol-feminino",
    "categories": [
-    "estaduais"
+    "futebol-feminino"
    ],
    "clubs": [
     "palmeiras",
