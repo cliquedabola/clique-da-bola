@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T21:57:16.728272Z",
+ "generated_at": "2026-12-23T22:02:16.842564Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "eb9d6f2c94beaaa9",
+   "title": "Grêmio sofrerá transfer ban se não pagar credores após denúncias; entenda",
+   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) comunicou, nesta quarta-feira, que aplicou transfer ban ao Grêmio em função de denúncias de atrasos de pagamentos.…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-sofrera-transfer-ban-se-nao-pagar-credores-apos-denuncias-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:56:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "82a8f1041ec1dcd6",
    "title": "Atlético-PI anuncia goleira Michelle Lopes, ex-Botafogo, para a temporada 2027",
@@ -2662,25 +2683,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b47cf2d2711883c0",
-   "title": "Abel revela que Leila renovou contrato após eliminação para o Corinthians",
-   "summary": "Abel Ferreira revela bastidores da última renovação de contrato com o Palmeiras após eliminação para o Corinthians na Copa do Brasil de 2025",
-   "link": "https://www.metropoles.com/esportes/abel-revela-que-leila-renovou-contrato-apos-eliminacao-para-o-corinthians",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T12:28:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
