@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T15:12:17.036123Z",
+ "generated_at": "2026-12-23T15:17:15.887977Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bbd9901e98a6f7ad",
+   "title": "João Pedro, Gerson e mais: veja quanto o Fluminense arrecadou com mecanismo de solidariedade em 2026",
+   "summary": "A negociação envolvendo a saída de Richarlison, do Tottenham, para o Trabzonspor-TUR, vai render frutos ao Fluminense por conta do mecanismo de solidariedade da FIFA, já que o atleta teve parte de sua formação feita no clube. Esse, porém, não é o único…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/joao-pedro-gerson-e-mais-veja-quanto-o-fluminense-arrecadou-com-mecanismo-de-solidariedade-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:10:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "37611e6f41de8b57",
    "title": "Sport confirma sondagem do São Paulo por Barletta e explica por que negócio travou",
@@ -2642,27 +2661,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "82295ed22ec687ae",
-   "title": "Palmeiras é o clube com mais convocados para seleções de base do Brasil pelo décimo ano seguido",
-   "summary": "O que falta para o Palmeiras fechar a contratação de Lucas Barbosa? Central explica O Palmeiras chegou ao décimo ano consecutivo como o clube que mais cedeu jogadores para as seleções de base do Brasil. Somando sub-15, sub-17 e sub-20, 23 jogadores do Verdão…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/palmeiras-e-o-clube-com-mais-convocados-para-selecoes-de-base-do-brasil-pelo-decimo-ano-seguido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:58:51Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "palmeiras",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "central": "Central"
    }
   },
   {
