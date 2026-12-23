@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T18:12:17.590364Z",
+ "generated_at": "2026-12-23T18:17:17.631841Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4b92157f3d7bc0e1",
+   "title": "Bragantino Feminino renova com mais três jogadoras para a temporada 2027",
+   "summary": "O Red Bull Bragantino anunciou nesta quarta-feira, 23, as renovações de contrato com a goleira Manu, a lateral-direita Tamires e a volante Marzia. As três atletas prorrogaram o vínculo por mais uma temporada, até o fim de 2027. Lateral-direita Tamires, do…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/23/bragantino-feminino-renova-com-mais-tres-jogadoras-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T18:10:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bragantino"
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino"
+   }
+  },
   {
    "id": "a199581e00d9e461",
    "title": "Santos avança por renovações de Arthur e Philippe Coutinho",
@@ -2592,23 +2611,6 @@
    ],
    "club_labels": {
     "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "8cbfbef9e89f43b7",
-   "title": "Técnico do Mirassol, Mozart se envolve em acidente com caminhão no Paraná",
-   "summary": "Apesar da gravidade da colisão com um caminhão na BR-277, no Paraná, o técnico não sofreu ferimentos",
-   "link": "https://www.metropoles.com/esportes/tecnico-do-mirassol-mozart-se-envolve-em-acidente-com-caminhao-no-parana",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-22T23:22:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
    }
   },
   {
