@@ -1,9 +1,62 @@
 {
- "generated_at": "2026-12-23T03:05:24.670332Z",
+ "generated_at": "2026-12-23T05:40:03.454928Z",
  "timezone": "America/Sao_Paulo",
- "count": 130,
+ "count": 133,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bc6487d97d1eccc6",
+   "title": "Flamengo busca tetracampeonato da Supercopa Rei contra o Palmeiras no DF",
+   "summary": "Flamengo reencontra o Palmeiras na decisão da Supercopa Rei em 2027; duelo acontece em Brasília, no dia 24 de janeiro, às 16h",
+   "link": "https://www.metropoles.com/esportes/flamengo-busca-tetracampeonato-da-supercopa-rei-contra-o-palmeiras-no-df",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-23T05:00:40Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "0eddba65ea8cea7b",
+   "title": "\"O tênis de mesa me tirou do quarto\": Hugo Lima avalia experiência no Brasileirão de Verão após viagem de Rolim de Moura a Blumenau",
+   "summary": "A participação no Brasileirão de Verão Interclubes Olímpico e Paralímpico, em Blumenau, marcou uma virada na trajetória do mesa-tenista Hugo Lima, de 16 anos. Natural de Rolim de Moura, o atleta encarou a disputa nacional nas categorias Sub-17, Sub-19 e…",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/23/o-tenis-de-mesa-me-tirou-do-quarto-hugo-lima-avalia-experiencia-no-brasileirao-de-verao-apos-viagem-de-rolim-de-moura-a-blumenau.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T05:00:01Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "9b66d4338f064855",
+   "title": "Judá e mais cinco são registrados no BID e estão aptos para estrear pelo Manauara em 2027",
+   "summary": "O Manauara teve seis reforços registrados no Boletim Informativo Diário (BID) da CBF nesta terça-feira (22). Entre os jogadores regularizados estão o volante Judá, os goleiros Bruno Pianissolla e Cláudio Vitor, o zagueiro Kaylan, o lateral-esquerdo Márcio…",
+   "link": "https://ge.globo.com/am/futebol/times/manauara/noticia/2026/12/23/juda-e-mais-cinco-sao-registrados-no-bid-e-estao-aptos-para-estrear-pelo-manauara-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T03:27:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "manauara"
+   ],
+   "club_labels": {
+    "manauara": "Manauara"
+   }
+  },
   {
    "id": "ac82ca05dec29d55",
    "title": "Goleiros potiguares são convocados para a seleção brasileira sub-20 de beach soccer",
