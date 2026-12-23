@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:27:26.994371Z",
+ "generated_at": "2026-12-23T15:32:18.581702Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -54,6 +54,23 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "870867564d918e69",
+   "title": "Conselheiro do Ceará cobra valores referentes a negociações de alguns jogadores formados na Cidade Vozão",
+   "summary": "Richardson se despede do Ceará em meio à pendências financeiras do clube com o jogador O conselheiro do Ceará, Ângelo Oliva, cobra do clube valores referentes a negociações de alguns jogadores formados na Cidade Vozão. Ângelo fundou o Centro de Treinamento…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/23/conselheiro-do-ceara-cobra-valores-referentes-a-negociacoes-de-alguns-jogadores-formados-na-cidade-vozao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T15:26:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
    }
   },
   {
@@ -2686,21 +2703,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "9059829ddef22871",
-   "title": "Buffon cobra paciência dos brasileiros com Ancelotti na Seleção e defende técnico: 'Vocês criticam demais'",
-   "summary": "Gianluigi Buffon saiu em defesa de Carlo Ancelotti no comando da Seleção Brasileira",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17666178/selecao-brasileira-buffon-cobra-paciencia-torcida-com-ancelotti-defende-treinador-voces-criticam-demais",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-21T23:08:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d5cd76f0f6801d34",
