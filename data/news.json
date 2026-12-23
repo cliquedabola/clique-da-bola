@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-23T14:02:18.151075Z",
+ "generated_at": "2026-12-23T14:07:15.360110Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5752f017835d1cb5",
+   "title": "Botafogo-SP anuncia rescisão de contrato com volante Matheus Sales",
+   "summary": "Botafogo-SP inicia preparação para 2027 O meio-campista Matheus Sales não faz mais parte do elenco do Botafogo-SP. O clube anunciou a rescisão de contrato em uma nota curta, publicada na manhã desta quarta-feira, sem o motivo da saída e apenas desejando ao…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/23/botafogo-sp-anuncia-rescisao-de-contrato-com-volante-matheus-sales.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:01:25Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
   {
    "id": "d42a5108931f5fbd",
    "title": "Multicampeão na base, Zuccarello mira profissional do Vasco em 2027: \"Vou batalhar para ganhar mais espaço\"",
@@ -2633,25 +2654,6 @@
    ],
    "club_labels": {
     "csa": "CSA"
-   }
-  },
-  {
-   "id": "70e8cbed5eebc3f1",
-   "title": "Sport anuncia a contratação do técnico Fábio Matias",
-   "summary": "Novo técnico do Sport, Fábio Matias já está no CT rubro-negro O Sport oficializou nesta terça-feira a contratação do técnico Fábio Matias. O treinador, que assinou contrato de um ano, já está trabalhando com o elenco no CT José de Andrade Médicis. + ✅Clique…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/22/sport-anuncia-a-contratacao-do-tecnico-fabio-matias.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:07:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
