@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-23T14:17:14.320040Z",
+ "generated_at": "2026-12-23T14:22:19.609583Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4e3148a8d64058ce",
+   "title": "Botafogo anuncia Pezzolano como técnico",
+   "summary": "O Botafogo anunciou a contratação de Paulo Pezzolano como técnico. + ✅Clique aqui para seguir o canal ge Botafogo no WhatsApp 🗞️ Leia mais notícias do Botafogo 🎧 Ouça o podcast ge Botafogo 🎧 Assista: tudo sobre o Botafogo no ge, na Globo e no sportv",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/botafogo-anuncia-pezzolano-como-tecnico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "2f5a52e39281c270",
    "title": "Fabinho se manifesta sobre rebaixamento do Inter: \"Menor folha dos grandes\"",
@@ -2637,23 +2654,6 @@
    ],
    "club_labels": {
     "amazonas": "Amazonas"
-   }
-  },
-  {
-   "id": "e2eb5a3101aafacd",
-   "title": "Fluminense abre votação para escolher ídolos que serão homenageados no museu do clube",
-   "summary": "Fred leva banho de água gelada durante comemoração de título do sub-20 do Fluminense O Fluminense abriu votação para seus sócios-torcedores escolherem dez ídolos do clube para serem homenageados no museu oficial, na sede tricolor, em Laranjeiras. O projeto…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/fluminense-abre-votacao-para-escolher-idolos-que-serao-homenageados-no-museu-do-clube.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:14:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
