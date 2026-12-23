@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-23T14:07:15.360110Z",
+ "generated_at": "2026-12-23T14:12:17.398602Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2f5a52e39281c270",
+   "title": "Fabinho se manifesta sobre rebaixamento do Inter: \"Menor folha dos grandes\"",
+   "summary": "Anatomia da Queda: o rombo financeiro colaborou com o rebaixamento? O executivo Fabinho Soldado se manifestou pela primeira vez sobre o rebaixamento do Inter. O dirigente colorado lamentou a queda para a Série B e afirmou que o clube gaúcho tinha a menor…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/fabinho-se-manifesta-sobre-rebaixamento-do-inter-menor-folha-dos-grandes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T14:10:35Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "5752f017835d1cb5",
    "title": "Botafogo-SP anuncia rescisão de contrato com volante Matheus Sales",
@@ -47,7 +66,7 @@
   {
    "id": "c2a8a55847ce8da3",
    "title": "Palmeiras trará atacante da Tanzânia para período de testes no início de 2027; saiba detalhes",
-   "summary": "O Palmeiras receberá Juma Abushiri no início de 2027 para um período de testes. O atacante de 18 anos, nascido na Tanzânia, recebeu visto para viajar ao Brasil e deve chegar em fevereiro. + Siga o ge Palmeiras no WhatsApp Abushiri chamou a atenção de Douglas…",
+   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras receberá Juma Abushiri no início de 2027 para um período de testes. O atacante de 18 anos, nascido na Tanzânia, recebeu visto para viajar ao Brasil e deve…",
    "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-trara-atacante-da-tanzania-para-periodo-de-testes-no-inicio-de-2027-saiba-detalhes.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2635,25 +2654,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "c8648bb2d6d500d7",
-   "title": "Reforços badalados do CSA, Edinho e Jonatan Gómez são apresentados oficialmente",
-   "summary": "Edinho e Jonatan Gómez são apresentados pelo CSA O CSA apresentou nesta terça-feira os dois reforços mais badalados para a temporada 2027. Na sala de imprensa do CT Gustavo Paiva, o meia Jonatan Gómez e o atacante Edinho falaram novamente como jogadores do…",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/22/reforcos-badalados-do-csa-edinho-e-jonatan-gomez-sao-apresentados-oficialmente.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-22T19:14:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
    }
   },
   {
