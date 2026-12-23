@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T01:50:27.498933Z",
+ "generated_at": "2026-12-23T03:05:24.670332Z",
  "timezone": "America/Sao_Paulo",
- "count": 131,
+ "count": 130,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2450,21 +2450,6 @@
    "module": "mercado",
    "categories": [
     "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "62542f03cb15e609",
-   "title": "É exagero midiático considerar campeão mundial o vencedor da Copa Intercontinental?",
-   "summary": "Tostão definiu como \"exagero midiático\" afirmar que o vencedor da Copa Intercontinental é campeão do mundo. Leia mais (12/17/2026 - 23h05)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/e-exagero-midiatico-considerar-o-vencedor-da-copa-intercontinental-campeao-mundial.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-18T02:05:00Z",
-   "module": "ultimas",
-   "categories": [
-    "mundial"
    ],
    "clubs": [],
    "club_labels": {}
