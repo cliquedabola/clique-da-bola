@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-24T16:42:30.087355Z",
+ "generated_at": "2026-12-24T16:47:14.408771Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8be8b9b94565be8f",
+   "title": "Fifa condena Botafogo-PB a pagar R$ 106 mil por dívida com Robles; clube pode sofrer transfer ban",
+   "summary": "Botafogo-PB goleia o Atlético-PE no primeiro jogo-treino visando 2027 A Fifa condenou o Botafogo-PB a pagar R$ 106 mil ao zagueiro Andrés Robles, que passou pelo clube em 2025. A decisão foi publicada nesta terça-feira (22) pela Câmara de Resolução de…",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/24/fifa-condena-botafogo-pb-a-pagar-r-106-mil-por-divida-com-robles-clube-pode-sofrer-transfer-ban.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:42:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
+  {
+   "id": "5447e91509908235",
+   "title": "Patrick Ramos mira título pelo Campinense e projeta duelo contra Treze: “O mais importante”",
+   "summary": "Atletas do Campinense comentam o que desejam ganhar neste Natal O Campinense está em sua segunda semana de pré-temporada de 2027 e, durante os trabalhos, os torcedores vão conhecer quem defenderá o clube no próximo ano. O nome da vez foi Patrick Ramos, que…",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/24/patrick-ramos-mira-titulo-pelo-campinense-e-projeta-duelo-contra-treze-o-mais-importante.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:41:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "treze",
+    "campinense"
+   ],
+   "club_labels": {
+    "treze": "Treze",
+    "campinense": "Campinense"
+   }
+  },
   {
    "id": "92985da8d25318d9",
    "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
@@ -2626,27 +2666,6 @@
    }
   },
   {
-   "id": "eb8ebb908595e42b",
-   "title": "Grêmio negocia saída de Ronald para o Fortaleza",
-   "summary": "Veja como foi a chegada de Ronald no Fortaleza O Grêmio negocia a permanência de Ronald no Fortaleza. O volante de 23 anos estava emprestado até o final desta temporada, e o clube cearense manifestou interesse em seguir com o atleta em 2027. O jogador pode…",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/23/gremio-negocia-saida-de-ronald-para-o-fortaleza.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:43:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "fortaleza"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2693,21 +2712,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
