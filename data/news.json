@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T18:52:17.340342Z",
+ "generated_at": "2026-12-24T18:57:12.541278Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c8352c9cb736fcdd",
+   "title": "Mendes avalia 2026 da Ferroviária e projeta maior uso da base no ano que vem",
+   "summary": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara Após encerrar a temporada 2026 sem troféus, o técnico Leonardo Mendes avaliou o desempenho da equipe feminina da Ferroviária. O ano do clube terminou no último domingo, com o…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/24/mendes-avalia-2026-da-ferroviaria-e-projeta-maior-uso-da-base-no-ano-que-vem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:51:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "08c7db24e18b848b",
    "title": "Cruzeiro-PB divulga projeto de novo CT em Cruz do Espírito Santo; confira imagens",
@@ -2634,23 +2653,6 @@
    "club_labels": {
     "santos": "Santos",
     "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "d74828c4b4b49bcd",
-   "title": "Flamengo-PI goleia Tiradentes sub-20 no primeiro amistoso preparatório da pré-temporada",
-   "summary": "Flamengo-PI 5 x 0 Tiradentes-PI I Gols l Amistoso O Flamengo-PI goleou o Tiradentes sub-20 por 5 a 0, na tarde desta quarta-feira, no campo do CFAP, localizado na zona sul de Teresina, no primeiro amistoso preparatório do clube piauiense para a temporada de…",
-   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/23/flamengo-pi-goleia-tiradentes-sub-20-no-primeiro-amistoso-preparatorio-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:55:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo-pi"
-   ],
-   "club_labels": {
-    "flamengo-pi": "Flamengo-PI"
    }
   },
   {
