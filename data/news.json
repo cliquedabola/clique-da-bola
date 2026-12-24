@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-24T13:02:16.545583Z",
+ "generated_at": "2026-12-24T13:07:15.524841Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dccc6826b26a3b99",
+   "title": "Cruzeiro-PB empata contra América-RN em 1º teste de olho no retorno à elite do Paraibano",
+   "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB Nessa quarta-feira (23), o Cruzeiro-PB visitou o América-RN para encarar seu primeiro teste de olho no retorno à elite do futebol paraibano após um hiato de 13 anos longe da primeira divisão do…",
+   "link": "https://ge.globo.com/pb/futebol/times/cruzeiro-pb/noticia/2026/12/24/cruzeiro-pb-empata-contra-america-rn-em-1o-teste-de-olho-no-retorno-a-elite-do-paraibano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:01:51Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "america-rn",
+    "cruzeiro-pb"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "america-rn": "América-RN",
+    "cruzeiro-pb": "Cruzeiro-PB"
+   }
+  },
+  {
+   "id": "a3fb65064b0773bf",
+   "title": "Acesso, elenco, clássicos e mais: veja cinco desafios de Pezzolano no Botafogo",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O Botafogo tem um treinador para 2027. Paulo Pezzolano foi o escolhido para comandar o clube carioca no próximo ano. O ge lista alguns desafios que o uruguaio de 43 anos…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/acesso-elenco-classicos-e-mais-veja-cinco-desafios-de-pezzolano-no-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "fbb10848baea998d",
    "title": "Athletico faz proposta pelo volante Lucas Rodrigues e aguarda definição entre Goiás e Vasco",
@@ -1334,6 +1374,23 @@
    }
   },
   {
+   "id": "cd477f81ab325778",
+   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
+   "summary": "Dirigente teve papel importante na reconstrução do Corinthians após o rebaixamento e estava internado para tratar uma pneumonia",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-23T22:29:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
    "id": "a7dbee8f11f82d71",
    "title": "América-RN empata com Cruzeiro-PB em jogo-treino",
    "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o…",
@@ -1345,11 +1402,13 @@
    "categories": [],
    "clubs": [
     "cruzeiro",
-    "america-rn"
+    "america-rn",
+    "cruzeiro-pb"
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro",
-    "america-rn": "América-RN"
+    "america-rn": "América-RN",
+    "cruzeiro-pb": "Cruzeiro-PB"
    }
   },
   {
@@ -1565,25 +1624,6 @@
     "botafogo": "Botafogo",
     "vitoria": "Vitória",
     "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "e2c659fcd8088bb3",
-   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Luis Paulo Rosenberg, ex-vice-presidente e ex-diretor de marketing do Corinthians, morreu nesta quarta-feira, aos 82 anos, em São Paulo. O dirigente estava internado tratando de uma pneumonia. +…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:28:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2665,42 +2705,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
