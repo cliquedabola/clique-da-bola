@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T17:27:13.778107Z",
+ "generated_at": "2026-12-24T17:32:14.625216Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "84242746619cd925",
+   "title": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã",
+   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã 24 de dezembro é dia de... Maracanã! Pelo menos foi assim em 1950, ano de inauguração do estádio, quando Botafogo e Fluminense duelaram horas antes das ceias dos…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/futebol-na-vespera-de-natal-botafogo-e-fluminense-protagonizaram-ceia-no-ano-de-inauguracao-do-maracana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:27:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "93fcb15a99bbabec",
    "title": "Ingressos para Flamengo x Portuguesa-RJ em Manaus custam até R$ 1,5 mil",
@@ -19,6 +38,29 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "924e9db3af39018b",
+   "title": "Samuel Xavier pede para sair do Fluminense; Botafogo avança",
+   "summary": "Lateral perdeu espaço no elenco tricolor e negocia saída; Botafogo se aproxima para empréstimo, com Vitória também na disputa",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/samuel-xavier-pede-para-sair-do-fluminense-botafogo-avanca/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T17:10:44Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2625,46 +2667,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "ef8af25da3b8cb37",
-   "title": "Botafogo-PB perde para QFC em jogo-treino com lei do ex",
-   "summary": "Igor Maduro foca em recuperação para jogar pelo Botafogo-PB O Botafogo-PB foi derrotado pelo QFC por 2 a 1, em jogo-treino realizado nesta quarta-feira (23), na Maravilha do Contorno, em João Pessoa. O confronto marcou o segundo teste do Belo na preparação…",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/23/botafogo-pb-perde-qfc-jogo-treino-com-lei-do-ex.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:06:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB"
-   }
-  },
-  {
-   "id": "ea2e89ef21c46a89",
-   "title": "Coruripe vence o Sergipe em amistoso; veja gols e escalações",
-   "summary": "Veja os gols do Coruripe na vitória contra o Sergipe, em amistoso 2026 O Coruripe voltou a enfrentar o Sergipe em mais um amistoso da pré-temporada 2027. Após o empate sem gols na última semana, no Estádio Gerson Amaral, o Hulk derrotou os sergipanos nesta…",
-   "link": "https://ge.globo.com/al/futebol/times/coruripe/noticia/2026/12/23/coruripe-vence-o-sergipe-em-amistoso-veja-gols-e-escalacoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:03:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "sergipe",
-    "coruripe"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "sergipe": "Sergipe",
-    "coruripe": "Coruripe"
-   }
   },
   {
    "id": "be503741cec34aaf",
