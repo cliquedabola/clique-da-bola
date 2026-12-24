@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:32:14.625216Z",
+ "generated_at": "2026-12-24T17:34:24.029173Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2654,21 +2654,6 @@
    }
   },
   {
-   "id": "3a1e554aabef7d02",
-   "title": "Arena das Dunas passa a dar nome ao Campeonato Potiguar 2027",
-   "summary": "Arena das Dunas adquire direitos do nome do Campeonato Potiguar Salve Run/Divulgação O Campeonato Potiguar terá um novo nome em 2027. A Arena das Dunas fechou parceria com a Federação Norte-rio-grandense de Futebol (FNF) e passa a dar nome à competição. O…",
-   "link": "https://ge.globo.com/rn/blogs/augustox/post/2026/12/23/arena-das-dunas-passa-a-dar-nome-ao-campeonato-potiguar-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:19:38Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2715,6 +2700,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
