@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T11:52:16.618674Z",
+ "generated_at": "2026-12-24T11:57:26.540906Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c50a6f494c27822d",
+   "title": "Sousa sofre virada para o Potiguar-RN e perde 1º amistoso da pré-temporada de 2027",
+   "summary": "Encontro lembra título Paraibano de 1994 conquistado pelo Sousa Nessa quarta-feira (23), o Sousa visitou o Potiguar-RN no Estádio Piozão, em Major Sales, no Rio Grande do Norte, para realizar o primeiro amistoso da pré-temporada de 2027. A equipe comandada…",
+   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/24/sousa-sofre-virada-para-o-potiguar-rn-e-perde-1o-amistoso-da-pre-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T11:52:25Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sousa"
+   ],
+   "club_labels": {
+    "sousa": "Sousa"
+   }
+  },
   {
    "id": "ef25cc5d8f4e4ae2",
    "title": "Testoni destaca competitividade interna e evolução do Atlético-PI na pré-temporada",
@@ -2409,10 +2428,12 @@
     "mercado"
    ],
    "clubs": [
-    "sport"
+    "sport",
+    "sousa"
    ],
    "club_labels": {
-    "sport": "Sport"
+    "sport": "Sport",
+    "sousa": "Sousa"
    }
   },
   {
@@ -2593,63 +2614,6 @@
    }
   },
   {
-   "id": "ea51f4bdded7e42a",
-   "title": "Briosa contrata goleiro do Santos FC por empréstimo e anuncia mais três reforços para a temporada",
-   "summary": "Portuguesa Santista se apresenta no Estádio Ulrico Mursa e se prepara para 2027 A Portuguesa Santista chegou a 21 reforços para a disputa do Campeonato Paulista da Série A2 de 2027. Os últimos quatro nomes anunciados pela Briosa foram o goleiro João…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/portuguesa-santista/noticia/2026/12/23/briosa-contrata-goleiro-do-santos-fc-por-emprestimo-e-anuncia-mais-tres-reforcos-para-a-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:34:41Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "portuguesa-santista"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "portuguesa-santista": "Portuguesa Santista"
-   }
-  },
-  {
-   "id": "ce369f6b3e06e3df",
-   "title": "Conmebol divulga premiação de R$ 193 milhões ao Palmeiras por título da Libertadores",
-   "summary": "Palmeiras comemora o tetra na Libertadores A Conmebol divulgou os valores finais das premiações pelas competições de 2026. Entre elas, a do Palmeiras, que receberá US$ 34,27 milhões pela campanha de campeão da Libertadores. Ou seja, cerca de R$ 193,8 milhões…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/conmebol-divulga-premiacao-de-r-193-milhoes-ao-palmeiras-por-titulo-da-libertadores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:33:05Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "edf4e64e9e26a1bf",
-   "title": "Atlético-PI goleia o Teresina por 5 a 1 em segundo amistoso entre as equipes na pré-temporada",
-   "summary": "Jerson Testoni avalia desempenho do Atlético-PI nos amistosos de pré-temporada O Atlético-PI goleou o Teresina por 5 a 1 na manhã desta quarta-feira, no campo da Universidade Federal do Piauí (UFPI), na zona Leste de Teresina. Foi o segundo jogo-teste entre…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/23/atletico-pi-goleia-o-teresina-por-5-a-1-em-segundo-amistoso-entre-as-equipes-na-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:32:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2698,6 +2662,40 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
