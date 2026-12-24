@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-24T18:47:23.641626Z",
+ "generated_at": "2026-12-24T18:52:17.340342Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "08c7db24e18b848b",
+   "title": "Cruzeiro-PB divulga projeto de novo CT em Cruz do Espírito Santo; confira imagens",
+   "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O Cruzeiro-PB divulgou, nesta quinta-feira (24), detalhes do projeto de seu novo centro de treinamento, que será construído na Zona Rural de Cruz do Espírito Santo. As obras já foram iniciadas, e a…",
+   "link": "https://ge.globo.com/pb/futebol/times/cruzeiro-pb/noticia/2026/12/24/cruzeiro-pb-divulga-projeto-de-novo-ct-em-cruz-do-espirito-santo-confira-imagens.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:45:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "america-rn",
+    "cruzeiro-pb",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "america-rn": "América-RN",
+    "cruzeiro-pb": "Cruzeiro-PB",
+    "espirito-santo": "Espirito Santo"
+   }
+  },
   {
    "id": "68d913f8e6184e54",
    "title": "Atuações: dois atacantes e um lateral viram protagonistas em jogo-treino do CSA",
@@ -2677,21 +2700,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
