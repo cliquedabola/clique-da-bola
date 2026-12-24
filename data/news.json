@@ -1,9 +1,41 @@
 {
- "generated_at": "2026-12-24T11:57:26.540906Z",
+ "generated_at": "2026-12-24T12:02:16.064684Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4fae8b4252f249cb",
+   "title": "Tocantinópolis joga a Copa do Brasil pela oitava vez e iguala recorde do Palmas; veja números",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 Atual campeão estadual, o Tocantinópolis iniciará a sua trajetória na Copa do Brasil de 2027 diretamente na segunda fase da competição, com data-base agendada para o dia 27 de janeiro. Ao entrar em campo…",
+   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/24/tocantinopolis-joga-a-copa-do-brasil-pela-oitava-vez-e-iguala-recorde-do-palmas-veja-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:00:00Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "98e7a080bcc9be67",
+   "title": "Pode não parecer, mas o Botafogo fez uma boa escolha com Pezzolano",
+   "summary": "Paulo Pezzolano assume o comando do Botafogo para 2027 Talvez soe estranho para o torcedor: o Botafogo, para sair da Série B, contratou um treinador que fracassou justamente na missão de evitar que outro clube parasse lá. Mas a equação não é tão simples.…",
+   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/24/pode-nao-parecer-mas-o-botafogo-fez-uma-boa-escolha-com-pezzolano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "c50a6f494c27822d",
    "title": "Sousa sofre virada para o Potiguar-RN e perde 1º amistoso da pré-temporada de 2027",
@@ -2662,40 +2694,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
