@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-24T13:27:13.214260Z",
+ "generated_at": "2026-12-24T13:32:33.920903Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T13:32:34.026249Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "65c8002c61e3a199",
+   "title": "Sergipe perde para o Coruripe em amistoso de pré-temporada no João Hora",
+   "summary": "O Sergipe foi derrotado pelo Coruripe por 2 a 1, na tarde desta quarta-feira (23), em amistoso realizado no Estádio João Hora de Oliveira, em Aracaju. A partida fez parte da preparação colorada para a temporada 2027. Márcio e Reina marcaram para a equipe…",
+   "link": "https://ge.globo.com/se/noticia/2026/12/24/sergipe-perde-para-o-coruripe-em-amistoso-de-pre-temporada-no-joao-hora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:28:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sergipe",
+    "coruripe"
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe",
+    "coruripe": "Coruripe"
+   }
+  },
   {
    "id": "ffb6f4e10650565b",
    "title": "Goiás tem 10 dias úteis para quitar dívida com o CRB sob pena de transfer ban",
@@ -2549,107 +2585,6 @@
    }
   },
   {
-   "id": "9d2ea2793aabe3b1",
-   "title": "Fluminense renova contrato de Patrícia Sochor, artilheira da equipe em 2026",
-   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras O Fluminense anunciou a renovação do contrato de Patrícia Sochor, atacante de 32 anos que foi a artilheira da equipe na temporada. O contrato foi renovado por dois anos e, agora…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/fluminense-renova-contrato-de-patricia-sochor-artilheira-da-equipe-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:13:51Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "fluminense"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "4b92157f3d7bc0e1",
-   "title": "Bragantino Feminino renova com mais três jogadoras para a temporada 2027",
-   "summary": "O Red Bull Bragantino anunciou nesta quarta-feira, 23, as renovações de contrato com a goleira Manu, a lateral-direita Tamires e a volante Marzia. As três atletas prorrogaram o vínculo por mais uma temporada, até o fim de 2027. Lateral-direita Tamires, do…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/23/bragantino-feminino-renova-com-mais-tres-jogadoras-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:10:49Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "bragantino"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "a199581e00d9e461",
-   "title": "Santos avança por renovações de Arthur e Philippe Coutinho",
-   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar O Santos avançou nas negociações para as renovações contratuais do volante Arthur e do meia Philippe Coutinho. Os jogadores devem ficar no clube por pelo menos mais uma temporada…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-avanca-por-renovacoes-de-arthur-e-philippe-coutinho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:08:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "91aa1ad717026b90",
-   "title": "Recopa Paraibana 2027 entre Botafogo-PB e Treze será disputada no Almeidão",
-   "summary": "Botafogo-PB e Treze disputam 1ª taça de 2027 na Recopa Paraibana O Botafogo-PB será o mandante da Recopa Paraibana 2027. O sorteio foi realizado na tarde desta quarta-feira (23), na sede da Federação Paraibana de Futebol (FPF-PB), em João Pessoa, e definiu…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/23/recopa-paraibana-2027-entre-botafogo-pb-e-treze-sera-disputada-no-almeidao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:48:45Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "125fb589a435b975",
-   "title": "Sport encaminha saída de Juan Alano, e executivo confirma negociação salarial com Sobral",
-   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O meia Juan Alano está de saída do Sport. A informação foi confirmada nesta quarta-feira pelo executivo de futebol Guilherme Sousa, durante…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/23/sport-encaminha-saida-de-juan-alano-e-executivo-confirma-negociacao-salarial-com-sobral.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:47:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "sousa"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "sousa": "Sousa"
-   }
-  },
-  {
    "id": "19724e75ce389b2d",
    "title": "Corinthians: um ano inútil e que poderia ser trágico",
    "summary": "O ano do Corinthians termina péssimo, mas poderia terminar catastrófico, não fossem dois remendos contratuais com André e Yuri Alberto para salvar um prejuízo de quase R$ 200 milhões. Esportivamente, nada de relevante foi feito. O clube apenas escapou do…",
@@ -2667,25 +2602,6 @@
    }
   },
   {
-   "id": "f7a4886560acdde7",
-   "title": "Cristiano Ronaldo marca 992º gol e sai sentindo dores na coxa esquerda",
-   "summary": "Cristiano Ronaldo marca o gol 992 e sai mancando na final da Supercopa Saudita Cristiano Ronaldo marcou o 992º gol da carreira, nesta quarta-feira, na vitória do Al-Nassr sobre o Al-Ahli, na final da Supercopa Saudita. Logo na sequência, o astro precisou sair…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/noticia/2026/12/23/cristiano-ronaldo-marca-992o-gol-e-sai-sentindo-dores-na-coxa-esquerda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:44:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba",
-    "vitoria"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba",
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2699,6 +2615,76 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "b5a32a22028ec728",
+   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
