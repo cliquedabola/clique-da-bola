@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-24T17:02:14.537635Z",
+ "generated_at": "2026-12-24T17:07:15.086300Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b6cc0d3e93444fdd",
+   "title": "São Paulo avança por zagueiros Kanu e Patrick para 2027; saiba detalhes",
+   "summary": "Tricolor fortalece sistema defensivo com nomes do Bahia e Novorizontino; Rafael Toloi e Arboleda podem sair",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-zagueiros-kanu-e-patrick-para-2027-saiba-detalhes/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T17:00:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "bahia",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia",
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "d095200d02bbb9ef",
+   "title": "Técnico do Avaí elogia pré-temporada e comenta busca por reforços",
+   "summary": "Avaí apresenta os primeiros reforços para 2027 O Avaí fechou a primeira semana de pré-temporada com foco na estreia do Campeonato Catarinense. Sob comando do técnico Bernardo Franco, o Leão da Ilha já anunciou 12 contratações e tem o primeiro compromisso…",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/24/tecnico-do-avai-elogia-pre-temporada-e-comenta-busca-por-reforcos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "avai"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "9be6ae17fefd3199",
    "title": "Ex-Corinthians, Gabriel Pereira renova até 2030 com o Al-Rayyan, do Catar",
@@ -2624,44 +2666,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "eb610b42dc7667ea",
-   "title": "Veja os destaques do esporte no Diário TV 1ª Edição desta quarta-feira, 23 de dezembro",
-   "summary": "Com novo técnico, IAC se prepara para a Copinha 2027 Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina Ecus e União Suzano conhecem tabela básica da Série A4 Mogi Basquete encara o União Corinthians fora de casa pelo NBB + Leia…",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/23/veja-os-destaques-do-esporte-no-diario-tv-1a-edicao-desta-quarta-feira-23-de-dezembro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:57:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "ecus"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "ecus": "Ecus"
-   }
-  },
-  {
-   "id": "dbac02d86994aec8",
-   "title": "Patrick destaca preparação do Moto Club para 2027: \"Estamos trabalhando forte\"",
-   "summary": "Moto Club vence time sub-20 do São José em jogo-treino de pré-temporada O Moto Club está na terceira semana de pré-temporada visando as competições de 2027. Neste domingo, o Papão do Norte disputa seu segundo amistoso preparatório, contra o Luminense, no CT…",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/23/patrick-destaca-preparacao-do-moto-club-para-2027-estamos-trabalhando-forte.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "moto-club",
-    "luminense"
-   ],
-   "club_labels": {
-    "moto-club": "Moto Club",
-    "luminense": "Luminense"
-   }
   },
   {
    "id": "be503741cec34aaf",
