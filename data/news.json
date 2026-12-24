@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T01:32:14.288274Z",
+ "generated_at": "2026-12-24T01:37:13.668201Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "88069fdff126337a",
+   "title": "NBB: Yago Mateus brilha, e Flamengo vence Pinheiros na Arena Niterói",
+   "summary": "O Flamengo não tomou conhecimento do Pinheiros nesta quarta em partida válida pelo Novo Basquete Brasil (NBB). Com grande atuação de Yago Mateus, autor de 27 pontos, o Rubro-Negro bateu o rival por 94 a 73. Este foi o segundo jogo seguido do time da Gávea na…",
+   "link": "https://ge.globo.com/basquete/nbb/noticia/2026/12/23/nbb-yago-mateus-brilha-e-flamengo-vence-pinheiros-na-arena-niteroi.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T01:30:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "30c652400f1c1955",
    "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
@@ -2650,25 +2667,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
