@@ -1,24 +1,9 @@
 {
- "generated_at": "2026-12-24T02:47:13.455647Z",
+ "generated_at": "2026-12-24T02:52:29.781386Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T02:53:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
   {
    "id": "5e4441853c589e1e",
    "title": "Lucas tem reunião marcada para ficar no São Paulo",
@@ -185,6 +170,64 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:29.953472Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "eb0413443d4cad16",
+   "title": "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027",
+   "summary": "São Paulo tem conversas adiantadas com o Bahia para contratar o zagueiro Kanu",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17672959/sao-paulo-muda-alvo-defesa-aproxima-acerto-com-kanu-do-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:29.951880Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "bfcb15c6239a152e",
+   "title": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Depois de dias de espera, a Fifa finalmente retirou os seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro, o que levaria…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T02:43:25Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
    }
   },
   {
@@ -2547,46 +2590,6 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "bbd9901e98a6f7ad",
-   "title": "João Pedro, Gerson e mais: veja quanto o Fluminense arrecadou com mecanismo de solidariedade em 2026",
-   "summary": "A negociação envolvendo a saída de Richarlison, do Tottenham, para o Trabzonspor-TUR, vai render frutos ao Fluminense por conta do mecanismo de solidariedade da FIFA, já que o atleta teve parte de sua formação feita no clube. Esse, porém, não é o único…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/23/joao-pedro-gerson-e-mais-veja-quanto-o-fluminense-arrecadou-com-mecanismo-de-solidariedade-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:10:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "37611e6f41de8b57",
-   "title": "Sport confirma sondagem do São Paulo por Barletta e explica por que negócio travou",
-   "summary": "Executivo do Sport confirma procura do São Paulo por Barletta O executivo de futebol do Sport, Guilherme Sousa, confirmou, nesta quarta-feira, que o São Paulo realizou uma sondagem pela contratação do atacante Chrystian Barletta, mas não avançou nas…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/sport-confirma-sondagem-do-sao-paulo-por-barletta-e-explica-por-que-negocio-travou.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:08:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
    }
   },
   {
