@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T21:57:15.032070Z",
+ "generated_at": "2026-12-24T22:02:17.044345Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e98a789a72f6ed09",
+   "title": "Grêmio acerta a contratação de centroavante João Klauss",
+   "summary": "Grêmio negocia contratação de João Klauss, do Los Angeles Galaxy O Grêmio acertou a contratação de João Klauss. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e reforça o ataque gremista. Além de Klauss, o Tricolor também tem…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:56:08Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "ebff0d166c5f7492",
    "title": "“Sem dancinha”: Jair Ventura revela pedido inusitado de Abel Braga no Inter",
@@ -2688,21 +2707,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
