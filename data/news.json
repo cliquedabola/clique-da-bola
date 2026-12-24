@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T13:57:13.658601Z",
+ "generated_at": "2026-12-24T14:02:15.244240Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4a4185aa6f805930",
+   "title": "Luxemburgo compara Ronaldinho a Pelé: “Não chegou porque não quis”",
+   "summary": "Dupla trabalhou junta em duas passagens, somando Copa América e Campeonato Carioca; treinador fez a afirmação em entrevista",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/luxemburgo-compara-ronaldinho-a-pele-nao-chegou-porque-nao-quis/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T13:49:53Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "f6876db85c1504b3",
    "title": "Retrospectiva 2026: Novorizontino faz história com vice do Paulistão, título da Série B e novo nome",
@@ -45,7 +64,7 @@
   },
   {
    "id": "7c2955bef515f3e9",
-   "title": "Ex-Palmeiras e Botafogo, Victor Luis não renova com o Mirassol e fica livre no mercado",
+   "title": "Victor Luis não renova com o Mirassol e fica livre no mercado",
    "summary": "Lista de jogadores que atuaram por Mirassol e Novorizontino reforça rivalidade regional O lateral-esquerdo Victor Luis se despediu do Mirassol na noite desta quarta-feira, por meio de uma publicação nas redes sociais. O defensor não renovou seu contrato e…",
    "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/24/ex-palmeiras-e-botafogo-victor-luis-nao-renova-com-o-mirassol-e-fica-livre-no-mercado.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2643,23 +2662,6 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-23T18:18:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "67984216debb6ac7",
-   "title": "Anatomia da queda: as dificuldades do Inter com os CTs e a degradação da estrutura",
-   "summary": "Anatomia da Queda: elenco desequilibrado e maus resultados em campo O Beira-Rio é um dos maiores orgulhos do torcedor colorado. Inaugurado em 1969 e reformado para a Copa do Mundo de 2014, o estádio representa a grandeza de um clube que, 10 anos depois do…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/anatomia-da-queda-as-dificuldades-do-inter-com-a-degradacao-da-estrutura-e-os-cts.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:17:22Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
