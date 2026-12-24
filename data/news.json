@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-24T18:02:17.741719Z",
+ "generated_at": "2026-12-24T18:07:32.305980Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "278568b6cb7c2370",
+   "title": "Votuporanguense vence Misto-MS em amistoso com quase 40°C de sensação térmica",
+   "summary": "Votuporanguense monta elenco para buscar acesso na Série A2 do Paulista em janeiro O Votuporanguense venceu o Misto-MS por 3 a 0 na manhã desta quinta-feira, em Álvares Florence, no último amistoso da equipe antes do Natal. Fernandinho marcou duas vezes…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/votuporanguense/noticia/2026/12/24/votuporanguense-vence-misto-ms-em-amistoso-com-quase-40c-de-sensacao-termica.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:02:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "votuporanguense"
+   ],
+   "club_labels": {
+    "votuporanguense": "Votuporanguense"
+   }
+  },
+  {
+   "id": "0e58bc2d9465f2f4",
+   "title": "Amazonas recebe 17º transfer ban da Fifa e amplia recorde entre clubes brasileiros",
+   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão É, torcedor da Onça, o Natal não será tranquilo. Apenas seis dias depois de receber o 16º transfer ban da Fifa, o Amazonas foi notificado nesta quarta-feira (23) com uma nova punição e chegou…",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/24/amazonas-recebe-17o-transfer-ban-da-fifa-e-amplia-recorde-entre-clubes-brasileiros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:59:43Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "amazonas"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
+  },
   {
    "id": "bbbabf33ab84645a",
    "title": "Anatomia da queda: os caminhos para a reconstrução do Inter",
@@ -2600,69 +2636,6 @@
    }
   },
   {
-   "id": "eb9d6f2c94beaaa9",
-   "title": "Grêmio sofrerá transfer ban se não pagar dívidas por Wagner Leonardo e com Willian; entenda",
-   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) comunicou, nesta quarta-feira, que poderá aplicar transfer ban ao Grêmio em função de denúncias de atrasos de…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/gremio-sofrera-transfer-ban-se-nao-pagar-credores-apos-denuncias-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:56:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "82a8f1041ec1dcd6",
-   "title": "Atlético-PI anuncia goleira Michelle Lopes, ex-Botafogo, para a temporada 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a goleira Michelle Lopes, de 37 anos, para a temporada de 2027. A atleta foi o quarto reforço contratado para integrar a equipe que vai disputar o…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/23/atletico-pi-anuncia-goleira-michelle-lopes-ex-botafogo-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:54:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "2ff7ec97c56061a1",
-   "title": "Vitória é notificado pela ANRESF e tem dez dias para evitar transfer ban",
-   "summary": "Em entrevista exclusiva, Marinho se declara ao Vitória A Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF) notificou o Vitória por uma dívida com o Críciuma e deu dez dias para o Rubro-Negro regularizar a pendência. Caso o prazo não seja…",
-   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/23/vitoria-e-notificado-pela-anresf-e-tem-dez-dias-para-evitar-transfer-ban.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:48:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "criciuma"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "criciuma": "Criciúma"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2709,6 +2682,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
