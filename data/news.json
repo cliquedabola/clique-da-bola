@@ -1,9 +1,262 @@
 {
- "generated_at": "2026-12-24T07:02:16.096190Z",
+ "generated_at": "2026-12-24T07:07:27.709392Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "32ad077c07d5b769",
+   "title": "Vale tudo? \"Lei de Gil\" completa duas décadas, e repórter revela o que gerou revolta em entrevista",
+   "summary": "Lembra da Lei de Gil? Amaral Júnior conta os bastidores da histórica entrevista Dois de abril de 2006. Em meio a uma história rica de conquistas nacionais e internacionais, o torcedor do Cruzeiro provavelmente não liga a data às mais importantes do clube. Mas…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/24/vale-tudo-lei-de-gil-completa-duas-decadas-e-reporter-revela-o-que-gerou-revolta-em-entrevista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "a95260deddead5b9",
+   "title": "Do Azerbaijão à Rússia: onde estão os atletas envolvidos na compra de Yuri Alberto pelo Corinthians",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira A compra de Yuri Alberto pelo Corinthians junto ao Zenit no início de 2023 envolveu jogadores que hoje atuam em diferentes partes do mundo, do Azerbaijão à Rússia. + Siga o…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/do-azerbaijao-a-russia-onde-estao-os-atletas-envolvidos-na-compra-de-yuri-alberto-pelo-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "b7d071f4a9942c76",
+   "title": "Botafogo tem quatro propostas por Danilo, que mantém o Palmeiras como prioridade; veja valores",
+   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Além da oferta do Palmeiras, o Botafogo tem outras três propostas por Danilo. O clube ainda avalia as condições e aguarda outras possibilidades pensando em uma venda na casa…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-quatro-propostas-por-danilo-que-mantem-o-palmeiras-como-prioridade-veja-valores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "bdc0d7ae2fd54095",
+   "title": "Presente de Natal? Palmeiras planeja até três contratações para 2027",
+   "summary": "Palmeiras quer até três contratações para 2027; veja detalhes O Palmeiras se prepara para 2027 com poucas mudanças no elenco, mantendo as principais peças, mas trabalha no mercado por duas ou até três contratações para a próxima temporada. Um reforço está…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/presente-de-natal-palmeiras-planeja-ate-tres-contratacoes-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "c67b8bea3538fbbd",
+   "title": "Santa Cruz investe em tecnologia e imersão no CT para largar à frente dos rivais em 2027",
+   "summary": "Santa Cruz anuncia a contratação do atacante Renan Henrique Primeiro clube entre os três grandes da capital a se reapresentar na pré-temporada, o Santa Cruz usa dois \"trunfos\" para fazer valer em 2027, na prática, a vantagem pelo retorno antecipado às…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/24/santa-cruz-investe-em-tecnologia-e-imersao-no-ct-para-largar-a-frente-dos-rivais-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "6e53f4ca8234a68d",
+   "title": "Coritiba: saiba como está a reforma do gramado do Couto Pereira para 2027",
+   "summary": "Josué fala pela primeira vez após renovar com o Coritiba O Coritiba aproveitou o período de pré-temporada para ampliar a manutenção habitual do gramado e fazer o replantio de boa parte do piso do Couto Pereira. O trabalho começou em dezembro e seguirá até o…",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/24/coritiba-saiba-como-esta-a-reforma-do-gramado-do-couto-pereira-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "cca8fe98d65df3b3",
+   "title": "São Paulo prioriza tempo de jogo, e Tete disputará a Copinha em 2027",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 Tete abrirá o ano no São Paulo jogando no time sub-20 que estreia na Copinha no dia 4 de janeiro, às 19h, contra o Quixadá, do Ceará. O jovem de 19 anos fez parte do elenco profissional do…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/24/sao-paulo-prioriza-tempo-de-jogo-e-tete-disputara-a-copinha-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "ceara"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "1c817a51f7d7bdc8",
+   "title": "Jovens goleiros do Atlético-MG comentam relação com Everson e Delfim e revelam conselhos",
+   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North O Atlético-MG está bem servido de goleiros. Como titular, Everson é inquestionável na posição. Durante a temporada de 2026, Gabriel Delfim ganhou chances e superou as expectativas. Na base…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/jovens-goleiros-do-atletico-mg-comentam-relacao-com-everson-e-delfim-e-revelam-conselhos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "ebbe27d37229604c",
+   "title": "Aflitos será segundo estádio com mais jogos na 1ª fase do Estadual; Náutico garante bom gramado",
+   "summary": "Confira as últimas novidades de Sport e Náutico na Central do Mercado O estádio dos Aflitos será o segundo mais utilizado na primeira fase do Campeonato Pernambucano de 2027, com nove partidas. Atrás apenas do estreante Cláudio Correia, em Araçoiaba, que…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/24/aflitos-sera-segundo-estadio-com-mais-jogos-na-1a-fase-do-estadual-nautico-garante-bom-gramado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport",
+    "nautico",
+    "central"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "41b4dd916ff435cb",
+   "title": "Moacir Júnior abre bastidores da reconstrução do América-MG e projeta temporada de 2027",
+   "summary": "Novo diretor de futebol do América Diego Hydalgo comentou as expectativas para a temporada Com 66,7% de aproveitamento em seis partidas e quatro vitórias consecutivas na reta final da Série B de 2026, Moacir Júnior terá a missão de reconduzir o América-MG à…",
+   "link": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/24/moacir-junior-abre-bastidores-da-reconstrucao-do-america-mg-e-projeta-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "america-mg"
+   ],
+   "club_labels": {
+    "america-mg": "América-MG"
+   }
+  },
+  {
+   "id": "be4cda016705d40e",
+   "title": "Veja quanto o Santos precisa quitar em dívidas para poder registrar eventuais novas contratações",
+   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar O Santos tem uma série de problemas judiciais para resolver até janeiro e assim registrar eventuais novas contratações. Somadas, essas dívidas passam de R$ 35,3 milhões. São…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/24/veja-quanto-o-santos-precisa-quitar-em-dividas-para-poder-registrar-eventuais-novas-contratacoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "f9ed6a9c30de0564",
+   "title": "Novo técnico defende contratação de Rafael Thyere pelo Sport: \"Memória positiva dele\"",
+   "summary": "Técnico Fábio Matias comenta contratação de Rafael Thyere pelo Sport Primeira contratação do Sport para 2027, o retorno do zagueiro Rafael Thyere foi marcado por muitas criticas dos torcedores nas redes sociais. Principalmente pela última temporada do…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/24/novo-tecnico-defende-contratacao-de-rafael-thyere-pelo-sport-memoria-positiva-dele.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "5b622c01b9d40589",
+   "title": "Botafogo-PB acerta empréstimo do atacante Andrey Quintino, do Santos",
+   "summary": "Igor Maduro foca em recuperação para jogar pelo Botafogo-PB O Botafogo-PB acertou com mais um reforço para temporada de 2027. Trata-se do atacante Andrey Quintino, de 24 anos, que pertence ao Santos e chega no Belo por empréstimo até o final da Série C do…",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/24/botafogo-pb-acerta-emprestimo-do-atacante-andrey-quintino-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
   {
    "id": "30c652400f1c1955",
    "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
@@ -2353,252 +2606,6 @@
    ],
    "club_labels": {
     "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "b098f069ee42083a",
-   "title": "Ídolo do Real Madrid se “rende” a Gabriel Veneno, do Atlético-MG, e faz convite: “Pago”",
-   "summary": "O ex-jogador do Real Madrid, hoje técnico do North, se impressionou com o atacante de 17 anos em jogo-treino em BH",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/idolo-do-real-madrid-se-rende-a-gabriel-veneno-do-atletico-mg-e-faz-convite-pago/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T16:55:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "dbebd4dd8f09fe61",
-   "title": "Corinthians oficializa saída de Iris Sesso do comando do futebol feminino",
-   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians formalizou nesta quarta-feira a saída de Iris Sesso do cargo de diretora do futebol feminino. Em nota divulgada à imprensa, o clube do Parque São Jorge agradeceu…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-oficializa-saida-de-iris-sesso-do-comando-do-futebol-feminino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:54:33Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "corinthians",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "a3cf2b16e0f34c32",
-   "title": "Míchel Salgado elogia Atlético e Arena MRV: “Tão lindo”",
-   "summary": "Ex-Real Madrid, Míchel Salgado esteve na Arena MRV para jogo-treino do North contra o Atlético",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/michel-salgado-elogia-atletico-e-arena-mrv-tao-lindo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T16:48:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "27c81b0e867db035",
-   "title": "São Paulo libera Maik para time da Ucrânia; clube mantém porcentagem",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo liberou o lateral-direito Maik para acertar com o Karpaty, da Ucrânia. O jogador de 21 anos estava emprestado ao Dukla, da Eslováquia, que ainda precisa dar o aval para que o…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-libera-maik-para-time-da-ucrania-clube-mantem-porcentagem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:42:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Botafogo anuncia Paulo Pezzolano como técnico para 2027. Time da Turquia entra na disputa por Gui…",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:29:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "31c8e04b8e465216",
-   "title": "Roberto Fonseca comenta chegada de ex-Santos e avalia pré-temporada do Mixto",
-   "summary": "De volta a MT, Roberto Fonseca vai comandar o Mixto em 2027 Com quatro competições em 2027, o Mixto trabalha na preparação do elenco para um ano de calendário cheio. O técnico Roberto Fonseca acompanha a evolução dos jogadores durante a pré-temporada e vê…",
-   "link": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/noticia/2026/12/23/roberto-fonseca-comenta-chegada-de-ex-santos-e-avalia-pre-temporada-do-mixto.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:26:38Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "e87937c488264b5a",
-   "title": "Cria do Vasco, Riquelme mira retomada na carreira no CRB para voltar a jogar depois de dois anos",
-   "summary": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César O lateral Riquelme foi anunciado como reforço do CRB nesta semana e mira o novo desafio como uma chance de retomada na carreira para voltar a atuar depois de dois anos. Cria do…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/cria-do-vasco-riquelme-mira-retomada-na-carreira-no-crb-para-voltar-a-jogar-depois-de-dois-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:02:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "crb"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "da8671e88ecc9bfd",
-   "title": "Kaio Jorge, Jonathan Jesus, Arroyo… Dono do Cruzeiro revela se atletas têm proposta",
-   "summary": "Gabigol volta para o Cruzeiro? Entenda os planos do clube para o atacante O fim de temporada do Cruzeiro valorizou alguns jogadores. A reação do time no segundo turno do Campeonato Brasileiro - a equipe terminou em terceiro lugar - deixou atletas na mira do…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/23/kaio-jorge-jonathan-jesus-arroyo-dono-do-cruzeiro-revela-se-atletas-tem-proposta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:59:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "3f90c98c2a66577b",
-   "title": "Partidas do Campeonato Cearense sofrem alterações de horário e data; veja",
-   "summary": "Quais contratações o torcedor cearense quer nesse fim de ano? A Federação Cearense de Futebol (FCF) informou, nesta quarta-feira (23), que nove partidas do Campeonato Cearense de 2027 sofreram alterações de horário. Um dos confrontos também teve a data…",
-   "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/23/partidas-do-campeonato-cearense-sofrem-alteracoes-de-horario-e-data-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:58:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "287f6c0704004f41",
-   "title": "Brusque anuncia a contratação do zagueiro Léo Gobo, ex-Ypiranga",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O zagueiro Léo Gobo, ex-Ypiranga, é o novo reforço do Brusque para 2027. O jogador disputou a Série C nesta temporada e chega para jogar o Catarinense e Brasileiro pelo Quadricolor. + Brusque 2027…",
-   "link": "https://ge.globo.com/sc/futebol/times/brusque/noticia/2026/12/23/brusque-anuncia-a-contratacao-do-zagueiro-leo-gobo-ex-ypiranga.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:54:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "brusque",
-    "central"
-   ],
-   "club_labels": {
-    "brusque": "Brusque",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "5d56b51412240558",
-   "title": "CSA vence o Sporting por 2 a 0 em jogo-treino; veja os gols",
-   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting De olho na próxima temporada, o CSA venceu o primeiro teste contra uma equipe profissional. Jogando no CT Gustavo Paiva, o Azulão superou o Sporting, caçulinha do Campeonato Alagoano…",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/23/csa-vence-o-sporting-por-2-a-0-em-jogo-treino-veja-os-gols.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:54:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "7e74e30fc8221fce",
-   "title": "Amapaense Nilso Júnior vai integrar as categorias de base do Vasco",
-   "summary": "Nilso Júnior foi artilheiro na Iberleague jogando pela equipe da Talentus Redes sociais O futebol amapaense terá mais um representante nas categorias de base de um dos principais clubes do país. O jovem Nilso Júnior, de 12 anos, vai integrar a base do Vasco…",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/23/amapaense-nilso-junior-vai-integrar-as-categorias-de-base-do-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:50:12Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "dacfa614d049eb92",
-   "title": "Vila Nova paga 14º salário a funcionários como prêmio pelo acesso à Série A",
-   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O Vila Nova pagou o 14º salário a funcionários dos setores operacional e das categorias de base como forma de premiação pela conquista do acesso à Série A do Campeonato…",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/23/vila-nova-paga-14o-salario-a-funcionarios-como-premio-pelo-acesso-a-serie-a.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:45:47Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "vila-nova",
-    "central"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova",
-    "central": "Central"
    }
   },
   {
