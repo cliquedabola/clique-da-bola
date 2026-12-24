@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-24T15:37:14.327648Z",
+ "generated_at": "2026-12-24T15:42:14.765033Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "435e01d545773fc8",
+   "title": "Veja todos os campeões do futebol potiguar em 2026",
+   "summary": "ABC 1 (2) x (4) 1 América-RN | Melhores momentos | Final Campeonato Potiguar 2026 América-RN, Potyguar Seridoense, Palmeira, QFC, Santa Cruz de Natal e Fábrica de Craques foram os campeões das competições oficiais promovidas pela Federação Norte-rio-grandense…",
+   "link": "https://ge.globo.com/rn/futebol/campeonato-potiguar/noticia/2026/12/24/veja-todos-os-campeoes-do-futebol-potiguar-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:39:38Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "abc",
+    "america-rn",
+    "santa-cruz-rn"
+   ],
+   "club_labels": {
+    "abc": "ABC",
+    "america-rn": "América-RN",
+    "santa-cruz-rn": "Santa Cruz-RN"
+   }
+  },
   {
    "id": "44a657d248025688",
    "title": "Sergipe abre venda de ingressos para amistoso de pré-temporada contra a Seleção da Barra dos Coqueiros",
@@ -2645,23 +2668,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2bb01cd8f01b9957",
-   "title": "Elenco do Bragantino realiza treinos remotos durante festas do fim de ano",
-   "summary": "Bragantino renova contrato do técnico Vagner Mancini O elenco do Red Bull Bragantino realizou na manhã desta quarta-feira, 23, o último treino do ano no centro de treinamento do clube. A partir desta quinta-feira, 24, os atletas realizarão atividades remotas…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/23/elenco-do-bragantino-realiza-treinos-remotos-durante-festas-do-fim-de-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:51:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bragantino"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino"
-   }
   },
   {
    "id": "be503741cec34aaf",
