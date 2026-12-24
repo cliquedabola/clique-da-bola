@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:12:16.112457Z",
+ "generated_at": "2026-12-24T10:17:27.878876Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2611,61 +2611,6 @@
    }
   },
   {
-   "id": "82b6b9c00738fadb",
-   "title": "Ex-galático do Real Madrid elogia joia do Atlético-MG e brinca sobre contratação: \"Pago um dinheiro\"",
-   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North Ex-galático do Real Madrid e atualmente técnico do North Esporte, Michel Salgado não mediu elogios ao atacante Gabriel Veneno, do Atlético-MG, autor de gol no empate entre os times em…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/ex-galatico-do-real-madrid-elogia-joia-do-atletico-mg-e-brinca-sobre-contratacao-pago-um-dinheiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:10:03Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "907d731cea90eed4",
-   "title": "Athletico empata jogo-treino de olho no Paranaense 2027; veja quem marcou e quem jogou",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O time de aspirantes do Athletico empatou jogo-treino com o Patriotas em 1 a 1 nesta quarta-feira, no CT do Caju, em preparação para o Campeonato Paranaense 2027. O atacante Kauê Sestrem…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/athletico-empata-jogo-treino-de-olho-no-paranaense-2027-veja-quem-marcou-e-quem-jogou.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:58:04Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "5466291f94db6111",
-   "title": "Lateral volta ao Brasil depois de oito anos para atuar pelo Guarani",
-   "summary": "'Do auge à incerteza': o passado e o presente do Guarani O lateral-direito Ruan Teixeira é a sexta contratação anunciada pelo Guarani para 2027. O acordo com o clube campineiro marca o retorno do jogador ao Brasil depois de oito anos atuando no exterior. +…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/23/lateral-volta-ao-brasil-depois-de-oito-anos-para-atuar-pelo-guarani.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T16:55:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2697,6 +2642,57 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
