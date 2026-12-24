@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T15:07:15.481810Z",
+ "generated_at": "2026-12-24T15:12:14.359979Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "be8c42a5fa1604aa",
+   "title": "José Boto rasga elogios a Leila Pereira e dispara: “Fecha os ouvidos para torcida, imprensa e ainda executa”",
+   "summary": "José Boto, que atuou no Flamengo, concedeu entrevista em Portugal e analisou a gestão da presidente do Palmeiras",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/jose-boto-rasga-elogios-a-leila-pereira-e-dispara-fecha-os-ouvidos-para-torcida-imprensa-e-ainda-executa/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T15:07:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "2eeb8e9b30909c27",
+   "title": "Ecus anuncia dois reforços e promove dupla da base para a disputa da Série A4 de 2027",
+   "summary": "Ecus e União Suzano conhecem tabela básica da Série A4 O Ecus confirmou mais quatro nomes para o elenco que será comandado pelo técnico Adriano Rodrigues, que vai disputar o Campeonato Paulista da Série A4 de 2027. O clube acertou as contratações do meia…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/times/ecus/noticia/2026/12/24/ecus-anuncia-dois-reforcos-e-promove-dupla-da-base-para-a-disputa-da-serie-a4-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:07:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ecus"
+   ],
+   "club_labels": {
+    "ecus": "Ecus"
+   }
+  },
   {
    "id": "b34f2674082751fd",
    "title": "Reforços e finanças: dono do Cruzeiro detalha dificuldades para 2027",
@@ -2140,10 +2178,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "corinthians"
+    "corinthians",
+    "ecus"
    ],
    "club_labels": {
-    "corinthians": "Corinthians"
+    "corinthians": "Corinthians",
+    "ecus": "Ecus"
    }
   },
   {
@@ -2613,38 +2653,6 @@
     "flamengo": "Flamengo",
     "gremio": "Grêmio",
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "df354efe7f86e964",
-   "title": "Paulista Série A2 2027: veja datas, horários e onde assistir aos jogos",
-   "summary": "FPF divulga tabela básica da Série A2 do Campeonato Paulista de 2027 A Federação Paulista de Futebol (FPF) divulgou na tarde desta quarta-feira, 23, a tabela detalhada do Campeonato Paulista da Série A2 de 2027. A competição começa 15 de janeiro, com a…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/paulista-serie-a2/noticia/2026/12/23/paulista-serie-a2-2027-veja-datas-horarios-e-onde-assistir-aos-jogos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:12:37Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "f3b5ca22553f7485",
-   "title": "Goleiro do Operário-PR, Elias sofre lesão em treino e precisa passar por cirurgia",
-   "summary": "Operário-PR derruba setor do estádio Germano Krüger O goleiro Elias, do Operário-PR, vai perder o começo da temporada 2027. O jogador sofreu lesão no ombro esquerdo após um choque durante o treinamento da equipe no último domingo e precisou passar por…",
-   "link": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/12/23/goleiro-do-operario-pr-elias-sofre-lesao-em-treino-e-precisa-passar-por-cirurgia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:09:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "operario-pr"
-   ],
-   "club_labels": {
-    "operario-pr": "Operário-PR"
    }
   },
   {

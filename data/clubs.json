@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 111,
+ "count": 112,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -336,6 +336,14 @@
    "name": "Desportiva Ferroviaria",
    "aliases": [
     "desportiva ferroviaria"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
+  },
+  "ecus": {
+   "name": "Ecus",
+   "aliases": [
+    "ecus"
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-24"
