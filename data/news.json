@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T12:32:16.818645Z",
+ "generated_at": "2026-12-24T12:37:32.363131Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d7836398a37ad744",
+   "title": "IAPE e Araioses/Olímpia fazem final em jogo único, com possibilidade de pênaltis; veja todas as regras",
+   "summary": "A temporada do futebol maranhense terá mais uma decisão de título. IAPE e Araioses/Olímpia se enfrentam pela Super Copa dos Campeões FMF 2026, competição que reúne os vencedores das Séries A e B do Campeonato Maranhense. O confronto será disputado em jogo…",
+   "link": "https://ge.globo.com/ma/futebol/times/iape/noticia/2026/12/24/iape-e-araioses-fazem-final-em-jogo-unico-com-possibilidade-de-penaltis-veja-todas-as-regras.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:30:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "iape"
+   ],
+   "club_labels": {
+    "iape": "Iape"
+   }
+  },
   {
    "id": "317e9119dd3b4f2c",
    "title": "Serra Branca vence Maguary-PE por 2 a 1 em 1º jogo-treino da pré-temporada de 2027",
@@ -2591,99 +2608,6 @@
    }
   },
   {
-   "id": "11378bd6638c7fc6",
-   "title": "Presidente do Figueirense SAF pede desligamento nesta quarta-feira",
-   "summary": "Como é a proposta para compra da SAF do Figueirense Eduardo Mafra, presidente do Conselho de Administração da SAF do Figueirense, pediu desligamento do cargo nesta quarta-feira. Ele alegou questões pessoais e familiares para tomar a decisão. Em mensagem…",
-   "link": "https://ge.globo.com/sc/futebol/times/figueirense/noticia/2026/12/23/presidente-do-figueirense-saf-pede-desligamento-nesta-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:43:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "figueirense"
-   ],
-   "club_labels": {
-    "figueirense": "Figueirense"
-   }
-  },
-  {
-   "id": "0256fc392d6b4611",
-   "title": "Confira todos os campeões estaduais do futebol feminino de 2026",
-   "summary": "Faz a festa! Atlético-PI vence o Piripiri por 3 a 2 e fatura o Piauiense A temporada de 2026 dos estaduais do futebol feminino chegou ao fim, com o Baré faturando o título do Campeonato Rondoniense Feminino neste ano, sobre o GAS na decisão, por 4 a 1. Ao…",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/23/confira-todos-os-campeoes-estaduais-do-futebol-feminino-de-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:43:23Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "0216da5d94dada0d",
-   "title": "Lei do Ex define jogo-treino entre Guarani e Inter de Limeira",
-   "summary": "'Do auge à incerteza': o passado e o presente do Guarani Guarani e Inter de Limeira disputaram um jogo-treino nesta quarta-feira, no Brinco de Ouro. O resultado final terminou 1 a 0 para a Inter, com gol do meia Isaque, fazendo valer a Lei do Ex, já que o…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/23/lei-do-ex-define-jogo-treino-entre-guarani-e-inter-de-limeira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:40:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "guarani",
-    "inter-de-limeira"
-   ],
-   "club_labels": {
-    "guarani": "Guarani",
-    "inter-de-limeira": "Inter de Limeira"
-   }
-  },
-  {
-   "id": "029e8e711efc3b04",
-   "title": "Tottenham e clube italiano entram na disputa por Arthur Dias; Al Hilal tem proposta recusada",
-   "summary": "O Tottenham voltou para a disputa para contratar Arthur Dias nesta janela de transferências. O clube inglês acirra a disputa com o Newcastle e tem a concorrência ainda de um gigante italiano que prometeu apresentar proposta em breve. O Al Hilal, da Arábia…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/23/tottenham-e-clube-italiano-entram-na-disputa-por-arthur-dias-al-hilal-tem-proposta-recusada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:39:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "22eb25d1f54f205f",
-   "title": "Maria Clara Pacheco entra na lista da Forbes Under 30 após temporada histórica no taekwondo",
-   "summary": "Maria Clara Pacheco conquista oitavo título do ano no Taekwondo Aos 20 anos, a brasileira Maria Clara Pacheco, de São Vicente, no litoral de São Paulo, ganhou mais um reconhecimento importante na carreira. A atleta de taekwondo foi incluída na lista Forbes…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/taekwondo/noticia/2026/12/23/maria-clara-pacheco-entra-na-lista-da-forbes-under-30-apos-temporada-historica-no-taekwondo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:39:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2697,6 +2621,76 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "b5a32a22028ec728",
+   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
