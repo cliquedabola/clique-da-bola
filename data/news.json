@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:22:17.376225Z",
+ "generated_at": "2026-12-24T11:27:21.817773Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2613,46 +2613,6 @@
    }
   },
   {
-   "id": "5d41184518d29e82",
-   "title": "Atlético-PI anuncia meia Ramona Martínez, ex-Libertad, para a temporada de 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a meio-campista Ramona Martínez, de 30 anos, para a temporada de 2027. A atleta foi o terceiro reforço contratado para integrar a equipe que vai…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/23/atletico-pi-anuncia-meia-ramona-martinez-ex-libertad-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:25:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "9ce47d34d30b2486",
-   "title": "Santos formaliza proposta por Jacy; Coritiba avalia e aguarda resposta sobre renovação",
-   "summary": "Santos faz proposta oficial por Jacy O Coritiba recebeu nesta quarta-feira a proposta oficial sinalizada pelo Santos pelo zagueiro Jacy. O jogador tem sido alvo do time paulista, que formalizou o interesse. Depois de Neymar ligar para o zagueiro, foi a vez do…",
-   "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/23/santos-formaliza-proposta-por-jacy-coritiba-avalia-e-aguarda-resposta-sobre-renovacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:12:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "coritiba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "coritiba": "Coritiba"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2701,6 +2661,40 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
