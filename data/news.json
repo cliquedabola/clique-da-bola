@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T12:22:16.390451Z",
+ "generated_at": "2026-12-24T12:27:13.590752Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "317e9119dd3b4f2c",
+   "title": "Serra Branca vence Maguary-PE por 2 a 1 em 1º jogo-treino da pré-temporada de 2027",
+   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca recebeu, nessa quarta-feira (23), no CT Erasmo Alves Ribeiro, o Maguary-PE para realizar seu primeiro jogo-treino da pré-temporada de 2027. Ao fim da partida, melhor para o Carcará do…",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/24/serra-branca-vence-maguary-pe-por-2-a-1-em-1o-jogo-treino-da-pre-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:23:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "serra-branca",
+    "maguary"
+   ],
+   "club_labels": {
+    "serra-branca": "Serra Branca",
+    "maguary": "Maguary"
+   }
+  },
   {
    "id": "c8382bc3f0c189f6",
    "title": "Maguary perde para o Serra Branca em jogo-treino na Paraíba",
@@ -2662,27 +2681,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "520a479477f8af66",
-   "title": "Decisão confirma saída de Goiana e vai mudar de cidade pela décima vez",
-   "summary": "AB Esporte: Central e Maguary fazem amistosos de pré-temporada e marcam novos compromissos O clube mais nômade do futebol pernambucano vai mudar de sede mais uma vez. O Decisão, que esteve em Goiana em 2026, emitiu um comunicado em que confirma a saída da…",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/noticia/2026/12/23/decisao-confirma-saida-de-goiana-e-vai-mudar-de-cidade-pela-decima-vez.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:34:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "central",
-    "maguary"
-   ],
-   "club_labels": {
-    "central": "Central",
-    "maguary": "Maguary"
    }
   },
   {
