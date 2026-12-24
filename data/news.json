@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T19:02:15.493693Z",
+ "generated_at": "2026-12-24T19:07:14.881004Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5acbc7ba39f98151",
+   "title": "Veja os destaques do esporte no Diário TV 1ª Edição desta quinta-feira, 24 de dezembro",
+   "summary": "Everton Ribeiro visita crianças de projeto social em Santa Isabel Suzano vence São José e assume o sexto lugar da Superliga Masculina Mogi atropela União Corinthians com placar centenário pelo NBB + Leia outras notícias do esporte do Alto Tietê",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/24/veja-os-destaques-do-esporte-no-diario-tv-1a-edicao-desta-quinta-feira-24-de-dezembro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T19:01:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "188e3ff00b00d5a3",
    "title": "Reforço do Grêmio, Bruno Rodrigues posta foto de vermelho, se desculpa e muda cor para azul",
@@ -2636,23 +2653,6 @@
     "flamengo": "Flamengo",
     "vasco": "Vasco",
     "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "7f131e6c1342c485",
-   "title": "João Paulo Sanches descarta desespero em reformulação do Atlético-GO",
-   "summary": "De volta ao Atlético-GO, João Paulo Sanches foi apresentado oficialmente como o novo gerente de futebol do clube. Ao lado do técnico Ricardo Catalá, o dirigente detalhou que sua função será fazer a ponte entre a comissão técnica e o presidente Adson Batista…",
-   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/23/joao-paulo-sanches-descarta-desespero-em-reformulacao-do-atletico-go.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:58:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-go"
-   ],
-   "club_labels": {
-    "atletico-go": "Atlético-GO"
    }
   },
   {
