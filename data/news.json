@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T15:47:15.913960Z",
+ "generated_at": "2026-12-24T15:52:17.454089Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6b9adaead5d33187",
+   "title": "Grêmio acerta contratação de atacante Jajá, do Remo",
+   "summary": "Veja gol de Jajá pelo Remo contra o Botafogo O Grêmio acertou a contratação do atacante Jajá, que disputou a Série A pelo Remo. Clubes e o jogador concluem os últimos detalhes da negociação. Jajá será emprestado pelo Remo ao Grêmio até o final de 2027. O…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-contratacao-de-atacante-do-remo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:49:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "botafogo"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "f28a0d1a40adb324",
+   "title": "Natal em jejum: Independente vai para o 26º ano sem título e lidera espera no Amapazão",
+   "summary": "Torcida do Independente fazendo a festa no estádio Augusto Antunes Flávio Ribeiro/@clickesportiv0 O Amapazão 2027 terá oito clubes na disputa, mas nem todos chegam à competição com a mesma expectativa. Enquanto o Santos defende o título conquistado em 2026…",
+   "link": "https://ge.globo.com/ap/noticia/2026/12/24/natal-em-jejum-independente-vai-para-o-26o-ano-sem-titulo-e-lidera-espera-no-amapazao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:49:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "435e01d545773fc8",
    "title": "Veja todos os campeões do futebol potiguar em 2026",
@@ -85,7 +123,7 @@
   {
    "id": "1d882db50042cd70",
    "title": "As férias de Abel: técnico do Palmeiras corre com carro novo na pista de Lousada, em Portugal",
-   "summary": "De férias em Portugal, Abel Ferreira, técnico do Palmeiras, enfim desfrutou do novo carro correndo na pista do Circuito Internacional de Lousada, com direito ao kart cross e ao capacete personalizado. – Desfrutando das férias – escreveu o treinador, ao…",
+   "summary": "Abel Ferreira corre de kart cross em Portugal durante férias do Palmeiras De férias em Portugal, Abel Ferreira, técnico do Palmeiras, enfim desfrutou do novo carro correndo na pista do Circuito Internacional de Lousada, com direito ao kart cross e ao capacete…",
    "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/as-ferias-de-abel-tecnico-do-palmeiras-corre-com-carro-novo-na-pista-de-lousada-em-portugal.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2633,41 +2671,6 @@
    "club_labels": {
     "remo": "Remo"
    }
-  },
-  {
-   "id": "127eb12cf8482ec3",
-   "title": "Renan Pereira é reprovado em exames, e Campinense contrata novo goleiro para Paraibano 2027",
-   "summary": "Campinense contrata novo lateral-direito O Campinense sofreu uma baixa no elenco em meio à preparação visando ao Campeonato Paraibano 2027. O ge apurou que o goleiro Renan Pereira, anunciado no último dia 13, foi reprovado nos exames médicos e não seguirá na…",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/23/renan-pereira-e-reprovado-em-exames-e-campinense-contrata-novo-goleiro-para-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "campinense"
-   ],
-   "club_labels": {
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "d6080cbc3fef85a7",
-   "title": "Capitã da seleção brasileira de ginástica rítmica, Duda Arakaki é destaque em revista internacional",
-   "summary": "Carona do ge: capitã da seleção de ginástica rítmica, Duda Arakaki é a nova personagem A alagoana Duda Arakaki voltou a ser destaque no cenário nacional. Capitã da seleção brasileira de ginástica rítmica, ela foi uma dos seis esportistas brasileiros indicados…",
-   "link": "https://ge.globo.com/al/noticia/2026/12/23/capita-da-selecao-brasileira-de-ginastica-ritmica-duda-arakaki-e-destaque-em-revista-nacional.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:57:36Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
