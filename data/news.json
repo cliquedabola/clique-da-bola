@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-24T17:42:16.289663Z",
+ "generated_at": "2026-12-24T17:47:25.797085Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d6f81da21794a928",
+   "title": "Fortaleza anuncia Luciano Paciello, ex-Palmeiras, para o cargo de CEO",
+   "summary": "O Fortaleza de 2027 começou! Conheça o novo chefe do futebol: Marcelo Sant'ana Em mais uma novidade na reformulação para 2027, o Fortaleza anunciou, nesta quinta-feira (24), a contratação de Luciano Paciello para o cargo de CEO. O profissional, de 53 anos…",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/24/fortaleza-anuncia-luciano-paciello-ex-palmeiras-para-o-cargo-de-ceo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:44:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "fortaleza"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "4c04013eed0f6039",
+   "title": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
+   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha Cadu Santoro foi oficialmente anunciado como diretor de futebol do Atlético-MG nesta quinta-feira. Ele assume a função anteriormente ocupada por Paulo Bracks, demitido do Galo no dia 8 de…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:43:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "84242746619cd925",
    "title": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã",
@@ -2611,46 +2647,6 @@
    "club_labels": {
     "fortaleza": "Fortaleza",
     "criciuma": "Criciúma"
-   }
-  },
-  {
-   "id": "d9488260c6e3a838",
-   "title": "Botafogo-SP vence Sertãozinho em jogo-treino preparatório para 2027",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP derrotou o Sertãozinho por 3 a 0 em jogo-treino preparatório para a temporada 2027. Os gols da vitória tricolor foram marcados pelo atacante Derek, duas vezes, e o meio-campista Morelli. O teste foi…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/23/botafogo-sp-vence-sertaozinho-em-jogo-treino-preparatorio-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:32:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "vitoria",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vitoria": "Vitória",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "e2c659fcd8088bb3",
-   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Luis Paulo Rosenberg, ex-vice-presidente e ex-diretor de marketing do Corinthians, morreu nesta quarta-feira, aos 82 anos, em São Paulo. O dirigente estava internado tratando de uma pneumonia. +…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:28:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo"
    }
   },
   {
