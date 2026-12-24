@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 117,
+ "count": 118,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -711,6 +711,14 @@
     "portuguesa santista"
    ],
    "source": "cadastro"
+  },
+  "potiguar-de-mossoro": {
+   "name": "Potiguar de Mossoro",
+   "aliases": [
+    "potiguar de mossoro"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
   },
   "remo": {
    "name": "Remo",
