@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-24T18:32:16.365590Z",
+ "generated_at": "2026-12-24T18:37:25.941127Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0a66b96d262beb94",
+   "title": "Quem vai comandar seu time? Mato-grossense 2027 tem todos os técnicos definidos",
+   "summary": "Mato-grossense terá VAR a partir das quartas de final em 2027 Falta pouco para o início do Campeonato Mato-grossense de 2027. Os dez clubes participantes já definiram seus treinadores para a disputa da próxima temporada. Entre os nomes estão profissionais…",
+   "link": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/noticia/2026/12/24/quem-vai-comandar-seu-time-mato-grossense-2027-tem-todos-os-tecnicos-definidos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:32:59Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "1737e7db18446cc5",
    "title": "Castanhal lança novos uniformes e programa de sócio-torcedor para temporada de 2027",
@@ -2619,42 +2634,6 @@
    }
   },
   {
-   "id": "05cebb64f2bded30",
-   "title": "Vica conhece novo CT do ASA e se declara: \"Foi um clube que marcou minha carreira\"",
-   "summary": "Vica volta a Arapiraca e conhece novo CT do ASA O ASA recebeu uma visita ilustre nesta quarta-feira. Ex-técnico e ídolo do clube, Vica voltou a Arapiraca e foi conhecer a estrutura do CT Noel Alves. Pode onde anda? Técnico que marcou época no ASA, Vica pensa…",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/23/vica-conhece-novo-ct-do-asa-e-se-declara-foi-um-clube-que-marcou-minha-carreira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:25:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "asa"
-   ],
-   "club_labels": {
-    "asa": "ASA"
-   }
-  },
-  {
-   "id": "08f572842a060bb8",
-   "title": "Santos renova com Arthur",
-   "summary": "Veja anúncio da renovação de contrato de Arthur com o Santos O Santos anunciou nesta quarta-feira a renovação do contrato do volante Arthur por mais duas temporadas. O jogador agora tem vínculo com o clube até o fim de 2028. Ele é considerado uma peça-chave…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/santos-renova-com-arthur.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:15:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2701,6 +2680,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
