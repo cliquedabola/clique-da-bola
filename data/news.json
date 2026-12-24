@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-24T18:27:23.192386Z",
+ "generated_at": "2026-12-24T18:32:16.365590Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1737e7db18446cc5",
+   "title": "Castanhal lança novos uniformes e programa de sócio-torcedor para temporada de 2027",
+   "summary": "Com jogador de seleção, Castanhal se prepara para o Parazão 2027 O Castanhal apresentou oficialmente, na noite da última quarta-feira, dia 23, os seus novos uniformes e o programa de sócio-torcedor para a temporada de 2027. O Japiim terá um ano histórico e de…",
+   "link": "https://ge.globo.com/pa/futebol/times/castanhal/noticia/2026/12/24/castanhal-lanca-novos-uniformes-e-programa-de-socio-torcedor-para-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:31:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "castanhal"
+   ],
+   "club_labels": {
+    "castanhal": "Castanhal"
+   }
+  },
+  {
+   "id": "75f13dc8b424cae6",
+   "title": "Veraldo deixa o River-PI durante a pré-temporada e acerta ida ao Nacional de Patos",
+   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí O atacante Veraldo deixou o River-PI durante a pré-temporada para o Campeonato Piauiense 2027 e acertou com o Nacional de Patos. O jogador recebeu uma proposta do clube…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/24/veraldo-deixa-o-river-pi-durante-a-pre-temporada-e-acerta-ida-ao-nacional-de-patos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:30:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "river-pi"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "river-pi": "River-PI"
+   }
+  },
   {
    "id": "c2c2a840559327eb",
    "title": "Concórdia anuncia dois reforços para a temporada",
@@ -2619,25 +2655,6 @@
    }
   },
   {
-   "id": "8f6a474e08a81fef",
-   "title": "Alvo antigo, Brey é apresentado e declara que sempre desejou atuar no Remo",
-   "summary": "Ítalo se apresenta no Remo Alvo antigo do Remo, o lateral-esquerdo Patrick Brey foi apresentado oficialmente nesta quarta-feira, dia 23, e revelou que foi sondado pelo clube há cerca de três anos, mais precisamente no início da temporada de 2024. Finalmente…",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/alvo-antigo-brey-e-apresentado-e-declara-que-sempre-desejou-atuar-no-remo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:10:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "remo"
-   ],
-   "club_labels": {
-    "remo": "Remo"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2684,21 +2701,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
