@@ -1,9 +1,83 @@
 {
- "generated_at": "2026-12-24T16:37:15.147127Z",
+ "generated_at": "2026-12-24T16:42:30.087355Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "92985da8d25318d9",
+   "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas de acordo com a União, salários e 13º",
+   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians recebeu R$ 40 milhões da XP e pagou salários, segunda parcela do 13º salário e prestações atrasadas da transação tributária nesta quinta-feira. + Siga o canal ge…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:35:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "central"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga TUDO em tempo real",
+   "summary": "Siga tudo das transferências do futebol brasileiro e mundial na janela que abre em janeiro",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T16:35:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d41e2672108ce499",
+   "title": "Palmeiras fecha detalhes para vender promessa ao Bragantino e anunciar novo atacante até segunda-feira",
+   "summary": "Lucas Barbosa chega ao Palmeiras, enquanto Erick Belé vai para o Red Bull Bragantino",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17673938/palmeiras-detalhes-vender-erick-bele-ao-red-bull-bragantino-e-anunciar-lucas-barbosa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T16:35:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "bragantino"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino"
+   }
+  },
+  {
+   "id": "31253a267821be25",
+   "title": "Entenda por que negociação entre Vasco e Goiás por Lucas Rodrigues se arrasta",
+   "summary": "Lucas Rodrigues, do Goiás, fez belo gol pela seleção sub-20 contra a Dinamarca O Vasco tem acordo avançado com Lucas Rodrigues, do Goiás, há praticamente duas semanas, mas até agora a operação não foi totalmente fechada. + Brenner recebe sondagens de clubes…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/24/entenda-por-que-negociacao-entre-vasco-e-goias-por-lucas-rodrigues-se-arrasta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:33:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "141a2bf239e06323",
    "title": "Vila Nova negocia contratação do lateral-direito Mailton, do São Paulo",
@@ -62,6 +136,19 @@
     "botafogo": "Botafogo",
     "fluminense": "Fluminense"
    }
+  },
+  {
+   "id": "9005c0eb864a43f1",
+   "title": "ESPN escolhe presentes de Natal para o seu clube",
+   "summary": "Grandes clubes do futebol brasileiro vivem expectativa de novidades para a próxima temporada",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17673700/titulo-dinheiro-contrato-vitalicio-espn-escolhe-presentes-de-natal-para-os-12-grandes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T16:19:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "0508ad94878a6477",
@@ -410,21 +497,6 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga TUDO em tempo real",
-   "summary": "Siga tudo das transferências do futebol brasileiro e mundial na janela que abre em janeiro",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:51:51Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "9c6989268cf8a4a1",
@@ -2575,105 +2647,6 @@
    }
   },
   {
-   "id": "7f62ab536c3c59a9",
-   "title": "Ítalo veste a 9 do Remo e manda recado sobre gol no Re-Pa: \"Vou comemorar muito\"",
-   "summary": "Ítalo se apresenta no Remo Apresentado oficialmente na última terça-feira, dia 22, o atacante Ítalo Carvalho chega ao Remo após realizar a travessia, já que veio do maior rival, Paysandu. Camisa 9 do Leão Azul em 2027, o centroavante afirmou que está…",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/italo-veste-a-9-do-remo-e-manda-recado-sobre-gol-no-re-pa-vou-comemorar-muito.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:39:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "paysandu",
-    "remo"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu",
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "506009768f02fe4c",
-   "title": "Goiás oficializa a contratação do lateral Igor Cariús para a temporada 2027",
-   "summary": "Jean Lucas chega e assume a responsabilidade de usar a camisa 10 do Goiás O Goiás anunciou oficialmente a contratação do lateral Igor Cariús para reforçar o elenco esmeraldino na temporada de 2027. O jogador chega ao Verdão com contrato definitivo até o fim…",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/23/goias-oficializa-a-contratacao-do-lateral-igor-carius-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:29:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "goias"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "72402120fca942d7",
-   "title": "Corinthians paga vale-alimentação de Natal aos funcionários com cinco dias de atraso",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube O Corinthians pagou na tarde desta quarta-feira o vale-alimentação de Natal aos seus funcionários. O benefício, no valor de R$ 300 por pessoa, deveria ter sido pago na semana passada conforme acordo…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/corinthians-paga-vale-alimentacao-de-natal-aos-funcionarios-com-cinco-dias-de-atraso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:24:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "25d759bf8dea72be",
-   "title": "João Burse vê ABC em evolução e valoriza grupo: \"Mais do que um time, temos um elenco\"",
-   "summary": "João Burse avalia ABC após vitória sobre Santa Cruz de Natal João Burse avaliou de forma positiva a vitória do ABC por 6 a 1 sobre o Santa Cruz de Natal, nesta quarta-feira, no segundo amistoso da pré-temporada. O treinador destacou a importância de voltar a…",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/23/joao-burse-ve-abc-em-evolucao-e-valoriza-grupo-mais-do-que-um-time-temos-um-elenco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:22:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "abc",
-    "santa-cruz-rn"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "abc": "ABC",
-    "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "44833f64e98dad92",
-   "title": "Gestor da futura SAF do Comercial exalta campanha na Paulista Cup e projeta boa Copinha",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial Sócio da Alliance Football e futuro gestor da SAF do Comercial, Caian Oliveira valorizou o desempenho da equipe sub-20 do Leão do Norte na Paulista Cup. Mesmo após a derrota nos pênaltis por 4 a 2 para…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/23/gestor-da-futura-saf-do-comercial-exalta-campanha-na-paulista-cup-e-projeta-boa-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:18:50Z",
-   "module": "copas-estaduais",
-   "categories": [
-    "copas-estaduais",
-    "copinha",
-    "estaduais"
-   ],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2720,6 +2693,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
