@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T19:52:16.230471Z",
+ "generated_at": "2026-12-24T19:57:15.093152Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bd8193975db8edaa",
+   "title": "Atlético-MG anuncia Cadu Santoro como novo Diretor de Futebol",
+   "summary": "Cadu Santoro atuou durante uma década como Chefe de Scouting e Recrutamento da América Latina pelo Grupo City, dono do Bahia",
+   "link": "https://www.metropoles.com/esportes/atletico-mg-anuncia-cadu-santoro-como-novo-diretor-de-futebol",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-24T19:51:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg",
+    "bahia"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -2684,21 +2703,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
