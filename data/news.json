@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:07:31.590561Z",
+ "generated_at": "2026-12-24T14:12:16.075136Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -68,6 +68,46 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "dda483e1808d3317",
+   "title": "Operário-PR encaminha a contratação do goleiro Cássio Meneses, do América-MG",
+   "summary": "Operário-PR derruba setor do estádio Germano Krüger O Operário-PR encaminhou a contratação do goleiro Cássio Meneses, do América-MG. O jogador de 24 anos chega ao Fantasma por indicação do técnico Alberto Valentim, com quem trabalhou no time mineiro. Índio se…",
+   "link": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/12/24/operario-pr-encaminha-a-contratacao-do-goleiro-cassio-meneses-do-america-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:05:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "america-mg",
+    "operario-pr"
+   ],
+   "club_labels": {
+    "america-mg": "América-MG",
+    "operario-pr": "Operário-PR"
+   }
+  },
+  {
+   "id": "66d68dab7e45ce3f",
+   "title": "Guarani anuncia retorno de atacante e chega a sete contratações oficializadas para 2027",
+   "summary": "c 'Do auge à incerteza': o passado e o presente do Guarani O atacante Júnior Todinho está oficialmente de volta ao Brinco de Ouro para a terceira passagem pelo Guarani. É a sétima contratação anunciada pelo clube para 2027. + ✅Clique aqui para seguir o novo…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/24/guarani-anuncia-retorno-de-atacante-e-chega-a-sete-contratacoes-oficializadas-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:05:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
    }
   },
   {
@@ -2654,40 +2694,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
