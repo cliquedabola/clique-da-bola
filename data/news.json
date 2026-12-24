@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T14:47:15.886330Z",
+ "generated_at": "2026-12-24T14:52:14.217395Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "43abbe9d7aa0784d",
+   "title": "Fortaleza aprova alterações no Estatuto e na estrutura da SAF; veja o que muda",
+   "summary": "O Fortaleza de 2027 começou! Conheça o novo chefe do futebol: Marcelo Sant'ana Sócios torcedores do Fortaleza aprovaram, na noite de quarta-feira (23), proposta para alterar Estatuto Social e na SAF que administra o clube. As novas medidas, que foram votadas…",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/24/fortaleza-aprova-alteracoes-no-estatuto-e-na-estrutura-da-saf-veja-o-que-muda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:48:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "7b5c5abaaf662c1e",
+   "title": "Multicampeão com Neymar revela chapéu do Atlético-MG no Flamengo: “Loucura”",
+   "summary": "Ex-jogador, campeão com Neymar no Santos, revelou detalhes de como o Atlético-MG atravessou negócio com o Rubro-Negro",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/multicampeao-com-neymar-revela-chapeu-do-atletico-mg-no-flamengo-loucura/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T14:29:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "santos",
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "7d260aa5347caa5b",
    "title": "Ponte Preta apresenta novas camisas para 2027; veja fotos",
@@ -2620,44 +2658,6 @@
     "sport": "Sport",
     "nautico": "Náutico",
     "central": "Central"
-   }
-  },
-  {
-   "id": "dec836ff9a3b56a8",
-   "title": "ABC vence Santa Cruz de Natal em segundo amistoso da pré-temporada",
-   "summary": "ABC vence Santa Cruz de Natal em amistoso Guilherme Drovas/ABC O ABC venceu o Santa Cruz de Natal por 6 a 1 em jogo-treino realizado na manhã desta quarta-feira, no Estádio Frasqueirão, em Natal. As duas equipes se preparam para a estreia no Campeonato…",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/23/abc-vence-santa-cruz-de-natal-em-segundo-amistoso-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:59:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "abc",
-    "santa-cruz-rn"
-   ],
-   "club_labels": {
-    "abc": "ABC",
-    "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "5da96c6fc5ab6de0",
-   "title": "Técnico Fábio Matias justifica troca do CRB pelo Sport: \"Camisa muito pesada\"",
-   "summary": "Em entrevista pelo Sport, Fábio Matias comenta passagem no CRB Na apresentação oficial pelo Sport, o técnico Fábio Matias comentou a saída surpreendente do CRB. Primeiro, agradeceu a oportunidade de trabalhar no clube alagoano e destacou que assumiu a equipe…",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/23/tecnico-fabio-matias-justifica-troca-do-crb-pelo-sport-camisa-muito-pesada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:55:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "crb"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "crb": "CRB"
    }
   },
   {
