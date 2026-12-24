@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-24T11:32:16.668460Z",
+ "generated_at": "2026-12-24T11:37:13.974372Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3117d8079632e6e5",
+   "title": "Augusto Bauer passa por obras em setor que cedeu em jogo da Série C e deve ter novo naming rights",
+   "summary": "Polícia investiga falhas na arquibancada da Arena Simon O Augusto Bauer, em Brusque, será um dos palcos do Catarinense 2027. Sob gestão do Carlos Renaux, o local também é casa do Brusque, e passa por reformas em setor que cedeu e paralisou jogo da Série C…",
+   "link": "https://ge.globo.com/sc/futebol/campeonato-catarinense/noticia/2026/12/24/augusto-bauer-passa-por-obras-em-setor-que-cedeu-em-jogo-da-serie-c-e-deve-ter-novo-naming-rights.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T11:30:01Z",
+   "module": "brasileirao-c",
+   "categories": [
+    "brasileirao-c",
+    "estaduais"
+   ],
+   "clubs": [
+    "brusque"
+   ],
+   "club_labels": {
+    "brusque": "Brusque"
+   }
+  },
   {
    "id": "4fd8d3f2191a2afb",
    "title": "Retrospectiva 2026: Paraíba fez história com dois jogadores entre os titulares da Seleção na Copa",
@@ -2677,25 +2697,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
