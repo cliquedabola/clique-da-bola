@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T14:17:16.628185Z",
+ "generated_at": "2026-12-24T14:22:16.492369Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4e2868016fa8b0a5",
+   "title": "Ingresso para jogo do Flamengo no Kleber Andrade custará R$ 250 e time terá elenco principal",
+   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A torcida capixaba terá a oportunidade de acompanhar de perto o elenco principal do Flamengo em 2027. O clube confirmou que utilizará seus principais jogadores nas três primeiras rodadas…",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/24/ingresso-para-jogo-do-flamengo-no-kleber-andrade-custara-r-250-e-time-tera-elenco-principal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:18:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "b35c481869a84a86",
+   "title": "Grêmio Prudente contrata lateral-direito campeão da Série A2 de 2025",
+   "summary": "Grêmio Prudente contrata atacante Michael, de 20 anos, para a Série A3 O Grêmio Prudente anunciou a contratação do lateral-direito Lucas Cerqueira para a Série A3 do Campeonato Paulista. Aos 23 anos, o jogador chega ao Carcará credenciado pelo título da Série…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/24/gremio-prudente-contrata-lateral-direito-campeao-da-serie-a2-de-2025.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:16:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "gremio-prudente"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "gremio-prudente": "Gremio Prudente"
+   }
+  },
   {
    "id": "ec50119108bc48c5",
    "title": "Valorizado, Breno Bora recebe sondagens e pode deixar o Vila Nova",
@@ -2629,25 +2667,6 @@
    }
   },
   {
-   "id": "f103beca637f8afd",
-   "title": "Presidente do Guarani se manifesta pela primeira vez sobre silêncio desde o fim da Série C",
-   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C Passaram-se 116 dias desde a eliminação da Série C do Brasileiro até que o presidente do Guarani, Rômulo Amaro, se manifestasse publicamente. + ✅Clique aqui para seguir o novo…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/23/presidente-do-guarani-se-manifesta-pela-primeira-vez-sobre-silencio-desde-o-fim-da-serie-c.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:46:11Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
-  },
-  {
    "id": "19724e75ce389b2d",
    "title": "Corinthians: um ano inútil e que poderia ser trágico",
    "summary": "O ano do Corinthians termina péssimo, mas poderia terminar catastrófico, não fossem dois remendos contratuais com André e Yuri Alberto para salvar um prejuízo de quase R$ 200 milhões. Esportivamente, nada de relevante foi feito. O clube apenas escapou do…",
@@ -2678,25 +2697,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
