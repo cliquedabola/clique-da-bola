@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-24T21:17:14.114459Z",
+ "generated_at": "2026-12-24T21:22:14.497787Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3f1d951698e01a0e",
+   "title": "Cruzeiro-AL sofre goleada para time sergipano no primeiro teste para 2027",
+   "summary": "Meia do Cruzeiro-AL, Didira diz que vai surpreender críticos O Cruzeiro-AL foi goleado no primeiro teste para a temporada 2027. Jogando no Municipal, em Arapiraca, o Estrelado perdeu por 4 a 1 para o Guarany de Porto da Folha, de Sergipe, nessa quarta-feira…",
+   "link": "https://ge.globo.com/al/futebol/times/cruzeiro-al/noticia/2026/12/24/cruzeiro-al-sofre-goleada-para-time-sergipano-no-primeiro-teste-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:19:19Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "sergipe",
+    "cruzeiro-al"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "sergipe": "Sergipe",
+    "cruzeiro-al": "Cruzeiro-AL"
+   }
+  },
+  {
+   "id": "274a7fe045050910",
+   "title": "Zé Welison considera remanescentes do elenco como trunfo do Remo para 2027",
+   "summary": "Anresf analisa pedido de oito clubes contra o Remo Um dos 29 nomes anunciados pelo Remo para 2026, o volante Zé Welison foi o sexto jogador que mais atuou no ano, com 42 partidas, e é um dos 13 atletas que permanecem no elenco para a próxima temporada. Para o…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/24/ze-welison-considera-remanescentes-do-elenco-como-trunfo-do-remo-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:18:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
   {
    "id": "fd734e1c56410629",
    "title": "Carlos Miguel faz campanha para Yuri Alberto jogar no Palmeiras: “Muro está baixo”",
@@ -2626,25 +2666,6 @@
    }
   },
   {
-   "id": "c8639b46014991e7",
-   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
-   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T22:58:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2691,21 +2712,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
