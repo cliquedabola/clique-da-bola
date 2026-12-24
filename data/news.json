@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T16:07:15.596709Z",
+ "generated_at": "2026-12-24T16:12:15.817699Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0508ad94878a6477",
+   "title": "Bruno José compara Botafogo-SP de 2019 ao atual e destaca salto estrutural",
+   "summary": "Botafogo-SP inicia preparação para 2027 De volta ao Botafogo-SP após sete anos, o atacante Bruno José encontrou um clube bem diferente daquele que defendeu em 2019. Na época, emprestado pelo Internacional no início da temporada, ele participou de 24 partidas…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/24/bruno-jose-compara-botafogo-sp-de-2019-ao-atual-e-destaca-salto-estrutural.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:05:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
   {
    "id": "569a7d3813bf6f08",
    "title": "Lago Verde enfrenta o Altos em terceiro amistoso de pré-temporada",
@@ -2653,23 +2672,6 @@
    "club_labels": {
     "ponte-preta": "Ponte Preta",
     "criciuma": "Criciúma"
-   }
-  },
-  {
-   "id": "3fe62bec434613ba",
-   "title": "Treze é derrotado por Retrô e Decisão em primeiros testes para temporada 2027",
-   "summary": "Treze apresenta reforço para 2027 O Treze deu sequência à preparação para a temporada 2027 com os primeiros amistosos da pré-temporada. Nesta quarta-feira (23), o Galo enfrentou Retrô e Decisão, em jogos-treino realizados no Estádio Cláudio Rodrigues Correia…",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/23/treze-e-derrotado-por-retro-e-decisao-em-primeiros-testes-para-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:02:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "treze"
-   ],
-   "club_labels": {
-    "treze": "Treze"
    }
   },
   {
