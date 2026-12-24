@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T18:42:15.627736Z",
+ "generated_at": "2026-12-24T18:47:23.641626Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "68d913f8e6184e54",
+   "title": "Atuações: dois atacantes e um lateral viram protagonistas em jogo-treino do CSA",
+   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting com passe, de peito, de Sérgio Bareiro O CSA teve nessa quarta-feira (23) o primeiro teste da temporada contra uma equipe profissional. E o desempenho da equipe - mais do que o placar…",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/24/atuacoes-dois-atacantes-e-um-lateral-viram-protagonistas-em-jogo-treino-do-csa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:42:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "41dae4890f376153",
+   "title": "Ceará encaminha saída de meia-atacante Melk para o Grêmio",
+   "summary": "Melk, do Ceará, bate papo com GE O Ceará negocia a saída do meia-atacante Melk para o Grêmio. O acordo envolve mais um jogador, que deve ser emprestado do tricolor gaúcho ao Alvinegro, que receberá ainda compensação financeira com a despedida do destaque de…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/24/ceara-encaminha-saida-de-meia-atacante-melk-para-o-gremio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:40:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "ceara"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará"
+   }
+  },
   {
    "id": "0ed0f948e67d9e69",
    "title": "Atlético-PI anuncia zagueira paraguaia Naomi De León, ex-Libertad, para a temporada 2027",
@@ -2593,64 +2631,6 @@
    }
   },
   {
-   "id": "ba392cfafed8e2b1",
-   "title": "Santos oficializa a renovação de contrato do volante Arthur",
-   "summary": "Contratado em agosto de 2026 com a ajuda de Neymar, jogador de 30 anos terá vínculo com o Peixe até o final de 2028",
-   "link": "https://www.metropoles.com/esportes/santos-oficializa-a-renovacao-de-contrato-do-volante-arthur",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T22:52:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "9de88ea07fffa5a8",
-   "title": "Flamengo terá jogo do Campeonato Carioca no dia seguinte à Supercopa",
-   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 A Federação de Futebol do Rio de Janeiro (Ferj) divulgou nesta quarta-feira a tabela detalhada do Campeonato Carioca 2027. Um detalhe curioso: o Flamengo tem um jogo marcado para o dia seguinte à…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/flamengo-tera-jogo-do-campeonato-carioca-no-dia-seguinte-a-supercopa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:48:28Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d40cc7dbf0e7ce34",
-   "title": "Inter atrasa pagamentos ao futebol feminino e prevê corte de mais de 50% no orçamento para 2027",
-   "summary": "CAMPEÃS! Gurias coloradas erguem a taça da Copa do Brasil feminina 2026 O Inter enfrenta dificuldades financeiras que também atingem o futebol feminino. O clube tem pagamentos pendentes com as jogadoras, incluindo a segunda parcela do 13º salário, valores…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-atrasa-pagamentos-ao-futebol-feminino-e-preve-corte-de-mais-de-50percent-no-orcamento-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:36:42Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2697,6 +2677,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
