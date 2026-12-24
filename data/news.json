@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-24T23:22:16.423780Z",
+ "generated_at": "2026-12-24T23:27:14.728521Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ea7a488cb9a93735",
+   "title": "Na véspera de Natal, CRB anuncia a contratação do técnico Luizinho Lopes",
+   "summary": "O CRB anunciou o substituto do técnico Fábio Matias nesta véspera de Natal. À noite, quando as famílias regatianas já estavam se preparando para a ceia, o clube divulgou o acerto com o técnico Luizinho Lopes, ex-Operário-PR. Neste mês, Matias mudou os rumos…",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/na-vespera-de-natal-crb-anuncia-a-contratacao-do-tecnico-luizinho-lopes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T23:21:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "operario-pr",
+    "crb"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "ffa17030943a94b7",
    "title": "Reforço do Grêmio posta foto de vermelho e gera climão com torcedores",
@@ -2691,21 +2712,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
