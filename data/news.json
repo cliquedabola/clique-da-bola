@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T12:07:16.373042Z",
+ "generated_at": "2026-12-24T12:12:17.171397Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c8382bc3f0c189f6",
+   "title": "Maguary perde para o Serra Branca em jogo-treino na Paraíba",
+   "summary": "O Maguary segue em preparação para o Campeonato Pernambucano. E no segundo jogo-treino acabou sendo derrotado pelo Serra Branca por 2 a 1, na tarde desta quarta-feira (23), em jogo-treino realizado no CT Erasmo Alves Ribeiro, em Campina Grande, na Paraíba. +…",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/maguary/noticia/2026/12/24/maguary-perde-para-o-serra-branca-em-jogo-treino-na-paraiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:08:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "maguary",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "maguary": "Maguary",
+    "serra-branca": "Serra Branca"
+   }
+  },
+  {
+   "id": "b4c871dffd5a9a41",
+   "title": "Fim da novela: SAF da Desportiva Ferroviária é assinada nesta terça-feira",
+   "summary": "Desportiva Ferroviária avança em mais uma etapa na transição para SAF Chegou ao fim a espera pela conclusão do processo de SAF da Desportiva Ferroviária. Nesta terça-feira, representantes da Tiva Investimentos, grupo investidor grená, garantiram a assinatura…",
+   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/24/fim-da-novela-saf-da-desportiva-ferroviaria-e-assinada-nesta-terca-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:04:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "desportiva-ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria"
+   }
+  },
   {
    "id": "4fae8b4252f249cb",
    "title": "Tocantinópolis joga a Copa do Brasil pela oitava vez e iguala recorde do Palmas; veja números",
@@ -2639,10 +2677,12 @@
     "mercado"
    ],
    "clubs": [
-    "central"
+    "central",
+    "maguary"
    ],
    "club_labels": {
-    "central": "Central"
+    "central": "Central",
+    "maguary": "Maguary"
    }
   },
   {
@@ -2659,42 +2699,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
