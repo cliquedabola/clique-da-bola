@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-24T15:02:18.541773Z",
+ "generated_at": "2026-12-24T15:07:15.481810Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b34f2674082751fd",
+   "title": "Reforços e finanças: dono do Cruzeiro detalha dificuldades para 2027",
+   "summary": "Cruzeiro ou Santos? Gabigol ainda não sabe onde vai jogar em 2027 O mercado do futebol brasileiro ainda está lento, e com o Cruzeiro não é diferente. O time fez proposta por Lorenzo, do Cuiabá, e se interessou por Kauã Prates, do Borussia Dortmund, da…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/24/reforcos-e-financas-dono-do-cruzeiro-detalha-dificuldades-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "cruzeiro",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro",
+    "cuiaba": "Cuiabá"
+   }
+  },
+  {
+   "id": "d6c0e59c4a358628",
+   "title": "Fluminense pretende usar Savarino como meia após saída de Ganso",
+   "summary": "Veja todos os gols de Savarino no Maracanã pelo Fluminense em 2026 O Fluminense definiu, em um primeiro momento, que utilizará Lucho Acosta e Savarino como meias no elenco. Após a saída de Paulo Henrique Ganso, uma brecha foi aberta para que o venezuelano…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/fluminense-pretende-usar-savarino-como-meia-apos-saida-de-ganso.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "9c6989268cf8a4a1",
    "title": "Fábio Matias detalha perfil de reforços que busca para o Sport em 2027",
@@ -2622,38 +2664,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "fd956658ab597505",
-   "title": "Anresf analisa pedido de oito clubes da Série B sobre gastos do Remo; vice da CBF explica fiscalização",
-   "summary": "Ítalo se apresenta no Remo O Remo está no centro de um movimento de oito clubes da Série B que pediram atenção da Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) às movimentações do clube paraense no mercado. Com a camisa 33, Alan…",
-   "link": "https://ge.globo.com/pa/futebol/brasileirao-serie-b/noticia/2026/12/23/anresf-analisa-movimento-de-oito-clubes-da-serie-b-sobre-gastos-do-remo-vice-da-cbf-explica-fiscalizacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:05:07Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fa5ef57ea69fb6a6",
-   "title": "Altos x Lago Verde: veja valor e onde comprar ingressos para amistoso no estádio Felipão",
-   "summary": "Altos empata com o IAPE em teste de preparação O Altos vai enfrentar o Lago Verde em mais um amistoso preparatório para a temporada 2027. A partida será disputada no dia 27 de dezembro, às 16h, no estádio Felipão, em Altos. Os ingressos antecipados estão à…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/23/altos-x-lago-verde-veja-valor-e-onde-comprar-ingressos-para-amistoso-no-estadio-felipao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:02:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
    }
   },
   {
