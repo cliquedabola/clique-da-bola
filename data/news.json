@@ -1,13 +1,50 @@
 {
- "generated_at": "2026-12-24T22:02:17.044345Z",
+ "generated_at": "2026-12-24T22:07:26.264547Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "858f8cc0d391fa56",
+   "title": "Fifa retira seis transfer bans do Corinthians e anula risco de rebaixamento",
+   "summary": "O Corinthians quitou quase R$ 9 milhões em dívidas que geravam seis transfer bans. No entanto, o clube ainda tem dois remanecentes",
+   "link": "https://www.metropoles.com/esportes/fifa-retira-seis-transfer-bans-do-corinthians-e-anula-risco-de-rebaixamento",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-24T22:03:43Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "2087372c005bdab6",
+   "title": "Menino com doença rara conhece elenco do Corinthians e emociona Garro com agradecimento",
+   "summary": "Torcedor do Corinthians com síndrome rara conhece jogadores e o técnico Seedorf no CT Há dores que nem mesmo a paixão pelo futebol consegue apagar. Mas há alegrias capazes de tornar os dias difíceis um pouco mais leves. Miguel, de 14 anos, aprendeu isso cedo.…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T22:00:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
    "id": "e98a789a72f6ed09",
    "title": "Grêmio acerta a contratação de centroavante João Klauss",
-   "summary": "Grêmio negocia contratação de João Klauss, do Los Angeles Galaxy O Grêmio acertou a contratação de João Klauss. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e reforça o ataque gremista. Além de Klauss, o Tricolor também tem…",
+   "summary": "Grêmio negocia contratação de João Klauss, do Los Angeles Galaxy O Grêmio acertou a contratação de João Klauss. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e reforça o ataque gremista com contrato de dois anos. Além de Klauss, o…",
    "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2587,61 +2624,6 @@
    }
   },
   {
-   "id": "cb3603a198962383",
-   "title": "Wagner Leonardo no Bahia vira motivo de fúria no Vitória",
-   "summary": "Vitória acionou a CBF e a ANRESF para receber dinheiro do Grêmio em relação a transferência de Wagner Leonardo",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T06:04:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "4b7f20d66c54217d",
-   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
-   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T06:04:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "77e90d23dde48f69",
-   "title": "Brenner recebe sondagens de clubes da MLS, e Vasco avalia futuro do atacante",
-   "summary": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César Brenner recebeu sondagens de, ao menos, dois clubes da MLS para 2027, e o Vasco avalia o futuro do atacante para a próxima temporada. A diretoria, no entanto, não quer perdê-lo…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/24/brenner-recebe-sondagens-de-clubes-da-mls-e-vasco-avalia-futuro-do-atacante.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T06:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "c8639b46014991e7",
    "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
    "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
@@ -2707,6 +2689,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
