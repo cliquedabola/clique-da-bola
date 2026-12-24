@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T21:37:13.262823Z",
+ "generated_at": "2026-12-24T21:42:14.872274Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bc68ae13c38d9cde",
+   "title": "Comercial volta a enfrentar América-SP após 16 anos; veja retrospecto contra rivais da A4",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial A tabela da Série A4 do Campeonato Paulista de 2027 marca um reencontro no futebol do interior. Entre os sete adversários do Comercial na primeira fase, apenas o América-SP não enfrentou o Leão do…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/24/comercial-volta-a-enfrentar-america-sp-apos-16-anos-veja-retrospecto-contra-rivais-da-a4.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:35:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
   {
    "id": "3f1d951698e01a0e",
    "title": "Cruzeiro-AL sofre goleada para time sergipano no primeiro teste para 2027",
@@ -2642,27 +2659,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "eb0413443d4cad16",
-   "title": "São Paulo se aproxima de novo reforço",
-   "summary": "São Paulo tem conversas adiantadas com o Bahia para contratar o zagueiro Kanu",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17672959/sao-paulo-muda-alvo-defesa-aproxima-acerto-com-kanu-do-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T03:45:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "bahia": "Bahia"
    }
   },
   {
