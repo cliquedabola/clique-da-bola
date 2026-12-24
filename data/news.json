@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-24T20:17:16.020287Z",
+ "generated_at": "2026-12-24T20:22:16.425012Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dd1e92a7b865b63c",
+   "title": "Paraibano encara 30 horas de voo para reunir família no Natal após primeiro gol por clube estrangeiro",
+   "summary": "Zagueiro paraibano Yuri Matias fez carreira fora do Brasil O zagueiro Yuri Matias viveu uma quarta-feira (23) especial. Depois de um ano e meio no Ajman, dos Emirados Árabes Unidos, o paraibano marcou seu primeiro gol pelo clube e garantiu o empate por 2 a 2…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/24/paraibano-encara-30-horas-de-voo-para-reunir-familia-no-natal-apos-primeiro-gol-por-clube-estrangeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T20:17:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -2686,21 +2701,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
