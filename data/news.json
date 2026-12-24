@@ -1,43 +1,82 @@
 {
- "generated_at": "2026-12-24T00:42:17.295625Z",
+ "generated_at": "2026-12-24T00:47:27.848007Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico quer Felipe Anderson, do Palmeiras",
-   "summary": "Jogador está no Alviverde desde 2024",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "id": "30c652400f1c1955",
+   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
+   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.642939Z",
-   "module": "ultimas",
-   "categories": [],
+   "published_at": "2026-12-24T00:47:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
-    "palmeiras",
-    "athletico-pr"
+    "santos"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
+    "santos": "Santos"
    }
   },
   {
-   "id": "4b7f20d66c54217d",
-   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
-   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
+   "id": "5e4441853c589e1e",
+   "title": "Lucas tem reunião marcada para ficar no São Paulo",
+   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.642575Z",
+   "published_at": "2026-12-24T00:47:29Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vasco"
+    "sao-paulo"
    ],
    "club_labels": {
-    "vasco": "Vasco"
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
+   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T00:47:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "bdb2ba719420b597",
+   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
+   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T00:47:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
    }
   },
   {
@@ -47,7 +86,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.641742Z",
+   "published_at": "2026-12-24T00:47:29Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -62,20 +101,20 @@
    }
   },
   {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano por Gabigol e olha para zaga",
-   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
+   "id": "4b7f20d66c54217d",
+   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
+   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.641338Z",
+   "published_at": "2026-12-24T00:47:29Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santos"
+    "vasco"
    ],
    "club_labels": {
-    "santos": "Santos"
+    "vasco": "Vasco"
    }
   },
   {
@@ -85,7 +124,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.640902Z",
+   "published_at": "2026-12-24T00:47:28Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -98,78 +137,58 @@
    }
   },
   {
-   "id": "bdb2ba719420b597",
-   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
-   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+   "id": "2db557065d91439c",
+   "title": "Santos traça plano por Gabigol e olha para zaga",
+   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.640447Z",
+   "published_at": "2026-12-24T00:47:28Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [
-    "vasco",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
-   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.640006Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas tem reunião marcada para ficar no São Paulo",
-   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.639575Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "30c652400f1c1955",
-   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
-   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:27:29.639159Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
    "clubs": [
     "santos"
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico quer Felipe Anderson, do Palmeiras",
+   "summary": "Jogador está no Alviverde desde 2024",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T00:47:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "64946ea3b15a2b69",
+   "title": "Mogi atropela União Corinthians com placar centenário e emenda a quinta vitória seguida no NBB",
+   "summary": "O Mogi Basquete ignorou o fator casa do União Corinthians e venceu por placar centenário, de 103 a 78, na noite desta quarta-feira (23), pela antepenúltima rodada do primeiro turno do NBB 2026/27. O duelo foi disputado no Ginásio Arnão, em Santa Cruz do Sul…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/mogi-atropela-uniao-corinthians-com-placar-centenario-e-emenda-a-quinta-vitoria-seguida-no-nbb.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T00:40:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "vitoria"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2582,46 +2601,6 @@
    "club_labels": {}
   },
   {
-   "id": "4e1b00953a14e522",
-   "title": "Hercílio Luz anuncia duas contratações por empréstimo junto à Chapecoense",
-   "summary": "Hercílio Luz corre para deixar o estádio pronto para estreia no Estadual 2027 O Hercílio Luz anunciou as contratações de Kainã, goleiro, e Kassio, atacante, ambos por empréstimo junto à Chapecoense, para a disputa do Catarinense 2027. Kassio estreou no…",
-   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/23/hercilio-luz-anuncia-duas-contratacoes-por-emprestimo-junto-a-chapecoense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:41:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "hercilio-luz"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "hercilio-luz": "Hercílio Luz"
-   }
-  },
-  {
-   "id": "c1bfbcc068800b6f",
-   "title": "Brayann consegue rescisão na CNRD e deixa o Goiás",
-   "summary": "O meia Brayann, de 29 anos, conseguiu a rescisão de contrato com o Goiás por falta de pagamento e não faz mais parte do elenco esmeraldino. O jogador havia acionado o clube na Câmara Nacional de Resolução de Disputas (CNRD) da CBF para obter a liberação.…",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/23/brayann-consegue-rescisao-na-cnrd-e-deixa-o-goias.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:35:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "goias"
-   ],
-   "club_labels": {
-    "goias": "Goiás"
-   }
-  },
-  {
    "id": "b5a32a22028ec728",
    "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
    "summary": "",
@@ -2671,6 +2650,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
