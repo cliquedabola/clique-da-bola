@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T17:22:24.445505Z",
+ "generated_at": "2026-12-24T17:27:13.778107Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "93fcb15a99bbabec",
+   "title": "Ingressos para Flamengo x Portuguesa-RJ em Manaus custam até R$ 1,5 mil",
+   "summary": "Amazonas x Flamengo: torcida faz a festa na Arena da Amazônia O Flamengo está de volta a Manaus após três anos. A última passagem do clube pela capital amazonense foi em 2024, quando goleou o Audax-RJ por 4 a 0, pelo Campeonato Carioca, e também enfrentou o…",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/24/ingressos-para-flamengo-x-portuguesa-rj-em-manaus-custam-ate-r-15-mil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:24:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "c489da0f4fd4bdde",
    "title": "Fifa derruba transfer bans cruciais do Corinthians e evita rebaixamento",
@@ -2696,21 +2713,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
