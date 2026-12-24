@@ -1,9 +1,192 @@
 {
- "generated_at": "2026-12-24T02:37:15.958733Z",
+ "generated_at": "2026-12-24T02:42:30.212495Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:53:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas tem reunião marcada para ficar no São Paulo",
+   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
+   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "30c652400f1c1955",
+   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
+   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "bdb2ba719420b597",
+   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
+   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
+  {
+   "id": "d822a4a27f533b42",
+   "title": "Corinthians negocia saída de Gui Negão a clube turco",
+   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "2db557065d91439c",
+   "title": "Santos traça plano por Gabigol e olha para zaga",
+   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "cb3603a198962383",
+   "title": "Wagner Leonardo no Bahia vira motivo de fúria no Vitória",
+   "summary": "Vitória acionou a CBF e a ANRESF para receber dinheiro do Grêmio em relação a transferência de Wagner Leonardo",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "4b7f20d66c54217d",
+   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
+   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico quer Felipe Anderson, do Palmeiras",
+   "summary": "Jogador está no Alviverde desde 2024",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T02:52:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "0e2c601fbac2c691",
    "title": "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia; veja detalhes do acordo",
@@ -57,174 +240,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "30c652400f1c1955",
-   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
-   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas tem reunião marcada para ficar no São Paulo",
-   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
-   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "bdb2ba719420b597",
-   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
-   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "cb3603a198962383",
-   "title": "Wagner Leonardo no Bahia vira motivo de fúria no Vitória",
-   "summary": "Vitória acionou a CBF e a ANRESF para receber dinheiro do Grêmio em relação a transferência de Wagner Leonardo",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "4b7f20d66c54217d",
-   "title": "Arsenal faz consulta por Andrey Fernandes, do Vasco",
-   "summary": "Vasco recebeu uma consulta do Arsenal por atacante de 18 anos",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "d822a4a27f533b42",
-   "title": "Corinthians negocia saída de Gui Negão a clube turco",
-   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:28Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano por Gabigol e olha para zaga",
-   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico quer Felipe Anderson, do Palmeiras",
-   "summary": "Jogador está no Alviverde desde 2024",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T00:47:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -488,21 +503,6 @@
     "botafogo": "Botafogo",
     "central": "Central"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T22:59:25Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "49776180bb100228",
@@ -2590,57 +2590,6 @@
    }
   },
   {
-   "id": "ebbdba2e2352513e",
-   "title": "Com golaço de Veneno, Atlético-MG empata jogo-treino com time comandado por ex-Real Madrid",
-   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North O Atlético-MG empatou com o North Esporte por 1 a 1 em jogo-treino, nesta quarta-feira, na Arena MRV. Os gols foram marcados por Naninho, que abriu placar para o time de Montes Claros, e por…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/23/com-golaco-de-veneno-atletico-mg-empata-jogo-treino-com-time-comandado-por-ex-real-madrid.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:06:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "b1d011e42568758d",
-   "title": "Uso de tradutor, gosto pelo açaí e 'boa praça': entenda a adaptação do 1º japonês no futebol do Acre",
-   "summary": "Meia japonês fala sobre primeiras impressões no Acre e brinca: \"Comida muito gostosa\" O meia-atacante japonês Rikuto Matsui virou uma atração à parte na pré-temporada do Atlético-AC para o Campeonato Acreano Série A de 2027. A dedicação em campo aliada à…",
-   "link": "https://ge.globo.com/ac/futebol/times/atletico-ac/noticia/2026/12/23/uso-de-tradutor-gosto-pelo-acai-e-boa-praca-entenda-a-adaptacao-do-1o-japones-no-futebol-do-acre.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:00:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-ac"
-   ],
-   "club_labels": {
-    "atletico-ac": "Atletico-AC"
-   }
-  },
-  {
-   "id": "ea2fdca11ec848c6",
-   "title": "Andrew define ano como mágico, projeta mais chances no Flamengo e comemora: \"Conquista familiar e pessoal\"",
-   "summary": "Andrew define ano como mágico e diz o que contaria aos pais sobre o Flamengo Andrew sentou-se para dar entrevista na entrada do Ninho do Urubu. Enquanto falava, Dyogo Alves e Rossi chegaram para o treino buzinando e brincando com o companheiro. Apesar da…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/andrew-define-ano-como-magico-projeta-mais-chances-no-flamengo-e-comemora-conquista-familiar-e-pessoal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
    "id": "c5ca009a3e7cb9be",
    "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
    "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
@@ -2672,6 +2621,57 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
