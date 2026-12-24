@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-24T13:47:13.778261Z",
+ "generated_at": "2026-12-24T13:52:19.014177Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f6876db85c1504b3",
+   "title": "Retrospectiva 2026: Novorizontino faz história com vice do Paulistão, título da Série B e novo nome",
+   "summary": "Novorizontino: És o orgulho do interior! 2026 foi o melhor ano da história recente do Grêmio Novorizontino. Ou melhor, da Furia Novorizontino. Afinal, em meio a tantas conquistas dentro de campo, teve até mudança de nome. O ano que começou com uma profunda…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/24/retrospectiva-2026-novorizontino-faz-historia-com-vice-do-paulistao-titulo-da-serie-b-e-novo-nome.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:45:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "gremio",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "novorizontino": "Novorizontino"
+   }
+  },
   {
    "id": "b57e328824d7de3c",
    "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
@@ -2678,25 +2700,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b5a32a22028ec728",
-   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
