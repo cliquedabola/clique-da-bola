@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T11:37:13.974372Z",
+ "generated_at": "2026-12-24T11:42:14.631374Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ef25cc5d8f4e4ae2",
+   "title": "Testoni destaca competitividade interna e evolução do Atlético-PI na pré-temporada",
+   "summary": "Jerson Testoni avalia desempenho do Atlético-PI nos amistosos de pré-temporada O técnico Jerson Testoni destacou a competitividade interna do elenco do Atlético-PI e avaliou positivamente o desempenho do grupo durante a pré-temporada para a disputa do…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/24/testoni-destaca-competitividade-interna-e-evolucao-do-atletico-pi-na-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T11:39:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "3117d8079632e6e5",
    "title": "Augusto Bauer passa por obras em setor que cedeu em jogo da Série C e deve ter novo naming rights",
@@ -2682,21 +2699,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a3a1775bf6b052e8",
