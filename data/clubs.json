@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 118,
+ "count": 119,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -16,6 +16,14 @@
     "agua santa de diadema"
    ],
    "source": "cadastro"
+  },
+  "aguia-de-maraba": {
+   "name": "Aguia de Maraba",
+   "aliases": [
+    "aguia de maraba"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
   },
   "amazonas": {
    "name": "Amazonas",
