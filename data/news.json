@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:32:17.110591Z",
+ "generated_at": "2026-12-24T22:37:27.878895Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2626,23 +2626,6 @@
    }
   },
   {
-   "id": "2db557065d91439c",
-   "title": "Santos traça plano por Gabigol e olha para zaga",
-   "summary": "Gabigol, Jacy, Lyanco e Emerson Palmieri: as prioridades do Santos no mercado",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T06:04:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "c8639b46014991e7",
    "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
    "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
@@ -2708,6 +2691,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
