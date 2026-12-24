@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-24T03:52:17.988102Z",
+ "generated_at": "2026-12-24T03:57:26.456489Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "eb0413443d4cad16",
+   "title": "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027",
+   "summary": "São Paulo tem conversas adiantadas com o Bahia para contratar o zagueiro Kanu",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17672959/sao-paulo-muda-alvo-defesa-aproxima-acerto-com-kanu-do-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T03:38:03Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T03:38:03Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "5e4441853c589e1e",
    "title": "Lucas tem reunião marcada para ficar no São Paulo",
@@ -170,42 +206,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T02:52:29.953472Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "eb0413443d4cad16",
-   "title": "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027",
-   "summary": "São Paulo tem conversas adiantadas com o Bahia para contratar o zagueiro Kanu",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17672959/sao-paulo-muda-alvo-defesa-aproxima-acerto-com-kanu-do-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T02:52:29.951880Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "bahia": "Bahia"
    }
   },
   {
