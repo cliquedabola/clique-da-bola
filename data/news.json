@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-24T19:32:16.184434Z",
+ "generated_at": "2026-12-24T19:37:14.469082Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e1ef27b5f1b00c27",
+   "title": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
+   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha Além de Cadu Santoro, novo diretor de futebol, o Atlético-MG anunciou, nesta quinta-feira, Felipe Rabelo para o cargo de gestor executivo de saúde e performance. + 🔍 Adicione o ge nas suas fontes…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T19:32:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "40fa54c71e72999f",
+   "title": "De la Cruz completa três anos de Flamengo em meio a debate sobre saída e esperança com Papa",
+   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O meia De la Cruz completa, nesta quinta-feira, três anos desde que assinou o contrato com o Flamengo. O jogador, que ainda não conseguiu fazer valer o alto investimento…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/de-la-cruz-completa-tres-anos-de-flamengo-em-meio-a-debate-sobre-saida-e-esperanca-com-papa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T19:29:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "bcbf13d68d5621ad",
    "title": "Jair Ventura revela pedido bem-humorado de Abel Braga no Inter: \"Sem dancinha\"",
@@ -2603,50 +2637,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "1fd76f52f5017e60",
-   "title": "Paysandu avança na estrutura do CT e inicia plantio de campo exclusivo para a base",
-   "summary": "Paysandu apresenta melhorias para base com plantio do gramado no terceiro campo do CT O Paysandu deu mais um passo nas obras de seu Centro de Treinamento, em Belém, ao iniciar nesta quarta-feira (23) o plantio do gramado do terceiro campo do complexo. O…",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/23/paysandu-avanca-na-estrutura-do-ct-e-inicia-plantio-de-campo-exclusivo-para-a-base.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T23:03:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "paysandu"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu"
-   }
-  },
-  {
-   "id": "85db018ac84af9e6",
-   "title": "Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro",
-   "summary": "Danilo fica no Botafogo pra Série B? Central do Mercado atualiza situação do jogador A quarta-feira foi de revelações no mercado de transferências. O Palmeiras não só decidiu manter peça importante do seu ataque para 2027, apesar da queda de rendimento, como…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T23:00:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras",
-    "cruzeiro",
-    "botafogo",
-    "central"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro",
-    "botafogo": "Botafogo",
-    "central": "Central"
    }
   },
   {
