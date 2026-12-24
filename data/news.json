@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T18:07:32.305980Z",
+ "generated_at": "2026-12-24T18:12:15.382620Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0bef94d6b201505e",
+   "title": "\"Muito produtivo\": Sandro Resende aprova empate do Santa Cruz-AC e projeta ano histórico",
+   "summary": "\"Muito positivo e muito produtivo\". Foi assim que o técnico Sandro Resende avaliou o empate por 2 a 2 do Santa Cruz-AC contra o Rondoniense, em amistoso de pré-temporada disputado sob forte chuva nesta terça-feira (23), no CT do Rondoniense, em Porto Velho…",
+   "link": "https://ge.globo.com/ac/futebol/times/santa-cruz-ac/noticia/2026/12/24/muito-produtivo-sandro-resende-aprova-empate-do-santa-cruz-ac-e-projeta-ano-historico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:07:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz-ac"
+   ],
+   "club_labels": {
+    "santa-cruz-ac": "Santa Cruz-AC"
+   }
+  },
   {
    "id": "278568b6cb7c2370",
    "title": "Votuporanguense vence Misto-MS em amistoso com quase 40°C de sensação térmica",
@@ -38,6 +55,25 @@
    ],
    "club_labels": {
     "amazonas": "Amazonas"
+   }
+  },
+  {
+   "id": "8da58b33cf635b68",
+   "title": "Landim explica por que Gabigol saiu do Flamengo para Cruzeiro: “vinha de dois anos de desempenho ruim”",
+   "summary": "Ex-presidente do Flamengo detalhou oferta de apenas um ano ao atacante, que se transferiu para o Cruzeiro em 2024, alegando baixo rendimento",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/landim-explica-por-que-gabigol-saiu-do-flamengo-para-cruzeiro-vinha-de-dois-anos-de-desempenho-ruim/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T17:59:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2617,25 +2653,6 @@
    }
   },
   {
-   "id": "c07f42fc95dfef82",
-   "title": "River-PI vence o Piauí por 1 a 0 em amistoso preparatório para temporada 2027",
-   "summary": "River-PI vence o Piauí em amistoso preparatório para 2027; veja imagens Em amistoso preparatório para a próxima temporada, o River-PI venceu o Piauí por 1 a 0 na tarde desta quarta-feira, no CT Reinaldo Ferreira, na zona Sudeste de Teresina. O gol da vitória…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/23/river-pi-vence-o-piaui-por-1-a-0-em-amistoso-preparatorio-para-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:01:57Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "river-pi"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "river-pi": "River-PI"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2682,21 +2699,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
