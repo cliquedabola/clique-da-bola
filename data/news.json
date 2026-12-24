@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T16:02:17.007353Z",
+ "generated_at": "2026-12-24T16:07:15.596709Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "569a7d3813bf6f08",
+   "title": "Lago Verde enfrenta o Altos em terceiro amistoso de pré-temporada",
+   "summary": "Lago Verde estreia como novidade na elite da Série A do Maranhense O Lago Verde disputa neste domingo (27) seu terceiro amistoso de pré-temporada visando ao Campeonato Maranhense de 2027. O Verdão enfrenta o Altos, às 16h30, no estádio Felipão, no interior do…",
+   "link": "https://ge.globo.com/ma/futebol/times/lago-verde/noticia/2026/12/24/lago-verde-enfrenta-o-altos-em-terceiro-amistoso-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:01:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "lago-verde"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "lago-verde": "Lago Verde"
+   }
+  },
   {
    "id": "6b9adaead5d33187",
    "title": "Grêmio acerta contratação de atacante Jajá, do Remo",
@@ -2651,25 +2670,6 @@
    ],
    "club_labels": {
     "treze": "Treze"
-   }
-  },
-  {
-   "id": "9596c0c73bbe9566",
-   "title": "Empereur será o 33 no ano de aniversário de 30 anos do fim do tabu do Remo; relembre donos da camisa",
-   "summary": "Com a camisa 33, Alan Empereur é apresentado como novo zagueiro do Remo O zagueiro Alan Empereur, anunciado como o primeiro reforço do Remo para a temporada de 2027, será o novo dono da icônica camisa 33. A escolha do número coincide com o ano em que o clube…",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/23/empereur-sera-o-33-no-ano-de-aniversario-de-30-anos-do-fim-do-tabu-do-remo-relembre-donos-da-camisa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "remo"
-   ],
-   "club_labels": {
-    "remo": "Remo"
    }
   },
   {

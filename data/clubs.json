@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 113,
+ "count": 114,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -540,6 +540,14 @@
     "juventude de caxias"
    ],
    "source": "cadastro"
+  },
+  "lago-verde": {
+   "name": "Lago Verde",
+   "aliases": [
+    "lago verde"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
   },
   "londrina": {
    "name": "Londrina",
