@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T12:47:25.123223Z",
+ "generated_at": "2026-12-24T12:52:18.246635Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "40ad7210a6754b89",
+   "title": "Santa Cruz-AC empata com o Rondoniense em amistoso de pré-temporada em Porto Velho",
+   "summary": "O Santa Cruz-AC, atual campeão acreano, empatou por 2 a 2 com o Rondoniense em amistoso de pré-temporada realizado na tarde desta terça-feira (23), no CT do Rondoniense, em Porto Velho (RO). O teste serve como preparação para o clube acreano, que em 2027…",
+   "link": "https://ge.globo.com/ac/futebol/times/santa-cruz-ac/noticia/2026/12/24/santa-cruz-ac-empata-com-o-rondoniense-em-amistoso-de-pre-temporada-em-porto-velho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:49:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santa-cruz-ac"
+   ],
+   "club_labels": {
+    "santa-cruz-ac": "Santa Cruz-AC"
+   }
+  },
   {
    "id": "d7836398a37ad744",
    "title": "IAPE e Araioses/Olímpia fazem final em jogo único, com possibilidade de pênaltis; veja todas as regras",
@@ -2672,25 +2691,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",

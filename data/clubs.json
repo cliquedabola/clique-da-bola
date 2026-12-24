@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 108,
+ "count": 109,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -703,6 +703,14 @@
     "tricolor do arruda"
    ],
    "source": "cadastro"
+  },
+  "santa-cruz-ac": {
+   "name": "Santa Cruz-AC",
+   "aliases": [
+    "santa cruz ac"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
   },
   "santa-cruz-rn": {
    "name": "Santa Cruz-RN",
