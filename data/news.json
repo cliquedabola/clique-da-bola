@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T16:47:14.408771Z",
+ "generated_at": "2026-12-24T16:52:17.184232Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9be6ae17fefd3199",
+   "title": "Ex-Corinthians, Gabriel Pereira renova até 2030 com o Al-Rayyan, do Catar",
+   "summary": "Gabriel Pereira está de saída do Corinthians e já não treina mais com o time Gabriel Pereira será jogador do Al-Rayyan por mais dois anos. O brasileiro ex-Corinthians acertou a extensão do contrato para 2030 enquanto vive uma temporada de destaque. Ele está…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/ex-corinthians-gabriel-pereira-renova-ate-2030-com-o-al-rayyan-do-catar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T16:45:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "8be8b9b94565be8f",
    "title": "Fifa condena Botafogo-PB a pagar R$ 106 mil por dívida com Robles; clube pode sofrer transfer ban",
@@ -2644,25 +2661,6 @@
    "club_labels": {
     "moto-club": "Moto Club",
     "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "c7b535ef4e4b0f4f",
-   "title": "Sport goleia Piripiri na final da Copa Maria Bonita e conquista título da competição",
-   "summary": "Jaque, Lívia e Andrea (2x) balançaram as redes para as Leoas; as duas finalistas garantiram vaga na Maria Bonita Cup Petrobras 2027",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/copa-maria-bonita/jogo/23-12-2026/sport-feminino-piripiri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:53:10Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
