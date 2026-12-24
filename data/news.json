@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T20:42:15.539913Z",
+ "generated_at": "2026-12-24T20:47:13.849646Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c1c1e2d7013afa58",
+   "title": "Velejadores que treinam no Canal do Porto de Santos conquistam ouro e duas pratas no Paulista de vela",
+   "summary": "Velejadores de Santos conquistam resultados importantes na Copa Paulista Os jovens velejadores do Clube Internacional de Regatas, de Santos, conquistaram resultados expressivos no Campeonato Paulista da Classe Optimist, realizado pelo Yacht Club de Ilhabela…",
+   "link": "https://ge.globo.com/vela/noticia/2026/12/24/velejadores-que-treinam-no-canal-do-porto-de-santos-conquistam-ouro-e-duas-pratas-no-paulista-de-vela.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T20:39:35Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "f47a093eb26c2e78",
    "title": "Cria do Santos marca do meio de campo e garante empate do Águia com o Imperatriz",
@@ -2637,25 +2656,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "64946ea3b15a2b69",
-   "title": "Mogi atropela União Corinthians com placar centenário e emenda a quinta vitória seguida no NBB",
-   "summary": "O Mogi Basquete ignorou o fator casa do União Corinthians e venceu por placar centenário, de 103 a 78, na noite desta quarta-feira (23), pela antepenúltima rodada do primeiro turno do NBB 2026/27. O duelo foi disputado no Ginásio Arnão, em Santa Cruz do Sul…",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/basquete/nbb/noticia/2026/12/23/mogi-atropela-uniao-corinthians-com-placar-centenario-e-emenda-a-quinta-vitoria-seguida-no-nbb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T00:40:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "vitoria"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "vitoria": "Vitória"
    }
   },
   {
