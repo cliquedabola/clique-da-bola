@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T04:02:17.212313Z",
- "generated_at_br": "24/12/2026 01:02 (Brasília)",
+ "generated_at": "2026-12-24T04:07:15.274707Z",
+ "generated_at_br": "24/12/2026 01:07 (Brasília)",
  "news_count": 150,
  "sources": [
   {
@@ -9,7 +9,7 @@
    "url": "https://www.espn.com.br/rss",
    "enabled": true,
    "optional": false,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "items": 0,
    "error": "ParseError: no element found: line 1, column 0",
    "status": "erro",
@@ -21,7 +21,7 @@
    "url": "https://admin.cnnbrasil.com.br/rss",
    "enabled": true,
    "optional": false,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "items": 5,
    "error": null,
    "status": "ok",
@@ -33,7 +33,7 @@
    "url": "https://www.metropoles.com/feed/",
    "enabled": true,
    "optional": false,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "items": 1,
    "error": null,
    "status": "ok",
@@ -45,8 +45,8 @@
    "url": "https://ge.globo.com/rss/ge/",
    "enabled": true,
    "optional": true,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
-   "items": 86,
+   "checked_at": "2026-12-24T04:07:15.274707Z",
+   "items": 85,
    "error": null,
    "status": "ok",
    "http_status": 200
@@ -57,7 +57,7 @@
    "url": "https://feeds.folha.uol.com.br/esporte/rss091.xml",
    "enabled": true,
    "optional": true,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "items": 45,
    "error": null,
    "status": "ok",
@@ -69,7 +69,7 @@
    "url": "https://agenciabrasil.ebc.com.br/rss/esportes/feed.xml",
    "enabled": true,
    "optional": true,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "items": 5,
    "error": null,
    "status": "ok",
@@ -83,7 +83,7 @@
    "optional": false,
    "status": "ok",
    "items": 20,
-   "checked_at": "2026-12-24T04:02:17.212313Z",
+   "checked_at": "2026-12-24T04:07:15.274707Z",
    "error": null,
    "detail": "tabela completa 20 times, rodada 1, 0 resultados, 10 próximos jogos"
   }
