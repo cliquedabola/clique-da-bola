@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T22:22:15.083606Z",
+ "generated_at": "2026-12-24T22:27:13.464187Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ffa17030943a94b7",
+   "title": "Reforço do Grêmio posta foto de vermelho e gera climão com torcedores",
+   "summary": "Após a polêmica, Bruno Rodrigues pediu desculpas e fez uma montagem da foto, desta vez com a família de roupa azul",
+   "link": "https://www.metropoles.com/esportes/reforco-do-gremio-posta-foto-de-vermelho-e-gera-climao-com-torcedores",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-24T22:26:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "858f8cc0d391fa56",
    "title": "Fifa retira seis transfer bans do Corinthians e anula risco de rebaixamento",
@@ -2689,21 +2708,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
