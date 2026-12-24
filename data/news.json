@@ -1,9 +1,75 @@
 {
- "generated_at": "2026-12-24T14:02:15.244240Z",
+ "generated_at": "2026-12-24T14:07:31.590561Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:07:31.716976Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:07:31.716467Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga TUDO em tempo real",
+   "summary": "Siga tudo das transferências do futebol brasileiro e mundial na janela que abre em janeiro",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:07:31.715994Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:07:31.714045Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "4a4185aa6f805930",
    "title": "Luxemburgo compara Ronaldinho a Pelé: “Não chegou porque não quis”",
@@ -43,23 +109,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T13:32:34.026249Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -1045,21 +1094,6 @@
     "sao-paulo": "São Paulo",
     "bahia": "Bahia"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T03:38:03Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "bfcb15c6239a152e",
@@ -2555,123 +2589,6 @@
    }
   },
   {
-   "id": "ab7623ac27488481",
-   "title": "Como está a negociação do Grêmio para renovar com Amuzu",
-   "summary": "Central do Mercado: Valéria Possamai atualiza as movimentações do Grêmio O Grêmio ainda trabalha para renovar com Amuzu para 2027. Nesta quarta-feira, os termos do contrato seguem em negociação após divergências entre os valores pretendidos pelo clube e pelo…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/23/como-esta-a-negociacao-do-gremio-para-renovar-com-amuzu.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:39:56Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "5e8681c330f15f48",
-   "title": "Amigo de Ronaldo e três acessos: quem é Paulo Pezzolano, novo técnico do Botafogo",
-   "summary": "Central do Mercado: Botafogo anuncia Paulo Pezzolano como novo técnico para 2027 O Botafogo escolheu Paulo Pezzolano para ajudar na reconstrução do clube, na montagem do elenco e no projeto de retorno à elite do Brasileirão. O jovem uruguaio, de 43 anos, terá…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/23/amigo-de-ronaldo-e-tres-acessos-quem-e-paulo-pezzolano-novo-tecnico-do-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:30:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "central"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "89effc1625e386b3",
-   "title": "América-MG anuncia contratação de meia-atacante do Vitória por empréstimo até o fim da Série C de 2027",
-   "summary": "Moacir Junior revela promessas da nova diretoria e diz prioridades do América no mercado O América-MG anunciou a contratação, por empréstimo, do meia-atacante Pablo Alcântara para a temporada de 2027. O jogador de 23 anos chega ao Coelho para a disputa do…",
-   "link": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/23/america-mg-anuncia-contratacao-de-meia-atacante-do-vitoria-por-emprestimo-ate-o-fim-da-serie-c-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:27:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "vitoria",
-    "america-mg"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "america-mg": "América-MG"
-   }
-  },
-  {
-   "id": "2fa87e1bb7746892",
-   "title": "Três clubes procuram Pedro Lima, mas lateral quer seguir no São Paulo",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O lateral-direito Pedro Lima foi procurado por três clubes brasileiros, mas deseja permanecer no São Paulo. O jogador está emprestado pelo Wolverhampton, da Inglaterra, até o meio do ano…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/tres-clubes-procuram-pedro-lima-mas-lateral-quer-seguir-no-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:21:16Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d24b3068511c8a13",
-   "title": "CEO do Zenit ameaça processar Corinthians na Fifa por Yuri Alberto",
-   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Detentor de 50% dos direitos econômicos de Yuri Alberto, o Zenit cogita processar o Corinthians na Fifa e, se necessário, recorrer ao CAS (Corte Arbitral do Esporte) caso se comprove a existência de…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/ceo-do-zenit-ameaca-processar-corinthians-na-fifa-por-yuri-alberto.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:18:57Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "770c3fdac177a191",
-   "title": "Anatomia da queda: veja os contrapontos do CEO do Inter sobre dívida e redução de receitas",
-   "summary": "A gestão do Inter, por meio do ex-CEO Giovane Zanardo, apresentou a posição oficial e contrapontos a dados apresentados nas três partes do especial sobre o rebaixamento. Veja abaixo as justificativas. 🔍 Adicione o ge nas suas fontes favoritas do Google…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/anatomia-da-queda-veja-os-contrapontos-do-ceo-do-inter-sobre-divida-e-reducao-de-receitas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T18:18:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
    "id": "19724e75ce389b2d",
    "title": "Corinthians: um ano inútil e que poderia ser trágico",
    "summary": "O ano do Corinthians termina péssimo, mas poderia terminar catastrófico, não fossem dois remendos contratuais com André e Yuri Alberto para salvar um prejuízo de quase R$ 200 milhões. Esportivamente, nada de relevante foi feito. O clube apenas escapou do…",
@@ -2702,6 +2619,76 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "b5a32a22028ec728",
+   "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17670575/opiniao-do-caixa-campo-palmeiras-vai-mais-forte-para-2027-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T13:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d65afc33a9281ac5",
+   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:33:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
