@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-24T17:07:15.086300Z",
+ "generated_at": "2026-12-24T17:12:16.673060Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c489da0f4fd4bdde",
+   "title": "Fifa derruba transfer bans cruciais do Corinthians e evita rebaixamento",
+   "summary": "Mesmo com punições importantes suspensas, o Timão ainda está impedido de registrar novos atletas por outras duas dívidas na Fifa",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/fifa-derruba-transfer-bans-cruciais-do-corinthians-e-evita-rebaixamento/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T17:07:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "b6cc0d3e93444fdd",
    "title": "São Paulo avança por zagueiros Kanu e Patrick para 2027; saiba detalhes",
@@ -179,8 +199,8 @@
   },
   {
    "id": "141a2bf239e06323",
-   "title": "Vila Nova negocia contratação do lateral-direito Mailton, do São Paulo",
-   "summary": "Vila Nova perde para o Fortaleza com golaço de Mailton O Vila Nova negocia a contratação do lateral-direito Mailton, que pertence ao São Paulo e disputou a última temporada emprestado ao Fortaleza. A ideia da diretoria colorada é fechar o empréstimo até o fim…",
+   "title": "Vila Nova encaminha empréstimo do lateral-direito Mailton, do São Paulo",
+   "summary": "Vila Nova perde para o Fortaleza com golaço de Mailton O Vila Nova encaminhou a contratação por empréstimo do lateral-direito Mailton, que pertence ao São Paulo e disputou a última temporada emprestado ao Fortaleza. A negociação deve ser oficializada nos…",
    "link": "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2651,21 +2671,6 @@
     "gremio": "Grêmio",
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "bbb3dc26c4fc9e46",
-   "title": "Clubes do TO chegam à Copa do Brasil com aproveitamento inferior a 25% na história",
-   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 Os clubes do Tocantins continuam a preparação física e tática para estrear na Copa do Brasil 2027 carregando o desafio de melhorar o retrospecto do futebol do estado na história do torneio, que registra um…",
-   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/23/clubes-do-to-chegam-a-copa-do-brasil-com-aproveitamento-inferior-a-25percent-na-historia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T20:59:44Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
