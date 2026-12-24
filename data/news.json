@@ -1,9 +1,85 @@
 {
- "generated_at": "2026-12-24T15:12:14.359979Z",
+ "generated_at": "2026-12-24T15:17:24.667634Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1d882db50042cd70",
+   "title": "As férias de Abel: técnico do Palmeiras corre com carro novo na pista de Lousada, em Portugal",
+   "summary": "De férias em Portugal, Abel Ferreira, técnico do Palmeiras, enfim desfrutou do novo carro correndo na pista do Circuito Internacional de Lousada, com direito ao kart cross e o capacete personalizado. – Desfrutando das férias – escreveu o treinador, ao…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/as-ferias-de-abel-tecnico-do-palmeiras-corre-com-carro-novo-na-pista-de-lousada-em-portugal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:13:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "e397438109f14b56",
+   "title": "Goleiro Marcelo deixa o Flamengo-PI, e Tonet lamenta saída e cita dificuldades no mercado",
+   "summary": "Assista à entrevista de Fernando Tonet, técnico do Flamengo-PI O Flamengo-PI perdeu o goleiro Marcelo Barbosa durante a pré-temporada para o Campeonato Piauiense de 2027. O atleta, que treinava com o elenco rubro-negro desde o início da preparação, recebeu…",
+   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/24/goleiro-marcelo-deixa-o-flamengo-pi-e-tonet-lamenta-saida-e-cita-dificuldades-no-mercado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:13:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI"
+   }
+  },
+  {
+   "id": "2654803e2dbd7148",
+   "title": "Ex-Inter, São Paulo e Vasco, Valdívia assina com novo clube da Coreia do Sul",
+   "summary": "Valdivia fez Cuiabá ser líder da \"Lei do Ex\" no Brasileirão 2022 O meia-atacante Valdívia é o novo reforço do Seoul E-Land, da Coreia do Sul. A informação inicial da negociação foi publicada pelo Transferência 24h e confirmada pelo ge, que apurou detalhes do…",
+   "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/24/ex-inter-sao-paulo-e-vasco-valdivia-assina-com-novo-clube-da-coreia-do-sul.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:11:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco",
+    "cuiaba": "Cuiabá"
+   }
+  },
+  {
+   "id": "48f339abc7f77331",
+   "title": "Conheça Henrique Teixeira, técnico que vai comandar o Atlético-MG no início do Mineiro",
+   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North Henrique Teixeira foi o técnico do Atlético-MG no jogo-treino contra o North Esporte, nesta quarta-feira, às 10h, na Arena MRV, que terminou 1 a 1 (veja como foi no vídeo acima). O comandante…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/conheca-henrique-teixeira-tecnico-que-vai-comandar-o-atletico-mg-no-inicio-do-mineiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:08:29Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "be8c42a5fa1604aa",
    "title": "José Boto rasga elogios a Leila Pereira e dispara: “Fecha os ouvidos para torcida, imprensa e ainda executa”",
@@ -21,6 +97,25 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "92dfba3bfc014838",
+   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
+   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T15:07:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
    }
   },
   {
@@ -85,6 +180,40 @@
    }
   },
   {
+   "id": "b403753d98324858",
+   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
+   "summary": "Projeto inclui ideia de parceria entre clubes, modelo jamais executado no mundo",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:52:34Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga TUDO em tempo real",
+   "summary": "Siga tudo das transferências do futebol brasileiro e mundial na janela que abre em janeiro",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:51:51Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "9c6989268cf8a4a1",
    "title": "Fábio Matias detalha perfil de reforços que busca para o Sport em 2027",
    "summary": "Apresentação de Fábio Matias como novo técnico do Sport O técnico Fábio Matias pretende apostar em jogadores pouco conhecidos ou que ainda não conseguiram se firmar no futebol brasileiro para reforçar o Sport em 2027. Em sua apresentação oficial, nesta…",
@@ -104,6 +233,23 @@
    }
   },
   {
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:49:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
    "id": "43abbe9d7aa0784d",
    "title": "Fortaleza aprova alterações no Estatuto e na estrutura da SAF; veja o que muda",
    "summary": "O Fortaleza de 2027 começou! Conheça o novo chefe do futebol: Marcelo Sant'ana Sócios torcedores do Fortaleza aprovaram, na noite de quarta-feira (23), proposta para alterar Estatuto Social e na SAF que administra o clube. As novas medidas, que foram votadas…",
@@ -118,6 +264,23 @@
    ],
    "club_labels": {
     "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -139,6 +302,23 @@
     "flamengo": "Flamengo",
     "santos": "Santos",
     "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:27:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -213,72 +393,6 @@
    "club_labels": {
     "vila-nova": "Vila Nova",
     "central": "Central"
-   }
-  },
-  {
-   "id": "9e37ed7cb665838d",
-   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
-   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:07:31.716976Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:07:31.716467Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga TUDO em tempo real",
-   "summary": "Siga tudo das transferências do futebol brasileiro e mundial na janela que abre em janeiro",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:07:31.715994Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:07:31.714045Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -1327,12 +1441,12 @@
   },
   {
    "id": "eb0413443d4cad16",
-   "title": "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027",
+   "title": "São Paulo se aproxima de novo reforço",
    "summary": "São Paulo tem conversas adiantadas com o Bahia para contratar o zagueiro Kanu",
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17672959/sao-paulo-muda-alvo-defesa-aproxima-acerto-com-kanu-do-bahia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T03:38:03Z",
+   "published_at": "2026-12-24T03:45:04Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -2527,135 +2641,6 @@
    }
   },
   {
-   "id": "be27cf5bbe85a71d",
-   "title": "William Assmann vê América-RN forte para buscar acesso e pentacampeonato em 2027",
-   "summary": "William Assmann demonstra confiança no elenco do América-RN e mira acesso à Série C O goleiro William Assmann está confiante nos objetivos do América-RN para a temporada 2027. Recém-contratado pelo Alvirrubro, o jogador de 28 anos destacou a qualidade do…",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/william-assmann-ve-america-rn-forte-para-buscar-acesso-e-pentacampeonato-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:38:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-rn",
-    "confianca"
-   ],
-   "club_labels": {
-    "america-rn": "América-RN",
-    "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "5c6ad4112f1a3a3e",
-   "title": "Estádio sede da Copinha alaga, e FPF muda local de jogos da primeira fase",
-   "summary": "Relembre como ficou o estádio do Comercial no início do ano A Federação Paulista de Futebol tirou os jogos da primeira fase da Copa São Paulo de Futebol Júnior do estádio José Ferreira Alves, em Tietê, por conta do alagamento do campo. Além do anfitrião, o…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2026/12/23/estadio-sede-da-copinha-alaga-e-fpf-muda-local-de-jogos-da-primeira-fase.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:33:28Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "1b3730eb7fb5e0b6",
-   "title": "Zenit ameaça Corinthians na Fifa por Yuri Alberto; entenda",
-   "summary": "Clube russo pode perder 50% dos direitos econômicos do atacante caso ele deixe o Timão sem custos em janeiro",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/zenit-ameaca-corinthians-na-fifa-por-yuri-alberto-entenda/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T19:31:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "9c9154d58a8f22bc",
-   "title": "Santos é condenado por fair-play e tem 10 dias para pagar dívidas",
-   "summary": "Peixe precisa acertar valores com Cuiabá e Coritiba em até 10 dias úteis para evitar mais um impedimento de registrar atletas.",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-e-condenado-por-fair-play-e-tem-10-dias-para-pagar-dividas/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T19:26:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "coritiba",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "coritiba": "Coritiba",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "6acdc2972f5a41d1",
-   "title": "Cristiano Ronaldo faz o 992º gol, mas deixa o campo com dores na coxa",
-   "summary": "Cristiano Ronaldo marcou o segundo gol do Al-Nassr pela final da Supercopa da Liga Saudita, com a conquista do título por 3 x 1",
-   "link": "https://www.metropoles.com/esportes/cristiano-ronaldo-faz-o-992o-gol-mas-deixa-o-campo-com-dores-na-coxa",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-23T19:25:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "619f463f02012b9b",
-   "title": "São José x Taubaté: veja data, horário e onde assistir ao clássico pela Série A2 de 2027",
-   "summary": "Paulista Série A2: clássico entre São José e Taubaté tem local definido pela FPF A Federação Paulista de Futebol (FPF) divulgou na tarde desta quarta-feira, 23, a tabela detalhada do Campeonato Paulista da Série A2 de 2027. Com isso, foi definido a data e o…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/paulista-serie-a2/noticia/2026/12/23/sao-jose-x-taubate-veja-data-horario-e-onde-assistir-ao-classico-pela-serie-a2-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:21:23Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "bf60380f66630d98",
-   "title": "Zico revela situação inusitada da rivalidade Gre-Nal: \"Proibiram de comer tomate\"",
-   "summary": "Zico fala sobre rivalidade entre Grêmio e Inter! A rivalidade entre Grêmio e Internacional foi assunto de Zico durante o programa Redação SporTV desta quarta-feira. O ídolo do Flamengo relembrou situações curiosas que viveu em Porto Alegre pelo clube e…",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/23/zico-revela-situacao-inusitada-da-rivalidade-gre-nal-proibiram-de-comer-tomate.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "gremio",
-    "internacional"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio",
-    "internacional": "Internacional"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2702,6 +2687,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
