@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T18:37:25.941127Z",
+ "generated_at": "2026-12-24T18:42:15.627736Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0ed0f948e67d9e69",
+   "title": "Atlético-PI anuncia zagueira paraguaia Naomi De León, ex-Libertad, para a temporada 2027",
+   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a zagueira Naomi De León, de 21 anos, para a temporada de 2027. A atleta foi o sexto reforço contratado para integrar a equipe que disputará o…",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/24/atletico-pi-anuncia-zagueira-paraguaia-naomi-de-leon-ex-libertad-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:36:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "0a66b96d262beb94",
    "title": "Quem vai comandar seu time? Mato-grossense 2027 tem todos os técnicos definidos",
@@ -53,6 +72,25 @@
    "club_labels": {
     "vitoria": "Vitória",
     "river-pi": "River-PI"
+   }
+  },
+  {
+   "id": "4f32575180262f11",
+   "title": "Reforço do Grêmio posta foto de Natal com roupa vermelha e torcedores reclamam: “Começou errado”",
+   "summary": "Bruno Rodrigues apagou publicação após torcedores lotarem os comentários falando da cor das roupas; atacante se retratou e repostou fotos com roupas azuis",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/reforco-do-gremio-posta-foto-de-natal-com-roupa-vermelha-e-torcedores-reclamam-comecou-errado/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T18:25:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
    }
   },
   {
@@ -133,7 +171,7 @@
   },
   {
    "id": "8da58b33cf635b68",
-   "title": "Landim explica por que Gabigol saiu do Flamengo para Cruzeiro: “vinha de dois anos de desempenho ruim”",
+   "title": "Landim explica por que Gabigol saiu do Flamengo para Cruzeiro: “Vinha de dois anos de desempenho ruim”",
    "summary": "Ex-presidente do Flamengo detalhou oferta de apenas um ano ao atacante, que se transferiu para o Cruzeiro em 2024, alegando baixo rendimento",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/landim-explica-por-que-gabigol-saiu-do-flamengo-para-cruzeiro-vinha-de-dois-anos-de-desempenho-ruim/",
    "source": "CNN Brasil",
@@ -2613,27 +2651,6 @@
    }
   },
   {
-   "id": "a7dbee8f11f82d71",
-   "title": "América-RN empata com Cruzeiro-PB em jogo-treino",
-   "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o…",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/23/america-rn-empata-com-cruzeiro-pb-em-jogo-treino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:26:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro",
-    "america-rn",
-    "cruzeiro-pb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "america-rn": "América-RN",
-    "cruzeiro-pb": "Cruzeiro-PB"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2680,21 +2697,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
