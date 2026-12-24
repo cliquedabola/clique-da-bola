@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 104,
+ "count": 105,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -429,6 +429,14 @@
     "gremio"
    ],
    "source": "cadastro"
+  },
+  "gremio-prudente": {
+   "name": "Gremio Prudente",
+   "aliases": [
+    "gremio prudente"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-24"
   },
   "guarani": {
    "name": "Guarani",

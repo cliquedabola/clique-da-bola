@@ -1,9 +1,66 @@
 {
- "generated_at": "2026-12-24T08:02:17.025793Z",
+ "generated_at": "2026-12-24T08:07:13.965571Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "76c51670d3b1cb2e",
+   "title": "Grêmio Prudente encerra quarta semana de pré-temporada com jogo-treino contra o Maringá",
+   "summary": "Grêmio Prudente contrata atacante Michael, de 20 anos, para a Série A3 O Grêmio Prudente realizou na manhã desta quarta-feira um jogo-treino contra o Maringá, no CT da equipe paranaense. A atividade marcou o encerramento da quarta semana de pré-temporada do…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/24/gremio-prudente-encerra-quarta-semana-de-pre-temporada-com-jogo-treino-contra-o-maringa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "maringa",
+    "gremio-prudente"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "maringa": "Maringá",
+    "gremio-prudente": "Gremio Prudente"
+   }
+  },
+  {
+   "id": "2e81f8facfbf3770",
+   "title": "Jair Ventura revela bastidores de início no Inter, estabelece mantra e cita urgência: \"Temos pressa\"",
+   "summary": "Jair Ventura projeta o 2027 do Inter: \"A gente só pode pensar nas melhores coisas\" Jair Ventura foi anunciado como técnico do Inter há menos de uma semana, mas já está situado. Sabe o tamanho do desafio que tem pela frente e, mais do que isso, conhece a…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/jair-ventura-revela-bastidores-de-inicio-no-inter-estabelece-mantra-e-cita-urgencia-temos-pressa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "3fd29a55765a3662",
+   "title": "Joia 2027: João Borne recebe atenção especial de Renato no Grêmio e é aposta para o Gauchão",
+   "summary": "Aos 38 min do 1º tempo - Gol do Grêmio! João Borne amplia o placar para o time Sub-17! O Grêmio vai começar o Campeonato Gaúcho com um time de garotos. Entre eles, está uma joia que começou a ser lapidada por Renato Portaluppi em 2026. O meia-atacante João…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/joia-2027-joao-borne-recebe-atencao-especial-de-renato-no-gremio-e-e-aposta-para-o-gauchao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T08:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "32ad077c07d5b769",
    "title": "Vale tudo? \"Lei de Gil\" completa duas décadas, e repórter revela o que gerou revolta em entrevista",
@@ -2640,57 +2697,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
