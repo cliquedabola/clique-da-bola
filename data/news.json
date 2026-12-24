@@ -1,12 +1,31 @@
 {
- "generated_at": "2026-12-24T21:07:16.527932Z",
+ "generated_at": "2026-12-24T21:12:23.986863Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "fd734e1c56410629",
+   "title": "Carlos Miguel faz campanha para Yuri Alberto jogar no Palmeiras: “Muro está baixo”",
+   "summary": "Goleiro do Palmeiras comentou post do atacante, que estará livre no mercado em janeiro; atleta abriu mão de R$ 19 milhões",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/carlos-miguel-faz-campanha-para-yuri-alberto-jogar-no-palmeiras-muro-esta-baixo/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T21:05:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
    "id": "467d1ce0d31eda3a",
-   "title": "Resumo da Central: Richarlison na Turquia, Botafogo com propostas por Danilo e Grêmio tira joia do Ceará",
+   "title": "Resumo da Central: Richarlison na Turquia, Botafogo com ofertas por Danilo e Grêmio tira joia do Ceará",
    "summary": "Central do Mercado: Inter anuncia mudança no departamento de futebol feminino Mesmo às vésperas do Natal, a janela de transferências continuou agitada. No Brasil e no mundo. Teve atacante da seleção brasileira acertando ida para o time de Mohamed Salah, na…",
    "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/24/resumo-da-central-richarlison-na-turquia-botafogo-com-propostas-por-danilo-e-gremio-tira-joia-do-ceara.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2607,49 +2626,6 @@
    }
   },
   {
-   "id": "bfcb15c6239a152e",
-   "title": "Fifa retira os seis transfer bans que fariam o Corinthians perder pontos no Brasileirão",
-   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira Depois de dias de espera, a Fifa finalmente retirou os seis transfer bans do Corinthians que poderiam resultar na dedução de seis pontos no Campeonato Brasileiro, o que levaria…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/fifa-retira-os-seis-transfer-bans-que-fariam-o-corinthians-perder-pontos-no-brasileirao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T02:43:25Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "0e2c601fbac2c691",
-   "title": "São Paulo encaminha a contratação do zagueiro Kanu, do Bahia; veja detalhes do acordo",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo encaminhou a contratação do zagueiro Kanu, do Bahia. O acordo prevê pagamentos progressivos de acordo com metas esportivas do defensor no novo clube, além de o time nordestino…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-encaminha-contratacao-de-zagueiro-kanu-do-bahia-veja-detalhes-do-acordo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T02:17:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "c8639b46014991e7",
    "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
    "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
@@ -2715,6 +2691,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
