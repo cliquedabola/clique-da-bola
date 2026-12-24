@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:12:17.189929Z",
+ "generated_at": "2026-12-24T13:17:15.909506Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -1374,23 +1374,6 @@
    }
   },
   {
-   "id": "cd477f81ab325778",
-   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
-   "summary": "Dirigente teve papel importante na reconstrução do Corinthians após o rebaixamento e estava internado para tratar uma pneumonia",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T22:29:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "a7dbee8f11f82d71",
    "title": "América-RN empata com Cruzeiro-PB em jogo-treino",
    "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O América-RN empatou por 1 a 1 com o Cruzeiro-PB, em jogo-treino disputado na tarde desta quarta-feira, na Arena América, em Parnamirim. 📲 Clique aqui para seguir o canal do ge RN no WhatsApp 💻 Siga o…",
@@ -1624,6 +1607,25 @@
     "botafogo": "Botafogo",
     "vitoria": "Vitória",
     "botafogo-sp": "Botafogo-SP"
+   }
+  },
+  {
+   "id": "e2c659fcd8088bb3",
+   "title": "Morre Luis Paulo Rosenberg, ex-vice-presidente do Corinthians",
+   "summary": "E agora, Corinthians? Yuri Alberto acerta acordo com o clube Luis Paulo Rosenberg, ex-vice-presidente e ex-diretor de marketing do Corinthians, morreu nesta quarta-feira, aos 82 anos, em São Paulo. O dirigente estava internado tratando de uma pneumonia. +…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/23/morre-luis-paulo-rosenberg-ex-vice-presidente-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T21:28:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo"
    }
   },
   {
