@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-24T21:02:15.227376Z",
+ "generated_at": "2026-12-24T21:07:16.527932Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "467d1ce0d31eda3a",
+   "title": "Resumo da Central: Richarlison na Turquia, Botafogo com propostas por Danilo e Grêmio tira joia do Ceará",
+   "summary": "Central do Mercado: Inter anuncia mudança no departamento de futebol feminino Mesmo às vésperas do Natal, a janela de transferências continuou agitada. No Brasil e no mundo. Teve atacante da seleção brasileira acertando ida para o time de Mohamed Salah, na…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/24/resumo-da-central-richarlison-na-turquia-botafogo-com-propostas-por-danilo-e-gremio-tira-joia-do-ceara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:03:13Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "gremio",
+    "botafogo",
+    "ceara",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "botafogo": "Botafogo",
+    "ceara": "Ceará",
+    "central": "Central"
+   }
+  },
   {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
@@ -2690,21 +2715,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
