@@ -1,9 +1,64 @@
 {
- "generated_at": "2026-12-24T06:02:17.369035Z",
+ "generated_at": "2026-12-24T06:07:17.155100Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "77e90d23dde48f69",
+   "title": "Brenner recebe sondagens de clubes da MLS, e Vasco avalia futuro do atacante",
+   "summary": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César Brenner recebeu sondagens de, ao menos, dois clubes da MLS para 2027, e o Vasco avalia o futuro do atacante para a próxima temporada. A diretoria, no entanto, não quer perdê-lo…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/24/brenner-recebe-sondagens-de-clubes-da-mls-e-vasco-avalia-futuro-do-atacante.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T06:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "3efe8eccd2ad81c9",
+   "title": "Quem são os jogadores do sub-16 do Flamengo elogiados por Bap: \"Categoria que temos muito orgulho\"",
+   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 O Flamengo espera colher frutos das mudanças nas categorias de base em 2027, mas projeta as maiores esperanças a partir de 2028. O clube coloca expectativas altas na geração atual do sub-16…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/quem-sao-os-jogadores-do-sub-16-do-flamengo-elogiados-por-bap-categoria-que-temos-muito-orgulho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T06:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "482d763a67a850e2",
+   "title": "Vitória abre conversas para contratar Samuel Xavier, do Fluminense",
+   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras O Vitória abriu conversas com o Fluminense para contar com Samuel Xavier em 2027. O lateral-direito, de 36 anos, é um dos alvos da diretoria rubro-negra para reforçar o elenco na…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/vitoria-abre-conversas-para-contratar-samuel-xavier-do-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T06:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -2627,57 +2682,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
