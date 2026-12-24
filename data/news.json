@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:27:29.534046Z",
+ "generated_at": "2026-12-24T00:32:16.380433Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -170,6 +170,27 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "c64941bd92fd1184",
+   "title": "Inter anuncia Duda Luizelli como gerente de futebol feminino",
+   "summary": "Central do Mercado: atacante Dadá Belmonte deve ser o novo reforço do Inter O presidente Roberto Melo optou por trocar o comando das Gurias Coloradas. Nesta quarta-feira, o clube anunciou o retorno de Eduarda Luizelli, a Duda, para a gerencia do futebol…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/23/inter-anuncia-duda-luizelli-como-gerente-de-futebol-feminino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T00:22:24Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "internacional",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "central": "Central"
    }
   },
   {
@@ -2650,25 +2671,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "a3a1775bf6b052e8",
