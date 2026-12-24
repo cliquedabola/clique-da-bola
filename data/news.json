@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:17:15.374579Z",
+ "generated_at": "2026-12-24T17:22:24.445505Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2650,29 +2650,6 @@
    }
   },
   {
-   "id": "9e3a446918c329a9",
-   "title": "Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio",
-   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras tem um acerto para contratar Cauan Baptistella, de 19 anos. Destaque na base do Cruzeiro, o meia está no FC Kharkiv, da Ucrânia, e chegará ao clube por…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "gremio",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "gremio": "Grêmio",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2719,6 +2696,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
