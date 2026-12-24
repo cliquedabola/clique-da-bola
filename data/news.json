@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-24T15:32:16.715916Z",
+ "generated_at": "2026-12-24T15:37:14.327648Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "44a657d248025688",
+   "title": "Sergipe abre venda de ingressos para amistoso de pré-temporada contra a Seleção da Barra dos Coqueiros",
+   "summary": "O Sergipe entra em campo para o terceiro amistoso de pré-temporada neste domingo (27), às 15h30, no Estádio Municipal João Cruz, na Barra dos Coqueiros. O Colorado enfrenta a Seleção da Barra dos Coqueiros em mais um compromisso de preparação para a temporada…",
+   "link": "https://ge.globo.com/se/noticia/2026/12/24/sergipe-abre-venda-de-ingressos-para-amistoso-de-pre-temporada-contra-a-selecao-da-barra-dos-coqueiros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:34:45Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sergipe"
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe"
+   }
+  },
+  {
+   "id": "aa9f0889ae15f906",
+   "title": "Gusmão destaca consistência defensiva do River-PI e aponta dificuldades na pré-temporada",
+   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí Após a vitória do River-PI por 1 a 0 diante do Piauí, em um jogo-treino, o técnico Gerson Gusmão avaliou positivamente o desempenho da equipe em relação à consistência…",
+   "link": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/24/gusmao-destaca-consistencia-defensiva-do-river-pi-e-aponta-dificuldades-na-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:32:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "river-pi"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "river-pi": "River-PI"
+   }
+  },
   {
    "id": "940be903d4e3a366",
    "title": "Imperatriz empata com o Águia de Marabá em amistoso de pré-temporada",
@@ -2075,10 +2113,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vitoria"
+    "vitoria",
+    "river-pi"
    ],
    "club_labels": {
-    "vitoria": "Vitória"
+    "vitoria": "Vitória",
+    "river-pi": "River-PI"
    }
   },
   {
@@ -2621,40 +2661,6 @@
    ],
    "club_labels": {
     "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "b507aa14af8c9777",
-   "title": "Grêmio tem até fevereiro para quitar dívida de R$ 6,8 milhões com Cascavel; veja detalhes",
-   "summary": "Bitello comenta ausência da Rússia na Champions: \"Mudaria o cenário\" O Grêmio tem até o dia 4 de fevereiro de 2027 para efetuar o pagamento de R$ 6.842.122,97 ao Cascavel, referente à dívida pela venda do meia Bitello ao Dínamo de Moscou, em 2023. A cobrança…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/23/gremio-tem-ate-fevereiro-para-quitar-divida-de-r-68-milhoes-com-cascavel-veja-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:50:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "1de77ab8a64e71ad",
-   "title": "Anresf dá 10 dias úteis para Vasco apresentar plano sobre conflito de interesses na venda da SAF",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF A Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf) deu ao Vasco 10 dias úteis para apresentar medidas para afastar o conflito de interesses apontado em…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/23/anresf-ve-conflito-de-interesses-e-abre-prazo-para-o-vasco-apresentar-plano-de-remediacao-na-venda-da-saf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:41:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
