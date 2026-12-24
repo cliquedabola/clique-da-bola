@@ -1,24 +1,9 @@
 {
- "generated_at": "2026-12-23T23:57:14.225218Z",
+ "generated_at": "2026-12-24T00:02:35.482104Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "166fe4bf5c5b17a1",
-   "title": "Maranguape fecha parceria com Vila Real e acerta \"pacotão\" para Cearense de 2027",
-   "summary": "Presidente do Maranguape fará luta de muay thai Em mais uma temporada na elite do futebol cearense, o Maranguape fechou parceria com o Vila Real, de Sobral, para a disputa do Campeonato Cearense de 2027. A equipe sobralense, cederá alguns de seus jogadores e…",
-   "link": "https://ge.globo.com/ce/futebol/campeonato-cearense/noticia/2026/12/23/maranguape-fecha-parceria-com-vila-real-e-acerta-pacotao-para-cearense-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T23:52:17Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
   {
    "id": "f04e0cf8e67b4e91",
    "title": "Athletico quer Felipe Anderson, do Palmeiras",
@@ -26,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.400308Z",
+   "published_at": "2026-12-24T00:02:35.545833Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -45,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17670680/arsenal-faz-consulta-por-andrey-fernandes-e-vasco-tenta-blindar-assedio",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.399924Z",
+   "published_at": "2026-12-24T00:02:35.545473Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -62,7 +47,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17672158/vitoria-presidente-detona-gremio-apos-ida-wagner-leonardo-para-bahia-time-de-picaretas",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.399084Z",
+   "published_at": "2026-12-24T00:02:35.544649Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -83,7 +68,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17670880/santos-plano-gabigol-ficar-dois-nomes-radar-zaga-bastidores",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.398681Z",
+   "published_at": "2026-12-24T00:02:35.544246Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -100,7 +85,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.398254Z",
+   "published_at": "2026-12-24T00:02:35.543815Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -114,12 +99,12 @@
   },
   {
    "id": "bdb2ba719420b597",
-   "title": "Vasco se irrita com demora para comprar Lucas Rodrigues",
+   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
    "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.397817Z",
+   "published_at": "2026-12-24T00:02:35.543402Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -138,7 +123,7 @@
    "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.397399Z",
+   "published_at": "2026-12-24T00:02:35.542966Z",
    "module": "mercado",
    "categories": [
     "mercado",
@@ -158,7 +143,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.396991Z",
+   "published_at": "2026-12-24T00:02:35.542559Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -175,7 +160,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-23T23:46:31.396575Z",
+   "published_at": "2026-12-24T00:02:35.542157Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -186,6 +171,21 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "166fe4bf5c5b17a1",
+   "title": "Maranguape fecha parceria com Vila Real e acerta \"pacotão\" para Cearense de 2027",
+   "summary": "Presidente do Maranguape fará luta de muay thai Em mais uma temporada na elite do futebol cearense, o Maranguape fechou parceria com o Vila Real, de Sobral, para a disputa do Campeonato Cearense de 2027. A equipe sobralense, cederá alguns de seus jogadores e…",
+   "link": "https://ge.globo.com/ce/futebol/campeonato-cearense/noticia/2026/12/23/maranguape-fecha-parceria-com-vila-real-e-acerta-pacotao-para-cearense-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-23T23:52:17Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "885b48848b95981f",
@@ -2601,25 +2601,6 @@
    }
   },
   {
-   "id": "d38efecb142e7cd0",
-   "title": "Atlético Santa Rita vai disputar Campeonato Paraibano 2027 no Estádio Ribeirão",
-   "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 O Estádio Ribeirão será a sede do Atlético Santa Rita no Campeonato Paraibano 2027. Localizada em Itapororoca, cidade onde o clube mandou seus jogos na Segundona desta temporada, a praça esportiva…",
-   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/23/atletico-santa-rita-vai-disputar-campeonato-paraibano-2027-no-estadio-ribeirao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T14:30:17Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-santa-rita"
-   ],
-   "club_labels": {
-    "atletico-santa-rita": "Atletico Santa Rita"
-   }
-  },
-  {
    "id": "b5a32a22028ec728",
    "title": "OPINIÃO | PAULO COBOS: Do caixa ao campo, Palmeiras vai mais forte para 2027 que o Flamengo",
    "summary": "",
@@ -2669,6 +2650,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "fce101c7d7372376",
+   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T03:36:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "a3a1775bf6b052e8",
