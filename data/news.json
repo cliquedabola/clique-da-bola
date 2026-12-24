@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-24T17:57:23.574929Z",
+ "generated_at": "2026-12-24T18:02:17.741719Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bbbabf33ab84645a",
+   "title": "Anatomia da queda: os caminhos para a reconstrução do Inter",
+   "summary": "Anatomia da Queda: elenco desequilibrado e maus resultados em campo O Beira-Rio continuará de pé. A torcida seguirá ocupando as arquibancadas, o hino voltará a ecoar e os jogadores entrarão em campo de vermelho e branco. Mas o Inter que disputará a Série B em…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/anatomia-da-queda-os-caminhos-para-a-reconstrucao-do-inter.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:56:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "645eecd480751abe",
+   "title": "Bela Vista confirma Nei César como técnico para a temporada 2027",
+   "summary": "Nei César vai comandar o Bela Vista Reprodução/TV Anhanguera O Bela Vista confirmou a contratação do experiente treinador Nei César nesta quinta-feira (24). O profissional, que soma passagens por Araguaína, Sparta, União, Interporto e Comercial-MS, chega para…",
+   "link": "https://ge.globo.com/to/futebol/times/bela-vista-to/noticia/2026/12/24/bela-vista-confirma-nei-cesar-como-tecnico-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T17:56:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bela-vista-to"
+   ],
+   "club_labels": {
+    "bela-vista-to": "Bela Vista-TO"
+   }
+  },
   {
    "id": "d6f81da21794a928",
    "title": "Fortaleza anuncia Luciano Paciello, ex-Palmeiras, para o cargo de CEO",
@@ -2629,27 +2663,6 @@
    }
   },
   {
-   "id": "7772e510f8006f57",
-   "title": "Cobrado pelo Criciúma por zagueiro, Fortaleza corre risco de novo transfer ban",
-   "summary": "Jeff é convidado para jogar no Fortaleza, e Benevenuto faz surpresa O Fortaleza corre risco de sofrer mais um transfer ban antes do ano virar. O clube cearense recebeu notificação da Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF), nesta…",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/23/cobrado-pelo-criciuma-por-benevenuto-fortaleza-corre-risco-de-novo-transfer-ban.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T21:42:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fortaleza",
-    "criciuma"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza",
-    "criciuma": "Criciúma"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2696,21 +2709,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
