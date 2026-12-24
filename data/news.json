@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-24T10:52:16.930339Z",
+ "generated_at": "2026-12-24T10:57:13.910355Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4fd8d3f2191a2afb",
+   "title": "Retrospectiva 2026: Paraíba fez história com dois jogadores entre os titulares da Seleção na Copa",
+   "summary": "Família de Douglas Santos vibra com classificação às oitavas de final da Copa do Mundo A Copa do Mundo de 2026 foi muito especial para o futebol paraibano. Pela primeira vez, o estado teve dois representantes em uma mesma edição do Mundial. Naturais de João…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/24/retrospectiva-2026-paraiba-fez-historia-com-dois-jogadores-entre-os-titulares-da-selecao-na-copa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T10:52:56Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "ec1e43c5b3f90f15",
+   "title": "Tombense anuncia meia que jogou 3ª divisão da MLS e cria das bases de Atlético-MG e Athletico-PR",
+   "summary": "O Tombense anunciou mais duas aquisições para a temporada 2027. A equipe oficializou as chegadas do meia Thiaguinho, jogador de 23 anos com passagem pela terceira divisão da Major League Soccer, liga de futebol dos Estados Unidos, e outros clubes do futebol…",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/tombense/noticia/2026/12/24/tombense-anuncia-meia-que-jogou-3a-divisao-da-mls-e-cria-das-bases-de-atletico-mg-e-athletico-pr.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T10:50:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "athletico-pr",
+    "tombense"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "athletico-pr": "Athletico-PR",
+    "tombense": "Tombense"
+   }
+  },
   {
    "id": "76c51670d3b1cb2e",
    "title": "Grêmio Prudente encerra quarta semana de pré-temporada com jogo-treino contra o Maringá",
@@ -2659,40 +2701,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
