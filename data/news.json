@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T14:12:16.075136Z",
+ "generated_at": "2026-12-24T14:17:16.628185Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ec50119108bc48c5",
+   "title": "Valorizado, Breno Bora recebe sondagens e pode deixar o Vila Nova",
+   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O zagueiro Breno Bora, de 24 anos, pode deixar o Vila Nova mesmo após o clube ter exercido recentemente o direito de compra junto ao Foz do Iguaçu e firmado contrato em…",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/24/valorizado-breno-bora-recebe-sondagens-e-pode-deixar-o-vila-nova.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:07:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vila-nova",
+    "central"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova",
+    "central": "Central"
+   }
+  },
   {
    "id": "9e37ed7cb665838d",
    "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
@@ -2677,23 +2696,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
