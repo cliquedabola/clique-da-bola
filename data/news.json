@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-24T02:17:13.791244Z",
+ "generated_at": "2026-12-24T02:22:16.455654Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0e2c601fbac2c691",
+   "title": "São Paulo encaminha contratação de zagueiro Kanu, do Bahia; veja detalhes do acordo",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo encaminhou a contratação do zagueiro Kanu, do Bahia. O acordo prevê pagamentos progressivos de acordo com metas esportivas do defensor no novo clube, além de o time nordestino…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/23/sao-paulo-encaminha-contratacao-de-zagueiro-kanu-do-bahia-veja-detalhes-do-acordo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T02:17:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "1481b0e7d3d2e332",
    "title": "David Jackson decide no fim, Franca vence Brasília e alcança 10ª vitória seguida no NBB",
@@ -2651,23 +2672,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
