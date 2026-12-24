@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T19:12:14.706228Z",
+ "generated_at": "2026-12-24T19:17:15.164366Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bcbf13d68d5621ad",
+   "title": "Jair Ventura revela pedido bem-humorado de Abel Braga no Inter: \"Sem dancinha\"",
+   "summary": "Jair Ventura diz que Abel Braga proibiu sua dancinha Jair Ventura terá que deixar as tradicionais dancinhas de lado no Inter. Pelo menos se depender do diretor técnico Abel Braga. Em tom bem-humorado, o ídolo colorado pediu ao treinador que evitasse as…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/jair-ventura-revela-pedido-bem-humorado-de-abel-braga-no-inter-sem-dancinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T19:08:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "5acbc7ba39f98151",
    "title": "Veja os destaques do esporte no Diário TV 1ª Edição desta quinta-feira, 24 de dezembro",
@@ -2630,29 +2647,6 @@
     "cruzeiro": "Cruzeiro",
     "botafogo": "Botafogo",
     "central": "Central"
-   }
-  },
-  {
-   "id": "49776180bb100228",
-   "title": "FERJ confirma jogos de Flamengo e Vasco no Kleber Andrade pelo Carioca 2027",
-   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A Federação de Futebol do Estado do Rio de Janeiro (FERJ) confirmou as datas e os horários dos jogos de Flamengo e Vasco no Espírito Santo pelo Campeonato Carioca de 2027. Os dois clubes…",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/23/ferj-confirma-jogos-de-flamengo-e-vasco-no-kleber-andrade-pelo-carioca-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:58:47Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo",
-    "vasco",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "vasco": "Vasco",
-    "espirito-santo": "Espirito Santo"
    }
   },
   {
