@@ -1,9 +1,50 @@
 {
- "generated_at": "2026-12-24T05:07:13.336065Z",
+ "generated_at": "2026-12-24T05:12:34.695068Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a94adc7e79e453aa",
+   "title": "Supercopa pode ser primeiro título de Raphael Veiga em retorno ao Palmeiras",
+   "summary": "Torcedor do Palmeiras desde a infância, Raphael Veiga teve passagem marcante pelo Alviverde",
+   "link": "https://www.metropoles.com/esportes/supercopa-pode-ser-primeiro-titulo-de-raphael-veiga-em-retorno-ao-palmeiras",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-24T05:00:53Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "505eeff0f0b119bc",
+   "title": "Supercopa Rei: Papa fará primeiro jogo nacional pelo Flamengo valendo taça",
+   "summary": "Contratado até o fim de 2028 após saída de Leonardo Jardim, uruguaio busca repetir feito da Supercopa do Equador diante do Palmeiras",
+   "link": "https://www.metropoles.com/esportes/supercopa-rei-papa-fara-primeiro-jogo-nacional-pelo-flamengo-valendo-taca",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-24T05:00:30Z",
+   "module": "mercado",
+   "categories": [
+    "supercopa",
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "eb0413443d4cad16",
    "title": "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027",
@@ -2552,44 +2593,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "d90419543e35bc44",
-   "title": "Paulo Pezzolano, ex-Cruzeiro, é o novo técnico do Botafogo",
-   "summary": "Com vínculo até dezembro de 2027, uruguaio de 43 anos assume com o objetivo de levar o Glorioso de volta à Série A após rebaixamento",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/paulo-pezzolano-ex-cruzeiro-e-o-novo-tecnico-do-botafogo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-23T15:32:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "botafogo"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "870867564d918e69",
-   "title": "Conselheiro do Ceará cobra valores referentes a negociações de alguns jogadores formados na Cidade Vozão",
-   "summary": "Richardson se despede do Ceará em meio à pendências financeiras do clube com o jogador O conselheiro do Ceará, Ângelo Oliva, cobra do clube valores referentes a negociações de alguns jogadores formados na Cidade Vozão. Ângelo fundou o Centro de Treinamento…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/23/conselheiro-do-ceara-cobra-valores-referentes-a-negociacoes-de-alguns-jogadores-formados-na-cidade-vozao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T15:26:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
    }
   },
   {
