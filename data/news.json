@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-24T14:52:14.217395Z",
+ "generated_at": "2026-12-24T14:57:13.817112Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9c6989268cf8a4a1",
+   "title": "Fábio Matias detalha perfil de reforços que busca para o Sport em 2027",
+   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O técnico Fábio Matias pretende apostar em jogadores pouco conhecidos ou que ainda não conseguiram se firmar no futebol brasileiro para reforçar o Sport em 2027. Em sua apresentação oficial, nesta…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/24/fabio-matias-detalha-perfil-de-reforcos-que-busca-para-o-sport-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T14:49:50Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "43abbe9d7aa0784d",
    "title": "Fortaleza aprova alterações no Estatuto e na estrutura da SAF; veja o que muda",
@@ -2635,29 +2654,6 @@
    ],
    "club_labels": {
     "iape": "Iape"
-   }
-  },
-  {
-   "id": "5121c0f2a6b2401f",
-   "title": "Náutico se livra de 1º transfer ban aplicado por Agência que regula Fair Play Financeiro no Brasil",
-   "summary": "Confira as últimas novidades de Sport e Náutico na Central do Mercado O Náutico está livre do transfer ban que recebeu no final de novembro da Agência Nacional de Regulação e Sustentabilidade do Futebol (Anresf), e com isso poderá inscrever normalmente os…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/23/nautico-se-livra-de-1o-transfer-ban-aplicado-por-agencia-que-regula-fair-play-financeiro-no-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T19:00:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "nautico",
-    "central"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico",
-    "central": "Central"
    }
   },
   {
