@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-24T21:47:15.670684Z",
+ "generated_at": "2026-12-24T21:52:28.872735Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ebff0d166c5f7492",
+   "title": "“Sem dancinha”: Jair Ventura revela pedido inusitado de Abel Braga no Inter",
+   "summary": "Técnico de 47 anos chega ao Colorado com a missão de reconduzir o clube à Série A do Brasileirão após o rebaixamento na temporada de 2026",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/sem-dancinha-jair-ventura-revela-pedido-inusitado-de-abel-braga-no-inter/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-24T21:47:46Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "2214bb000325d4da",
+   "title": "Valores complicam renovação de Amuzu com o Grêmio; saiba mais",
+   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação A renovação do Grêmio com Amuzu ganhou mais um capítulo. O clube gaúcho entendeu que a pedida salarial do jogador é \"muito acima do razoável\" e a permanência se torna improvável. + Alô, torcida…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T21:45:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "bc68ae13c38d9cde",
    "title": "Comercial volta a enfrentar América-SP após 16 anos; veja retrospecto contra rivais da A4",
@@ -2583,82 +2623,22 @@
    }
   },
   {
-   "id": "3efe8eccd2ad81c9",
-   "title": "Quem são os jogadores do sub-16 do Flamengo elogiados por Bap: \"Categoria que temos muito orgulho\"",
-   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 O Flamengo espera colher frutos das mudanças nas categorias de base em 2027, mas projeta as maiores esperanças a partir de 2028. O clube coloca expectativas altas na geração atual do sub-16…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/quem-sao-os-jogadores-do-sub-16-do-flamengo-elogiados-por-bap-categoria-que-temos-muito-orgulho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T06:00:00Z",
+   "id": "c8639b46014991e7",
+   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
+   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:58:07Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo"
+    "santos",
+    "cuiaba"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "482d763a67a850e2",
-   "title": "Vitória abre conversas para contratar Samuel Xavier, do Fluminense",
-   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras O Vitória abriu conversas com o Fluminense para contar com Samuel Xavier em 2027. O lateral-direito, de 36 anos, é um dos alvos da diretoria rubro-negra para reforçar o elenco na…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/vitoria-abre-conversas-para-contratar-samuel-xavier-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T06:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "a94adc7e79e453aa",
-   "title": "Supercopa pode ser primeiro título de Raphael Veiga em retorno ao Palmeiras",
-   "summary": "Torcedor do Palmeiras desde a infância, Raphael Veiga teve passagem marcante pelo Alviverde",
-   "link": "https://www.metropoles.com/esportes/supercopa-pode-ser-primeiro-titulo-de-raphael-veiga-em-retorno-ao-palmeiras",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-24T05:00:53Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "505eeff0f0b119bc",
-   "title": "Supercopa Rei: Papa fará primeiro jogo nacional pelo Flamengo valendo taça",
-   "summary": "Contratado até o fim de 2028 após saída de Leonardo Jardim, uruguaio busca repetir feito da Supercopa do Equador diante do Palmeiras",
-   "link": "https://www.metropoles.com/esportes/supercopa-rei-papa-fara-primeiro-jogo-nacional-pelo-flamengo-valendo-taca",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-24T05:00:30Z",
-   "module": "mercado",
-   "categories": [
-    "supercopa",
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
+    "santos": "Santos",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -2708,6 +2688,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
