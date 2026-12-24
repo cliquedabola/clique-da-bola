@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:32:33.920903Z",
+ "generated_at": "2026-12-24T13:37:16.865801Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -19,6 +19,69 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "7c2955bef515f3e9",
+   "title": "Ex-Palmeiras e Botafogo, Victor Luis não renova com o Mirassol e fica livre no mercado",
+   "summary": "Lista de jogadores que atuaram por Mirassol e Novorizontino reforça rivalidade regional O lateral-esquerdo Victor Luis se despediu do Mirassol na noite desta quarta-feira, por meio de uma publicação nas redes sociais. O defensor não renovou seu contrato e…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/24/ex-palmeiras-e-botafogo-victor-luis-nao-renova-com-o-mirassol-e-fica-livre-no-mercado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:31:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo",
+    "novorizontino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo",
+    "novorizontino": "Novorizontino",
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "e2008bbc97ae4dd6",
+   "title": "Caso Melk: Ceará e representantes do jogador alinham acordo para evitar saída de \"graça\"",
+   "summary": "Melk, do Ceará, bate papo com GE Em busca de alinhar benefícios para os dois lados, o Ceará e os representantes do meia-atacante Melk encaminharam um acordo. A conversa de conciliação acontece em meio ao julgamento da Câmara Nacional de Resolução de Disputas…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/24/caso-melk-ceara-e-representantes-do-jogador-alinham-acordo-para-evitar-saida-de-graca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:29:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "243f9fc270536a38",
+   "title": "Alvo do Vasco, Richarlison acerta com o Trabzonspor, da Turquia",
+   "summary": "+ ✅Clique aqui para seguir o canal ge Futebol Internacional no WhatsApp Trabzonspor anuncia a contratação de Richarlison Reprodução / @trabzonspor",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/alvo-do-vasco-richarlison-acerta-com-o-trabzonspor-da-turquia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:28:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
    }
   },
   {
@@ -2633,57 +2696,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "d65afc33a9281ac5",
-   "title": "'Voltar ao Flamengo é meu maior sonho', revela Vini Jr sobre retorno ao Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669439/vini-jr-voltar-flamengo-sonho-vida-dar-alegria-torcida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:33:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fce101c7d7372376",
-   "title": "Neymar no Santos até 2027: os bastidores de renovação que teve novo empresário em negociação",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17668355/neymar-santos-2027-renovacao-bastidores-empresario-novo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T03:36:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
