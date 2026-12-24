@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-24T18:12:15.382620Z",
+ "generated_at": "2026-12-24T18:17:14.377465Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c2c2a840559327eb",
+   "title": "Concórdia anuncia dois reforços para a temporada",
+   "summary": "Concórdia anuncia goleiro ex-Cruzeiro e Seleção de base para a disputa do Catarinense O Concórdia anunciou mais dois reforços para a disputa da temporada 2027: o meia Marcos Lima e o atacante Pedro Arrais. Marcos Lima, de 23 anos, fez base no Atlético-GO e…",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/24/concordia-anuncia-dois-reforcos-para-a-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:11:35Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "atletico-go",
+    "concordia"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "atletico-go": "Atlético-GO",
+    "concordia": "Concordia"
+   }
+  },
   {
    "id": "0bef94d6b201505e",
    "title": "\"Muito produtivo\": Sandro Resende aprova empate do Santa Cruz-AC e projeta ano histórico",
@@ -2631,25 +2654,6 @@
    "club_labels": {
     "vitoria": "Vitória",
     "tombense": "Tombense"
-   }
-  },
-  {
-   "id": "3733c2b88f5a4472",
-   "title": "Sampaio goleia Americano em terceiro jogo-treino da pré-temporada",
-   "summary": "Sampaio enfrenta o Americano hoje em teste da pré-temporada O Sampaio Corrêa conquistou mais uma vitória na preparação para a temporada de 2027. O Tricolor goleou o Americano por 6 a 0, no CT José Carlos Macieira, em São Luís. Esse foi o terceiro jogo-treino…",
-   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/23/sampaio-goleia-americano-em-terceiro-jogo-treino-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T22:07:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "sampaio-correa"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "sampaio-correa": "Sampaio Corrêa"
    }
   },
   {
