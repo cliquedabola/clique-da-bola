@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-24T13:22:17.533292Z",
+ "generated_at": "2026-12-24T13:27:13.214260Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ffb6f4e10650565b",
+   "title": "Goiás tem 10 dias úteis para quitar dívida com o CRB sob pena de transfer ban",
+   "summary": "Tadeu deve deixar o Goiás e vestir a camisa do Internacional O Goiás tem 10 dias úteis, contados a partir da notificação eletrônica, para comprovar a quitação integral de uma dívida com o CRB sob pena de sofrer um transfer ban e ficar impedido de registrar…",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/24/goias-tem-10-dias-uteis-para-quitar-divida-com-o-crb-sob-pena-de-transfer-ban.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T13:21:31Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "goias",
+    "crb"
+   ],
+   "club_labels": {
+    "goias": "Goiás",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "dccc6826b26a3b99",
    "title": "Cruzeiro-PB empata contra América-RN em 1º teste de olho no retorno à elite do Paraibano",
@@ -2662,35 +2683,6 @@
    "club_labels": {
     "coritiba": "Coritiba",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "eb1752398aa141e1",
-   "title": "Portuguesa anuncia a contratação do atacante Echaporã",
-   "summary": "Central do Mercado traz novidades de Palmeiras, Grêmio, Vasco, São Paulo e Cruzeiro A Portuguesa acertou a contratação do atacante Echaporã para a disputa do Campeonato Paulista de 2027. O jogador de 26 anos disputou a última temporada no São Bernardo.…",
-   "link": "https://ge.globo.com/futebol/times/portuguesa/noticia/2026/12/23/portuguesa-anuncia-a-contratacao-do-atacante-echapora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-23T17:44:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "sao-paulo",
-    "gremio",
-    "cruzeiro",
-    "vasco",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "sao-paulo": "São Paulo",
-    "gremio": "Grêmio",
-    "cruzeiro": "Cruzeiro",
-    "vasco": "Vasco",
-    "central": "Central"
    }
   },
   {
