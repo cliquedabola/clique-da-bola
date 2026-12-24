@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-24T15:27:13.149063Z",
+ "generated_at": "2026-12-24T15:32:16.715916Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "940be903d4e3a366",
+   "title": "Imperatriz empata com o Águia de Marabá em amistoso de pré-temporada",
+   "summary": "Imperatriz empata com Águia de Marabá em amistoso O Imperatriz empatou em 1 a 1 com o Águia de Marabá em amistoso de pré-temporada realizado no estádio Frei Epifânio D'Abadia, em Imperatriz. A partida contou com a presença da torcida colorada. O Cavalo de Aço…",
+   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/24/imperatriz-empata-com-o-aguia-de-maraba-em-amistoso-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T15:26:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "imperatriz"
+   ],
+   "club_labels": {
+    "imperatriz": "Imperatriz"
+   }
+  },
   {
    "id": "1d882db50042cd70",
    "title": "As férias de Abel: técnico do Palmeiras corre com carro novo na pista de Lousada, em Portugal",
@@ -2687,21 +2704,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
