@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-24T12:52:18.246635Z",
+ "generated_at": "2026-12-24T12:57:16.544561Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fbb10848baea998d",
+   "title": "Athletico faz proposta pelo volante Lucas Rodrigues e aguarda definição entre Goiás e Vasco",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico está na disputa para contratar o volante Lucas Rodrigues, promessa de 19 anos do Goiás. A diretoria do clube paranaense apresentou proposta oficial pelo jogador e aguarda a…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/24/athletico-faz-proposta-pelo-volante-lucas-rodrigues-e-aguarda-definicao-entre-goias-e-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T12:50:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco",
+    "athletico-pr",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "athletico-pr": "Athletico-PR",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "40ad7210a6754b89",
    "title": "Santa Cruz-AC empata com o Rondoniense em amistoso de pré-temporada em Porto Velho",
@@ -2676,21 +2699,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a3a1775bf6b052e8",
