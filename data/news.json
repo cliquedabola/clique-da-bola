@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T11:32:17.097666Z",
+ "generated_at": "2026-12-25T11:37:13.334074Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2d17006527383671",
+   "title": "Neymar passa o Natal em família e aguarda chegada da quarta filha",
+   "summary": "Camisa 10 do Santos encerra 2026 com contrato renovado até 2027, classificação para a Libertadores e despedida da Seleção Brasileira",
+   "link": "https://www.metropoles.com/esportes/neymar-passa-o-natal-em-familia-e-aguarda-chegada-da-quarta-filha",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-25T11:32:35Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "a48f3487f074445b",
    "title": "De saída do Grêmio, Giovaninha faz balanço positivo da passagem pelo clube: “Saio de lá muito feliz”",
@@ -2690,21 +2709,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
