@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-25T17:47:15.517371Z",
+ "generated_at": "2026-12-25T17:52:32.775724Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T17:52:32.852396Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "91c5adb2bb98a840",
    "title": "Izabelense e Capitão Poço se enfrentam em amistoso de preparação para o Parazão 2027",
@@ -606,21 +621,6 @@
     "palmeiras": "Palmeiras",
     "athletico-pr": "Athletico-PR"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:48:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a6c0ec7bfa2e8079",
@@ -2549,60 +2549,56 @@
    }
   },
   {
-   "id": "9be6ae17fefd3199",
-   "title": "Ex-Corinthians, Gabriel Pereira renova até 2030 com o Al-Rayyan, do Catar",
-   "summary": "Gabriel Pereira está de saída do Corinthians e já não treina mais com o time Gabriel Pereira será jogador do Al-Rayyan por mais dois anos. O brasileiro ex-Corinthians acertou a extensão do contrato para 2030 enquanto vive uma temporada de destaque. Ele está…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/ex-corinthians-gabriel-pereira-renova-ate-2030-com-o-al-rayyan-do-catar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:45:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "8be8b9b94565be8f",
-   "title": "Fifa condena Botafogo-PB a pagar R$ 106 mil por dívida com Robles; clube pode sofrer transfer ban",
-   "summary": "Botafogo-PB goleia o Atlético-PE no primeiro jogo-treino visando 2027 A Fifa condenou o Botafogo-PB a pagar R$ 106 mil ao zagueiro Andrés Robles, que passou pelo clube em 2025. A decisão foi publicada nesta terça-feira (22) pela Câmara de Resolução de…",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/24/fifa-condena-botafogo-pb-a-pagar-r-106-mil-por-divida-com-robles-clube-pode-sofrer-transfer-ban.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:42:59Z",
+   "id": "92dfba3bfc014838",
+   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
+   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T15:07:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "botafogo",
-    "botafogo-pb"
+    "vasco"
    ],
    "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB"
+    "vasco": "Vasco"
    }
   },
   {
-   "id": "5447e91509908235",
-   "title": "Patrick Ramos mira título pelo Campinense e projeta duelo contra Treze: “O mais importante”",
-   "summary": "Atletas do Campinense comentam o que desejam ganhar neste Natal O Campinense está em sua segunda semana de pré-temporada de 2027 e, durante os trabalhos, os torcedores vão conhecer quem defenderá o clube no próximo ano. O nome da vez foi Patrick Ramos, que…",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/24/patrick-ramos-mira-titulo-pelo-campinense-e-projeta-duelo-contra-treze-o-mais-importante.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:41:52Z",
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:49:19Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "treze",
-    "campinense"
+    "sao-paulo"
    ],
    "club_labels": {
-    "treze": "Treze",
-    "campinense": "Campinense"
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
