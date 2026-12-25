@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T23:12:13.823429Z",
+ "generated_at": "2026-12-25T23:17:15.040549Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f981bd7f772555c1",
+   "title": "Precisamos falar de Leila Pereira",
+   "summary": "O futebol em 2026 teve grandes eventos, grande qualidade de jogo, mas pouquíssimas surpresas. O PSG dominou o mundo de clubes, a Espanha se recolocou como o país do futebol de seleções, o Palmeiras dominou a América e o Flamengo se manteve como o melhor time…",
+   "link": "https://ge.globo.com/blogs/entre-as-canetas/post/2026/12/25/precisamos-falar-de-leila-pereira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T23:13:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
@@ -2605,23 +2624,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "9e37ed7cb665838d",
-   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
-   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:49:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
