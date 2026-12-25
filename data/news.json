@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:32:17.316832Z",
+ "generated_at": "2026-12-25T21:37:23.263417Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:27:30.228502Z",
+   "published_at": "2026-12-25T21:52:18Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -28,7 +28,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675901/inter-encaminha-contratacao-lyncon-zagueiro-vasco-crb",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:27:30.222792Z",
+   "published_at": "2026-12-25T21:37:23.390902Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -51,7 +51,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:27:30.222399Z",
+   "published_at": "2026-12-25T21:37:23.390490Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -70,10 +70,25 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:27:30.220963Z",
+   "published_at": "2026-12-25T21:37:23.388956Z",
    "module": "mercado",
    "categories": [
     "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "9dd5150c2b5c63ac",
+   "title": "Catarinense representa o Brasil em mundial de xadrez na Turquia",
+   "summary": "A catarinense Thauane Ferreira de Medeiros embarcou nesta sexta-feira para a Turquia para a disputa do Campeonato Mundial de Xadrez Rápido e Blitz 2026. De Palhoça, a enxadrista profissional é Mestra FIDE Feminina (WFM), professora e fundadora do clube…",
+   "link": "https://ge.globo.com/sc/noticia/2026/12/25/catarinense-representa-o-brasil-em-mundial-de-xadrez-na-turquia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T21:33:26Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
    ],
    "clubs": [],
    "club_labels": {}
@@ -2552,23 +2567,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "e1ef27b5f1b00c27",
-   "title": "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça",
-   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha Além de Cadu Santoro, novo diretor de futebol, o Atlético-MG anunciou, nesta quinta-feira, Felipe Rabelo para o cargo de gestor executivo de saúde e performance. + 🔍 Adicione o ge nas suas fontes…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-gestor-de-performance-que-passou-pelo-futebol-espanhol-conheca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:32:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
