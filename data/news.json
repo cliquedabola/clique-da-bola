@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:22:14.353384Z",
+ "generated_at": "2026-12-25T17:27:28.688222Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2556,62 +2556,56 @@
    }
   },
   {
-   "id": "141a2bf239e06323",
-   "title": "Vila Nova encaminha empréstimo do lateral-direito Mailton, do São Paulo",
-   "summary": "Vila Nova perde para o Fortaleza com golaço de Mailton O Vila Nova encaminhou a contratação por empréstimo do lateral-direito Mailton, que pertence ao São Paulo e disputou a última temporada emprestado ao Fortaleza. A negociação deve ser oficializada nos…",
-   "link": "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:31:05Z",
+   "id": "92dfba3bfc014838",
+   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
+   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T15:07:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "sao-paulo",
-    "fortaleza",
-    "vila-nova"
+    "vasco"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fortaleza": "Fortaleza",
-    "vila-nova": "Vila Nova"
+    "vasco": "Vasco"
    }
   },
   {
-   "id": "b552dc773df07944",
-   "title": "Geyse termina o ano como recordista de gols no Estádio Azteca em 2026",
-   "summary": "Que frieza! Veja a jogada de Geyse para o gol de Priscila na final do Mexicano Feminino Ninguém fez mais gols no Estádio Azteca em 2026 do que Geyse Ferreira. Artilheira e campeã mexicana com o América do México, a atacante da seleção brasileira marcou sete…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/geyse-termina-o-ano-como-recordista-de-gols-no-estadio-azteca-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:26:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "db81e5de0abcd7eb",
-   "title": "Botafogo tem interesse na contratação de Samuel Xavier, do Fluminense",
-   "summary": "Os gols de Fluminense 2 x 1 Cruz Azul pela Copa Xerém 2026 O Botafogo tem interesse na contratação de Samuel Xavier, do Fluminense, para a próxima temporada. O lateral-direito, de 36 anos, recebeu sondagens de equipes brasileiras nos últimos dias e o clube…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/botafogo-tem-interesse-na-contratacao-de-samuel-xavier-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:25:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:49:19Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "botafogo",
-    "fluminense"
+    "sao-paulo"
    ],
    "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense"
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
