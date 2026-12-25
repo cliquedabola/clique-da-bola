@@ -1,9 +1,163 @@
 {
- "generated_at": "2026-12-25T23:22:15.450144Z",
+ "generated_at": "2026-12-25T23:27:27.758807Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "40873ca35ef4f1b9",
+   "title": "Grêmio encaminha Jajá e tem situação travada por Melk",
+   "summary": "Grêmio tem negociações para fechar com destaques de Remo e Ceará",
+   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17674489/gremio-encaminha-jaja-e-tem-situacao-travada-com-melk-do-ceara",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "ceara"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "6619e7ffc88d7c36",
+   "title": "São Paulo empresta lateral a novidade do Brasileirão",
+   "summary": "São Paulo emprestou o lateral-direito Mailton ao Vila Nova-GO, que volta a jogar a Série A depois de 41 anos em 2027",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17674348/sao-paulo-empresta-lateral-mailton-ao-vila-nova-em-meio-a-busca-por-reforcos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a",
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vila-nova": "Vila Nova"
+   }
+  },
+  {
+   "id": "30c652400f1c1955",
+   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
+   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "bdb2ba719420b597",
+   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
+   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
+  {
+   "id": "b7c3fbf088d26b1a",
+   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
+   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "5e4441853c589e1e",
+   "title": "Lucas tem reunião marcada para ficar no São Paulo",
+   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "d822a4a27f533b42",
+   "title": "Corinthians negocia saída de Gui Negão a clube turco",
+   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "f04e0cf8e67b4e91",
+   "title": "Athletico quer Felipe Anderson, do Palmeiras",
+   "summary": "Jogador está no Alviverde desde 2024",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T23:13:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "f981bd7f772555c1",
    "title": "Precisamos falar de Leila Pereira",
@@ -1099,160 +1253,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
-   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "40873ca35ef4f1b9",
-   "title": "Grêmio encaminha Jajá e tem situação travada por Melk",
-   "summary": "Grêmio tem negociações para fechar com destaques de Remo e Ceará",
-   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17674489/gremio-encaminha-jaja-e-tem-situacao-travada-com-melk-do-ceara",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "ceara"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "6619e7ffc88d7c36",
-   "title": "São Paulo empresta lateral a novidade do Brasileirão",
-   "summary": "São Paulo emprestou o lateral-direito Mailton ao Vila Nova-GO, que volta a jogar a Série A depois de 41 anos em 2027",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17674348/sao-paulo-empresta-lateral-mailton-ao-vila-nova-em-meio-a-busca-por-reforcos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a",
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vila-nova"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "30c652400f1c1955",
-   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
-   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "bdb2ba719420b597",
-   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
-   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "5e4441853c589e1e",
-   "title": "Lucas tem reunião marcada para ficar no São Paulo",
-   "summary": "Futuro de Lucas no São Paulo pode ter um desfecho positivo nos próximos dias",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17670642/lucas-moura-tem-boa-conversa-guanaes-reuniao-marcada-seguir-sao-paulo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d822a4a27f533b42",
-   "title": "Corinthians negocia saída de Gui Negão a clube turco",
-   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico quer Felipe Anderson, do Palmeiras",
-   "summary": "Jogador está no Alviverde desde 2024",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:50:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -2608,22 +2608,20 @@
    }
   },
   {
-   "id": "92dfba3bfc014838",
-   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
-   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-24T15:07:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "vasco"
+    "flamengo"
    ],
    "club_labels": {
-    "vasco": "Vasco"
+    "flamengo": "Flamengo"
    }
   },
   {
