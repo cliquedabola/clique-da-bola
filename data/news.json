@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T16:32:15.366184Z",
+ "generated_at": "2026-12-25T16:37:14.514216Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bc7f9b4e39000c4e",
+   "title": "Atlético Santa Rita apresenta novo escudo para disputa do Campeonato Paraibano 2027",
+   "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 O Atlético Santa Rita apresentou, nessa quinta-feira (24) seu novo escudo para a temporada de 2027. O clube, que conquistou o acesso à elite Campeonato Paraibano, mudou totalmente sua identidade…",
+   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/25/atletico-santa-rita-apresenta-novo-escudo-para-disputa-do-campeonato-paraibano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:35:33Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-santa-rita"
+   ],
+   "club_labels": {
+    "atletico-santa-rita": "Atletico Santa Rita"
+   }
+  },
   {
    "id": "1d07dc26ed5fc500",
    "title": "Atlético-PI anuncia lateral-direita Gio Oliveira, ex-seleção brasileira, para a temporada de 2027",
@@ -2595,25 +2614,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "569a7d3813bf6f08",
-   "title": "Lago Verde enfrenta o Altos em terceiro amistoso de pré-temporada",
-   "summary": "Lago Verde estreia como novidade na elite da Série A do Maranhense O Lago Verde disputa neste domingo (27) seu terceiro amistoso de pré-temporada visando ao Campeonato Maranhense de 2027. O Verdão enfrenta o Altos, às 16h30, no estádio Felipão, no interior do…",
-   "link": "https://ge.globo.com/ma/futebol/times/lago-verde/noticia/2026/12/24/lago-verde-enfrenta-o-altos-em-terceiro-amistoso-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:01:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "lago-verde"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "lago-verde": "Lago Verde"
    }
   },
   {
