@@ -1,9 +1,68 @@
 {
- "generated_at": "2026-12-25T14:02:16.069940Z",
+ "generated_at": "2026-12-25T14:07:14.521451Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7110edaf5a293273",
+   "title": "Botafogo-PB acerta empréstimo do lateral-direito Erick ao Barra-SC",
+   "summary": "CEO do Botafogo-PB detalha planejamento para 2027 O lateral-direito Erick, cria das categorias de base do Botafogo-PB, acertou sua ida para o Barra-SC por empréstimo. Sem espaço na equipe comandada por Victor Ferraz, o jogador foi um pedido do técnico…",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/25/botafogo-pb-acerta-emprestimo-do-lateral-direito-erick-ao-barra-sc.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T14:02:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "barra-sc"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "barra-sc": "Barra-SC"
+   }
+  },
+  {
+   "id": "088c34c9cd4aed88",
+   "title": "Votação: torcida do Botafogo aprova contratação de Pezzolano; veja",
+   "summary": "Paulo Pezzolano assume o comando do Botafogo para 2027 Paulo Pezzolano chegou ao Botafogo para ser o comandante no processo de reconstrução do clube. A missão principal é o acesso para Série A em 2028. O técnico uruguaio contou com a aprovação de parte da…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/votacao-torcida-do-botafogo-aprova-contratacao-de-pezzolano-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T14:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "b006fc72d509e09a",
+   "title": "Enquete: qual seria o melhor presente de Natal para a torcida do Fluminense?",
+   "summary": "Presidente diz que Fluminense não deve investir forte, mas não vai desmanchar o time O Fluminense ainda não fez grandes movimentos nesta janela de transferências. Com foco voltado para a manutenção de peças do elenco atual, o torcedor tricolor deve se…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/enquete-qual-seria-o-melhor-presente-de-natal-para-a-torcida-do-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T14:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "e661c2eb5798cdf3",
    "title": "Helinho exalta trabalho de base em Franca e destaca evolução de jovens no NBB",
@@ -383,7 +442,7 @@
   {
    "id": "9abe842644eeefa4",
    "title": "Gatito abre as portas para volta ao Botafogo na Série B e \"abençoa\" Gabriel no gol: \"Salvou o time\"",
-   "summary": "Um dos ídolos da história recente do Botafogo, Gatito deixou a porta aberta para um retorno ao clube, inclusive para a disputa da Série B. O goleiro paraguaio contou que está em processo de tirar a cidadania brasileira, explicou que esteve perto de voltar em…",
+   "summary": "Gatito analisa crise no gol em 2026 e rasga elogios a Gabriel Batista Um dos ídolos da história recente do Botafogo, Gatito deixou a porta aberta para um retorno ao clube, inclusive para a disputa da Série B. O goleiro paraguaio contou que está em processo de…",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/gatito-abre-as-portas-para-volta-ao-botafogo-na-serie-b-e-abencoa-gabriel-no-gol-salvou-o-time.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2563,65 +2622,6 @@
    "club_labels": {
     "vila-nova": "Vila Nova",
     "central": "Central"
-   }
-  },
-  {
-   "id": "dda483e1808d3317",
-   "title": "Operário-PR encaminha a contratação do goleiro Cássio Meneses, do América-MG",
-   "summary": "Operário-PR derruba setor do estádio Germano Krüger O Operário-PR encaminhou a contratação do goleiro Cássio Meneses, do América-MG. O jogador de 24 anos chega ao Fantasma por indicação do técnico Alberto Valentim, com quem trabalhou no time mineiro. Índio se…",
-   "link": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2026/12/24/operario-pr-encaminha-a-contratacao-do-goleiro-cassio-meneses-do-america-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T14:05:59Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "america-mg",
-    "operario-pr"
-   ],
-   "club_labels": {
-    "america-mg": "América-MG",
-    "operario-pr": "Operário-PR"
-   }
-  },
-  {
-   "id": "66d68dab7e45ce3f",
-   "title": "Guarani anuncia retorno de atacante e chega a sete contratações oficializadas para 2027",
-   "summary": "c 'Do auge à incerteza': o passado e o presente do Guarani O atacante Júnior Todinho está oficialmente de volta ao Brinco de Ouro para a terceira passagem pelo Guarani. É a sétima contratação anunciada pelo clube para 2027. + ✅Clique aqui para seguir o novo…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/24/guarani-anuncia-retorno-de-atacante-e-chega-a-sete-contratacoes-oficializadas-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T14:05:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "4a4185aa6f805930",
-   "title": "Luxemburgo compara Ronaldinho a Pelé: “Não chegou porque não quis”",
-   "summary": "Dupla trabalhou junta em duas passagens, somando Copa América e Campeonato Carioca; treinador fez a afirmação em entrevista",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/luxemburgo-compara-ronaldinho-a-pele-nao-chegou-porque-nao-quis/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T13:49:53Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
