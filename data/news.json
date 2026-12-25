@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-25T22:12:15.632262Z",
+ "generated_at": "2026-12-25T22:17:16.778758Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T22:19:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "9a1cfea01046256f",
+   "title": "Grêmio acerta a contratação de centroavante que estava na MLS",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T22:19:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "791051daaab028db",
    "title": "Internacional encaminha a contratação do zagueiro Lyncon, do Vasco",
@@ -11,7 +45,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675901/inter-encaminha-contratacao-lyncon-zagueiro-vasco-crb",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:57:18.924224Z",
+   "published_at": "2026-12-25T22:19:15Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -26,40 +60,6 @@
     "vasco": "Vasco",
     "crb": "CRB"
    }
-  },
-  {
-   "id": "9a1cfea01046256f",
-   "title": "Grêmio acerta a contratação de centroavante que estava na MLS",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T21:57:18.923812Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T21:57:18.922395Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "252760d08100ee88",
