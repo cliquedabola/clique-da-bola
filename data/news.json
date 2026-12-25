@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-25T00:07:15.238524Z",
+ "generated_at": "2026-12-25T00:12:26.376920Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2a10d42484a48443",
+   "title": "Botafogo tem interesse em Blondel, lateral do Boca Juniors",
+   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã Além de Samuel Xavier, do Fluminense, o Botafogo também tem Lucas Blondel, do Boca Juniors, como opção de interesse para reforçar a lateral direita em 2027. O clube…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-interesse-em-blondel-lateral-do-boca-juniors.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T00:07:20Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "ea7a488cb9a93735",
    "title": "Na véspera de Natal, CRB anuncia a contratação do técnico Luizinho Lopes",
@@ -2602,25 +2623,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "f9ed6a9c30de0564",
-   "title": "Novo técnico defende contratação de Rafael Thyere pelo Sport: \"Memória positiva dele\"",
-   "summary": "Técnico Fábio Matias comenta contratação de Rafael Thyere pelo Sport Primeira contratação do Sport para 2027, o retorno do zagueiro Rafael Thyere foi marcado por muitas criticas dos torcedores nas redes sociais. Principalmente pela última temporada do…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/24/novo-tecnico-defende-contratacao-de-rafael-thyere-pelo-sport-memoria-positiva-dele.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
