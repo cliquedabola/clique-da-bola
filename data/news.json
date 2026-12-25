@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-25T13:47:15.014259Z",
+ "generated_at": "2026-12-25T13:52:13.739345Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "56ebd0e1ca6b6332",
+   "title": "FAF pretende transferir jogo entre Nacional-AM e Amazonas para o dia 14 de janeiro",
+   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Campeonato Amazonense começa no próximo dia 9 de janeiro, quando a bola rola para a primeira rodada do Estadual. No entanto, a tabela da competição deve passar por uma alteração por causa…",
+   "link": "https://ge.globo.com/am/futebol/campeonato-amazonense/noticia/2026/12/25/faf-pretende-transferir-jogo-entre-nacional-am-e-amazonas-para-o-dia-14-de-janeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T13:45:19Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "a29541c18a617dac",
    "title": "Retrospectiva 2026: Mirassol vai de sonho a (quase) pesadelo e evita o pior em ano de altos e baixos",
@@ -2616,31 +2631,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "7c2955bef515f3e9",
-   "title": "Victor Luis não renova com o Mirassol e fica livre no mercado",
-   "summary": "Lista de jogadores que atuaram por Mirassol e Novorizontino reforça rivalidade regional O lateral-esquerdo Victor Luis se despediu do Mirassol na noite desta quarta-feira, por meio de uma publicação nas redes sociais. O defensor não renovou seu contrato e…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/24/ex-palmeiras-e-botafogo-victor-luis-nao-renova-com-o-mirassol-e-fica-livre-no-mercado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T13:31:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo",
-    "novorizontino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo",
-    "novorizontino": "Novorizontino",
-    "mirassol": "Mirassol"
    }
   },
   {
