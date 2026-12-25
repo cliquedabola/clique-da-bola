@@ -1,26 +1,9 @@
 {
- "generated_at": "2026-12-25T21:47:14.461126Z",
+ "generated_at": "2026-12-25T21:52:27.046024Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "252760d08100ee88",
-   "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T21:52:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
   {
    "id": "791051daaab028db",
    "title": "Internacional encaminha a contratação do zagueiro Lyncon, do Vasco",
@@ -28,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675901/inter-encaminha-contratacao-lyncon-zagueiro-vasco-crb",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:37:23.390902Z",
+   "published_at": "2026-12-25T21:52:27.181188Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -51,7 +34,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:37:23.390490Z",
+   "published_at": "2026-12-25T21:52:27.180771Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -70,13 +53,49 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T21:37:23.388956Z",
+   "published_at": "2026-12-25T21:52:27.179269Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "252760d08100ee88",
+   "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T21:52:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "c266675ae2e03eed",
+   "title": "Veja o desempenho dos clubes do Campeonato Piauiense 2027 em amistosos nesta pré-temporada",
+   "summary": "Flamengo-PI goleia por 5 a 0 em primeiro jogo-treino sob avaliação de Tonet Os clubes que vão disputar o Campeonato Piauiense de 2027 seguem em preparação para a próxima temporada. Entre as equipes que disputaram amistosos ou jogos-treinos, o destaque é o…",
+   "link": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/25/veja-o-desempenho-dos-clubes-do-campeonato-piauiense-2027-em-amistosos-nesta-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T21:50:37Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI"
+   }
   },
   {
    "id": "9dd5150c2b5c63ac",
@@ -2550,23 +2569,6 @@
     "atletico-mg": "Atlético-MG",
     "cruzeiro": "Cruzeiro",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "3261c906cdf46681",
-   "title": "Ex-Flamengo celebra última quimioterapia em tratamento contra o câncer: “Fé inabalável”",
-   "summary": "Ederson, ex-jogador do Flamengo, enfrenta a volta da doença aos 40 anos; massa no abdômen e lesões no fígado foram detectadas",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/ex-flamengo-celebra-ultima-quimioterapia-em-tratamento-contra-o-cancer-fe-inabalavel/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T19:35:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
