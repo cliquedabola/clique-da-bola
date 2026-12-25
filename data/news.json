@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T08:37:17.822160Z",
+ "generated_at": "2026-12-25T08:42:28.879016Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0c1c6c42e547f2b0",
+   "title": "São Paulo indica perfil e define prioridades para contratar no mercado",
+   "summary": "Clube busca atletas em fim de contrato e destaques da Série B para reestruturação financeira.",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-indica-perfil-e-define-prioridades-para-contratar-no-mercado/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T08:25:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "008bd10fb25f7987",
    "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
@@ -2598,23 +2615,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "98e7a080bcc9be67",
-   "title": "Pode não parecer, mas o Botafogo fez uma boa escolha com Pezzolano",
-   "summary": "Paulo Pezzolano assume o comando do Botafogo para 2027 Talvez soe estranho para o torcedor: o Botafogo, para sair da Série B, contratou um treinador que fracassou justamente na missão de evitar que outro clube parasse lá. Mas a equação não é tão simples.…",
-   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/24/pode-nao-parecer-mas-o-botafogo-fez-uma-boa-escolha-com-pezzolano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
   },
   {
    "id": "c8639b46014991e7",
