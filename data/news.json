@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:22:16.370847Z",
+ "generated_at": "2026-12-25T05:27:23.987204Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2628,43 +2628,22 @@
    }
   },
   {
-   "id": "ebbe27d37229604c",
-   "title": "Aflitos será segundo estádio com mais jogos na 1ª fase do Estadual; Náutico garante bom gramado",
-   "summary": "Confira as últimas novidades de Sport e Náutico na Central do Mercado O estádio dos Aflitos será o segundo mais utilizado na primeira fase do Campeonato Pernambucano de 2027, com nove partidas. Atrás apenas do estreante Cláudio Correia, em Araçoiaba, que…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/24/aflitos-sera-segundo-estadio-com-mais-jogos-na-1a-fase-do-estadual-nautico-garante-bom-gramado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sport",
-    "nautico",
-    "central"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "41b4dd916ff435cb",
-   "title": "Moacir Júnior abre bastidores da reconstrução do América-MG e projeta temporada de 2027",
-   "summary": "Novo diretor de futebol do América Diego Hydalgo comentou as expectativas para a temporada Com 66,7% de aproveitamento em seis partidas e quatro vitórias consecutivas na reta final da Série B de 2026, Moacir Júnior terá a missão de reconduzir o América-MG à…",
-   "link": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/24/moacir-junior-abre-bastidores-da-reconstrucao-do-america-mg-e-projeta-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:00Z",
+   "id": "c8639b46014991e7",
+   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
+   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:58:07Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "america-mg"
+    "santos",
+    "cuiaba"
    ],
    "club_labels": {
-    "america-mg": "América-MG"
+    "santos": "Santos",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -2714,6 +2693,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
