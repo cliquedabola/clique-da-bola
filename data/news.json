@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T13:32:17.192084Z",
+ "generated_at": "2026-12-25T13:37:14.757731Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a29541c18a617dac",
+   "title": "Retrospectiva 2026: Mirassol vai de sonho a (quase) pesadelo e evita o pior em ano de altos e baixos",
+   "summary": "Mirassol permanece na Série A do Brasileiro Depois de viver um verdadeiro sonho no ano de seu centenário, o Mirassol começou 2026 cercado de expectativa. Afinal, o quarto lugar no Brasileirão anterior e a consequente vaga inédita para a Libertadores ajudaram…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/25/retrospectiva-2026-mirassol-vai-de-sonho-a-quase-pesadelo-e-evita-o-pior-em-ano-de-altos-e-baixos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T13:30:01Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "mirassol"
+   ],
+   "club_labels": {
+    "mirassol": "Mirassol"
+   }
+  },
   {
    "id": "05ca0f17f1802f96",
    "title": "Único invicto como mandante no NBB, Unifacisa busca nova vitória para encerrar 2026 em alta",
@@ -2622,25 +2641,6 @@
     "botafogo": "Botafogo",
     "novorizontino": "Novorizontino",
     "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "e2008bbc97ae4dd6",
-   "title": "Caso Melk: Ceará e representantes do jogador alinham acordo para evitar saída de \"graça\"",
-   "summary": "Melk, do Ceará, bate papo com GE Em busca de alinhar benefícios para os dois lados, o Ceará e os representantes do meia-atacante Melk encaminharam um acordo. A conversa de conciliação acontece em meio ao julgamento da Câmara Nacional de Resolução de Disputas…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/24/caso-melk-ceara-e-representantes-do-jogador-alinham-acordo-para-evitar-saida-de-graca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T13:29:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
    }
   },
   {
