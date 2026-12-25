@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T15:07:15.762544Z",
+ "generated_at": "2026-12-25T15:12:15.429118Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "657b37542ee3f868",
+   "title": "Clau Kelves destaca intensidade da pré-temporada do Moto Club: \"Uma semana muito boa\"",
+   "summary": "Moto Club goleia o sub-20 do São José em jogo-treino fechada à imprensa O Moto Club se reapresenta neste sábado, no CT Pereira dos Santos, para dar sequência à preparação de pré-temporada. O Rubro-Negro intensifica os treinamentos visando aos compromissos de…",
+   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/25/clau-kelves-destaca-intensidade-da-pre-temporada-do-moto-club-uma-semana-muito-boa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:05:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "moto-club"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "moto-club": "Moto Club"
+   }
+  },
   {
    "id": "8bcec789d7a5682a",
    "title": "Joia 2027: Andrey Fernandes, o baixinho de 500 gols que se inspira em Romário para brilhar no Vasco",
@@ -2599,25 +2618,6 @@
     "santos": "Santos",
     "cruzeiro": "Cruzeiro",
     "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "d6c0e59c4a358628",
-   "title": "Fluminense pretende usar Savarino como meia após saída de Ganso",
-   "summary": "Veja todos os gols de Savarino no Maracanã pelo Fluminense em 2026 O Fluminense definiu, em um primeiro momento, que utilizará Lucho Acosta e Savarino como meias no elenco. Após a saída de Paulo Henrique Ganso, uma brecha foi aberta para que o venezuelano…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/fluminense-pretende-usar-savarino-como-meia-apos-saida-de-ganso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
