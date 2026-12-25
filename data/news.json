@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T19:47:13.337221Z",
+ "generated_at": "2026-12-25T19:52:15.775754Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1517537a97a5a901",
+   "title": "Como foi a noite de Natal dos jogadores de Sport, Náutico e Santa Cruz; vejas fotos",
+   "summary": "Chamaram o Grinch! Natal dos jogadores com rivalidade e polêmica 🎶Então é Natal... E o que você fez? 🎶 🎄🎅🏻 + Jogadores brasileiros e estrelas do futebol mundial celebram o Natal; veja fotos Hora de reunir a família, tirar aquela foto clássica ao lado da…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/25/como-foi-a-noite-de-natal-dos-jogadores-de-sport-nautico-e-santa-cruz-vejas-fotos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T19:50:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport",
+    "nautico"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico"
+   }
+  },
   {
    "id": "43742d4036266c7d",
    "title": "Dos 10 jogadores que mais atuaram pelo Paysandu em 2026, seis seguem no elenco; veja",
@@ -2580,25 +2599,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "0ed0f948e67d9e69",
-   "title": "Atlético-PI anuncia zagueira paraguaia Naomi De León, ex-Libertad, para a temporada 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a zagueira Naomi De León, de 21 anos, para a temporada de 2027. A atleta foi o sexto reforço contratado para integrar a equipe que disputará o…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/24/atletico-pi-anuncia-zagueira-paraguaia-naomi-de-leon-ex-libertad-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:36:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
    }
   },
   {
