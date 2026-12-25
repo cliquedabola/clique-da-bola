@@ -1,9 +1,68 @@
 {
- "generated_at": "2026-12-25T15:42:15.451088Z",
+ "generated_at": "2026-12-25T15:47:15.258787Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "80a059cdba0901d3",
+   "title": "Ronaldinho Gaúcho, Mundial e fuga de rebaixamento: os pedidos dos torcedores ao Papai Noel",
+   "summary": "Papai Noel em shopping no interior de SP O ge entrou em clima de Natal e visitou os shoppings em busca de saber do Papai Noel quais são os pedidos dos torcedores fanáticos de futebol para a data. Entre os desejos estão o título do Mundial, a fuga de…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/25/ronaldinho-gaucho-mundial-e-fuga-de-rebaixamento-os-pedidos-dos-torcedores-ao-papai-noel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:45:18Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a",
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "c70745afc42fec9d",
+   "title": "Gael Rampazzo encerra 2026 com título na Copa São Paulo Light de Kart e vice-campeonato paulista",
+   "summary": "Kartista maranhense radicado em São Paulo encerra temporada de evolução O piloto maranhense Gael Rampazzo encerrou a temporada de 2026 com conquistas importantes no kartismo. O jovem garantiu o título da categoria OKN Júnior Rookie na Copa São Paulo Light de…",
+   "link": "https://ge.globo.com/ma/noticia/2026/12/25/gael-rampazzo-encerra-2026-com-titulo-na-copa-sao-paulo-light-de-kart-e-vice-campeonato-paulista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:43:08Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "estaduais"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "85c9536079d768ab",
+   "title": "Atlético-MG negocia novo empréstimo de dois jogadores para 2027",
+   "summary": "Calendário de Atlético e Cruzeiro para janeiro de 2027 O Atlético-MG negocia um novo empréstimo para dois jogadores que já estavam fora da Cidade do Galo. O volante Paulo Vitor e o meio-campista Robert Santos, que pertencem ao Galo, não devem estar à…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/atletico-mg-negocia-novo-emprestimo-de-dois-jogadores-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:42:21Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "atletico-mg",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "6e57a2ce9c13d471",
    "title": "Veja as mensagens de Natal dos clubes piauienses em 2026",
@@ -2557,61 +2616,6 @@
     "sao-paulo": "São Paulo",
     "vasco": "Vasco",
     "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "48f339abc7f77331",
-   "title": "Conheça Henrique Teixeira, técnico que vai comandar o Atlético-MG no início do Mineiro",
-   "summary": "Joia do Galo, Gabriel Veneno faz golaço em empate contra o North Henrique Teixeira foi o técnico do Atlético-MG no jogo-treino contra o North Esporte, nesta quarta-feira, às 10h, na Arena MRV, que terminou 1 a 1 (veja como foi no vídeo acima). O comandante…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/conheca-henrique-teixeira-tecnico-que-vai-comandar-o-atletico-mg-no-inicio-do-mineiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:08:29Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "92dfba3bfc014838",
-   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
-   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T15:07:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "9e37ed7cb665838d",
-   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
-   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:49:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
