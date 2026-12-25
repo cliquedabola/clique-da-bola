@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-25T17:42:15.027096Z",
+ "generated_at": "2026-12-25T17:47:15.517371Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "91c5adb2bb98a840",
+   "title": "Izabelense e Capitão Poço se enfrentam em amistoso de preparação para o Parazão 2027",
+   "summary": "Izabelense se prepara para a elite do Parazão De volta à elite do Campeonato Paraense após um hiato de 33 anos, o Izabelense faz um amistoso de apresentação do seu elenco contra o Capitão Poço na próxima quarta-feira, dia 30, às 15h30. O confronto de…",
+   "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/25/izabelense-e-capitao-poco-se-enfrentam-em-amistoso-de-preparacao-para-o-parazao-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:42:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "a449c9e51eb5c459",
+   "title": "Natal do Vila Nova: veja quem o Tigrão já contratou até agora",
+   "summary": "A torcida do Vila Nova tem muitos motivos para comemorar neste fim de ano. De volta à elite do futebol nacional após 41 anos (conquista garantida após derrotar o rival Atlético-GO nos playoffs de acesso da Série B), o Tigre se movimenta rápido nos bastidores.…",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/25/natal-do-vila-nova-veja-quem-o-tigrao-ja-contratou-ate-agora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:40:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-go",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "atletico-go": "Atlético-GO",
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "03d6fb1ce5ec79a0",
    "title": "Retrô - Futebol: confira todos os campeões da temporada 2026 do futebol acreano",
@@ -2569,46 +2603,6 @@
    "club_labels": {
     "treze": "Treze",
     "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "92985da8d25318d9",
-   "title": "Corinthians recebe R$ 40 milhões da XP e paga parcelas do acordo com a União, salários e 13º",
-   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira O Corinthians recebeu R$ 40 milhões da XP e pagou salários, segunda parcela do 13º salário e prestações atrasadas da transação tributária nesta quinta-feira. + Siga o canal ge…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:35:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "31253a267821be25",
-   "title": "Entenda por que negociação entre Vasco e Goiás por Lucas Rodrigues se arrasta",
-   "summary": "Lucas Rodrigues, do Goiás, fez belo gol pela seleção sub-20 contra a Dinamarca O Vasco tem acordo avançado com Lucas Rodrigues, do Goiás, há praticamente duas semanas, mas até agora a operação não foi totalmente fechada. + Brenner recebe sondagens de clubes…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/24/entenda-por-que-negociacao-entre-vasco-e-goias-por-lucas-rodrigues-se-arrasta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:33:02Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "goias": "Goiás"
    }
   },
   {
