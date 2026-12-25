@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T13:07:14.422798Z",
+ "generated_at": "2026-12-25T13:12:25.614355Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "05ca0f17f1802f96",
+   "title": "Único invicto como mandante no NBB, Unifacisa busca nova vitória para encerrar 2026 em alta",
+   "summary": "Unifacisa perde para Franca e encerra sequência invicta no NBB 2026/2027 O último compromisso da Unifacisa em 2026 será na próxima segunda-feira (28), às 19h30. Único time que ainda não perdeu como mandante na atual temporada do Novo Basquete Brasil (NBB), o…",
+   "link": "https://ge.globo.com/pb/basquete/nbb/noticia/2026/12/25/unico-invicto-como-mandante-no-nbb-unifacisa-busca-nova-vitoria-para-encerrar-2026-em-alta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T13:08:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "1c7cc4432ef7392b",
    "title": "Fortaleza anuncia renovação de contrato com Vojvoda até dezembro de 2027",
@@ -2624,25 +2641,6 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "243f9fc270536a38",
-   "title": "Alvo do Vasco, Richarlison acerta com o Trabzonspor, da Turquia",
-   "summary": "Podcast debate: \"Seria um erro o Vasco gastar tanto no Richarlison\" O Trabzonspor oficializou mais uma grande contratação no ano de 2026. O time que conta com Mohamed Salah e Fabinho anunciou nesta quinta-feira a chegada de Richarlison. O brasileiro perdeu…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/24/alvo-do-vasco-richarlison-acerta-com-o-trabzonspor-da-turquia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T13:28:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
