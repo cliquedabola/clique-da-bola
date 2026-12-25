@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:52:32.775724Z",
+ "generated_at": "2026-12-25T17:57:14.766408Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -18,6 +18,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "a31ba9940b3e878f",
+   "title": "Atlético-PI confirma renovação de contrato de atletas para a temporada de 2027",
+   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino Com foco na montagem do elenco para a disputa do Brasileirão Feminino, o Atlético-PI começou a confirmar os nomes das jogadoras que permanecerão no clube para a…",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-confirma-renovacao-de-contrato-de-atletas-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:51:04Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
   },
   {
    "id": "91c5adb2bb98a840",
@@ -2582,23 +2601,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
