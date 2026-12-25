@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-25T11:57:22.530189Z",
+ "generated_at": "2026-12-25T12:02:29.536553Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fb12d4dfacb1725d",
+   "title": "Ecus acerta a contratação do zagueiro Maykon Ramos, ex-Paulista, para a Série A4 de 2027",
+   "summary": "Ecus e União Suzano conhecem tabela básica da Série A4 O Ecus anunciou, na última quinta-feira (24), mais um reforço para a disputa da Série A4 de 2027. Trata-se do zagueiro Maykon Ramos, que estava no Paulista de Jundiaí. Maykon Ramos, reforço do Ecus para a…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/times/ecus/noticia/2026/12/25/ecus-acerta-a-contratacao-do-zagueiro-maykon-ramos-ex-paulista-para-a-serie-a4-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T12:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "ecus"
+   ],
+   "club_labels": {
+    "ecus": "Ecus"
+   }
+  },
+  {
+   "id": "5ff25e7c5fa63de7",
+   "title": "União-TO busca manter bom retrospecto em estreias na Copa do Brasil; relembre os jogos",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O União disputa a Copa do Brasil pela terceira vez na história e tentará manter o bom retrospecto. O time tocantinense participou das edições de 1996 e 2025. Nas duas estreias, a equipe venceu e agora…",
+   "link": "https://ge.globo.com/to/futebol/times/uniao-araguainense/noticia/2026/12/25/uniao-to-busca-manter-bom-retrospecto-em-estreias-na-copa-do-brasil-relembre-os-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T12:00:00Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "uniao-araguainense"
+   ],
+   "club_labels": {
+    "uniao-araguainense": "Uniao Araguainense"
+   }
+  },
+  {
+   "id": "53e9db67f4ff860d",
+   "title": "Presidente do Conselho Fiscal do Figueirense explica pendências com os balanços financeiros",
+   "summary": "Figueirense em 2027 é um ponto de interrogação O Figueirense está com os balanços financeiros de 2024 e 2025 pendentes de divulgação e aprovação. Entre os sites oficiais da Associação e SAF, o último balanço apresentado é o de 2023. Em coletiva na última…",
+   "link": "https://ge.globo.com/sc/futebol/times/figueirense/noticia/2026/12/25/presidente-do-conselho-fiscal-do-figueirense-explica-pendencias-com-os-balancos-financeiros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T12:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "figueirense"
+   ],
+   "club_labels": {
+    "figueirense": "Figueirense"
+   }
+  },
   {
    "id": "c90b48566634ca40",
    "title": "Tombense confirma João Vítor e Juanzin e anuncia outros dois reforços para 2027",
@@ -2563,65 +2619,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "fbb10848baea998d",
-   "title": "Athletico faz proposta pelo volante Lucas Rodrigues e aguarda definição entre Goiás e Vasco",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico está na disputa para contratar o volante Lucas Rodrigues, promessa de 19 anos do Goiás. A diretoria do clube paranaense apresentou proposta oficial pelo jogador e aguarda a…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/24/athletico-faz-proposta-pelo-volante-lucas-rodrigues-e-aguarda-definicao-entre-goias-e-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:50:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "athletico-pr",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "athletico-pr": "Athletico-PR",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "40ad7210a6754b89",
-   "title": "Santa Cruz-AC empata com o Rondoniense em amistoso de pré-temporada em Porto Velho",
-   "summary": "O Santa Cruz-AC, atual campeão acreano, empatou por 2 a 2 com o Rondoniense em amistoso de pré-temporada realizado na tarde desta quarta-feira (23), no CT do Rondoniense, em Porto Velho (RO). O teste serve como preparação para o clube acreano, que em 2027…",
-   "link": "https://ge.globo.com/ac/futebol/times/santa-cruz-ac/noticia/2026/12/24/santa-cruz-ac-empata-com-o-rondoniense-em-amistoso-de-pre-temporada-em-porto-velho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:49:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santa-cruz-ac"
-   ],
-   "club_labels": {
-    "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "d7836398a37ad744",
-   "title": "IAPE e Araioses/Olímpia fazem final em jogo único, com possibilidade de pênaltis; veja todas as regras",
-   "summary": "A temporada do futebol maranhense terá mais uma decisão de título. IAPE e Araioses/Olímpia se enfrentam pela Super Copa dos Campeões FMF 2026, competição que reúne os vencedores das Séries A e B do Campeonato Maranhense. O confronto será disputado em jogo…",
-   "link": "https://ge.globo.com/ma/futebol/times/iape/noticia/2026/12/24/iape-e-araioses-fazem-final-em-jogo-unico-com-possibilidade-de-penaltis-veja-todas-as-regras.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:30:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
    }
   },
   {
