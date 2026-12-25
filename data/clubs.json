@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 120,
+ "count": 121,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -227,6 +227,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-24"
+  },
+  "catanduvense": {
+   "name": "Catanduvense",
+   "aliases": [
+    "catanduvense"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-25"
   },
   "caxias": {
    "name": "Caxias",

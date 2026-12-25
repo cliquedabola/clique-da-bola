@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-25T04:27:15.971124Z",
+ "generated_at": "2026-12-25T04:32:25.995291Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f3f812d72e3599b9",
+   "title": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter",
+   "summary": "Assista a gol de falta de Walter pelo Santa Cruz, em 2022 O Grêmio Catanduvense, da quinta e última divisão do Campeonato Paulista, anunciou a contratação do atacante Walter, na noite desta quinta-feira, véspera de Natal. O jogador de 37 anos teve passagens…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/catanduvense/noticia/2026/12/25/time-que-foi-o-lanterna-da-5a-divisao-de-sp-anuncia-atacante-walter-ex-fluminense-e-inter.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T04:25:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "internacional",
+    "fluminense",
+    "catanduvense"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "internacional": "Internacional",
+    "fluminense": "Fluminense",
+    "catanduvense": "Catanduvense"
+   }
+  },
   {
    "id": "2a10d42484a48443",
    "title": "Botafogo tem interesse em Blondel, lateral do Boca Juniors",
@@ -2602,25 +2627,6 @@
    ],
    "club_labels": {
     "america-mg": "América-MG"
-   }
-  },
-  {
-   "id": "be4cda016705d40e",
-   "title": "Veja quanto o Santos precisa quitar em dívidas para poder registrar eventuais novas contratações",
-   "summary": "Ana Canhedo atualiza status das renovações no Santos após permanência de Neymar O Santos tem uma série de problemas judiciais para resolver até janeiro e assim registrar eventuais novas contratações. Somadas, essas dívidas passam de R$ 35,3 milhões. São…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/24/veja-quanto-o-santos-precisa-quitar-em-dividas-para-poder-registrar-eventuais-novas-contratacoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
