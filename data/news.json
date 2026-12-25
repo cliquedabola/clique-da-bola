@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-25T20:17:13.660186Z",
+ "generated_at": "2026-12-25T20:22:15.251791Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "80f45ae4fb79641b",
+   "title": "Fortaleza bate o martelo e renova contrato com Juan Pablo Vojvoda até o fim de 2027",
+   "summary": "Comissão técnica do argentino também permanece no clube cearense, que se reapresenta no domingo; grupo foi decisivo para retorno à Série A",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/fortaleza/fortaleza-bate-o-martelo-e-renova-contrato-com-juan-pablo-vojvoda-ate-o-fim-de-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T20:10:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "dec7767279c12407",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito de 35 anos está em fim de contrato com o Tricolor das Laranjeiras e deve reforçar a equipe baiana para a próxima temporada",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-supera-botafogo-e-encaminha-contratacao-de-samuel-xavier-do-fluminense/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T19:57:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "1517537a97a5a901",
    "title": "Como foi a noite de Natal dos jogadores de Sport, Náutico e Santa Cruz; vejas fotos",
@@ -2561,44 +2603,6 @@
     "america-rn": "América-RN",
     "cruzeiro-pb": "Cruzeiro-PB",
     "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "68d913f8e6184e54",
-   "title": "Atuações: dois atacantes e um lateral viram protagonistas em jogo-treino do CSA",
-   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting com passe, de peito, de Sérgio Bareiro O CSA teve nessa quarta-feira (23) o primeiro teste da temporada contra uma equipe profissional. E o desempenho da equipe - mais do que o placar…",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/24/atuacoes-dois-atacantes-e-um-lateral-viram-protagonistas-em-jogo-treino-do-csa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:42:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "41dae4890f376153",
-   "title": "Ceará encaminha saída de meia-atacante Melk para o Grêmio",
-   "summary": "Melk, do Ceará, bate papo com GE O Ceará negocia a saída do meia-atacante Melk para o Grêmio. O acordo envolve mais um jogador, que deve ser emprestado do tricolor gaúcho ao Alvinegro, que receberá ainda compensação financeira com a despedida do destaque de…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/24/ceara-encaminha-saida-de-meia-atacante-melk-para-o-gremio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:40:59Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "ceara"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará"
    }
   },
   {
