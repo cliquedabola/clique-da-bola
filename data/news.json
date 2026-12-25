@@ -1,9 +1,112 @@
 {
- "generated_at": "2026-12-25T18:57:14.308754Z",
+ "generated_at": "2026-12-25T19:02:25.282616Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T19:06:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "5218e78cef1534c6",
+   "title": "Vojvoda renova com o Fortaleza até o fim de 2027",
+   "summary": "Vojvoda é considerado o maior técnico da história do Fortaleza",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17675603/vojvoda-renova-contrato-fortaleza-ate-o-fim-2027",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T19:06:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "9a1cfea01046256f",
+   "title": "Grêmio acerta a contratação de centroavante que estava na MLS",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T19:06:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "e99cdd6266198072",
+   "title": "Waguinho Dias relembra acesso do ABC e destaca importância de elenco enxuto",
+   "summary": "Waguinho Dias relembra acesso do ABC Guilherme Drovas/ABC O acesso do ABC à Série C de 2027 foi construído a partir de decisões que começaram ainda nos primeiros meses da temporada. Ao relembrar a campanha que terminou com a classificação na Arena das Dunas…",
+   "link": "https://ge.globo.com/rn/noticia/2026/12/25/waguinho-dias-relembra-acesso-do-abc-e-destaca-importancia-de-elenco-enxuto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:57:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "abc"
+   ],
+   "club_labels": {
+    "abc": "ABC"
+   }
+  },
+  {
+   "id": "027f1a0e70d1cb63",
+   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
+   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T18:57:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "f365275c9ab29d5b",
+   "title": "FTF divulga calendário do futebol tocantinense para 2027",
+   "summary": "Confira o calendário do futebol tocantinense Elenilson Garcia A Federação Tocantinense de Futebol (FTF) publicou o calendário do futebol tocantinense para 2027, nesta quinta-feira (24). O cronograma prevê 17 competições, sendo nove de nível estadual e oito…",
+   "link": "https://ge.globo.com/to/futebol/noticia/2026/12/25/ftf-divulga-calendario-do-futebol-tocantinense-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:55:17Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "703ee845f35287dd",
    "title": "Natal do Goiás: veja quem o Verdão já contratou até agora",
@@ -21,6 +124,25 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "goias": "Goiás"
+   }
+  },
+  {
+   "id": "d817284bfbd19619",
+   "title": "Walter troca de clube pela quinta vez em 2026 e chega ao 28º da carreira",
+   "summary": "Atacante foi anunciado pelo Grêmio Catanduvense, que disputa a última divisão do Campeonato Paulista; jogador passou por quatro equipes diferentes em 2026",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/walter-troca-de-clube-pela-quinta-vez-em-2026-e-chega-ao-28o-da-carreira/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T18:47:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "catanduvense"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "catanduvense": "Catanduvense"
    }
   },
   {
@@ -189,21 +311,6 @@
    "club_labels": {
     "gremio": "Grêmio"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T17:52:32.852396Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a31ba9940b3e878f",
@@ -2430,170 +2537,56 @@
    }
   },
   {
-   "id": "75f13dc8b424cae6",
-   "title": "Veraldo deixa o River-PI durante a pré-temporada e acerta ida ao Nacional de Patos",
-   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí O atacante Veraldo deixou o River-PI durante a pré-temporada para o Campeonato Piauiense 2027 e acertou com o Nacional de Patos. O jogador recebeu uma proposta do clube…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/24/veraldo-deixa-o-river-pi-durante-a-pre-temporada-e-acerta-ida-ao-nacional-de-patos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:30:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "river-pi"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "river-pi": "River-PI"
-   }
-  },
-  {
-   "id": "4f32575180262f11",
-   "title": "Reforço do Grêmio posta foto de Natal com roupa vermelha e torcedores reclamam: “Começou errado”",
-   "summary": "Bruno Rodrigues apagou publicação após torcedores lotarem os comentários falando da cor das roupas; atacante se retratou e repostou fotos com roupas azuis",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/reforco-do-gremio-posta-foto-de-natal-com-roupa-vermelha-e-torcedores-reclamam-comecou-errado/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T18:25:00Z",
+   "id": "92dfba3bfc014838",
+   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
+   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T15:07:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "gremio"
+    "vasco"
    ],
    "club_labels": {
-    "gremio": "Grêmio"
+    "vasco": "Vasco"
    }
   },
   {
-   "id": "c2c2a840559327eb",
-   "title": "Concórdia anuncia dois reforços para a temporada",
-   "summary": "Concórdia anuncia goleiro ex-Cruzeiro e Seleção de base para a disputa do Catarinense O Concórdia anunciou mais dois reforços para a disputa da temporada 2027: o meia Marcos Lima e o atacante Pedro Arrais. Marcos Lima, de 23 anos, fez base no Atlético-GO e…",
-   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/24/concordia-anuncia-dois-reforcos-para-a-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:11:35Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "atletico-go",
-    "concordia"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "atletico-go": "Atlético-GO",
-    "concordia": "Concordia"
-   }
-  },
-  {
-   "id": "0bef94d6b201505e",
-   "title": "\"Muito produtivo\": Sandro Resende aprova empate do Santa Cruz-AC e projeta ano histórico",
-   "summary": "\"Muito positivo e muito produtivo\". Foi assim que o técnico Sandro Resende avaliou o empate por 2 a 2 do Santa Cruz-AC contra o Rondoniense, em amistoso de pré-temporada disputado sob forte chuva nesta quarta-feira (23), no CT do Rondoniense, em Porto Velho…",
-   "link": "https://ge.globo.com/ac/futebol/times/santa-cruz-ac/noticia/2026/12/24/muito-produtivo-sandro-resende-aprova-empate-do-santa-cruz-ac-e-projeta-ano-historico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:07:01Z",
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:49:19Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santa-cruz-ac"
+    "sao-paulo"
    ],
    "club_labels": {
-    "santa-cruz-ac": "Santa Cruz-AC"
+    "sao-paulo": "São Paulo"
    }
   },
   {
-   "id": "278568b6cb7c2370",
-   "title": "Votuporanguense vence Misto-MS em amistoso com quase 40°C de sensação térmica",
-   "summary": "Votuporanguense monta elenco para buscar acesso na Série A2 do Paulista em janeiro O Votuporanguense venceu o Misto-MS por 3 a 0 na manhã desta quinta-feira, em Álvares Florence, no último amistoso da equipe antes do Natal. Fernandinho marcou duas vezes…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/votuporanguense/noticia/2026/12/24/votuporanguense-vence-misto-ms-em-amistoso-com-quase-40c-de-sensacao-termica.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:02:44Z",
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "votuporanguense"
+    "flamengo"
    ],
    "club_labels": {
-    "votuporanguense": "Votuporanguense"
-   }
-  },
-  {
-   "id": "0e58bc2d9465f2f4",
-   "title": "Amazonas recebe 17º transfer ban da Fifa e amplia recorde entre clubes brasileiros",
-   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão É, torcedor da Onça, o Natal não será tranquilo. Apenas seis dias depois de receber o 16º transfer ban da Fifa, o Amazonas foi notificado nesta quarta-feira (23) com uma nova punição e chegou…",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/24/amazonas-recebe-17o-transfer-ban-da-fifa-e-amplia-recorde-entre-clubes-brasileiros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:59:43Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "amazonas"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas"
-   }
-  },
-  {
-   "id": "8da58b33cf635b68",
-   "title": "Landim explica por que Gabigol saiu do Flamengo para Cruzeiro: “Vinha de dois anos de desempenho ruim”",
-   "summary": "Ex-presidente do Flamengo detalhou oferta de apenas um ano ao atacante, que se transferiu para o Cruzeiro em 2024, alegando baixo rendimento",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/landim-explica-por-que-gabigol-saiu-do-flamengo-para-cruzeiro-vinha-de-dois-anos-de-desempenho-ruim/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T17:59:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "bbbabf33ab84645a",
-   "title": "Anatomia da queda: os caminhos para a reconstrução do Inter",
-   "summary": "Anatomia da Queda: elenco desequilibrado e maus resultados em campo O Beira-Rio continuará de pé. A torcida seguirá ocupando as arquibancadas, o hino voltará a ecoar e os jogadores entrarão em campo de vermelho e branco. Mas o Inter que disputará a Série B em…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/anatomia-da-queda-os-caminhos-para-a-reconstrucao-do-inter.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:56:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "645eecd480751abe",
-   "title": "Bela Vista confirma Nei César como técnico para a temporada 2027",
-   "summary": "Nei César vai comandar o Bela Vista Reprodução/TV Anhanguera O Bela Vista confirmou a contratação do experiente treinador Nei César nesta quinta-feira (24). O profissional, que soma passagens por Araguaína, Sparta, União, Interporto e Comercial-MS, chega para…",
-   "link": "https://ge.globo.com/to/futebol/times/bela-vista-to/noticia/2026/12/24/bela-vista-confirma-nei-cesar-como-tecnico-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:56:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bela-vista-to"
-   ],
-   "club_labels": {
-    "bela-vista-to": "Bela Vista-TO"
+    "flamengo": "Flamengo"
    }
   },
   {
