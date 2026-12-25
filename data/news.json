@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:17:14.971014Z",
+ "generated_at": "2026-12-25T08:22:33.217950Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2617,39 +2617,22 @@
    }
   },
   {
-   "id": "c50a6f494c27822d",
-   "title": "Sousa sofre virada para o Potiguar-RN e perde 1º amistoso da pré-temporada de 2027",
-   "summary": "Encontro lembra título Paraibano de 1994 conquistado pelo Sousa Nessa quarta-feira (23), o Sousa visitou o Potiguar-RN no Estádio Piozão, em Major Sales, no Rio Grande do Norte, para realizar o primeiro amistoso da pré-temporada de 2027. A equipe comandada…",
-   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/24/sousa-sofre-virada-para-o-potiguar-rn-e-perde-1o-amistoso-da-pre-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T11:52:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sousa"
-   ],
-   "club_labels": {
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "ef25cc5d8f4e4ae2",
-   "title": "Testoni destaca competitividade interna e evolução do Atlético-PI na pré-temporada",
-   "summary": "Jerson Testoni avalia desempenho do Atlético-PI nos amistosos de pré-temporada O técnico Jerson Testoni destacou a competitividade interna do elenco do Atlético-PI e avaliou positivamente o desempenho do grupo durante a pré-temporada para a disputa do…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/24/testoni-destaca-competitividade-interna-e-evolucao-do-atletico-pi-na-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T11:39:23Z",
+   "id": "c8639b46014991e7",
+   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
+   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:58:07Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "atletico-pi"
+    "santos",
+    "cuiaba"
    ],
    "club_labels": {
-    "atletico-pi": "Atlético-PI"
+    "santos": "Santos",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -2699,6 +2682,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
