@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T16:22:15.821224Z",
+ "generated_at": "2026-12-25T16:27:14.272215Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dad990d45f062b60",
+   "title": "Piquerez escolhe praia paradisíaca em AL para curtir férias com a esposa",
+   "summary": "O lateral-esquerdo do Palmeiras, Joaquín Piquerez, está recarregando as baterias longe de São Paulo. Se logo após o Intercontinental da Fifa o jogador afirmou, em postagem em uma rede social, que \"foi um dos anos mais complexos da minha, não só fisicamente…",
+   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/25/piquerez-escolhe-praia-paradisiaca-em-al-para-curtir-ferias-com-a-esposa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:23:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "659603c8bddf14f3",
    "title": "Presente de Natal: Fortaleza anuncia renovação de Vojvoda até o fim de 2027",
@@ -2594,23 +2613,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "f28a0d1a40adb324",
-   "title": "Natal em jejum: Independente vai para o 26º ano sem título e lidera espera no Amapazão",
-   "summary": "Torcida do Independente fazendo a festa no estádio Augusto Antunes Flávio Ribeiro/@clickesportiv0 O Amapazão 2027 terá oito clubes na disputa, mas nem todos chegam à competição com a mesma expectativa. Enquanto o Santos defende o título conquistado em 2026…",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/24/natal-em-jejum-independente-vai-para-o-26o-ano-sem-titulo-e-lidera-espera-no-amapazao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:49:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
