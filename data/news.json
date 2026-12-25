@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T15:02:18.025680Z",
+ "generated_at": "2026-12-25T15:07:15.762544Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8bcec789d7a5682a",
+   "title": "Joia 2027: Andrey Fernandes, o baixinho de 500 gols que se inspira em Romário para brilhar no Vasco",
+   "summary": "Nome do jogo, Andrey Fernandes celebra apoio da torcida: \"Maravilhoso\" A maior joia do Vasco para 2027 nunca foi o jogador mais alto, mais forte ou mais rápido de nenhum time que passou. Não é um centroavante fixo de área, nem um ponta driblador. Mas tem um…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/joia-2027-andrey-fernandes-o-baixinho-de-500-gols-que-se-inspira-em-romario-para-brilhar-no-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "a6c0ec7bfa2e8079",
    "title": "Jogadores de Athletico, Coritiba e Paraná Clube celebram o Natal; veja fotos",
@@ -2601,25 +2618,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "9c6989268cf8a4a1",
-   "title": "Fábio Matias detalha perfil de reforços que busca para o Sport em 2027",
-   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O técnico Fábio Matias pretende apostar em jogadores pouco conhecidos ou que ainda não conseguiram se firmar no futebol brasileiro para reforçar o Sport em 2027. Em sua apresentação oficial, nesta…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/24/fabio-matias-detalha-perfil-de-reforcos-que-busca-para-o-sport-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T14:49:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
    }
   },
   {
