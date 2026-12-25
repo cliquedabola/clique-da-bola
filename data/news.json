@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:02:17.077998Z",
+ "generated_at": "2026-12-25T05:07:15.398259Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -26,15 +26,21 @@
   {
    "id": "8dc64a3ae6845d09",
    "title": "Jogadores brasileiros e estrelas do futebol mundial celebram o Natal; veja fotos",
-   "summary": "Árvores enfeitadas, muito brilho, roupas vermelhas, pijamas, cachorros e alegria em família. Foi assim que jogadores brasileiros e grandes estrelas do futebol mundial celebraram a noite de Natal nesta quinta-feira. Jogadores brasileiros e estrelas do futebol…",
+   "summary": "Central do Mercado: alvo do Vasco, Richarlison vai jogar com Salah na Turquia Árvores enfeitadas, muito brilho, roupas vermelhas, pijamas, cachorros e alegria em família. Foi assim que jogadores brasileiros e grandes estrelas do futebol mundial celebraram a…",
    "link": "https://ge.globo.com/rj/futebol/noticia/2026/12/25/jogadores-brasileiros-e-estrelas-do-futebol-mundial-celebram-o-natal-veja-fotos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-25T04:57:41Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [],
-   "club_labels": {}
+   "clubs": [
+    "vasco",
+    "central"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "central": "Central"
+   }
   },
   {
    "id": "f3f812d72e3599b9",
