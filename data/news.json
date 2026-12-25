@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:07:32.495442Z",
+ "generated_at": "2026-12-25T19:12:17.442011Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -56,6 +56,23 @@
    ],
    "club_labels": {
     "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "8a4821c6b773946e",
+   "title": "Fred faz preleção à la Diniz em título do Fluminense sub-20: \"Coragem para jogar\"",
+   "summary": "Veja bastidores do título da Copa Xerém conquistado pelo Fluminense sob comando de Fred No início de sua trajetória como treinador, o ídolo e ex-atacante do Fluminense Fred conquistou o título da Copa Xerém, torneio sub-20, no final do ano. A preleção do jogo…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/fred-faz-prelecao-a-la-diniz-em-titulo-do-fluminense-sub-20-coragem-para-jogar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T19:06:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
    }
   },
   {
@@ -2572,23 +2589,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
