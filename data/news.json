@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:52:15.624265Z",
+ "generated_at": "2026-12-25T11:57:22.530189Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2625,41 +2625,22 @@
    }
   },
   {
-   "id": "317e9119dd3b4f2c",
-   "title": "Serra Branca vence Maguary-PE por 2 a 1 em 1º jogo-treino da pré-temporada de 2027",
-   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca recebeu, nessa quarta-feira (23), no CT Erasmo Alves Ribeiro, o Maguary-PE para realizar seu primeiro jogo-treino da pré-temporada de 2027. Ao fim da partida, melhor para o Carcará do…",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/24/serra-branca-vence-maguary-pe-por-2-a-1-em-1o-jogo-treino-da-pre-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:23:48Z",
+   "id": "c8639b46014991e7",
+   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
+   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T22:58:07Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "serra-branca",
-    "maguary"
+    "santos",
+    "cuiaba"
    ],
    "club_labels": {
-    "serra-branca": "Serra Branca",
-    "maguary": "Maguary"
-   }
-  },
-  {
-   "id": "c8382bc3f0c189f6",
-   "title": "Maguary perde para o Serra Branca em jogo-treino na Paraíba",
-   "summary": "O Maguary segue em preparação para o Campeonato Pernambucano. E no segundo jogo-treino acabou sendo derrotado pelo Serra Branca por 2 a 1, na tarde desta quarta-feira (23), em jogo-treino realizado no CT Erasmo Alves Ribeiro, em Campina Grande, na Paraíba. +…",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/maguary/noticia/2026/12/24/maguary-perde-para-o-serra-branca-em-jogo-treino-na-paraiba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:08:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "maguary",
-    "serra-branca"
-   ],
-   "club_labels": {
-    "maguary": "Maguary",
-    "serra-branca": "Serra Branca"
+    "santos": "Santos",
+    "cuiaba": "Cuiabá"
    }
   },
   {
@@ -2709,6 +2690,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
