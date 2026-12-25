@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:17:16.778758Z",
+ "generated_at": "2026-12-25T22:22:17.042629Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -59,6 +59,23 @@
     "internacional": "Internacional",
     "vasco": "Vasco",
     "crb": "CRB"
+   }
+  },
+  {
+   "id": "50bccacd43e7d3c2",
+   "title": "Sócio da Alliance projeta SAF do Comercial constituída em janeiro",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O processo de criação da Sociedade Anônima do Futebol (SAF) do Comercial entrou na reta final da auditoria. Em entrevista à rádio CBN Ribeirão, o advogado Caian Oliveira, um dos membros da Alliance…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/25/socio-da-alliance-projeta-saf-do-comercial-constituida-em-janeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T22:18:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
    }
   },
   {
@@ -2605,23 +2622,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
