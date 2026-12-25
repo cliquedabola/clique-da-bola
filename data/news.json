@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:02:14.709952Z",
+ "generated_at": "2026-12-25T10:07:29.771483Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2625,25 +2625,6 @@
    }
   },
   {
-   "id": "b4c871dffd5a9a41",
-   "title": "Fim da novela: SAF da Desportiva Ferroviária é assinada nesta terça-feira",
-   "summary": "Desportiva Ferroviária avança em mais uma etapa na transição para SAF Chegou ao fim a espera pela conclusão do processo de SAF da Desportiva Ferroviária. Nesta terça-feira, representantes da Tiva Investimentos, grupo investidor grená, garantiram a assinatura…",
-   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/24/fim-da-novela-saf-da-desportiva-ferroviaria-e-assinada-nesta-terca-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T12:04:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "desportiva-ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria"
-   }
-  },
-  {
    "id": "c8639b46014991e7",
    "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
    "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
@@ -2709,6 +2690,21 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d3b218f455db6605",
+   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-23T12:30:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
