@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T17:37:14.876307Z",
+ "generated_at": "2026-12-25T17:42:15.027096Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "03d6fb1ce5ec79a0",
+   "title": "Retrô - Futebol: confira todos os campeões da temporada 2026 do futebol acreano",
+   "summary": "O futebol acreano encerrou a temporada de 2026 com marcas históricas, títulos inéditos e a consolidação de novas potências. O grande destaque do ano foi o Santa Cruz-AC, que desbancou os favoritos, conquistou o inédito título do Campeonato Acreano…",
+   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/25/retro-futebol-confira-todos-os-campeoes-da-temporada-2026-do-futebol-acreano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:34:35Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santa-cruz-ac"
+   ],
+   "club_labels": {
+    "santa-cruz-ac": "Santa Cruz-AC"
+   }
+  },
   {
    "id": "7161e53ad6ca7f56",
    "title": "Botafogo-SP tem expectativa por mais dois reforços antes de estreia no Paulistão",
@@ -2590,25 +2609,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "goias": "Goiás"
-   }
-  },
-  {
-   "id": "92dfba3bfc014838",
-   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
-   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T15:07:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
