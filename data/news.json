@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T15:32:15.430444Z",
+ "generated_at": "2026-12-25T15:37:14.164538Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6e57a2ce9c13d471",
+   "title": "Veja as mensagens de Natal dos clubes piauienses em 2026",
+   "summary": "Flamengo-PI faz pausa para o Natal; veja entrevista do técnico Fernando Tonet É tempo de celebração e confraternização. Neste Natal, os clubes piauienses foram às redes sociais para celebrar as conquistas da temporada e desejar boas festas aos torcedores.…",
+   "link": "https://ge.globo.com/pi/noticia/2026/12/25/veja-as-mensagens-de-natal-dos-clubes-piauienses-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:33:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI"
+   }
+  },
   {
    "id": "697010a0cd6db77e",
    "title": "Léo Goiano destaca evolução do Sampaio Corrêa e projeta clássico: \"Vai exigir um pouco mais\"",
@@ -2595,23 +2612,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
