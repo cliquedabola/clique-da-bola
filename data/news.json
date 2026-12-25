@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-25T08:47:15.331893Z",
+ "generated_at": "2026-12-25T08:52:16.009348Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "44588507d5d451f4",
+   "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
+   "summary": "Verdão se destaca no mercado de transferências enquanto Flamengo, Cruzeiro e rivais paulistas adotam contenção de despesas",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-vai-na-contramao-de-rivais-brasileiros-e-investe-pesado-em-contratacoes/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T08:29:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "0c1c6c42e547f2b0",
    "title": "São Paulo indica perfil e define prioridades para contratar no mercado",
@@ -2682,21 +2705,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
