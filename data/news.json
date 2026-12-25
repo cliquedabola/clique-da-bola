@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-25T16:27:14.272215Z",
+ "generated_at": "2026-12-25T16:32:15.366184Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1d07dc26ed5fc500",
+   "title": "Atlético-PI anuncia lateral-direita Gio Oliveira, ex-seleção brasileira, para a temporada de 2027",
+   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a contratação da lateral-direita Gio Oliveira, ex-Juventude, para a temporada de 2027. A atleta foi o sétimo reforço contratado para integrar a…",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-anuncia-lateral-direita-gio-oliveira-ex-selecao-brasileira-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:27:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "selecao"
+   ],
+   "clubs": [
+    "juventude",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "juventude": "Juventude",
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "dad990d45f062b60",
    "title": "Piquerez escolhe praia paradisíaca em AL para curtir férias com a esposa",
@@ -2592,27 +2614,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "lago-verde": "Lago Verde"
-   }
-  },
-  {
-   "id": "6b9adaead5d33187",
-   "title": "Grêmio acerta contratação de atacante Jajá, do Remo",
-   "summary": "Veja gol de Jajá pelo Remo contra o Botafogo O Grêmio acertou a contratação do atacante Jajá, que disputou a Série A pelo Remo. Clubes e o jogador concluem os últimos detalhes da negociação. Jajá será emprestado pelo Remo ao Grêmio até o final de 2027. O…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-contratacao-de-atacante-do-remo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:49:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "botafogo"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "botafogo": "Botafogo"
    }
   },
   {
