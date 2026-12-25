@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T19:37:16.769937Z",
+ "generated_at": "2026-12-25T19:42:14.719349Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "43742d4036266c7d",
+   "title": "Dos 10 jogadores que mais atuaram pelo Paysandu em 2026, seis seguem no elenco; veja",
+   "summary": "Jogadores do Paysandu mandam mensagem de natal para Fiel Bicolor Diferentemente do planejamento para 2026, quando se reapresentou com apenas dois contratados e 14 atletas da base, o Paysandu decidiu manter a espinha dorsal da equipe para a temporada de 2027.…",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/25/dos-10-jogadores-que-mais-atuaram-pelo-paysandu-em-2026-seis-seguem-no-elenco-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T19:40:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
   {
    "id": "aef56dd5669ee128",
    "title": "ABC reencontra torcida em amistoso contra o Campinense; só sócios terão acesso",
@@ -2583,21 +2600,6 @@
    "club_labels": {
     "atletico-pi": "Atlético-PI"
    }
-  },
-  {
-   "id": "0a66b96d262beb94",
-   "title": "Quem vai comandar seu time? Mato-grossense 2027 tem todos os técnicos definidos",
-   "summary": "Mato-grossense terá VAR a partir das quartas de final em 2027 Falta pouco para o início do Campeonato Mato-grossense de 2027. Os dez clubes participantes já definiram seus treinadores para a disputa da próxima temporada. Entre os nomes estão profissionais…",
-   "link": "https://ge.globo.com/mt/futebol/campeonato-mato-grossense/noticia/2026/12/24/quem-vai-comandar-seu-time-mato-grossense-2027-tem-todos-os-tecnicos-definidos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:32:59Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
