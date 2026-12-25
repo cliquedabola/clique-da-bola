@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:07:15.132708Z",
+ "generated_at": "2026-12-25T16:12:16.039611Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,6 +22,25 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "372fbdd7b7a950b6",
+   "title": "São Paulo define estratégia de contratações para 2027",
+   "summary": "Clube busca atletas em fim de contrato e destaques de divisões inferiores para reorganizar as finanças",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-define-estrategia-de-contratacoes-para-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T15:50:08Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2596,25 +2615,6 @@
    ],
    "club_labels": {
     "sergipe": "Sergipe"
-   }
-  },
-  {
-   "id": "aa9f0889ae15f906",
-   "title": "Gusmão destaca consistência defensiva do River-PI e aponta dificuldades na pré-temporada",
-   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí Após a vitória do River-PI por 1 a 0 diante do Piauí, em um jogo-treino, o técnico Gerson Gusmão avaliou positivamente o desempenho da equipe em relação à consistência…",
-   "link": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/24/gusmao-destaca-consistencia-defensiva-do-river-pi-e-aponta-dificuldades-na-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:32:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "river-pi"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "river-pi": "River-PI"
    }
   },
   {
