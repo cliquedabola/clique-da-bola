@@ -1,9 +1,231 @@
 {
- "generated_at": "2026-12-25T07:02:16.623801Z",
+ "generated_at": "2026-12-25T07:07:15.677780Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9abe842644eeefa4",
+   "title": "Gatito abre as portas para volta ao Botafogo na Série B e \"abençoa\" Gabriel no gol: \"Salvou o time\"",
+   "summary": "Um dos ídolos da história recente do Botafogo, Gatito deixou a porta aberta para um retorno ao clube, inclusive para a disputa da Série B. O goleiro paraguaio contou que está em processo de tirar a cidadania brasileira, explicou que esteve perto de voltar em…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/gatito-abre-as-portas-para-volta-ao-botafogo-na-serie-b-e-abencoa-gabriel-no-gol-salvou-o-time.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:01Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "9259991dcab90734",
+   "title": "Zagueiro contratado projeta temporada de \"títulos e acesso\" pelo Náutico",
+   "summary": "Náutico anuncia mais três reforços para 2027 Aos 24 anos, o zagueiro João Victor terá no Náutico a principal oportunidade da carreira. E por isso, chega ao clube pensando alto. + ✅Clique aqui para seguir o novo canal ge Náutico no WhatsApp + Veja mais…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/25/zagueiro-contratado-projeta-temporada-de-titulos-e-acesso-pelo-nautico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "8df938d0b2c8a44d",
+   "title": "Presente de Natal? Otimistas, São Paulo e Lucas se reúnem para negociar renovação de contrato",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo e o atacante Lucas se reúnem nesta sexta-feira de Natal para discutir a renovação contratual do jogador. O vínculo atual do camisa 7 é válido somente até o dia 31 deste mês. +…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/25/presente-de-natal-otimistas-sao-paulo-e-lucas-se-reunem-para-negociar-renovacao-de-contrato.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "785b2df8aee25c66",
+   "title": "Lembra deles? Veja jogadores do Fluminense que foram \"presentes de Natal\" para a torcida nos últimos anos",
+   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã É tempo de celebrar o Natal e, com a chegada da data, os torcedores vão às redes sociais para perguntar: quem será o presente do Fluminense? Até aqui, no entanto…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/lembra-deles-veja-jogadores-do-fluminense-que-foram-presentes-de-natal-para-a-torcida-nos-ultimos-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "f974ae3a1ba6e538",
+   "title": "Veja o ranking de quem mais jogou pelo Corinthians em 2026",
+   "summary": "Gol de dentro da área de Gustavo Henrique, do Corinthians, contra o Fluminense Destaque do Corinthians em 2026, o zagueiro Gustavo Henrique terminou a temporada como o jogador de linha com maior tempo em campo pelo time. Os laterais Matheuzinho e Matheus Bidu…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/25/veja-o-ranking-de-quem-mais-jogou-pelo-corinthians-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "fluminense"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "05604f48fa273661",
+   "title": "De enxugar folha a reforços: veja cinco missões para o novo diretor de futebol do Atlético-MG",
+   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha O novo diretor de futebol do Atlético-MG tem desafios pela frente. Cadu Santoro assume a função que era de Paulo Bracks (demitido no começo de dezembro) e terá um orçamento enxuto para 2027. O…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/de-enxugar-folha-a-reforcos-veja-cinco-missoes-para-o-novo-diretor-de-futebol-do-atletico-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "91e67a2fcb50f13d",
+   "title": "Entenda por que Felipe Anderson e Emiliano Martínez podem ser os primeiros a deixar o Palmeiras",
+   "summary": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco! Enquanto busca contratações pontuais para 2027, o Palmeiras prepara também saídas no elenco da próxima temporada. Entre elas, a do volante Emiliano Martínez e a do atacante Felipe Anderson. Ambos…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/entenda-por-que-felipe-anderson-e-emiliano-martinez-podem-ser-os-primeiros-a-deixar-o-palmeiras.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "f5fc094e1c2063b0",
+   "title": "Independência ou Mineirão? Cruzeiro busca acordo para reduzir gastos em 2027",
+   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens O Cruzeiro deseja mandar alguns jogos do Campeonato Mineiro no Independência para reduzir as despesas com as partidas. O time volta aos gramados no dia 6 de janeiro, contra o Villa Nova, no…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/independencia-ou-mineirao-cruzeiro-busca-acordo-para-reduzir-gastos-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "50f494ac7de750ca",
+   "title": "Sávio vira a página de problemas extracampo e garante foco no Santa Cruz",
+   "summary": "Com 30 saídas confirmadas, Santa Cruz muda time inteiro para 2027 Os problemas extracampo existiram, Sávio admite, mas fazem parte do passado no que o lateral-esquerdo considera como um novo momento na carreira. + ✅Clique aqui para seguir o novo canal ge…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/25/savio-vira-a-pagina-de-problemas-extracampo-e-garante-foco-no-santa-cruz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "72755b734c4eeb0b",
+   "title": "Sport vai estrear no estadual com time sub-20 e avalia dois nomes para comandar equipe",
+   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O Sport deve iniciar o Campeonato Pernambucano de 2027 com uma equipe formada majoritariamente por jogadores do sub-20. O diretor de futebol Augusto…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/25/sport-vai-estrear-no-estadual-com-time-sub-20-e-avalia-dois-nomes-para-comandar-equipe.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport",
+    "sousa"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "89d402efd9cdc4c3",
+   "title": "Equilíbrio do elenco, janela, títulos: veja cinco desafios de Joaquín Papa no Flamengo",
+   "summary": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate O técnico Joaquín Papa está prestes a chegar definitivamente ao Rio de Janeiro para assumir o comando do Flamengo. Contratado após a saída de Leonardo Jardim, o uruguaio de 40…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/equilibrio-do-elenco-janela-titulos-veja-cinco-desafios-de-joaquin-papa-no-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "38337a7d9a7d3459",
+   "title": "Santos consegue manter base titular para 2027 em meio às dificuldades no mercado",
+   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 O Santos conseguiu manter a base do time titular para 2027, mesmo diante de um cenário financeiro muito ruim: o clube tem mais de R$ 35 milhões para pagar imediatamente e…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/25/santos-consegue-manter-base-titular-para-2027-em-meio-as-dificuldades-no-mercado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "b63d935532506045",
    "title": "Presente de Natal? Com nova SAF, Vasco foca em organizar casa antes de contratações de altas cifras",
@@ -2438,217 +2660,6 @@
    }
   },
   {
-   "id": "76c51670d3b1cb2e",
-   "title": "Grêmio Prudente encerra quarta semana de pré-temporada com jogo-treino contra o Maringá",
-   "summary": "Grêmio Prudente contrata atacante Michael, de 20 anos, para a Série A3 O Grêmio Prudente realizou na manhã desta quarta-feira um jogo-treino contra o Maringá, no CT da equipe paranaense. A atividade marcou o encerramento da quarta semana de pré-temporada do…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/24/gremio-prudente-encerra-quarta-semana-de-pre-temporada-com-jogo-treino-contra-o-maringa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "maringa",
-    "gremio-prudente"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "maringa": "Maringá",
-    "gremio-prudente": "Gremio Prudente"
-   }
-  },
-  {
-   "id": "2e81f8facfbf3770",
-   "title": "Jair Ventura revela bastidores de início no Inter, estabelece mantra e cita urgência: \"Temos pressa\"",
-   "summary": "Jair Ventura projeta o 2027 do Inter: \"A gente só pode pensar nas melhores coisas\" Jair Ventura foi anunciado como técnico do Inter há menos de uma semana, mas já está situado. Sabe o tamanho do desafio que tem pela frente e, mais do que isso, conhece a…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/jair-ventura-revela-bastidores-de-inicio-no-inter-estabelece-mantra-e-cita-urgencia-temos-pressa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "3fd29a55765a3662",
-   "title": "Joia 2027: João Borne recebe atenção especial de Renato no Grêmio e é aposta para o Gauchão",
-   "summary": "Aos 38 min do 1º tempo - Gol do Grêmio! João Borne amplia o placar para o time Sub-17! O Grêmio vai começar o Campeonato Gaúcho com um time de garotos. Entre eles, está uma joia que começou a ser lapidada por Renato Portaluppi em 2026. O meia-atacante João…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/joia-2027-joao-borne-recebe-atencao-especial-de-renato-no-gremio-e-e-aposta-para-o-gauchao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T08:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "32ad077c07d5b769",
-   "title": "Vale tudo? \"Lei de Gil\" completa duas décadas, e repórter revela o que gerou revolta em entrevista",
-   "summary": "Lembra da Lei de Gil? Amaral Júnior conta os bastidores da histórica entrevista Dois de abril de 2006. Em meio a uma história rica de conquistas nacionais e internacionais, o torcedor do Cruzeiro provavelmente não liga a data às mais importantes do clube. Mas…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/24/vale-tudo-lei-de-gil-completa-duas-decadas-e-reporter-revela-o-que-gerou-revolta-em-entrevista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "a95260deddead5b9",
-   "title": "Do Azerbaijão à Rússia: onde estão os atletas envolvidos na compra de Yuri Alberto pelo Corinthians",
-   "summary": "Central do Mercado analisa reformulação do Corinthians em meio a crise financeira A compra de Yuri Alberto pelo Corinthians junto ao Zenit no início de 2023 envolveu jogadores que hoje atuam em diferentes partes do mundo, do Azerbaijão à Rússia. + Siga o…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/do-azerbaijao-a-russia-onde-estao-os-atletas-envolvidos-na-compra-de-yuri-alberto-pelo-corinthians.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "b7d071f4a9942c76",
-   "title": "Botafogo tem quatro propostas por Danilo, que mantém o Palmeiras como prioridade; veja valores",
-   "summary": "Tá na Área repercute negociação entre Botafogo e Rodrigo Caetano. Veja os detalhes Além da oferta do Palmeiras, o Botafogo tem outras três propostas por Danilo. O clube ainda avalia as condições e aguarda outras possibilidades pensando em uma venda na casa…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-quatro-propostas-por-danilo-que-mantem-o-palmeiras-como-prioridade-veja-valores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "bdc0d7ae2fd54095",
-   "title": "Presente de Natal? Palmeiras planeja até três contratações para 2027",
-   "summary": "Palmeiras quer até três contratações para 2027; veja detalhes O Palmeiras se prepara para 2027 com poucas mudanças no elenco, mantendo as principais peças, mas trabalha no mercado por duas ou até três contratações para a próxima temporada. Um reforço está…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/presente-de-natal-palmeiras-planeja-ate-tres-contratacoes-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "c67b8bea3538fbbd",
-   "title": "Santa Cruz investe em tecnologia e imersão no CT para largar à frente dos rivais em 2027",
-   "summary": "Santa Cruz anuncia a contratação do atacante Renan Henrique Primeiro clube entre os três grandes da capital a se reapresentar na pré-temporada, o Santa Cruz usa dois \"trunfos\" para fazer valer em 2027, na prática, a vantagem pelo retorno antecipado às…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/24/santa-cruz-investe-em-tecnologia-e-imersao-no-ct-para-largar-a-frente-dos-rivais-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "6e53f4ca8234a68d",
-   "title": "Coritiba: saiba como está a reforma do gramado do Couto Pereira para 2027",
-   "summary": "Josué fala pela primeira vez após renovar com o Coritiba O Coritiba aproveitou o período de pré-temporada para ampliar a manutenção habitual do gramado e fazer o replantio de boa parte do piso do Couto Pereira. O trabalho começou em dezembro e seguirá até o…",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/24/coritiba-saiba-como-esta-a-reforma-do-gramado-do-couto-pereira-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "cca8fe98d65df3b3",
-   "title": "São Paulo prioriza tempo de jogo, e Tetê disputará a Copinha em 2027",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 Tetê abrirá o ano no São Paulo jogando no time sub-20 que estreia na Copinha no dia 4 de janeiro, às 19h, contra o Quixadá, do Ceará. O jovem de 19 anos fez parte do elenco profissional do…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/24/sao-paulo-prioriza-tempo-de-jogo-e-tete-disputara-a-copinha-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T07:00:01Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "ceara"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "c8639b46014991e7",
-   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
-   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T22:58:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2695,21 +2706,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
