@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:12:26.376920Z",
+ "generated_at": "2026-12-25T00:17:15.251759Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -28,7 +28,7 @@
   {
    "id": "ea7a488cb9a93735",
    "title": "Na véspera de Natal, CRB anuncia a contratação do técnico Luizinho Lopes",
-   "summary": "O CRB anunciou o substituto do técnico Fábio Matias nesta véspera de Natal. À noite, quando as famílias regatianas já estavam se preparando para a ceia, o clube divulgou o acerto com o técnico Luizinho Lopes, ex-Operário-PR. Neste mês, Matias mudou os rumos…",
+   "summary": "Quando estava no Operário, Luizinho Lopes conversou com o GE O CRB anunciou o substituto do técnico Fábio Matias nesta véspera de Natal. À noite, quando as famílias regatianas já estavam se preparando para a ceia, o clube divulgou o acerto com o técnico…",
    "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/na-vespera-de-natal-crb-anuncia-a-contratacao-do-tecnico-luizinho-lopes.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -38,11 +38,9 @@
     "mercado"
    ],
    "clubs": [
-    "operario-pr",
     "crb"
    ],
    "club_labels": {
-    "operario-pr": "Operário-PR",
     "crb": "CRB"
    }
   },
