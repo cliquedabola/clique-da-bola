@@ -1,9 +1,64 @@
 {
- "generated_at": "2026-12-25T08:02:24.612321Z",
+ "generated_at": "2026-12-25T08:07:15.784045Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "008bd10fb25f7987",
+   "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
+   "summary": "Assista a gol de Fabrício Daniel nesta temporada O Noroeste acertou a contratação do atacante Fabrício Daniel, de 29 anos, para a disputa do Campeonato Paulista de 2027. O anúncio foi nesta quinta-feira, véspera de Natal. Com contrato até o fim deste ano com…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/25/noroeste-acerta-o-retorno-do-atacante-fabricio-daniel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T08:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "8352c9fb9cd53e46",
+   "title": "Alvo de europeus, zagueiro do Grêmio mira sequência no Gauchão: \"Quero mostrar meu futebol\"",
+   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação Na mira de clubes europeus, o zagueiro Luis Eduardo, de 18 anos, vai para a terceira temporada com o elenco principal do Grêmio. Ele compõe o grupo de jovens que já treina para os primeiros jogos…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/25/alvo-de-europeus-zagueiro-do-gremio-mira-sequencia-no-gauchao-quero-mostrar-meu-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T08:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "356c8c2f6462591d",
+   "title": "Com orçamento reduzido, Inter planeja mais espaço para a base; veja quem pode ganhar chances",
+   "summary": "Jair Ventura explica como será a gestão com os meninos da base O Inter pretende ampliar a participação das categorias de base no elenco profissional em 2027, a partir do contexto com menos dinheiro para investir e a necessidade de reduzir a folha salarial. A…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/25/com-orcamento-reduzido-inter-planeja-mais-espaco-para-a-base-veja-quem-pode-ganhar-chances.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "9abe842644eeefa4",
    "title": "Gatito abre as portas para volta ao Botafogo na Série B e \"abençoa\" Gabriel no gol: \"Salvou o time\"",
@@ -2598,45 +2653,6 @@
    }
   },
   {
-   "id": "3117d8079632e6e5",
-   "title": "Augusto Bauer passa por obras em setor que cedeu em jogo da Série C e deve ter novo naming rights",
-   "summary": "Polícia investiga falhas na arquibancada da Arena Simon O Augusto Bauer, em Brusque, será um dos palcos do Catarinense 2027. Sob gestão do Carlos Renaux, o local também é casa do Brusque, e passa por reformas em setor que cedeu e paralisou jogo da Série C…",
-   "link": "https://ge.globo.com/sc/futebol/campeonato-catarinense/noticia/2026/12/24/augusto-bauer-passa-por-obras-em-setor-que-cedeu-em-jogo-da-serie-c-e-deve-ter-novo-naming-rights.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T11:30:01Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c",
-    "estaduais"
-   ],
-   "clubs": [
-    "brusque"
-   ],
-   "club_labels": {
-    "brusque": "Brusque"
-   }
-  },
-  {
-   "id": "c8639b46014991e7",
-   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
-   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T22:58:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2683,21 +2699,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
