@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T20:27:14.450240Z",
+ "generated_at": "2026-12-25T20:32:15.466730Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2fdd50d0d0e3620c",
+   "title": "Flamengo x Boavista: ingressos no Mangueirão para estreia do Cariocão custam a partir de R$ 125",
+   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 Já estão à venda os ingressos para Flamengo e Boavista, partida marcada para o dia 13 de janeiro, às 21h30, no Estádio do Mangueirão, em Belém. O confronto é válido pela rodada de abertura do…",
+   "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/25/flamengo-x-boavista-ingressos-no-mangueirao-para-estreia-do-cariocao-custam-a-partir-de-r-125.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T20:26:54Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "e8291a8b21aa783d",
    "title": "Abel Ferreira passa o Natal com blusa do Palmeiras em Portugal",
@@ -2580,23 +2599,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "2c9913d544bcfd58",
-   "title": "Manaus e Nacional-AM empatam em jogo-treino marcado por confusão no segundo tempo",
-   "summary": "Sassá, o atacante e blogueiro do Nacional Manaus e Nacional-AM se enfrentaram nesta quarta-feira (23), em jogo-treino realizado no CT do Ninho do Gavião, em Iranduba, na Região Metropolitana de Manaus. Conforme apurou o ge, as equipes, que se preparam para a…",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/24/manaus-e-nacional-am-empatam-em-jogo-treino-marcado-por-confusao-no-segundo-tempo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:49:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
    }
   },
   {
