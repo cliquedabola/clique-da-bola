@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T06:02:15.146477Z",
+ "generated_at": "2026-12-25T06:07:15.194698Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b63d935532506045",
+   "title": "Presente de Natal? Com nova SAF, Vasco foca em organizar casa antes de contratações de altas cifras",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco está na reta final para sacramentar a mudança da SAF para a Almirante Participações, empresa de Marcos Lamacchia. A venda já está sacramentada e aprovada…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/presente-de-natal-com-nova-saf-vasco-foca-em-organizar-casa-antes-de-contratacoes-de-altas-cifras.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T06:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "623dc0a9260417a2",
    "title": "Flamengo x Palmeiras terá duelo de artilheiros entre Pedro e Flaco López. Faça seu reconhecimento facial para o jogo!",
@@ -2693,21 +2712,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
