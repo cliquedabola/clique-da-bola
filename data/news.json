@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T12:52:14.399488Z",
+ "generated_at": "2026-12-25T12:57:30.270929Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c05ba986e7b12d7f",
+   "title": "Jogadores do Bragantino celebram Natal e fazem posts em rede social; veja fotos",
+   "summary": "Bragantino renova contrato do técnico Vagner Mancini Os jogadores do Red Bull Bragantino publicaram fotos da celebração do Natal na véspera da data, na última quinta-feira, 24. Na maioria dos posts, os atletas estão acompanhados de familiares. A equipe…",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/25/jogadores-do-bragantino-celebram-natal-e-fazem-posts-em-rede-social-veja-fotos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T12:52:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bragantino"
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino"
+   }
+  },
   {
    "id": "1583636a5438112d",
    "title": "Central divulga ingressos para amistoso contra o Murici-AL",
@@ -2588,25 +2605,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "65c8002c61e3a199",
-   "title": "Sergipe perde para o Coruripe em amistoso de pré-temporada no João Hora",
-   "summary": "O Sergipe foi derrotado pelo Coruripe por 2 a 1, na tarde desta quarta-feira (23), em amistoso realizado no Estádio João Hora de Oliveira, em Aracaju. A partida fez parte da preparação colorada para a temporada 2027. Márcio e Reina marcaram para a equipe…",
-   "link": "https://ge.globo.com/se/noticia/2026/12/24/sergipe-perde-para-o-coruripe-em-amistoso-de-pre-temporada-no-joao-hora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T13:28:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sergipe",
-    "coruripe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe",
-    "coruripe": "Coruripe"
    }
   },
   {
