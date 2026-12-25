@@ -1,9 +1,83 @@
 {
- "generated_at": "2026-12-25T18:37:16.141822Z",
+ "generated_at": "2026-12-25T18:42:16.497283Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4391f2fb48052842",
+   "title": "Técnico do Castanhal comemora vitórias em jogos contra Tuna e Urumajó: “Muito positivo”",
+   "summary": "Assista aos destaques do esporte paraense no JL1 desta quinta-feira, dia 24 de dezembro O Castanhal concluiu o segundo jogo de preparação para a temporada de 2027 na tarde da última quarta-feira, dia 24, superando o Urumajó por 3 a 1, em duelo disputado no…",
+   "link": "https://ge.globo.com/pa/futebol/times/castanhal/noticia/2026/12/25/tecnico-do-castanhal-comemora-vitorias-em-jogos-contra-tuna-e-urumajo-muito-positivo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:37:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "castanhal"
+   ],
+   "club_labels": {
+    "castanhal": "Castanhal"
+   }
+  },
+  {
+   "id": "f79da44fc2a71131",
+   "title": "Torcida do Flamengo elege vitória sobre o Cruzeiro na Libertadores como o melhor jogo de 2026; veja votação",
+   "summary": "Flamengo 2 x 1 Cruzeiro | Gols | Oitavas de final | CONMEBOL Libertadores 2026 A torcida do Flamengo elegeu a vitória por 2 a 1 sobre o Cruzeiro como o melhor jogo da equipe na temporada 2026. A partida, válida pela volta das oitavas de final da Libertadores…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/torcida-do-flamengo-elege-vitoria-sobre-o-cruzeiro-na-libertadores-como-o-melhor-jogo-de-2026-veja-votacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:37:53Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "flamengo",
+    "cruzeiro",
+    "vitoria"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "edb37eee2ce8fb23",
+   "title": "Da Ceilândia ao Vasco, Robert Renan celebra raízes e renovação de contrato",
+   "summary": "De férias na Ceilândia (DF), Robert Renan relembrou infância na comunidade e revelou sonho com o Vasco após renovação de contrato",
+   "link": "https://www.metropoles.com/esportes/da-ceilandia-ao-vasco-robert-renan-celebra-raizes-e-renovacao-de-contrato",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-25T18:37:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "18ece9d2d5aea043",
+   "title": "Veja os artilheiros de cada clube paraibano na temporada 2026",
+   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 O ano de 2026 está acabando e alguns jogadores conseguiram se destacar quando o assunto foi bola na rede. Entre os clubes que disputaram a elite do Campeonato Paraibano em 2026, o meia Nenê, do…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/25/veja-os-artilheiros-de-cada-clube-paraibano-na-temporada-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:35:17Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "098b85345913f542",
    "title": "Barca do Botafogo: Arthur Cabral é o mais votado para deixar o clube; veja lista",
@@ -2520,82 +2594,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "4c04013eed0f6039",
-   "title": "Atlético-MG anuncia Cadu Santoro como diretor de futebol",
-   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha Cadu Santoro foi oficialmente anunciado como diretor de futebol do Atlético-MG nesta quinta-feira. Ele assume a função anteriormente ocupada por Paulo Bracks, demitido do Galo no dia 8 de…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/24/atletico-mg-anuncia-cadu-santoro-como-diretor-de-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:43:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "84242746619cd925",
-   "title": "Futebol na véspera de Natal? Botafogo e Fluminense protagonizaram ceia no ano de inauguração do Maracanã",
-   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã 24 de dezembro é dia de... Maracanã! Pelo menos foi assim em 1950, ano de inauguração do estádio, quando Botafogo e Fluminense duelaram horas antes das ceias dos…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/futebol-na-vespera-de-natal-botafogo-e-fluminense-protagonizaram-ceia-no-ano-de-inauguracao-do-maracana.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:27:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "93fcb15a99bbabec",
-   "title": "Ingressos para Flamengo x Portuguesa-RJ em Manaus custam até R$ 1,5 mil",
-   "summary": "Amazonas x Flamengo: torcida faz a festa na Arena da Amazônia O Flamengo está de volta a Manaus após três anos. A última passagem do clube pela capital amazonense foi em 2024, quando goleou o Audax-RJ por 4 a 0, pelo Campeonato Carioca, e também enfrentou o…",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/24/ingressos-para-flamengo-x-portuguesa-rj-em-manaus-custam-ate-r-15-mil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:24:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "924e9db3af39018b",
-   "title": "Samuel Xavier pede para sair do Fluminense; Botafogo avança",
-   "summary": "Lateral perdeu espaço no elenco tricolor e negocia saída; Botafogo se aproxima para empréstimo, com Vitória também na disputa",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/samuel-xavier-pede-para-sair-do-fluminense-botafogo-avanca/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T17:10:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
    }
   },
   {
