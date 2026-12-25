@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T09:57:13.923118Z",
+ "generated_at": "2026-12-25T10:02:14.709952Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a48f3487f074445b",
+   "title": "De saída do Grêmio, Giovaninha faz balanço positivo da passagem pelo clube: “Saio de lá muito feliz”",
+   "summary": "Grêmio é campeão do Gauchão Feminino A atacante Giovaninha, que defendeu o time feminino do Grêmio nas últimas três temporadas, reuniu jogadoras e jovens de Jundiapeba, bairro onde nasceu, em Mogi das Cruzes, para um jogo festivo na última quarta-feira (23).…",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/noticia/2026/12/25/de-saida-do-gremio-giovaninha-faz-balanco-positivo-da-passagem-pelo-clube-saio-de-la-muito-feliz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T10:00:01Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "44588507d5d451f4",
    "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
@@ -2690,21 +2709,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
