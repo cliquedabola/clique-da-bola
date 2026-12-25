@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-25T12:22:16.031020Z",
+ "generated_at": "2026-12-25T12:27:14.103524Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "32d556d78e8fcce1",
+   "title": "Veja como foi a noite de Natal dos craques do Campeonato Brasileiro",
+   "summary": "De mensagens religiosas a looks descontraídos, atletas do futebol brasileiro mostraram os bastidores da ceia em família na noite de Natal",
+   "link": "https://www.metropoles.com/esportes/veja-como-foi-a-noite-de-natal-dos-craques-do-campeonato-brasileiro",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-25T12:24:48Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "fb12d4dfacb1725d",
    "title": "Ecus acerta a contratação do zagueiro Maykon Ramos, ex-Paulista, para a Série A4 de 2027",
@@ -2687,21 +2702,6 @@
    "module": "futebol-feminino",
    "categories": [
     "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-23T12:30:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
