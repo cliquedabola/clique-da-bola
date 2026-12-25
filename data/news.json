@@ -1,9 +1,64 @@
 {
- "generated_at": "2026-12-25T15:47:15.258787Z",
+ "generated_at": "2026-12-25T15:52:15.617160Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "21d24d97097a97a0",
+   "title": "Rio Branco-AC e Galvez empatam em amistoso preparatório para a Copa do Brasil",
+   "summary": "Em amistoso preparatório para a Copa do Brasil, Rio Branco-AC e Galvez empataram por 1 a 1 na tarde desta quinta-feira (24), no Estádio Florestinha, na capital acreana. Luan Bahia marcou o gol do Galvez, enquanto Vitor Hugo balançou as redes para o Rio…",
+   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/25/rio-branco-ac-e-galvez-empatam-em-amistoso-preparatorio-para-a-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:47:00Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "295e9ec919c70a76",
+   "title": "Mais de 1 milhão de torcedores: veja raio-x do público do Cruzeiro no Mineirão em 2026",
+   "summary": "Cruzeiro ou Santos? Gabigol ainda não sabe onde vai jogar em 2027 O Cruzeiro mostrou, pelo segundo ano seguido, que está em sintonia com a torcida. O clube bateu a marca de 1,2 milhão de torcedores em jogos no Mineirão em 2026, repetindo o feito da temporada…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/mais-de-1-milhao-de-torcedores-veja-raio-x-do-publico-do-cruzeiro-no-mineirao-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:46:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "56ecfa9a55c76dcb",
+   "title": "Neymar esconde rosto em fotos de Natal e gera mistério",
+   "summary": "Jogador do Santos apareceu em cliques da esposa Bruna Biancardi, mas evitou mostrar a parte frontal; especulações de procedimento estético circulam",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-esconde-rosto-em-fotos-de-natal-e-gera-misterio/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T15:46:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "80a059cdba0901d3",
    "title": "Ronaldinho Gaúcho, Mundial e fuga de rebaixamento: os pedidos dos torcedores ao Papai Noel",
@@ -2559,63 +2614,6 @@
    "club_labels": {
     "imperatriz": "Imperatriz",
     "aguia-de-maraba": "Aguia de Maraba"
-   }
-  },
-  {
-   "id": "1d882db50042cd70",
-   "title": "As férias de Abel: técnico do Palmeiras corre com carro novo na pista de Lousada, em Portugal",
-   "summary": "Abel Ferreira corre de kart cross em Portugal durante férias do Palmeiras De férias em Portugal, Abel Ferreira, técnico do Palmeiras, enfim desfrutou do novo carro correndo na pista do Circuito Internacional de Lousada, com direito ao kart cross e ao capacete…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/24/as-ferias-de-abel-tecnico-do-palmeiras-corre-com-carro-novo-na-pista-de-lousada-em-portugal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:13:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "e397438109f14b56",
-   "title": "Goleiro Marcelo deixa o Flamengo-PI, e Tonet lamenta saída e cita dificuldades no mercado",
-   "summary": "Assista à entrevista de Fernando Tonet, técnico do Flamengo-PI O Flamengo-PI perdeu o goleiro Marcelo Barbosa durante a pré-temporada para o Campeonato Piauiense de 2027. O atleta, que treinava com o elenco rubro-negro desde o início da preparação, recebeu…",
-   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/24/goleiro-marcelo-deixa-o-flamengo-pi-e-tonet-lamenta-saida-e-cita-dificuldades-no-mercado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:13:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo-pi"
-   ],
-   "club_labels": {
-    "flamengo-pi": "Flamengo-PI"
-   }
-  },
-  {
-   "id": "2654803e2dbd7148",
-   "title": "Ex-Inter, São Paulo e Vasco, Valdívia assina com novo clube da Coreia do Sul",
-   "summary": "Valdivia fez Cuiabá ser líder da \"Lei do Ex\" no Brasileirão 2022 O meia-atacante Valdívia é o novo reforço do Seoul E-Land, da Coreia do Sul. A informação inicial da negociação foi publicada pelo Transferência 24h e confirmada pelo ge, que apurou detalhes do…",
-   "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/24/ex-inter-sao-paulo-e-vasco-valdivia-assina-com-novo-clube-da-coreia-do-sul.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:11:02Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco",
-    "cuiaba": "Cuiabá"
    }
   },
   {
