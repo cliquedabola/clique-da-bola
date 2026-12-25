@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-25T18:27:15.303635Z",
+ "generated_at": "2026-12-25T18:32:15.405525Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "098b85345913f542",
+   "title": "Barca do Botafogo: Arthur Cabral é o mais votado para deixar o clube; veja lista",
+   "summary": "Palmeiras chega ao limite e descarta aumentar proposta por Danilo do Botafogo A torcida do Botafogo votou em Arthur Cabral como o principal nome a deixar o clube na próxima janela de transferências. Na barca montada em votação no ge, Allan e Danilo Pereira…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/barca-do-botafogo-arthur-cabral-e-o-mais-votado-para-deixar-o-clube-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:29:51Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "422daa3da0723c08",
+   "title": "Natal do Atlético-GO: veja quem o Dragão já contratou até agora",
+   "summary": "O torcedor do Atlético-GO chega ao fim do ano com a expectativa de uma nova temporada e a esperança de voltar à elite do futebol brasileiro. Depois de uma arrancada na reta final da Série B, o Dragão conseguiu alcançar os playoffs do acesso, mas acabou…",
+   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/25/natal-do-atletico-go-veja-quem-o-dragao-ja-contratou-ate-agora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:24:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-go"
+   ],
+   "club_labels": {
+    "atletico-go": "Atlético-GO"
+   }
+  },
   {
    "id": "1d7b109d871178dd",
    "title": "Com pouco espaço, zagueiro do Fluminense recebe sondagens e pode deixar o clube",
@@ -2558,47 +2596,6 @@
     "botafogo": "Botafogo",
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "c489da0f4fd4bdde",
-   "title": "Fifa derruba transfer bans cruciais do Corinthians e evita rebaixamento",
-   "summary": "Mesmo com punições importantes suspensas, o Timão ainda está impedido de registrar novos atletas por outras duas dívidas na Fifa",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/fifa-derruba-transfer-bans-cruciais-do-corinthians-e-evita-rebaixamento/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T17:07:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b6cc0d3e93444fdd",
-   "title": "São Paulo avança por zagueiros Kanu e Patrick para 2027; saiba detalhes",
-   "summary": "Tricolor fortalece sistema defensivo com nomes do Bahia e Novorizontino; Rafael Toloi e Arboleda podem sair",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-zagueiros-kanu-e-patrick-para-2027-saiba-detalhes/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T17:00:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "bahia",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "bahia": "Bahia",
-    "novorizontino": "Novorizontino"
    }
   },
   {
