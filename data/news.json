@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-25T15:57:14.105144Z",
+ "generated_at": "2026-12-25T16:02:16.665847Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "65bb621f8687a0d3",
+   "title": "Sub-20 do Vitória ganha reforços de seis jogadores do profissional na praparação para o Baiano",
+   "summary": "Em entrevista exclusiva, Marinho se declara ao Vitória A partir deste sábado seis atletas do elenco profissional passam a integrar o grupo de jogadores do time sub-20 do Vitória que se prepara para a disputa do Campeonato Baiano e da Copa do Nordeste em 2027.…",
+   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/25/sub-20-do-vitoria-ganha-reforcos-de-seis-jogadores-do-profissional-na-praparacao-para-o-baiano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:56:20Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "21d24d97097a97a0",
    "title": "Rio Branco-AC e Galvez empatam em amistoso preparatório para a Copa do Brasil",
@@ -2595,25 +2615,6 @@
    "club_labels": {
     "vitoria": "Vitória",
     "river-pi": "River-PI"
-   }
-  },
-  {
-   "id": "940be903d4e3a366",
-   "title": "Imperatriz empata com o Águia de Marabá em amistoso de pré-temporada",
-   "summary": "Imperatriz empata com Águia de Marabá em amistoso O Imperatriz empatou em 1 a 1 com o Águia de Marabá em amistoso de pré-temporada realizado no estádio Frei Epifânio D'Abadia, em Imperatriz. A partida contou com a presença da torcida colorada. O Cavalo de Aço…",
-   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/24/imperatriz-empata-com-o-aguia-de-maraba-em-amistoso-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:26:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "imperatriz",
-    "aguia-de-maraba"
-   ],
-   "club_labels": {
-    "imperatriz": "Imperatriz",
-    "aguia-de-maraba": "Aguia de Maraba"
    }
   },
   {
