@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-25T15:22:19.700122Z",
+ "generated_at": "2026-12-25T15:27:28.128327Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "697010a0cd6db77e",
+   "title": "Léo Goiano destaca evolução do Sampaio Corrêa e projeta clássico: \"Vai exigir um pouco mais\"",
+   "summary": "Atacante nascido em Porto Franco se destaca na pré-temporada do Sampaio O elenco do Sampaio Corrêa se reapresenta neste sábado (26) para dar sequência à preparação de pré-temporada. O Tricolor vem de uma vitória por 6 a 0 sobre o Americano, no terceiro jogo…",
+   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/25/leo-goiano-destaca-evolucao-do-sampaio-correa-e-projeta-classico-vai-exigir-um-pouco-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T15:26:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "vitoria",
+    "sampaio-correa"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "sampaio-correa": "Sampaio Corrêa"
+   }
+  },
   {
    "id": "657b37542ee3f868",
    "title": "Clau Kelves destaca intensidade da pré-temporada do Moto Club: \"Uma semana muito boa\"",
@@ -2538,25 +2559,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "be8c42a5fa1604aa",
-   "title": "José Boto rasga elogios a Leila Pereira e dispara: “Fecha os ouvidos para torcida, imprensa e ainda executa”",
-   "summary": "José Boto, que atuou no Flamengo, concedeu entrevista em Portugal e analisou a gestão da presidente do Palmeiras",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/jose-boto-rasga-elogios-a-leila-pereira-e-dispara-fecha-os-ouvidos-para-torcida-imprensa-e-ainda-executa/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T15:07:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   },
   {
