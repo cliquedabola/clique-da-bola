@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T20:42:16.672459Z",
+ "generated_at": "2026-12-25T20:47:13.541868Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7548e1890fe5086f",
+   "title": "Vasco encaminha empréstimo de Lyncon ao Internacional",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco encaminhou o empréstimo do zagueiro Lyncon ao Internacional. O jogador, de 21 anos, desembarcará em Porto Alegre nos próximos dias para realizar exames médicos e…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/vasco-encaminha-emprestimo-de-lyncon-ao-internacional.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T20:38:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
