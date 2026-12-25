@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T16:57:15.606165Z",
+ "generated_at": "2026-12-25T17:02:15.065071Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7ec737efe29a6451",
+   "title": "Abel Ferreira passa Natal em Portugal vestido de Palmeiras e manda mensagem",
+   "summary": "Abel Ferreira corre de kart cross em Portugal durante férias do Palmeiras Abel Ferreira publicou uma mensagem de Natal em suas redes sociais na manhã desta quinta-feira. Com a família em Portugal, o técnico chamou a atenção dos torcedores, pois passou o…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/abel-ferreira-passa-natal-em-portugal-vestido-de-palmeiras-e-manda-mensagem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:56:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "bc7f9b4e39000c4e",
    "title": "Atlético Santa Rita apresenta novo escudo para disputa do Campeonato Paraibano 2027",
@@ -47,7 +64,7 @@
   },
   {
    "id": "dad990d45f062b60",
-   "title": "Piquerez escolhe praia paradisíaca em AL para curtir férias com a esposa",
+   "title": "Piquerez escolhe praia paradisíaca em AL para curtir férias com a namorada",
    "summary": "O lateral-esquerdo do Palmeiras, Joaquín Piquerez, está recarregando as baterias longe de São Paulo. Se logo após o Intercontinental da Fifa o jogador afirmou, em postagem em uma rede social, que \"foi um dos anos mais complexos da minha, não só fisicamente…",
    "link": "https://ge.globo.com/al/futebol/noticia/2026/12/25/piquerez-escolhe-praia-paradisiaca-em-al-para-curtir-ferias-com-a-esposa.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2595,25 +2612,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "0508ad94878a6477",
-   "title": "Bruno José compara Botafogo-SP de 2019 ao atual e destaca salto estrutural",
-   "summary": "Botafogo-SP inicia preparação para 2027 De volta ao Botafogo-SP após sete anos, o atacante Bruno José encontrou um clube bem diferente daquele que defendeu em 2019. Na época, emprestado pelo Internacional no início da temporada, ele participou de 24 partidas…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/24/bruno-jose-compara-botafogo-sp-de-2019-ao-atual-e-destaca-salto-estrutural.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T16:05:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
    }
   },
   {
