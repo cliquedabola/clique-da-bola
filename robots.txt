@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 # Troque cliquedabola pelo seu usuario do GitHub apos publicar:
-Sitemap: https://cliquedabola.github.io/clique-da-bola/sitemap.xml
+Sitemap: https://cliquedabola.com.br/sitemap.xml

@@ -6,7 +6,7 @@ autônomo**: coleta notícias de feeds RSS públicos, tabela/resultados do
 Brasileirão de API gratuita, e se atualiza sozinho a cada 5 minutos — sem
 depender do seu computador ligado, sem servidor pago e sem mensalidade.
 
-**URL publicada:** https://cliquedabola.github.io/clique-da-bola/
+**URL publicada:** https://cliquedabola.com.br/
 
 ---
 
