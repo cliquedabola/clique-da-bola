@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T14:32:17.277737Z",
+ "generated_at": "2026-12-25T14:37:18.089942Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6f7dc1de59262bfd",
+   "title": "Artilheiro do Nacional-AM em 2026, Rafa Marcos não volta ao clube e renova com Floresta",
+   "summary": "Depois de 10 anos, Nacional é campeão Amazonense Principal destaque individual do Nacional-AM na temporada 2026, o atacante Rafa Marcos não retornará ao clube para 2027. Após um ano marcado por conquistas com a camisa do Leão, o jogador renovou contrato com o…",
+   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/25/artilheiro-do-nacional-am-em-2026-rafa-marcos-nao-volta-ao-clube-e-renova-com-floresta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T14:34:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
   {
    "id": "d3b218f455db6605",
    "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
@@ -342,8 +361,12 @@
    "categories": [
     "estaduais"
    ],
-   "clubs": [],
-   "club_labels": {}
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
   },
   {
    "id": "a29541c18a617dac",
@@ -1622,6 +1645,23 @@
    }
   },
   {
+   "id": "2c9913d544bcfd58",
+   "title": "Manaus e Nacional-AM empatam em jogo-treino marcado por confusão no segundo tempo",
+   "summary": "Sassá, o atacante e blogueiro do Nacional Manaus e Nacional-AM se enfrentaram nesta quarta-feira (23), em jogo-treino realizado no CT do Ninho do Gavião, em Iranduba, na Região Metropolitana de Manaus. Conforme apurou o ge, as equipes, que se preparam para a…",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/24/manaus-e-nacional-am-empatam-em-jogo-treino-marcado-por-confusao-no-segundo-tempo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-24T18:49:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
+  {
    "id": "08c7db24e18b848b",
    "title": "Cruzeiro-PB divulga projeto de novo CT em Cruz do Espírito Santo; confira imagens",
    "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O Cruzeiro-PB divulgou, nesta quinta-feira (24), detalhes do projeto de seu novo centro de treinamento, que será construído na Zona Rural de Cruz do Espírito Santo. As obras já foram iniciadas, e a…",
@@ -2578,40 +2618,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "43abbe9d7aa0784d",
-   "title": "Fortaleza aprova alterações no Estatuto e na estrutura da SAF; veja o que muda",
-   "summary": "O Fortaleza de 2027 começou! Conheça o novo chefe do futebol: Marcelo Sant'ana Sócios torcedores do Fortaleza aprovaram, na noite de quarta-feira (23), proposta para alterar Estatuto Social e na SAF que administra o clube. As novas medidas, que foram votadas…",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/24/fortaleza-aprova-alteracoes-no-estatuto-e-na-estrutura-da-saf-veja-o-que-muda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T14:48:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {

@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 122,
+ "count": 123,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -665,6 +665,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-23"
+  },
+  "nacional-am": {
+   "name": "Nacional-AM",
+   "aliases": [
+    "nacional am"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-25"
   },
   "nautico": {
    "name": "Náutico",
