@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-25T17:32:17.020909Z",
+ "generated_at": "2026-12-25T17:37:14.876307Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7161e53ad6ca7f56",
+   "title": "Botafogo-SP tem expectativa por mais dois reforços antes de estreia no Paulistão",
+   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP ainda pode contratar mais dois atletas até o início do Paulistão. Essa era a expectativa do técnico Cláudio Tencati em novembro. Em entrevista ao ge, o comandante do Pantera citou a expectativa em contar…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/25/botafogo-sp-tem-expectativa-por-mais-dois-reforcos-antes-de-estreia-no-paulistao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:30:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
   {
    "id": "13beeea7a058c831",
    "title": "Boca Juniors tem seis jogadores no radar da seleção argentina; veja",
@@ -2587,23 +2609,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "9e37ed7cb665838d",
-   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
-   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:49:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
