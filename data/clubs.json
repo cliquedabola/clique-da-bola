@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 123,
+ "count": 124,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -712,6 +712,14 @@
     "verdao"
    ],
    "source": "cadastro"
+  },
+  "parana-clube": {
+   "name": "Parana Clube",
+   "aliases": [
+    "parana clube"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-25"
   },
   "paysandu": {
    "name": "Paysandu",
