@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-25T17:27:28.688222Z",
+ "generated_at": "2026-12-25T17:32:17.020909Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "13beeea7a058c831",
+   "title": "Boca Juniors tem seis jogadores no radar da seleção argentina; veja",
+   "summary": "Boca Juniors mostra como será reforma em setor de La Bombonera O Boca Juniors pode se tornar um dos clubes que mais fornecerão jogadores à seleção argentina em 2027. Segundo reportagem publicada pelo jornal Olé, nesta quinta-feira, seis atletas do elenco…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/25/boca-juniors-tem-seis-jogadores-no-radar-da-selecao-argentina-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T17:26:42Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "7ec737efe29a6451",
    "title": "Abel Ferreira passa Natal em Portugal vestido de Palmeiras e manda mensagem",
@@ -2589,23 +2604,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
