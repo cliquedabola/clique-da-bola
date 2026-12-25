@@ -1,9 +1,83 @@
 {
- "generated_at": "2026-12-25T20:32:15.466730Z",
+ "generated_at": "2026-12-25T20:37:30.288921Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T20:38:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "9a1cfea01046256f",
+   "title": "Grêmio acerta a contratação de centroavante que estava na MLS",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T20:38:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "791051daaab028db",
+   "title": "Internacional encaminha a contratação do zagueiro Lyncon, do Vasco",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675901/inter-encaminha-contratacao-lyncon-zagueiro-vasco-crb",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T20:38:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional",
+    "vasco",
+    "crb"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "vasco": "Vasco",
+    "crb": "CRB"
+   }
+  },
+  {
+   "id": "027f1a0e70d1cb63",
+   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
+   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-25T20:29:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "2fdd50d0d0e3620c",
    "title": "Flamengo x Boavista: ingressos no Mangueirão para estreia do Cariocão custam a partir de R$ 125",
@@ -161,21 +235,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T19:06:59Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "5218e78cef1534c6",
    "title": "Vojvoda renova com o Fortaleza até o fim de 2027",
    "summary": "Vojvoda é considerado o maior técnico da história do Fortaleza",
@@ -193,25 +252,6 @@
    ],
    "club_labels": {
     "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "9a1cfea01046256f",
-   "title": "Grêmio acerta a contratação de centroavante que estava na MLS",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T19:06:59Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
    }
   },
   {
@@ -265,23 +305,6 @@
    ],
    "club_labels": {
     "abc": "ABC"
-   }
-  },
-  {
-   "id": "027f1a0e70d1cb63",
-   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
-   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T18:57:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
@@ -2530,75 +2553,56 @@
    }
   },
   {
-   "id": "bcbf13d68d5621ad",
-   "title": "Jair Ventura revela pedido bem-humorado de Abel Braga no Inter: \"Sem dancinha\"",
-   "summary": "Jair Ventura diz que Abel Braga proibiu sua dancinha Jair Ventura terá que deixar as tradicionais dancinhas de lado no Inter. Pelo menos se depender do diretor técnico Abel Braga. Em tom bem-humorado, o ídolo colorado pediu ao treinador que evitasse as…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/24/jair-ventura-revela-pedido-bem-humorado-de-abel-braga-no-inter-sem-dancinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:08:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "5acbc7ba39f98151",
-   "title": "Veja os destaques do esporte no Diário TV 1ª Edição desta quinta-feira, 24 de dezembro",
-   "summary": "Everton Ribeiro visita crianças de projeto social em Santa Isabel Suzano vence São José e assume o sexto lugar da Superliga Masculina Mogi atropela União Corinthians com placar centenário pelo NBB + Leia outras notícias do esporte do Alto Tietê",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/24/veja-os-destaques-do-esporte-no-diario-tv-1a-edicao-desta-quinta-feira-24-de-dezembro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:01:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "188e3ff00b00d5a3",
-   "title": "Reforço do Grêmio, Bruno Rodrigues posta foto de vermelho, se desculpa e muda cor para azul",
-   "summary": "Grêmio divulga vídeo de anúncio do atacante Bruno Rodrigues O atacante Bruno Rodrigues conheceu a rivalidade Gre-Nal nas redes sociais antes mesmo de desembarcar em Porto Alegre. Reforço do Grêmio, o jogador postou um ensaio de Natal com a família com roupas…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/reforco-do-gremio-bruno-rodrigues-posta-foto-de-vermelho-se-desculpa-e-muda-cor-para-azul.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:59:18Z",
+   "id": "92dfba3bfc014838",
+   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
+   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T15:07:37Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "gremio"
+    "vasco"
    ],
    "club_labels": {
-    "gremio": "Grêmio"
+    "vasco": "Vasco"
    }
   },
   {
-   "id": "c8352c9cb736fcdd",
-   "title": "Mendes avalia 2026 da Ferroviária e projeta maior uso da base no ano que vem",
-   "summary": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara Após encerrar a temporada 2026 sem troféus, o técnico Leonardo Mendes avaliou o desempenho da equipe feminina da Ferroviária. O ano do clube terminou no último domingo, com o…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/24/mendes-avalia-2026-da-ferroviaria-e-projeta-maior-uso-da-base-no-ano-que-vem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:51:58Z",
+   "id": "9e37ed7cb665838d",
+   "title": "Com dinheiro de bet e shows antecipado, São Paulo conta com parcela de venda para fechar contas",
+   "summary": "Cube já antecipou receitas comerciais e de eventos, mas ainda depende de valores de uma negociação para equilibrar o caixa",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17671036/com-dinheiro-bet-shows-antecipado-sao-paulo-conta-com-parcela-venda-fechar-contas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:49:19Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "palmeiras",
-    "ferroviaria"
+    "sao-paulo"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras",
-    "ferroviaria": "Ferroviária"
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
