@@ -1,9 +1,22 @@
 {
- "generated_at": "2026-12-25T13:57:14.746231Z",
+ "generated_at": "2026-12-25T14:02:16.069940Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e661c2eb5798cdf3",
+   "title": "Helinho exalta trabalho de base em Franca e destaca evolução de jovens no NBB",
+   "summary": "David Jackson mostra rotina como jogador do Franca Basquete O técnico Helinho Garcia destacou o trabalho de formação de Franca (SP) para alimentar o time que disputa o NBB. Nesta temporada, dez jogadores oriundos das categorias de base do clube atuam pela…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/25/helinho-exalta-trabalho-de-base-em-franca-e-destaca-uso-de-dez-jovens-no-nbb.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T13:54:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "56ebd0e1ca6b6332",
    "title": "FAF pretende transferir jogo entre Nacional-AM e Amazonas para o dia 14 de janeiro",
@@ -2609,28 +2622,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "f6876db85c1504b3",
-   "title": "Retrospectiva 2026: Novorizontino faz história com vice do Paulistão, título da Série B e novo nome",
-   "summary": "Novorizontino: És o orgulho do interior! 2026 foi o melhor ano da história recente do Grêmio Novorizontino. Ou melhor, da Furia Novorizontino. Afinal, em meio a tantas conquistas dentro de campo, teve até mudança de nome. O ano que começou com uma profunda…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/24/retrospectiva-2026-novorizontino-faz-historia-com-vice-do-paulistao-titulo-da-serie-b-e-novo-nome.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T13:45:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "gremio",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "novorizontino": "Novorizontino"
    }
   },
   {
