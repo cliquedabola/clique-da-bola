@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T20:52:16.102555Z",
+ "generated_at": "2026-12-25T20:57:27.820922Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a045d114c34a8014",
+   "title": "Então é Natal: veja opções de presente que animariam Luizinho Lopes",
+   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B O técnico Luizinho Lopes assume o comando do CRB com um grande desafio: a reformulação do elenco que terminou em alta na Série B, na sétima colocação e brigando por uma vaga na repescagem do…",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/25/entao-e-natal-veja-opcoes-de-presente-que-animariam-luizinho-lopes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T20:52:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "crb"
+   ],
+   "club_labels": {
+    "crb": "CRB"
+   }
+  },
   {
    "id": "7548e1890fe5086f",
    "title": "Vasco encaminha empréstimo de Lyncon ao Internacional",
@@ -2552,23 +2569,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "40fa54c71e72999f",
-   "title": "De la Cruz completa três anos de Flamengo em meio a debate sobre saída e esperança com Papa",
-   "summary": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O meia De la Cruz completa, nesta quinta-feira, três anos desde que assinou o contrato com o Flamengo. O jogador, que ainda não conseguiu fazer valer o alto investimento…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/24/de-la-cruz-completa-tres-anos-de-flamengo-em-meio-a-debate-sobre-saida-e-esperanca-com-papa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:29:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
