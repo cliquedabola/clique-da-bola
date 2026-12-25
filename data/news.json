@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-25T16:12:16.039611Z",
+ "generated_at": "2026-12-25T16:17:14.243599Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "659603c8bddf14f3",
+   "title": "Presente de Natal: Fortaleza anuncia renovação de Vojvoda até o fim de 2027",
+   "summary": "Vojvoda chora após acesso no Fortaleza Como um presente de Natal para a torcida tricolor, o Fortaleza confirmou, na madrugada desta sexta-feira (25), a renovação de Juan Pablo Vojvoda. O treinador, que conquistou o acesso para a Série A do Campeonato…",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/25/presente-de-natal-fortaleza-anuncia-renovacao-de-vojvoda-ate-o-fim-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:14:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "575bd3d007f56a16",
+   "title": "Samará da pré-temporada tem disputa pré-jogo para saber quem vende mais ingressos; veja detalhes",
+   "summary": "O Samará da pré-temporada promete movimentar o futebol maranhense não apenas dentro de campo. Antes mesmo de a bola rolar, Sampaio Corrêa e Maranhão Atlético Clube terão uma disputa à parte: saber qual dos dois clubes conseguirá vender mais ingressos para o…",
+   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/25/samara-da-pre-temporada-tem-disputa-pre-jogo-para-saber-quem-vende-mais-ingressos-veja-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T16:13:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sampaio-correa",
+    "maranhao"
+   ],
+   "club_labels": {
+    "sampaio-correa": "Sampaio Corrêa",
+    "maranhao": "Maranhao"
+   }
+  },
   {
    "id": "65bb621f8687a0d3",
    "title": "Sub-20 do Vitória ganha reforços de seis jogadores do profissional na praparação para o Baiano",
@@ -2573,48 +2611,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "435e01d545773fc8",
-   "title": "Veja todos os campeões do futebol potiguar em 2026",
-   "summary": "ABC 1 (2) x (4) 1 América-RN | Melhores momentos | Final Campeonato Potiguar 2026 América-RN, Potyguar Seridoense, Palmeira, QFC, Santa Cruz de Natal e Fábrica de Craques foram os campeões das competições oficiais promovidas pela Federação Norte-rio-grandense…",
-   "link": "https://ge.globo.com/rn/futebol/campeonato-potiguar/noticia/2026/12/24/veja-todos-os-campeoes-do-futebol-potiguar-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:39:38Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "abc",
-    "america-rn",
-    "santa-cruz-rn"
-   ],
-   "club_labels": {
-    "abc": "ABC",
-    "america-rn": "América-RN",
-    "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "44a657d248025688",
-   "title": "Sergipe abre venda de ingressos para amistoso de pré-temporada contra a Seleção da Barra dos Coqueiros",
-   "summary": "O Sergipe entra em campo para o terceiro amistoso de pré-temporada neste domingo (27), às 15h30, no Estádio Municipal João Cruz, na Barra dos Coqueiros. O Colorado enfrenta a Seleção da Barra dos Coqueiros em mais um compromisso de preparação para a temporada…",
-   "link": "https://ge.globo.com/se/noticia/2026/12/24/sergipe-abre-venda-de-ingressos-para-amistoso-de-pre-temporada-contra-a-selecao-da-barra-dos-coqueiros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T15:34:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sergipe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe"
    }
   },
   {
