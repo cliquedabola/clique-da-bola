@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-25T18:47:14.490999Z",
+ "generated_at": "2026-12-25T18:52:16.073333Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "703ee845f35287dd",
+   "title": "Natal do Goiás: veja quem o Verdão já contratou até agora",
+   "summary": "O Goiás passa por uma profunda reformulação no futebol neste fim de ano. Após conquistar o Campeonato Goiano, mas falhar no objetivo de retornar à elite nacional, o clube esmeraldino projeta um 2027 de reconstrução. Sob o comando de uma nova diretoria, o…",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/25/natal-do-goias-veja-quem-o-verdao-ja-contratou-ate-agora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-25T18:48:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "goias"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "4391f2fb48052842",
    "title": "Técnico do Castanhal comemora vitórias em jogos contra Tuna e Urumajó: “Muito positivo”",
@@ -2575,25 +2594,6 @@
    ],
    "club_labels": {
     "bela-vista-to": "Bela Vista-TO"
-   }
-  },
-  {
-   "id": "d6f81da21794a928",
-   "title": "Fortaleza anuncia Luciano Paciello, ex-Palmeiras, para o cargo de CEO",
-   "summary": "O Fortaleza de 2027 começou! Conheça o novo chefe do futebol: Marcelo Sant'ana Em mais uma novidade na reformulação para 2027, o Fortaleza anunciou, nesta quinta-feira (24), a contratação de Luciano Paciello para o cargo de CEO. O profissional, de 53 anos…",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/24/fortaleza-anuncia-luciano-paciello-ex-palmeiras-para-o-cargo-de-ceo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:44:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "fortaleza"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "fortaleza": "Fortaleza"
    }
   },
   {
