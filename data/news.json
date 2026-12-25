@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-25T18:22:16.592041Z",
+ "generated_at": "2026-12-25T18:27:15.303635Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1d7b109d871178dd",
+   "title": "Com pouco espaço, zagueiro do Fluminense recebe sondagens e pode deixar o clube",
+   "summary": "Atleta é uma das últimas opções para a zaga e desperta interesse de clubes do exterior; diretoria aguarda propostas formais",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/com-pouco-espaco-zagueiro-do-fluminense-recebe-sondagens-e-pode-deixar-o-clube/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T18:16:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "34ee9df48629323f",
+   "title": "Vasco prioriza zagueiro titular e mapeia mercado em busca de reforços",
+   "summary": "Comissão técnica pediu um defensor para o lado direito e clube analisa nomes como Nino e Fabrício Bruno para a posição",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-prioriza-zagueiro-titular-e-mapeia-mercado-em-busca-de-reforcos/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T18:12:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "549911f3e04a9d21",
    "title": "Reforço do Grêmio, Bruno Rodrigues mobiliza redes sociais duas vezes após anúncio; entenda",
@@ -2563,46 +2599,6 @@
     "sao-paulo": "São Paulo",
     "bahia": "Bahia",
     "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "d095200d02bbb9ef",
-   "title": "Técnico do Avaí elogia pré-temporada e comenta busca por reforços",
-   "summary": "Avaí apresenta os primeiros reforços para 2027 O Avaí fechou a primeira semana de pré-temporada com foco na estreia do Campeonato Catarinense. Sob comando do técnico Bernardo Franco, o Leão da Ilha já anunciou 12 contratações e tem o primeiro compromisso…",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/24/tecnico-do-avai-elogia-pre-temporada-e-comenta-busca-por-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T17:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "avai"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "92dfba3bfc014838",
-   "title": "Conflito com banco, Leila e Lamacchia: por que Agência recomendou ajustes em venda de SAF do Vasco",
-   "summary": "SAF do Vasco está sob observação da Anresf, que controla o Fair Play Financeiro no Brasil",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17672286/saf-vasco-agencia-ajustes-motivos-leila-lamacchia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T15:07:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
