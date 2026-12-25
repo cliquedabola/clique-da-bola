@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T20:37:30.288921Z",
+ "generated_at": "2026-12-25T20:42:16.672459Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2770,29 +2770,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "29131e2a48a8b40d",
-   "title": "Palmeiras vira contra a Ferroviária e chega ao penta do Paulista feminino",
-   "summary": "O Palmeiras alcançou o tricampeonato consecutivo do Campeonato Paulista feminino neste domingo (20), com uma vitória por 3 a 1 sobre a Ferroviária, na Fonte Luminosa, em Araraquara. Leia mais (12/20/2026 - 17h40)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-vira-contra-a-ferroviaria-e-chega-ao-penta-do-paulista-feminino.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-20T20:40:00Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "palmeiras",
-    "vitoria",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "vitoria": "Vitória",
-    "ferroviaria": "Ferroviária"
-   }
   }
  ]
 }
