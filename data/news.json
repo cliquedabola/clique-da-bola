@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-25T20:22:15.251791Z",
+ "generated_at": "2026-12-25T20:27:14.450240Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e8291a8b21aa783d",
+   "title": "Abel Ferreira passa o Natal com blusa do Palmeiras em Portugal",
+   "summary": "Em publicação compartilhada no Instagram, o treinador do Verdão mandou uma mensagem natalina aos seguidores",
+   "link": "https://www.metropoles.com/esportes/abel-ferreira-passa-o-natal-com-blusa-do-palmeiras-em-portugal",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-25T20:22:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "80f45ae4fb79641b",
    "title": "Fortaleza bate o martelo e renova contrato com Juan Pablo Vojvoda até o fim de 2027",
@@ -2580,29 +2597,6 @@
    ],
    "club_labels": {
     "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "08c7db24e18b848b",
-   "title": "Cruzeiro-PB divulga projeto de novo CT em Cruz do Espírito Santo; confira imagens",
-   "summary": "Henrique marca para o América-RN em empate com Cruzeiro-PB O Cruzeiro-PB divulgou, nesta quinta-feira (24), detalhes do projeto de seu novo centro de treinamento, que será construído na Zona Rural de Cruz do Espírito Santo. As obras já foram iniciadas, e a…",
-   "link": "https://ge.globo.com/pb/futebol/times/cruzeiro-pb/noticia/2026/12/24/cruzeiro-pb-divulga-projeto-de-novo-ct-em-cruz-do-espirito-santo-confira-imagens.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T18:45:57Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro",
-    "america-rn",
-    "cruzeiro-pb",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "america-rn": "América-RN",
-    "cruzeiro-pb": "Cruzeiro-PB",
-    "espirito-santo": "Espirito Santo"
    }
   },
   {
