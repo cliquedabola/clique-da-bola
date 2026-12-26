@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-26T20:27:16.438739Z",
+ "generated_at": "2026-12-26T20:32:15.110155Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2e8f065cf6c21f7b",
+   "title": "Em preparação para a Copa do Brasil, Oratório já anunciou 22 jogadores para a temporada",
+   "summary": "Emblema do Oratório Reprodução O Oratório segue a preparação para a Copa do Brasil e já anunciou 22 jogadores para a temporada, entre contratações e renovações de atletas que já estavam no elenco. Confira os nomes anunciados: Sanderson, Jorge Vinícius…",
+   "link": "https://ge.globo.com/ap/noticia/2026/12/26/em-preparacao-para-a-copa-do-brasil-oratorio-ja-anunciou-22-jogadores-para-a-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:29:34Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "793f61b368e29ab4",
    "title": "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia",
@@ -2670,23 +2685,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "goias": "Goiás"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
