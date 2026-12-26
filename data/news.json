@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T09:57:14.628673Z",
+ "generated_at": "2026-12-26T10:02:26.950921Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d625b08b5ffaa2ee",
+   "title": "Retrospectiva 2026: Nacional brilha, conquista acesso e salva ano do futebol amazonense",
+   "summary": "Kassio Junio analisa o acesso histórico do Nacional-AM à Série C A temporada 2026 do futebol amazonense ficará marcada pelo protagonismo do Nacional-AM. Depois de 11 anos, o Leão voltou a conquistar o Campeonato Amazonense, chegou à final da Copa Norte pela…",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/26/retrospectiva-2026-nacional-brilha-conquista-acesso-e-salva-ano-do-futebol-amazonense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T10:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
   {
    "id": "b3d1ac0fceca9af5",
    "title": "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará",
@@ -171,7 +190,7 @@
   {
    "id": "c4c3db004e451f3c",
    "title": "Santa Cruz paga parte de atrasados a funcionários e estima zerar dívidas até a próxima semana",
-   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz pagou, na última sexta-feira, uma parcela dos salários que estão atrasados com os funcionários do setor administrativo do clube. Os vencimentos do mês de…",
+   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz pagou, na última sexta-feira, uma parcela dos salários que estão atrasados dos funcionários do setor administrativo do clube. Os vencimentos do mês de…",
    "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/26/santa-cruz-paga-parte-de-atrasados-a-funcionarios-e-estima-zerar-dividas-ate-a-proxima-semana.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2542,25 +2561,6 @@
    ],
    "club_labels": {
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "ffa17030943a94b7",
-   "title": "Reforço do Grêmio posta foto de vermelho e gera climão com torcedores",
-   "summary": "Após a polêmica, Bruno Rodrigues pediu desculpas e fez uma montagem da foto, desta vez com a família de roupa azul",
-   "link": "https://www.metropoles.com/esportes/reforco-do-gremio-posta-foto-de-vermelho-e-gera-climao-com-torcedores",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-24T22:26:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
    }
   },
   {
