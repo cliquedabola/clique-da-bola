@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T10:47:14.805172Z",
+ "generated_at": "2026-12-26T10:52:21.438849Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "42933062d2e140a4",
+   "title": "Após temporada com menor calendário em 20 anos, Bahia pode fazer até 73 jogos em 2027",
+   "summary": "Segue o BAba faz balanço de ano do Bahia Depois da temporada com menos jogos desde 2005, o Bahia volta a ter possibilidade de calendário cheio em 2027. Classificado para a fase de grupos da Libertadores, o Tricolor pode ir a campo até 73 vezes, 20 a mais que…",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/26/apos-temporada-com-menor-calendario-em-20-anos-bahia-pode-fazer-ate-73-jogos-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T10:41:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "3745b2a2874e4d93",
    "title": "Retrospectiva 2026: Ituano vê sonho dos acessos virar pesadelo pelo segundo ano seguido",
@@ -2544,46 +2561,6 @@
    }
   },
   {
-   "id": "2a10d42484a48443",
-   "title": "Botafogo tem interesse em Blondel, lateral do Boca Juniors",
-   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã Além de Samuel Xavier, do Fluminense, o Botafogo também tem Lucas Blondel, do Boca Juniors, como opção de interesse para reforçar a lateral direita em 2027. O clube…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/24/botafogo-tem-interesse-em-blondel-lateral-do-boca-juniors.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T00:07:20Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "ea7a488cb9a93735",
-   "title": "Na véspera de Natal, CRB anuncia a contratação do técnico Luizinho Lopes",
-   "summary": "Quando estava no Operário, Luizinho Lopes conversou com o GE O CRB anunciou o substituto do técnico Fábio Matias nesta véspera de Natal. À noite, quando as famílias regatianas já estavam se preparando para a ceia, o clube divulgou o acerto com o técnico…",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/24/na-vespera-de-natal-crb-anuncia-a-contratacao-do-tecnico-luizinho-lopes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T23:21:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2633,6 +2610,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "be503741cec34aaf",
