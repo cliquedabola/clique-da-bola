@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T14:37:15.498116Z",
+ "generated_at": "2026-12-26T14:42:16.640241Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "295b8b9c1e53ce3f",
+   "title": "Casa de praia do goleiro Weverton vira atração em SC e reúne fila de torcedores",
+   "summary": "Weverton, do Grêmio, celebra a conquista do prêmio de melhor goleiro do Brasileirão 2026! O goleiro Weverton, ídolo do Palmeiras e atual jogador do Grêmio, faz o período de descanso e preparação para a temporada de 2027 em sua casa de praia na cidade de…",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/26/casa-de-praia-do-goleiro-weverton-vira-atracao-em-sc-e-reune-fila-de-torcedores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:38:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "gremio"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "9a1cfea01046256f",
    "title": "Grêmio acerta com atacante que estava na MLS",
@@ -2623,23 +2642,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
