@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:22:33.255224Z",
+ "generated_at": "2026-12-26T20:27:16.438739Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -23,6 +23,25 @@
    "club_labels": {
     "gremio": "Grêmio",
     "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "67bc6a4835e2f3b6",
+   "title": "Benfica negocia contratação de Wallace, zagueiro destaque do Grêmio",
+   "summary": "Clube português se reuniu com empresário do defensor de 22 anos; equipe gaúcha ainda não recebeu proposta e pede 20 milhões de euros para liberar o jogador imediatamente",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/benfica-negocia-contratacao-de-wallace-zagueiro-destaque-do-gremio/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T20:17:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
    }
   },
   {
@@ -2669,21 +2688,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
