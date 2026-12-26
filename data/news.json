@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T00:57:15.657526Z",
+ "generated_at": "2026-12-26T01:02:29.649666Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "027f1a0e70d1cb63",
+   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
+   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T01:02:29.765334Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "252760d08100ee88",
    "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
@@ -11,7 +28,7 @@
    "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T00:12:32.900912Z",
+   "published_at": "2026-12-26T00:36:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -336,23 +353,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "027f1a0e70d1cb63",
-   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
-   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T20:29:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
