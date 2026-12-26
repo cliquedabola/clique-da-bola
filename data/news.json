@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:27:14.820901Z",
+ "generated_at": "2026-12-26T08:32:16.712138Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -25,6 +25,23 @@
     "ceara": "Ceará",
     "cuiaba": "Cuiabá",
     "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "80e4e1f1e057c0d4",
+   "title": "À CNN, Guto Ferreira revela “segredo” para acesso do Vila Nova após 41 anos",
+   "summary": "Ao CNN Esportes S/A deste domingo (27), técnico que encerrou jejum do clube goiano detalhou o trabalho realizado durante a campanha na Série B",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/a-cnn-guto-ferreira-revela-segredo-para-acesso-do-vila-nova-apos-41-anos/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T08:00:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vila-nova"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova"
    }
   },
   {
@@ -2619,27 +2636,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "2214bb000325d4da",
-   "title": "Valores complicam renovação de Amuzu com o Grêmio; saiba mais",
-   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação A renovação do Grêmio com Amuzu ganhou mais um capítulo. O clube gaúcho entendeu que a pedida salarial do jogador é \"muito acima do razoável\" e a permanência se torna improvável. + Alô, torcida…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:45:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
    }
   },
   {
