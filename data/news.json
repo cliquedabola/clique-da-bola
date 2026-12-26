@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-26T21:47:15.454714Z",
+ "generated_at": "2026-12-26T21:52:16.970524Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a44e17dcff3babd2",
+   "title": "Amazonense do Al Wasl projeta duelo com CR7 e brinca: \"Que não marque contra a gente\"",
+   "summary": "Retrospectiva do futebol amazonense em 2026 Um amazonense diante de um dos maiores nomes da história do futebol. O lateral Rodrigo Oliveira, natural de Humaitá, no interior do Amazonas, vive a expectativa de enfrentar Cristiano Ronaldo. No domingo (27), o…",
+   "link": "https://ge.globo.com/am/noticia/2026/12/26/amazonense-do-al-wasl-projeta-duelo-com-cr7-e-brinca-que-nao-marque-contra-a-gente.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:49:11Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "935e6ea968705189",
    "title": "Vasco fecha venda de Nuno Moreira para clube mexicano",
@@ -2668,21 +2683,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
