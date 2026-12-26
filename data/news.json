@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-26T21:27:14.502915Z",
+ "generated_at": "2026-12-26T21:32:20.776726Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "935e6ea968705189",
+   "title": "Vasco fecha venda de Nuno Moreira para clube mexicano",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Nuno Moreira não é mais jogador do Vasco. O clube carioca fechou, na tarde deste sábado, a venda do português para o Santos Laguna, do México. Ainda faltam assinatura e…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/vasco-fecha-venda-de-nuno-moreira-para-clube-mexicano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:28:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "vasco"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "d0311d11091199a1",
    "title": "SAF na Ponte Preta: diretoria prioriza retomada do processo, e oposição vai à Justiça",
@@ -2632,42 +2653,6 @@
    }
   },
   {
-   "id": "2fdd50d0d0e3620c",
-   "title": "Flamengo x Boavista: ingressos no Mangueirão para estreia do Cariocão custam a partir de R$ 125",
-   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 Já estão à venda os ingressos para Flamengo e Boavista, partida marcada para o dia 13 de janeiro, às 21h30, no Estádio do Mangueirão, em Belém. O confronto é válido pela rodada de abertura do…",
-   "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/25/flamengo-x-boavista-ingressos-no-mangueirao-para-estreia-do-cariocao-custam-a-partir-de-r-125.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T20:26:54Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "e8291a8b21aa783d",
-   "title": "Abel Ferreira passa o Natal com blusa do Palmeiras em Portugal",
-   "summary": "Em publicação compartilhada no Instagram, o treinador do Verdão mandou uma mensagem natalina aos seguidores",
-   "link": "https://www.metropoles.com/esportes/abel-ferreira-passa-o-natal-com-blusa-do-palmeiras-em-portugal",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-25T20:22:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "b57e328824d7de3c",
    "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
    "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
@@ -2683,6 +2668,21 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
