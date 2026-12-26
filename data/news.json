@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T04:02:16.364841Z",
+ "generated_at": "2026-12-26T04:07:13.432775Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a63c8c51b6598b09",
+   "title": "David completa um mês preso; veja como está o caso do atacante do Vasco",
+   "summary": "Polícia investiga se David Corrêa, o DVD do Vasco, pagou R$ 30 mil a motorista de aplicativo para levar vítima a emboscada A prisão de David completa um mês neste sábado. O atacante do Vasco foi preso preventivamente no CT Moacyr Barbosa, antes de um treino…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/david-completa-um-mes-preso-veja-como-esta-o-caso-do-atacante-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T04:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "027f1a0e70d1cb63",
    "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
@@ -2597,23 +2614,6 @@
     "vitoria": "Vitória",
     "potiguar-de-mossoro": "Potiguar de Mossoro",
     "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
