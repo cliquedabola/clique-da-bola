@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T00:07:13.736772Z",
+ "generated_at": "2026-12-26T00:12:32.811238Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "252760d08100ee88",
+   "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T00:12:32.900912Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
   {
    "id": "40873ca35ef4f1b9",
    "title": "Grêmio encaminha Jajá e tem situação travada por Melk",
@@ -249,23 +266,6 @@
    ],
    "club_labels": {
     "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "252760d08100ee88",
-   "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T21:52:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
    }
   },
   {
