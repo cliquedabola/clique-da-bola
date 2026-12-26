@@ -1,9 +1,93 @@
 {
- "generated_at": "2026-12-26T08:02:14.838132Z",
+ "generated_at": "2026-12-26T08:07:14.376914Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b3d1ac0fceca9af5",
+   "title": "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará",
+   "summary": "Noroeste anuncia retorno do atacante Fabrício Daniel para o Paulistão 2027 O Noroeste anunciou a contratação do lateral-esquerdo Eric Melo nesta sexta-feira de Natal. O jogador, que também pode atuar como volante, defendeu o Ceará e o Cuiabá nesta temporada.…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/26/noroeste-anuncia-a-contratacao-do-lateral-eric-melo-ex-cuiaba-e-ceara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T08:02:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ceara",
+    "cuiaba",
+    "noroeste"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "cuiaba": "Cuiabá",
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "6f84a119deb7e5c5",
+   "title": "De \"muito cru\" no Cruzeiro ao sonho da Seleção: Igor Thiago conta bastidores com Ancelotti na Copa",
+   "summary": "Igor Thiago estrela campanha do Brentford em parceira com o filme Kingsman Nos tempos de Cruzeiro, Igor Thiago tinha o hábito de observar os companheiros de treino. Prestava atenção na maneira como dominavam a bola, finalizavam e executavam movimentos que…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T08:00:00Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "2cf3978d962883ce",
+   "title": "Inter aposta em reforços conhecidos de Jair Ventura e executivo para 2027",
+   "summary": "Exclusivo no GE: Jair Ventura fala sobre os planos para o Inter O Inter aposta em jogadores conhecidos da nova comissão técnica e da direção de futebol para montar o elenco de 2027. As contratações encaminhadas têm um ponto em comum: a maioria dos atletas…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/26/inter-aposta-em-reforcos-conhecidos-de-jair-ventura-e-executivo-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "5aa6a954abb0b7af",
+   "title": "Centroavante da MLS reabre disputa pela posição no Grêmio após saída de Carlos Vinicius",
+   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação A chegada de João Klauss no Grêmio reabre a disputa para a posição de centroavante titular, aberta depois da saída do artilheiro Carlos Vinicius para o Vasco. O reforço de 29 anos, por enquanto…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/26/centroavante-da-mls-reabre-disputa-pela-posicao-no-gremio-apos-saida-de-carlos-vinicius.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "vasco",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "vasco": "Vasco",
+    "central": "Central"
+   }
+  },
   {
    "id": "84e71d4664c0e5fe",
    "title": "Campeão por Aracruz e Vitória-ES, Cal Santos terá primeira experiência como técnico no Vilavelhense",
@@ -2556,82 +2640,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "central": "Central"
-   }
-  },
-  {
-   "id": "bc68ae13c38d9cde",
-   "title": "Comercial volta a enfrentar América-SP após 16 anos; veja retrospecto contra rivais da A4",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial A tabela da Série A4 do Campeonato Paulista de 2027 marca um reencontro no futebol do interior. Entre os sete adversários do Comercial na primeira fase, apenas o América-SP não enfrentou o Leão do…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/24/comercial-volta-a-enfrentar-america-sp-apos-16-anos-veja-retrospecto-contra-rivais-da-a4.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:35:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "3f1d951698e01a0e",
-   "title": "Cruzeiro-AL sofre goleada para time sergipano no primeiro teste para 2027",
-   "summary": "Meia do Cruzeiro-AL, Didira diz que vai surpreender críticos O Cruzeiro-AL foi goleado no primeiro teste para a temporada 2027. Jogando no Municipal, em Arapiraca, o Estrelado perdeu por 4 a 1 para o Guarany de Porto da Folha, de Sergipe, nessa quarta-feira…",
-   "link": "https://ge.globo.com/al/futebol/times/cruzeiro-al/noticia/2026/12/24/cruzeiro-al-sofre-goleada-para-time-sergipano-no-primeiro-teste-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:19:19Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "sergipe",
-    "cruzeiro-al"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "sergipe": "Sergipe",
-    "cruzeiro-al": "Cruzeiro-AL"
-   }
-  },
-  {
-   "id": "274a7fe045050910",
-   "title": "Zé Welison considera remanescentes do elenco como trunfo do Remo para 2027",
-   "summary": "Anresf analisa pedido de oito clubes contra o Remo Um dos 29 nomes anunciados pelo Remo para 2026, o volante Zé Welison foi o sexto jogador que mais atuou no ano, com 42 partidas, e é um dos 13 atletas que permanecem no elenco para a próxima temporada. Para o…",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/24/ze-welison-considera-remanescentes-do-elenco-como-trunfo-do-remo-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:18:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "remo"
-   ],
-   "club_labels": {
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "fd734e1c56410629",
-   "title": "Carlos Miguel faz campanha para Yuri Alberto jogar no Palmeiras: “Muro está baixo”",
-   "summary": "Goleiro do Palmeiras comentou post do atacante, que estará livre no mercado em janeiro; atleta abriu mão de R$ 19 milhões",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/carlos-miguel-faz-campanha-para-yuri-alberto-jogar-no-palmeiras-muro-esta-baixo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T21:05:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
    }
   },
   {
