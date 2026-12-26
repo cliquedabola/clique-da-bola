@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-26T12:37:15.322018Z",
+ "generated_at": "2026-12-26T12:42:17.077263Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "02ac57fa1ee6f110",
+   "title": "Goleiro da seleção portuguesa lamenta saída de Cristiano Ronaldo: \"Impensável dizer que ficamos melhores\"",
+   "summary": "Cristiano Ronaldo anuncia saída da seleção de Portugal O goleiro Diogo Costa, uma das referências do atual elenco da seleção portuguesa, foi sincero ao comentar a saída de Cristiano Ronaldo da equipe depois da crise entre o jogador e o técnico Jorge Jesus. Em…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-da-selecao-portuguesa-lamenta-saida-de-cristiano-ronaldo-impensavel-dizer-que-ficamos-melhores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:40:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d8ad47f5a7b618a9",
+   "title": "Vitória encaminha contratação de Samuel Xavier, que deve deixar o Fluminense",
+   "summary": "Guga ganhou posição de Samuel Xavier na lateral direita do Flu O lateral direito Samuel Xavier, do Fluminense, está muito perto de assinar com o Vitória. Nos últimos dias, o jogador de 36 anos recebeu propostas de alguns clubes das séries A e B e também ficou…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/vitoria-encaminha-contratacao-de-samuel-xavier-que-deve-deixar-o-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:38:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações do Brasil e do mundo",
@@ -2593,38 +2630,6 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
