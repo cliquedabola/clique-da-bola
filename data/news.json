@@ -1,9 +1,226 @@
 {
- "generated_at": "2026-12-26T07:02:14.593850Z",
+ "generated_at": "2026-12-26T07:07:14.463426Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dbaf69a4cc3a7dba",
+   "title": "Santos aposta na Libertadores para recuperar os mais de 7 mil inscritos perdidos no programa Sócio Rei",
+   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 De julho a dezembro deste ano, o Santos perdeu mais de sete mil associados no Sócio Rei. O clube passou de 51,9 mil para 44,5 mil sócios-torcedores. Agora, a diretoria aposta…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/26/santos-aposta-na-libertadores-para-recuperar-os-mais-de-7-mil-inscritos-perdidos-no-programa-socio-rei.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "05fe2fafc696b61c",
+   "title": "Retrospectiva 2026: demissão de Filipe Luís, quedas em mata-matas e título brasileiro marcam o ano do Flamengo",
+   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 Depois de um 2025 mágico, o Flamengo viveu um ano de muitos altos e baixos em 2026. Com frustrações no futebol, troca de comando, desgastes internos por diferentes motivos e eliminações…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/retrospectiva-2026-demissao-de-filipe-luis-quedas-em-mata-matas-e-titulo-brasileiro-marcam-o-ano-do-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "c4c3db004e451f3c",
+   "title": "Santa Cruz paga parte de atrasados a funcionários e estima zerar dívidas até a próxima semana",
+   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz pagou, na última sexta-feira, uma parcela dos salários que estão atrasados com os funcionários do setor administrativo do clube. Os vencimentos do mês de…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/26/santa-cruz-paga-parte-de-atrasados-a-funcionarios-e-estima-zerar-dividas-ate-a-proxima-semana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport",
+    "nautico",
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico",
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "f789d3b189569220",
+   "title": "Sport evita definir número de reforços para 2027 e detalha perfil buscado no mercado",
+   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O Sport ainda não definiu quantos reforços contratará para a temporada 2027. O executivo de futebol Guilherme Sousa não cravou um número. Durante sua…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/26/sport-evita-definir-numero-de-reforcos-para-2027-e-detalha-perfil-buscado-no-mercado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "sousa"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "0ca677fe2e8c85c4",
+   "title": "Com elenco completo, Náutico retoma a pré-temporada após recesso do Natal",
+   "summary": "\"Morador\" do CT do Náutico, Pivetti prepara clube para 2027 Após uma pausa de dois dias para as festas de Natal, o elenco do Náutico se reapresenta neste sábado para dar prosseguimento aos trabalhos da pré-temporada. E já com o grupo completo de jogadores. +…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/26/com-elenco-completo-nautico-retoma-a-pre-temporada-apos-recesso-do-natal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "ec3f77c0d3789d2c",
+   "title": "Como funciona a transição da base ao profissional que causou polêmica no São Paulo",
+   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 Não é à toa que o presidente eleito Marcelo Portugal Gouvêa priorizou a contratação de um diretor executivo famoso por otimizar processos internos. Em 2026, a transição…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/como-funciona-a-transicao-da-base-ao-profissional-que-causou-polemica-no-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "2edfd59d33fc19b6",
+   "title": "Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude A falta de eficiência do ataque do Atlético-MG é uma questão desde a temporada passada. Em 2026, o problema seguiu o mesmo e ainda piorou. Os números ruins dos dois anos resultaram nas piores marcas do…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "atletico-mg",
+    "juventude"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG",
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "c10d7a58b696bc2e",
+   "title": "Provável saída de Samuel Xavier abre espaço para Júlio Fidelis no Fluminense",
+   "summary": "Veja a entrevista de Marcão na íntegra após Bragantino x Fluminense A provável saída de Samuel Xavier, que já pediu para deixar o Fluminense e negocia com alguns clubes do Brasil, abrirá caminho para Júlio Fidelis se tornar peça relevante para o elenco…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/provavel-saida-de-samuel-xavier-abre-espaco-para-julio-fidelis-no-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "bragantino"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino"
+   }
+  },
+  {
+   "id": "e337a150576c31d1",
+   "title": "De Gerson a Viña: veja como foi o desempenho dos reforços do Cruzeiro em 2026",
+   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens O Cruzeiro finalizou o ano com 12 reforços contratados para a temporada. Cinco nomes foram por empréstimo, duas compras entraram na lista das mais caras da história do clube. Outros dois…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/26/de-gerson-a-vina-veja-como-foi-o-desempenho-dos-reforcos-do-cruzeiro-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "efefd5a2d00df1be",
+   "title": "Reunião com Pezzolano definirá planejamento do Botafogo no mercado; entenda",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes A janela de transferências começará de vez para o Botafogo neste sábado, dia 26. Uma reunião com Paulo Pezzolano, novo treinador, e Rodrigo Caetano, a ser anunciado como…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/reuniao-com-pezzolano-definira-planejamento-do-botafogo-no-mercado-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "841b761247132aa4",
+   "title": "Benedetti fecha ano em alta, e Palmeiras não planeja contratar zagueiros no início de 2027",
+   "summary": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco! Benedetti aproveitou as oportunidades que recebeu na reta final de 2026 e terminou a temporada bem avaliado no Palmeiras. O clube considera que o zagueiro de 20 anos mostrou evolução e, por isso…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/benedetti-fecha-ano-em-alta-e-palmeiras-nao-planeja-contratar-zagueiros-no-inicio-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "53181e44dcf138db",
    "title": "Supercopa Rei: veja passo a passo de como fazer o reconhecimento facial. Vendas começam dia 28/12",
@@ -2415,201 +2632,6 @@
     "botafogo": "Botafogo",
     "ceara": "Ceará",
     "central": "Central"
-   }
-  },
-  {
-   "id": "b403753d98324858",
-   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:52:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "c1c1e2d7013afa58",
-   "title": "Velejadores que treinam no Canal do Porto de Santos conquistam ouro e duas pratas no Paulista de vela",
-   "summary": "Velejadores de Santos conquistam resultados importantes na Copa Paulista Os jovens velejadores do Clube Internacional de Regatas, de Santos, conquistaram resultados expressivos no Campeonato Paulista da Classe Optimist, realizado pelo Yacht Club de Ilhabela…",
-   "link": "https://ge.globo.com/vela/noticia/2026/12/24/velejadores-que-treinam-no-canal-do-porto-de-santos-conquistam-ouro-e-duas-pratas-no-paulista-de-vela.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T20:39:35Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "f47a093eb26c2e78",
-   "title": "Cria do Santos marca do meio de campo e garante empate do Águia com o Imperatriz",
-   "summary": "Cria do Santos marca do meio de campo e garante empate do Águia contra o Imperatriz Com um golaço do meio de campo do atacante Tiago Alves, revelado pelo Santos, o Águia de Marabá buscou o empate por 1 a 1 contra o Imperatriz, na noite da última quarta-feira…",
-   "link": "https://ge.globo.com/pa/futebol/times/aguia-de-maraba/noticia/2026/12/24/cria-do-santos-marca-do-meio-de-campo-e-garante-empate-do-aguia-com-o-imperatriz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T20:34:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "aguia-de-maraba",
-    "imperatriz"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "aguia-de-maraba": "Aguia de Maraba",
-    "imperatriz": "Imperatriz"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d41e2672108ce499",
-   "title": "Palmeiras fecha detalhes para vender promessa ao Bragantino e anunciar novo atacante até segunda-feira",
-   "summary": "Lucas Barbosa chega ao Palmeiras, enquanto Erick Belé vai para o Red Bull Bragantino",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17673938/palmeiras-detalhes-vender-erick-bele-ao-red-bull-bragantino-e-anunciar-lucas-barbosa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:21:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "bragantino"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "dd1e92a7b865b63c",
-   "title": "Paraibano encara 30 horas de voo para reunir família no Natal após primeiro gol por clube estrangeiro",
-   "summary": "Zagueiro paraibano Yuri Matias fez carreira fora do Brasil O zagueiro Yuri Matias viveu uma quarta-feira (23) especial. Depois de um ano e meio no Ajman, dos Emirados Árabes Unidos, o paraibano marcou seu primeiro gol pelo clube e garantiu o empate por 2 a 2…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/24/paraibano-encara-30-horas-de-voo-para-reunir-familia-no-natal-apos-primeiro-gol-por-clube-estrangeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T20:17:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "bd8193975db8edaa",
-   "title": "Atlético-MG anuncia Cadu Santoro como novo Diretor de Futebol",
-   "summary": "Cadu Santoro atuou durante uma década como Chefe de Scouting e Recrutamento da América Latina pelo Grupo City, dono do Bahia",
-   "link": "https://www.metropoles.com/esportes/atletico-mg-anuncia-cadu-santoro-como-novo-diretor-de-futebol",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-24T19:51:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg",
-    "bahia"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "9005c0eb864a43f1",
-   "title": "Título, dinheiro, contrato vitalício: ESPN escolhe presentes de Natal para os 12 grandes do Brasil",
-   "summary": "Grandes clubes do futebol brasileiro vivem expectativa de novidades para a próxima temporada",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17673700/titulo-dinheiro-contrato-vitalicio-espn-escolhe-presentes-de-natal-para-os-12-grandes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T19:47:31.094718Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "e90c5991e727d254",
-   "title": "Saída de Jajá reconstrói ataque do Remo para a temporada 2027; veja nomes e números",
-   "summary": "Ítalo se apresenta no Remo Apesar de ter contrato com o Remo até 2028, o atacante Jajá está de saída para o Grêmio (por empréstimo) e desfalcará o elenco azulino na preparação para a temporada de 2027. A despedida do artilheiro do time neste ano, com 10 gols…",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/24/saida-de-jaja-reconstroi-ataque-do-remo-para-a-temporada-2027-veja-nomes-e-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:43:38Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "remo"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
