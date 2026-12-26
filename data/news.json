@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:57:15.327184Z",
+ "generated_at": "2026-12-26T18:02:16.706164Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -18,6 +18,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "df89903ac1afd96f",
+   "title": "Como técnico do sub-20 do Atlético-MG projeta atacante elogiado por ex-Real Madrid",
+   "summary": "Técnico do Sub-20 elogia Veneno, do Atlético-MG Técnico do sub-20 do Atlético-MG, Henrique Teixeira elogiou Gabriel Veneno, destaque da base e projetou a participação do atacante no profissional. O comandante citou o conselho que dá aos jovens e comentou o…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/como-tecnico-do-sub-20-do-atletico-mg-projeta-atacante-elogiado-por-ex-real-madrid.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T17:53:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
   },
   {
    "id": "2f6f46171204bfcb",
@@ -2654,23 +2671,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
