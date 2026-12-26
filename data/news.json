@@ -1,9 +1,102 @@
 {
- "generated_at": "2026-12-26T15:52:17.812914Z",
+ "generated_at": "2026-12-26T15:57:30.410119Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:57:30.437336Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:57:30.436896Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:57:30.436414Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "d3fe504521d3c69b",
+   "title": "Fica? Os bastidores de como foi reunião entre Lucas Moura e São Paulo no Natal",
+   "summary": "Futuro de Lucas Moura no São Paulo ainda está em aberto, mas ganhou novos capítulos",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17677763/fica-bastidores-como-foi-reuniao-entre-lucas-moura-sao-paulo-natal",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:57:30.435876Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:49:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "9b7a742ebdb7f82b",
    "title": "Elton Bassi avalia primeiro teste do Galvez e vê estreia na Copa do Brasil como “uma final”",
@@ -28,7 +121,7 @@
   {
    "id": "fc77e07d204e8ef3",
    "title": "Tem proposta? Arroyo responde sobre futuro no Cruzeiro",
-   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens Antes de embarcar de volta ao Brasil, para se reapresentar ao Cruzeiro, Keny Arroyo concedeu entrevista no Equador. O atacante respondeu se tem propostas para deixar o time de Belo Horizonte. +…",
+   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens Antes de embarcar de volta ao Brasil, para se reapresentar ao Cruzeiro, Keny Arroyo concedeu entrevista no Equador. O atacante respondeu sobre ter propostas para deixar o time de Belo…",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/26/tem-proposta-arroyo-responde-sobre-futuro-no-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -65,23 +158,6 @@
     "santos": "Santos",
     "sampaio-correa": "Sampaio Corrêa",
     "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:32:34.127745Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -166,44 +242,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:00:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:00:35Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
   },
   {
    "id": "fa5d166d86e9cd34",
@@ -2580,96 +2618,52 @@
    }
   },
   {
-   "id": "657b37542ee3f868",
-   "title": "Clau Kelves destaca intensidade da pré-temporada do Moto Club: \"Uma semana muito boa\"",
-   "summary": "Moto Club goleia o sub-20 do São José em jogo-treino fechada à imprensa O Moto Club se reapresenta neste sábado, no CT Pereira dos Santos, para dar sequência à preparação de pré-temporada. O Rubro-Negro intensifica os treinamentos visando aos compromissos de…",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/25/clau-kelves-destaca-intensidade-da-pre-temporada-do-moto-club-uma-semana-muito-boa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:05:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "moto-club"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "moto-club": "Moto Club"
-   }
-  },
-  {
-   "id": "8bcec789d7a5682a",
-   "title": "Joia 2027: Andrey Fernandes, o baixinho de 500 gols que se inspira em Romário para brilhar no Vasco",
-   "summary": "Nome do jogo, Andrey Fernandes celebra apoio da torcida: \"Maravilhoso\" A maior joia do Vasco para 2027 nunca foi o jogador mais alto, mais forte ou mais rápido de nenhum time que passou. Não é um centroavante fixo de área, nem um ponta driblador. Mas tem um…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/joia-2027-andrey-fernandes-o-baixinho-de-500-gols-que-se-inspira-em-romario-para-brilhar-no-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "a6c0ec7bfa2e8079",
-   "title": "Jogadores de Athletico, Coritiba e Paraná Clube celebram o Natal; veja fotos",
-   "summary": "O presente de Natal que virou medalha olímpica para Augusto Akio Jogadores de Athletico, Coritiba e Paraná Clube celebraram a noite de Natal de forma especial e compartilharam os momentos nas redes sociais. Seja ao lado da família, de namoradas ou até dos…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/25/jogadores-de-athletico-coritiba-e-parana-clube-celebram-o-natal-veja-fotos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:46:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "athletico-pr",
-    "coritiba",
-    "parana-clube"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "coritiba": "Coritiba",
-    "parana-clube": "Parana Clube"
-   }
-  },
-  {
-   "id": "bdef320de479cbb2",
-   "title": "Palmeiras projeta R$ 1,3 bilhão de receitas e traça valor recorde de vendas em 2027",
-   "summary": "Clube planeja temporada de 2027",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17674355/palmeiras-projeta-13-bilhao-receitas-traca-valor-recorde-vendas-2027",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-25T14:36:12Z",
+   "published_at": "2026-12-24T20:34:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "palmeiras"
+    "cruzeiro"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
-   "id": "6f7dc1de59262bfd",
-   "title": "Artilheiro do Nacional-AM em 2026, Rafa Marcos não volta ao clube e renova com Floresta",
-   "summary": "Depois de 10 anos, Nacional é campeão Amazonense Principal destaque individual do Nacional-AM na temporada 2026, o atacante Rafa Marcos não retornará ao clube para 2027. Após um ano marcado por conquistas com a camisa do Leão, o jogador renovou contrato com o…",
-   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/25/artilheiro-do-nacional-am-em-2026-rafa-marcos-nao-volta-ao-clube-e-renova-com-floresta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:34:39Z",
-   "module": "mercado",
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "nacional-am"
+    "flamengo"
    ],
    "club_labels": {
-    "nacional-am": "Nacional-AM"
+    "flamengo": "Flamengo"
    }
   },
   {
