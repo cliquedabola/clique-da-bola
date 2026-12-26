@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T22:02:15.246243Z",
+ "generated_at": "2026-12-26T22:07:13.650060Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1815aec77d767264",
+   "title": "Manchester City vence o Newcastle fora de casa e retoma a vice-liderança",
+   "summary": "Haaland e Doku marcaram os gols dos Citizens no duelo contra o Newcastle; vitória fora de casa coloca a equipe na vice-colocação da tabela",
+   "link": "https://www.metropoles.com/esportes/manchester-city-vence-o-newcastle-fora-de-casa-e-retoma-a-vice-lideranca",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T22:01:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "b53e7c84d9563731",
    "title": "Na mira de rivais da Série B, Remo é o clube que mais cresceu em valor de mercado no Brasil nesta década",
@@ -2665,25 +2682,6 @@
    ],
    "club_labels": {
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "7548e1890fe5086f",
-   "title": "Vasco encaminha empréstimo de Lyncon ao Internacional",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco encaminhou o empréstimo do zagueiro Lyncon ao Internacional. O jogador, de 21 anos, desembarcará em Porto Alegre nos próximos dias para realizar exames médicos e…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/vasco-encaminha-emprestimo-de-lyncon-ao-internacional.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T20:38:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
