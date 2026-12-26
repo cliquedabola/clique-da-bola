@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:47:29.884796Z",
+ "generated_at": "2026-12-26T17:52:20.163665Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -18,6 +18,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "ff65288786f906c3",
+   "title": "Tottenham vence Bournemouth no Boxing Day e interrompe sequência negativa na Premier League",
+   "summary": "Spurs garantem vitória por 1 a 0 na 17ª rodada com gol de James Maddison e chegam a 23 pontos; equipe não vencia há cinco rodadas na competição",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/tottenham-vence-bournemouth-no-boxing-day-e-interrompe-sequencia-negativa-na-premier-league/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T17:44:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
   },
   {
    "id": "2c9960948c31ee1f",
@@ -2647,23 +2664,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
