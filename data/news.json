@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T18:12:17.543620Z",
+ "generated_at": "2026-12-26T18:17:28.747306Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4d35412517bae9d2",
+   "title": "Tadeu se emociona em despedida do Goiás após mais de 400 jogos",
+   "summary": "Ídolo do Goiás, goleiro Tadeu está acertado com o Internacional para a disputa da Série B em 2027; arqueiro defendeu a equipe por sete anos",
+   "link": "https://www.metropoles.com/esportes/tadeu-se-emociona-em-despedida-do-goias-apos-mais-de-400-jogos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T18:13:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "goias"
+   ],
+   "club_labels": {
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "98e3d20ab28c07ca",
    "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
@@ -2646,23 +2663,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
