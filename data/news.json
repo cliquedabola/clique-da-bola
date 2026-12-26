@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:42:17.298625Z",
+ "generated_at": "2026-12-26T18:47:13.110325Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -23,6 +23,23 @@
    "club_labels": {
     "gremio": "Grêmio",
     "uberlandia": "Uberlandia"
+   }
+  },
+  {
+   "id": "8ba99acbc0cab0ed",
+   "title": "Dupla do Palmeiras disputa com Messi o prêmio de Rei da América 2026",
+   "summary": "Gustavo Gómez e Flaco López, do Palmeiras, estão entre os quatro finalistas do tradicional prêmio; brasileiros não figuram na lista",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/dupla-do-palmeiras-disputa-com-messi-o-premio-de-rei-da-america-2026/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T18:26:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2650,28 +2667,6 @@
    ],
    "club_labels": {
     "atletico-santa-rita": "Atletico Santa Rita"
-   }
-  },
-  {
-   "id": "1d07dc26ed5fc500",
-   "title": "Atlético-PI anuncia lateral-direita Gio Oliveira, ex-seleção brasileira, para a temporada de 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a contratação da lateral-direita Gio Oliveira, ex-Juventude, para a temporada de 2027. A atleta foi o sétimo reforço contratado para integrar a…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-anuncia-lateral-direita-gio-oliveira-ex-selecao-brasileira-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T16:27:30Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "selecao"
-   ],
-   "clubs": [
-    "juventude",
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "juventude": "Juventude",
-    "atletico-pi": "Atlético-PI"
    }
   },
   {
