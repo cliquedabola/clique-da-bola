@@ -1,9 +1,81 @@
 {
- "generated_at": "2026-12-26T14:42:16.640241Z",
+ "generated_at": "2026-12-26T14:47:15.244303Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d084d89c9f55237b",
+   "title": "Paranaense 2027: veja quem são os técnicos dos 12 times",
+   "summary": "Coritiba confirma Guila Bossle como treinador para 2027 O Campeonato Paranaense começa mais cedo , no dia 3 de janeiro os clubes entram em campo para dar a largada na competição. Os 12 times participantes já têm seus técnicos confirmados e, em relação à…",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/noticia/2026/12/26/paranaense-2027-veja-quem-sao-os-tecnicos-dos-12-times.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:44:08Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "df8ca15f01543b1c",
+   "title": "São Paulo inicia conversas com Lucas por renovação, mas definição fica para janeiro",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 A reunião natalina entre São Paulo e Lucas, na sexta-feira, no CT da Barra Funda, ainda não definiu o futuro do jogador para 2027. Durante o encontro, ficou decidido que as partes voltarão a…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:43:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "992e73985002c177",
+   "title": "Jogo do Flamengo no Kleber Andrade tem 6 mil ingressos vendidos em pleno Natal",
+   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A torcida do Flamengo não esperou nem o Natal passar para garantir presença no Kleber Andrade. Seis mil ingressos para o confronto com o Americano já foram vendidos, mesmo com as vendas…",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/26/jogo-do-flamengo-no-kleber-andrade-tem-6-mil-ingressos-vendidos-em-pleno-natal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:41:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "a5c6b6aeea1979ed",
+   "title": "Aston Villa vence o Leeds com gol contra bizarro e entra no G-5 da Premier League",
+   "summary": "A tradicional rodada de Boxing Day na Premier League começou com vitória do Aston Villa sobre o Leeds por 2 a 0, em Birmingham. O primeiro jogo deste sábado, dia seguinte ao Natal, teve o placar aberto por Nicolas Jackson e contou com um gol contra bizarro…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/26/aston-villa-vence-o-leeds-com-gol-contra-bizarro-e-entra-no-g-5-da-premier-league.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:39:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "295b8b9c1e53ce3f",
    "title": "Casa de praia do goleiro Weverton vira atração em SC e reúne fila de torcedores",
@@ -2574,74 +2646,6 @@
    "club_labels": {
     "bragantino": "Bragantino"
    }
-  },
-  {
-   "id": "1583636a5438112d",
-   "title": "Central divulga ingressos para amistoso contra o Murici-AL",
-   "summary": "O torcedor do Central terá a oportunidade de conhecer de perto o elenco que vai defender a Patativa na temporada 2027. O clube divulgou os valores dos ingressos para o amistoso contra o Murici-AL, marcado para o próximo domingo, às 15h30, no Estádio Luiz José…",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/25/central-divulga-ingressos-para-amistoso-contra-o-murici-al.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:38:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
-   "id": "b403753d98324858",
-   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:52:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
