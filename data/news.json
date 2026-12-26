@@ -1,9 +1,41 @@
 {
- "generated_at": "2026-12-26T11:37:14.358176Z",
+ "generated_at": "2026-12-26T11:42:26.616416Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "027f1a0e70d1cb63",
+   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
+   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T11:42:26.655753Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T11:42:26.643495Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "cc149d82d0a171ab",
    "title": "Petrolina muda elenco para estrear contra o Santa Cruz; conheça as caras novas",
@@ -505,23 +537,6 @@
    }
   },
   {
-   "id": "027f1a0e70d1cb63",
-   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
-   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T01:51:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
    "id": "22648aec524e082c",
    "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
    "summary": "Initial plugin text O retorno não poderia ter sido em melhor estilo. De volta a Los Angeles pela primeira vez desde que deixou os Lakers no fim da temporada passada, LeBron James foi um dos destaques da vitória do Philadelphia 76ers sobre o time da casa por…",
@@ -727,21 +742,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações do principais times do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T22:19:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "9a1cfea01046256f",
@@ -2561,69 +2561,6 @@
    }
   },
   {
-   "id": "623dc0a9260417a2",
-   "title": "Flamengo x Palmeiras terá duelo de artilheiros entre Pedro e Flaco López. Faça seu reconhecimento facial para o jogo!",
-   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
-   "link": "https://www.metropoles.com/esportes/flamengo-x-palmeiras-tera-duelo-de-artilheiros-entre-pedro-e-flaco-lopez-faca-seu-reconhecimento-facial-para-o-jogo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-25T05:00:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8dc64a3ae6845d09",
-   "title": "Jogadores brasileiros e estrelas do futebol mundial celebram o Natal; veja fotos",
-   "summary": "Central do Mercado: alvo do Vasco, Richarlison vai jogar com Salah na Turquia Árvores enfeitadas, roupas vermelhas, pijamas, cachorros, alegria em família e muito brilho. Foi assim que jogadores brasileiros e estrelas do futebol mundial celebraram a noite de…",
-   "link": "https://ge.globo.com/rj/futebol/noticia/2026/12/25/jogadores-brasileiros-e-estrelas-do-futebol-mundial-celebram-o-natal-veja-fotos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T04:57:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "central"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "f3f812d72e3599b9",
-   "title": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter",
-   "summary": "Assista a gol de falta de Walter pelo Santa Cruz, em 2022 O Grêmio Catanduvense, da quinta e última divisão do Campeonato Paulista, anunciou a contratação do atacante Walter, na noite desta quinta-feira, véspera de Natal. O jogador de 37 anos teve passagens…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/catanduvense/noticia/2026/12/25/time-que-foi-o-lanterna-da-5a-divisao-de-sp-anuncia-atacante-walter-ex-fluminense-e-inter.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T04:25:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "internacional",
-    "fluminense",
-    "catanduvense"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "internacional": "Internacional",
-    "fluminense": "Fluminense",
-    "catanduvense": "Catanduvense"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2640,6 +2577,55 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
