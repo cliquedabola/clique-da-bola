@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:02:16.706164Z",
+ "generated_at": "2026-12-26T18:07:20.599704Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2616,61 +2616,52 @@
    }
   },
   {
-   "id": "659603c8bddf14f3",
-   "title": "Presente de Natal: Fortaleza anuncia renovação de Vojvoda até o fim de 2027",
-   "summary": "Vojvoda chora após acesso no Fortaleza Como um presente de Natal para a torcida tricolor, o Fortaleza confirmou, na madrugada desta sexta-feira (25), a renovação de Juan Pablo Vojvoda. O treinador, que conquistou o acesso para a Série A do Campeonato…",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/25/presente-de-natal-fortaleza-anuncia-renovacao-de-vojvoda-ate-o-fim-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T16:14:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "575bd3d007f56a16",
-   "title": "Samará da pré-temporada tem disputa pré-jogo para saber quem vende mais ingressos; veja detalhes",
-   "summary": "O Samará da pré-temporada promete movimentar o futebol maranhense não apenas dentro de campo. Antes mesmo de a bola rolar, Sampaio Corrêa e Maranhão Atlético Clube terão uma disputa à parte: saber qual dos dois clubes conseguirá vender mais ingressos para o…",
-   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/25/samara-da-pre-temporada-tem-disputa-pre-jogo-para-saber-quem-vende-mais-ingressos-veja-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T16:13:26Z",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "sampaio-correa",
-    "maranhao"
+    "cruzeiro"
    ],
    "club_labels": {
-    "sampaio-correa": "Sampaio Corrêa",
-    "maranhao": "Maranhao"
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
-   "id": "65bb621f8687a0d3",
-   "title": "Sub-20 do Vitória ganha reforços de seis jogadores do profissional na praparação para o Baiano",
-   "summary": "Em entrevista exclusiva, Marinho se declara ao Vitória A partir deste sábado seis atletas do elenco profissional passam a integrar o grupo de jogadores do time sub-20 do Vitória que se prepara para a disputa do Campeonato Baiano e da Copa do Nordeste em 2027.…",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/25/sub-20-do-vitoria-ganha-reforcos-de-seis-jogadores-do-profissional-na-praparacao-para-o-baiano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:56:20Z",
-   "module": "mercado",
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado",
-    "estaduais"
+    "futebol-feminino"
    ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "vitoria"
+    "flamengo"
    ],
    "club_labels": {
-    "vitoria": "Vitória"
+    "flamengo": "Flamengo"
    }
   },
   {
