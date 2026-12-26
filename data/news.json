@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:27:13.521833Z",
+ "generated_at": "2026-12-26T14:29:05.130839Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -41,13 +41,28 @@
    }
   },
   {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:05.225142Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
    "summary": "",
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T14:22:25.346409Z",
+   "published_at": "2026-12-26T14:29:05.224285Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -62,7 +77,7 @@
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T14:22:25.345881Z",
+   "published_at": "2026-12-26T14:29:05.223756Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -76,6 +91,27 @@
     "botafogo": "Botafogo",
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "f2c0a21f0235b5fe",
+   "title": "Fora dos planos, Ademir não fica no Bahia em 2027 e tem Botafogo como provável destino",
+   "summary": "Aos 11 min do 2º tempo - gol de dentro da área de Ademir do Bahia contra o Atlético-MG Ademir não vai fazer parte do elenco do Bahia em 2026 e tem o Botafogo como o destino mais provável. O atacante de 31 anos chegou a bater metas contratuais que ativaram a…",
+   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/26/fora-dos-planos-ademir-nao-fica-no-bahia-em-2027-e-tem-botafogo-como-provavel-destino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:25:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
    }
   },
   {
@@ -2538,77 +2574,6 @@
    }
   },
   {
-   "id": "ac99ebe7977f6c7c",
-   "title": "Quem é Luis Osorio, zagueiro do São Paulo que pode ganhar espaço em 2027",
-   "summary": "De Uberaba ao Morumbis: conheça a trajetória de Luis Osorio, zagueiro do São Paulo O São Paulo pode começar a temporada de 2027 com um zagueiro à disposição entre os jogadores da posição que atuaram pelo clube neste ano. Em meio a lesões e possíveis saídas, o…",
-   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/noticia/2026/12/25/quem-e-luis-osorio-zagueiro-do-sao-paulo-que-pode-ganhar-espaco-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:30:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "32d556d78e8fcce1",
-   "title": "Veja como foi a noite de Natal dos craques do Campeonato Brasileiro",
-   "summary": "De mensagens religiosas a looks descontraídos, atletas do futebol brasileiro mostraram os bastidores da ceia em família na noite de Natal",
-   "link": "https://www.metropoles.com/esportes/veja-como-foi-a-noite-de-natal-dos-craques-do-campeonato-brasileiro",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-25T12:24:48Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "fb12d4dfacb1725d",
-   "title": "Ecus acerta a contratação do zagueiro Maykon Ramos, ex-Paulista, para a Série A4 de 2027",
-   "summary": "Ecus e União Suzano conhecem tabela básica da Série A4 O Ecus anunciou, na última quinta-feira (24), mais um reforço para a disputa da Série A4 de 2027. Trata-se do zagueiro Maykon Ramos, que estava no Paulista de Jundiaí. Maykon Ramos, reforço do Ecus para a…",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/times/ecus/noticia/2026/12/25/ecus-acerta-a-contratacao-do-zagueiro-maykon-ramos-ex-paulista-para-a-serie-a4-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "ecus"
-   ],
-   "club_labels": {
-    "ecus": "Ecus"
-   }
-  },
-  {
-   "id": "5ff25e7c5fa63de7",
-   "title": "União-TO busca manter bom retrospecto em estreias na Copa do Brasil; relembre os jogos",
-   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O União disputa a Copa do Brasil pela terceira vez na história e tentará manter o bom retrospecto. O time tocantinense participou das edições de 1996 e 2025. Nas duas estreias, a equipe venceu e agora…",
-   "link": "https://ge.globo.com/to/futebol/times/uniao-araguainense/noticia/2026/12/25/uniao-to-busca-manter-bom-retrospecto-em-estreias-na-copa-do-brasil-relembre-os-jogos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:00:00Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "uniao-araguainense"
-   ],
-   "club_labels": {
-    "uniao-araguainense": "Uniao Araguainense"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2642,6 +2607,38 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
