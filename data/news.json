@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-26T22:57:13.799924Z",
+ "generated_at": "2026-12-26T23:02:15.740111Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3ff354fa938ab3f3",
+   "title": "Com jogo-treino contra o Paysandu, Urumajó define cronograma e elenco para o Parazão",
+   "summary": "Assista aos destaques do esporte paraense no JL1 deste sábado, 26 de dezembro de 2026 Único estreante do Campeonato Paraense de 2027, o Urumajó definiu seu elenco e o cronograma de preparação para a temporada mais importante de sua história de seis anos.…",
+   "link": "https://ge.globo.com/pa/futebol/times/urumajo/noticia/2026/12/26/com-jogo-treino-contra-o-paysandu-urumajo-define-cronograma-e-elenco-para-o-parazao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T22:56:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "paysandu",
+    "urumajo"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu",
+    "urumajo": "Urumajo"
+   }
+  },
+  {
+   "id": "9d5332507346b51f",
+   "title": "Altos divulga primeiras imagens do uniforme principal para a temporada de 2027; veja",
+   "summary": "Altos divulga primeiras imagens de uniforme para 2027 O Altos revelou as primeiras imagens do uniforme principal que usará na disputa da temporada de 2027. A camisa do primeiro uniforme do Jacaré será predominantemente verde, com listras verticais pretas. A…",
+   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/26/altos-divulga-primeiras-imagens-do-uniforme-principal-para-a-temporada-de-2027-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T22:50:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "altos"
+   ],
+   "club_labels": {
+    "altos": "Altos"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
@@ -2256,10 +2294,12 @@
     "mercado"
    ],
    "clubs": [
-    "flamengo"
+    "flamengo",
+    "altos"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
+    "flamengo": "Flamengo",
+    "altos": "Altos"
    }
   },
   {
@@ -2646,44 +2686,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "f04e0cf8e67b4e91",
-   "title": "Athletico quer Felipe Anderson, do Palmeiras",
-   "summary": "Jogador está no Alviverde desde 2024",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670636/athletico-pr-interesse-felipe-anderson-palmeiras-nao-vai-dificultar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "f981bd7f772555c1",
-   "title": "Precisamos falar de Leila Pereira",
-   "summary": "O futebol em 2026 teve grandes eventos, grande qualidade de jogo, mas pouquíssimas surpresas. O PSG dominou o mundo de clubes, a Espanha se recolocou como o país do futebol de seleções, o Palmeiras dominou a América e o Flamengo se manteve como o melhor time…",
-   "link": "https://ge.globo.com/blogs/entre-as-canetas/post/2026/12/25/precisamos-falar-de-leila-pereira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T23:13:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   },
   {
