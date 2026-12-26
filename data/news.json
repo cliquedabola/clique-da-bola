@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-26T21:17:15.904411Z",
+ "generated_at": "2026-12-26T21:22:26.003733Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "faac9fd7bf8bcc7a",
+   "title": "\"Preciso do Remo e o Remo precisa de mim\", diz Eduardo Baptista em apresentação oficial",
+   "summary": "Remo se reapresenta em dia de primeira coletiva do técnico Eduardo Baptista O Remo apresentou, na tarde deste sábado, dia 26, em Belém, o técnico Eduardo Baptista, contratado para comandar a equipe na temporada de 2027. Em seu reencontro com o clube após…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/26/preciso-do-remo-e-o-remo-precisa-de-mim-diz-eduardo-baptista-em-apresentacao-oficial.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:19:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
+  {
+   "id": "86997ebf88b851c3",
+   "title": "Joaquín Papa tem previsão de chegada ao Rio de Janeiro para iniciar trabalho no Flamengo",
+   "summary": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate Depois de voltar ao Uruguai para passar o Natal, o técnico Joaquín Papa tem previsão de chegar ao Rio de Janeiro na próxima terça-feira, dia 29. Ele assinou contrato com o…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/joaquin-papa-tem-previsao-de-chegada-ao-rio-de-janeiro-para-iniciar-trabalho-no-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:14:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "292cd23d3334e0c5",
    "title": "Atlético-PI anuncia contratação da meia Natalia Hernández, ex-Deportivo Cali, para a temporada de 2027",
@@ -2617,82 +2651,36 @@
    }
   },
   {
-   "id": "80f45ae4fb79641b",
-   "title": "Fortaleza bate o martelo e renova contrato com Juan Pablo Vojvoda até o fim de 2027",
-   "summary": "Comissão técnica do argentino também permanece no clube cearense, que se reapresenta no domingo; grupo foi decisivo para retorno à Série A",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/fortaleza/fortaleza-bate-o-martelo-e-renova-contrato-com-juan-pablo-vojvoda-ate-o-fim-de-2027/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T20:10:09Z",
-   "module": "mercado",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "1517537a97a5a901",
-   "title": "Como foi a noite de Natal dos jogadores de Sport, Náutico e Santa Cruz; vejas fotos",
-   "summary": "Chamaram o Grinch! Natal dos jogadores com rivalidade e polêmica 🎶Então é Natal... E o que você fez? 🎶 🎄🎅🏻 + Jogadores brasileiros e estrelas do futebol mundial celebram o Natal; veja fotos Hora de reunir a família, tirar aquela foto clássica ao lado da…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/25/como-foi-a-noite-de-natal-dos-jogadores-de-sport-nautico-e-santa-cruz-vejas-fotos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:50:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "nautico"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "43742d4036266c7d",
-   "title": "Dos 10 jogadores que mais atuaram pelo Paysandu em 2026, seis seguem no elenco; veja",
-   "summary": "Jogadores do Paysandu mandam mensagem de natal para Fiel Bicolor Diferentemente do planejamento para 2026, quando se reapresentou com apenas dois contratados e 14 atletas da base, o Paysandu decidiu manter a espinha dorsal da equipe para a temporada de 2027.…",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/25/dos-10-jogadores-que-mais-atuaram-pelo-paysandu-em-2026-seis-seguem-no-elenco-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:40:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "paysandu"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu"
-   }
-  },
-  {
-   "id": "aef56dd5669ee128",
-   "title": "ABC reencontra torcida em amistoso contra o Campinense; só sócios terão acesso",
-   "summary": "João Burse avalia ABC após vitória sobre Santa Cruz de Natal a O ABC anunciou que o amistoso contra o Campinense, marcado para a próxima quarta-feira, contará com a presença do torcedor. O acesso ao jogo, porém, será restrito aos sócios-torcedores…",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/25/abc-reencontra-torcida-em-amistoso-contra-o-campinense-so-socios-terao-acesso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:20:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "abc",
-    "santa-cruz-rn",
-    "campinense"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "abc": "ABC",
-    "santa-cruz-rn": "Santa Cruz-RN",
-    "campinense": "Campinense"
-   }
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
