@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:52:15.963817Z",
+ "generated_at": "2026-12-26T14:57:14.411305Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -108,6 +108,23 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "78ddf6ab11d1073e",
+   "title": "Aston Villa vence o Leeds com gol contra bizarro e fica perto do G-4 da Premier League",
+   "summary": "A tradicional rodada de Boxing Day na Premier League começou com vitória do Aston Villa sobre o Leeds por 2 a 0, em Birmingham. O primeiro jogo deste sábado, dia seguinte ao Natal, teve o placar aberto por Nicolas Jackson e contou com um gol contra bizarro…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/26/aston-villa-vence-o-leeds-com-gol-contra-bizarro-e-fica-perto-do-g-4-da-premier-league.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:39:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2625,25 +2642,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "56ebd0e1ca6b6332",
-   "title": "FAF pretende transferir jogo entre Nacional-AM e Amazonas para o dia 14 de janeiro",
-   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Campeonato Amazonense começa no próximo dia 9 de janeiro, quando a bola rola para a primeira rodada do Estadual. No entanto, a tabela da competição deve passar por uma alteração por causa…",
-   "link": "https://ge.globo.com/am/futebol/campeonato-amazonense/noticia/2026/12/25/faf-pretende-transferir-jogo-entre-nacional-am-e-amazonas-para-o-dia-14-de-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T13:45:19Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
-   }
   },
   {
    "id": "be503741cec34aaf",
