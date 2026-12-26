@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-26T13:17:14.104068Z",
+ "generated_at": "2026-12-26T13:22:14.289708Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b3f4af47371725f5",
+   "title": "Concórdia anuncia a contratação de meia-atacante para o estadual",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia anunciou a contratação do meia-atacante João Paulo, de 20 anos, neste sábado. O jogador chega para reforçar o elenco no Campeonato Catarinense 2027. Ele possui passagens pelo Aragoiânia…",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/26/concordia-anuncia-a-contratacao-de-meia-atacante-para-o-estadual.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:21:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "concordia",
+    "central"
+   ],
+   "club_labels": {
+    "concordia": "Concordia",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "5e96b6a6bd6ea26c",
+   "title": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
+   "summary": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
+   "link": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T13:17:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "19ecd02054fb582a",
    "title": "Aos 16 anos, Livas Damázio inicia preparação na Austrália para seu primeiro Grand Slam",
@@ -2597,38 +2640,6 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
