@@ -1,9 +1,103 @@
 {
- "generated_at": "2026-12-26T13:02:14.626802Z",
+ "generated_at": "2026-12-26T13:07:27.582221Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cada24f617af8364",
+   "title": "Arsenal volta a se interessar na contratação de Vini Jr.",
+   "summary": "Atacante do Real Madrid recusou a oferta da equipe londrina em julho e renovou contrato com o time espanhol até 2032",
+   "link": "https://www.metropoles.com/esportes/arsenal-volta-a-se-interessar-na-contratacao-de-vini-jr",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T13:00:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "londrina"
+   ],
+   "club_labels": {
+    "londrina": "Londrina"
+   }
+  },
+  {
+   "id": "528522c3a77d92ce",
+   "title": "Lamar projeta clássico contra Esporte de Patos e cita desafios do Nacional para o Paraibano 2027",
+   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! O técnico Lamar Lima projetou o clássico entre Nacional e Esporte de Patos, que servirá como teste para o Canário do Sertão na reta final da pré-temporada. Além de avaliar o elenco, o comandante espera…",
+   "link": "https://ge.globo.com/pb/futebol/times/nacional-de-patos/noticia/2026/12/26/lamar-projeta-classico-contra-esporte-de-patos-e-cita-desafios-do-nacional-para-o-paraibano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:00:22Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nacional-de-patos"
+   ],
+   "club_labels": {
+    "nacional-de-patos": "Nacional de Patos"
+   }
+  },
+  {
+   "id": "116ad90d996cd086",
+   "title": "Retrospectiva 2026: ano promissor do Campinense termina com crises e decepção na Copa Paraíba",
+   "summary": "Sousa vence o Campinense e vai em busca do tricampeonato A temporada de 2026 começou como um sonho para o Campinense. A Raposa voltou ao mata-mata do Campeonato Paraibano, disputou a semifinal estadual e garantiu uma vaga na Série D do Campeonato Brasileiro…",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/26/retrospectiva-2026-ano-promissor-do-campinense-termina-com-crises-e-decepcao-na-copa-paraiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:00:08Z",
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d",
+    "estaduais"
+   ],
+   "clubs": [
+    "campinense",
+    "sousa"
+   ],
+   "club_labels": {
+    "campinense": "Campinense",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "01839eda1719317c",
+   "title": "Carlos Vinícius é o mais votado pela torcida para assumir a camisa 10 do Vasco",
+   "summary": "Lescano, do Vasco, distribui cestas básicas em comunidade Quem deve ser o novo camisa 10 do Vasco? O ge fez essa pergunta aos internautas em uma enquete, e a torcida elegeu o centroavante Carlos Vinícius para vestir o número em 2027. O jogador assinou um…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/carlos-vinicius-e-o-mais-votado-pela-torcida-para-assumir-a-camisa-10-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T12:49:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "02ac57fa1ee6f110",
    "title": "Goleiro de Portugal lamenta saída de Cristiano Ronaldo: \"Impensável dizer que ficamos melhores\"",
@@ -71,23 +165,6 @@
    ],
    "club_labels": {
     "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T12:27:27.585178Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -2201,10 +2278,12 @@
     "estaduais"
    ],
    "clubs": [
-    "treze"
+    "treze",
+    "nacional-de-patos"
    ],
    "club_labels": {
-    "treze": "Treze"
+    "treze": "Treze",
+    "nacional-de-patos": "Nacional de Patos"
    }
   },
   {
@@ -2482,137 +2561,6 @@
    }
   },
   {
-   "id": "9abe842644eeefa4",
-   "title": "Gatito abre as portas para volta ao Botafogo na Série B e \"abençoa\" Gabriel no gol: \"Salvou o time\"",
-   "summary": "Gatito analisa crise no gol em 2026 e rasga elogios a Gabriel Batista Um dos ídolos da história recente do Botafogo, Gatito deixou a porta aberta para um retorno ao clube, inclusive para a disputa da Série B. O goleiro paraguaio contou que está em processo de…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/gatito-abre-as-portas-para-volta-ao-botafogo-na-serie-b-e-abencoa-gabriel-no-gol-salvou-o-time.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:01Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "9259991dcab90734",
-   "title": "Zagueiro contratado projeta temporada de \"títulos e acesso\" pelo Náutico",
-   "summary": "Náutico anuncia mais três reforços para 2027 Aos 24 anos, o zagueiro João Victor terá no Náutico a principal oportunidade da carreira. Por isso, chega ao clube pensando alto. + ✅Clique aqui para seguir o novo canal ge Náutico no WhatsApp + Veja mais notícias…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/25/zagueiro-contratado-projeta-temporada-de-titulos-e-acesso-pelo-nautico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "8df938d0b2c8a44d",
-   "title": "Presente de Natal? Otimistas, São Paulo e Lucas se reúnem para negociar renovação de contrato",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo e o atacante Lucas se reúnem nesta sexta-feira de Natal para discutir a renovação contratual do jogador. O vínculo atual do camisa 7 é válido somente até o dia 31 deste mês. +…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/25/presente-de-natal-otimistas-sao-paulo-e-lucas-se-reunem-para-negociar-renovacao-de-contrato.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "785b2df8aee25c66",
-   "title": "Lembra deles? Veja jogadores do Fluminense que foram \"presentes de Natal\" para a torcida nos últimos anos",
-   "summary": "Futebol na véspera de Natal? Botafogo e Flu fizeram ceia no ano de inauguração do Maracanã É tempo de celebrar o Natal e, com a chegada da data, os torcedores vão às redes sociais para perguntar: quem será o presente do Fluminense? Até aqui, no entanto…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/lembra-deles-veja-jogadores-do-fluminense-que-foram-presentes-de-natal-para-a-torcida-nos-ultimos-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "f974ae3a1ba6e538",
-   "title": "Veja o ranking de quem mais jogou pelo Corinthians em 2026",
-   "summary": "Gol de dentro da área de Gustavo Henrique, do Corinthians, contra o Fluminense Destaque do Corinthians em 2026, o zagueiro Gustavo Henrique terminou a temporada como o jogador de linha com maior tempo em campo pelo time. Os laterais Matheuzinho e Matheus Bidu…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/25/veja-o-ranking-de-quem-mais-jogou-pelo-corinthians-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "fluminense"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "05604f48fa273661",
-   "title": "De enxugar folha a reforços: veja cinco missões para o novo diretor de futebol do Atlético-MG",
-   "summary": "Janela parada: Galo foca em negociar atletas para reduzir folha O novo diretor de futebol do Atlético-MG tem desafios pela frente. Cadu Santoro assume a função que era de Paulo Bracks (demitido no começo de dezembro) e terá um orçamento enxuto para 2027. O…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/de-enxugar-folha-a-reforcos-veja-cinco-missoes-para-o-novo-diretor-de-futebol-do-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "91e67a2fcb50f13d",
-   "title": "Entenda por que Felipe Anderson e Emiliano Martínez podem ser os primeiros a deixar o Palmeiras",
-   "summary": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco! Enquanto busca contratações pontuais para 2027, o Palmeiras prepara também saídas no elenco da próxima temporada. Entre elas, a do volante Emiliano Martínez e a do atacante Felipe Anderson. Ambos…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/entenda-por-que-felipe-anderson-e-emiliano-martinez-podem-ser-os-primeiros-a-deixar-o-palmeiras.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2629,6 +2577,55 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
