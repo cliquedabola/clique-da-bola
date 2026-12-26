@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:32:15.110155Z",
+ "generated_at": "2026-12-26T20:37:12.716414Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -18,6 +18,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "ad0c4a7c8d307989",
+   "title": "Flamengo renova empréstimo de argentino revelação por mais uma temporada",
+   "summary": "Juan Sayago foi emprestado pelo River Plate, da Argentina, em fevereiro deste ano e ficará no Flamengo por mais um ano",
+   "link": "https://www.metropoles.com/esportes/flamengo-renova-emprestimo-de-argentino-revelacao-por-mais-uma-temporada",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T20:27:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "793f61b368e29ab4",
@@ -2667,25 +2686,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "703ee845f35287dd",
-   "title": "Natal do Goiás: veja quem o Verdão já contratou até agora",
-   "summary": "O Goiás passa por uma profunda reformulação no futebol neste fim de ano. Após conquistar o Campeonato Goiano, mas falhar no objetivo de retornar à elite nacional, o clube esmeraldino projeta um 2027 de reconstrução. Sob o comando de uma nova diretoria, o…",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/25/natal-do-goias-veja-quem-o-verdao-ja-contratou-ate-agora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:48:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "goias"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "goias": "Goiás"
-   }
   },
   {
    "id": "be503741cec34aaf",
