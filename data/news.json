@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-26T10:57:15.251529Z",
+ "generated_at": "2026-12-26T11:02:15.965195Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "62402628745050e7",
+   "title": "Ferroviária fecha primeiro mês de pré-temporada com 6 reforços e na busca por novo diretor",
+   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária completou um mês de pré-temporada neste sábado. No mercado da bola, o clube já oficializou seis reforços, mas ainda busca ao menos mais três contratações para o…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/26/ferroviaria-fecha-primeiro-mes-de-pre-temporada-com-6-reforcos-e-na-busca-por-novo-diretor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária"
+   }
+  },
+  {
+   "id": "23444cc2e24ccecc",
+   "title": "Emprestado pelo Atlético-MG, volante teve primeira passagem no Criciúma interrompida por lesão",
+   "summary": "Central do Mercado: as transferências no futebol catarinense O volante Paulo Vitor, de 22 anos, está de volta ao Criciúma para a sua segunda passagem no clube. Ele chega ao Tigre por empréstimo junto ao Atlético-MG. Em 2026 ele atuou pelo Avaí, e agora chega…",
+   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/26/emprestado-pelo-atletico-mg-volante-teve-primeira-passagem-no-criciuma-interrompida-por-lesao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "criciuma",
+    "avai",
+    "central"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "criciuma": "Criciúma",
+    "avai": "Avaí",
+    "central": "Central"
+   }
+  },
   {
    "id": "42933062d2e140a4",
    "title": "Após temporada com menor calendário em 20 anos, Bahia pode fazer até 73 jogos em 2027",
@@ -2594,38 +2638,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
