@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-26T16:02:16.838221Z",
+ "generated_at": "2026-12-26T16:07:13.981994Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a249de4ea49f14fa",
+   "title": "São Paulo tem interesse em Jemmes, do Fluminense, mas modelo de negócio esfria conversas",
+   "summary": "Veja bastidores do título da Copa Xerém conquistado pelo Fluminense sob comando de Fred O São Paulo demonstrou interesse na contratação de Jemmes, do Fluminense, mas as negociações pelo jogador de 26 anos estão travadas. O defensor foi um pedido de Rafael…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/sao-paulo-tem-interesse-em-jemmes-do-fluminense-mas-modelo-de-negocio-esfria-conversas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T16:04:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "7c99e936dc7b1a3f",
    "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
@@ -2648,23 +2669,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
