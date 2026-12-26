@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-26T20:07:13.518226Z",
+ "generated_at": "2026-12-26T20:12:24.921289Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "51892c1897085a83",
+   "title": "Com Jeffinho, Botafogo se apresenta e inicia preparação para o Carioca",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Parte do elenco do Botafogo se apresentou neste sábado para a preparação para o Carioca. O grupo é formado pela maioria dos jovens do sub-20. As atividades serão feitas por Rodrigo Bellão. Jovens do…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/com-jeffinho-botafogo-se-apresenta-e-inicia-preparacao-para-o-carioca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:05:07Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "801faf8136aa67d0",
+   "title": "Palmeiras negocia contratação de atacante senegalês de 17 anos e tem concorrência do Barcelona",
+   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras está em negociações pelo atacante senegalês Ibrahima Dione, de 17 anos de idade. A ideia do clube é recebê-lo por um período de testes na base no início de 2027…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/palmeiras-negocia-contratacao-de-atacante-senegales-de-17-anos-e-tem-concorrencia-do-barcelona.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:04:44Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "d657a19dfee587d8",
    "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
@@ -2619,42 +2657,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "18ece9d2d5aea043",
-   "title": "Veja os artilheiros de cada clube paraibano na temporada 2026",
-   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 O ano de 2026 está acabando e alguns jogadores conseguiram se destacar quando o assunto foi bola na rede. Entre os clubes que disputaram a elite do Campeonato Paraibano em 2026, o meia Nenê, do…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/25/veja-os-artilheiros-de-cada-clube-paraibano-na-temporada-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:35:17Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "098b85345913f542",
-   "title": "Barca do Botafogo: Arthur Cabral é o mais votado para deixar o clube; veja lista",
-   "summary": "Palmeiras chega ao limite e descarta aumentar proposta por Danilo do Botafogo A torcida do Botafogo votou em Arthur Cabral como o principal nome a deixar o clube na próxima janela de transferências. Na barca montada em votação no ge, Allan e Danilo Pereira…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/barca-do-botafogo-arthur-cabral-e-o-mais-votado-para-deixar-o-clube-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:29:51Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
