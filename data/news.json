@@ -1,9 +1,66 @@
 {
- "generated_at": "2026-12-26T19:22:16.997589Z",
+ "generated_at": "2026-12-26T19:27:29.050685Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e1968f7e17da8af",
+   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
+   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T19:27:29.172908Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T19:27:29.172440Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "4918b83d6bf0d8e7",
+   "title": "ASA anuncia atacante com atuação na base do São Paulo e que estava no XV de Piracicaba",
+   "summary": "O ASA aproveitou o sábado para anunciar mais um reforço. Através da redes sociais, o clube arapiraquense divulgou o acerto com o atacante David Ribeiro, de 28 anos, que já atuou na base do São Paulo e estava no XV de Piracicaba. Natural de São Vicente (SP)…",
+   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/26/asa-anuncia-atacante-com-atuacao-na-base-do-sao-paulo-e-que-estava-no-xv-de-piracicaba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:21:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "968361bcd57a13b0",
    "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
@@ -453,23 +510,6 @@
    ],
    "club_labels": {
     "goias": "Goiás"
-   }
-  },
-  {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:49:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2612,77 +2652,36 @@
    }
   },
   {
-   "id": "03d6fb1ce5ec79a0",
-   "title": "Retrô - Futebol: confira todos os campeões da temporada 2026 do futebol acreano",
-   "summary": "O futebol acreano encerrou a temporada de 2026 com marcas históricas, títulos inéditos e a consolidação de novas potências. O grande destaque do ano foi o Santa Cruz-AC, que desbancou os favoritos, conquistou o inédito título do Campeonato Acreano…",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/25/retro-futebol-confira-todos-os-campeoes-da-temporada-2026-do-futebol-acreano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:34:35Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santa-cruz-ac"
-   ],
-   "club_labels": {
-    "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "7161e53ad6ca7f56",
-   "title": "Botafogo-SP tem expectativa por mais dois reforços antes de estreia no Paulistão",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP ainda pode contratar mais dois atletas até o início do Paulistão. Essa era a expectativa do técnico Cláudio Tencati em novembro. Em entrevista ao ge, o comandante do Pantera citou a expectativa em contar…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/25/botafogo-sp-tem-expectativa-por-mais-dois-reforcos-antes-de-estreia-no-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:30:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "13beeea7a058c831",
-   "title": "Boca Juniors tem seis jogadores no radar da seleção argentina; veja",
-   "summary": "Boca Juniors mostra como será reforma em setor de La Bombonera O Boca Juniors pode se tornar um dos clubes que mais fornecerão jogadores à seleção argentina em 2027. Segundo reportagem publicada pelo jornal Olé, nesta quinta-feira, seis atletas do elenco…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/25/boca-juniors-tem-seis-jogadores-no-radar-da-selecao-argentina-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:26:42Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "7ec737efe29a6451",
-   "title": "Abel Ferreira passa Natal em Portugal vestido de Palmeiras e manda mensagem",
-   "summary": "Abel Ferreira corre de kart cross em Portugal durante férias do Palmeiras Abel Ferreira publicou uma mensagem de Natal em suas redes sociais na manhã desta sexta-feira. Com a família em Portugal, o técnico chamou a atenção dos torcedores, pois passou o…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/25/abel-ferreira-passa-natal-em-portugal-vestido-de-palmeiras-e-manda-mensagem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T16:56:19Z",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "palmeiras"
+    "cruzeiro"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
+    "cruzeiro": "Cruzeiro"
    }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
