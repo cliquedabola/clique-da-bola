@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-26T18:22:16.280941Z",
+ "generated_at": "2026-12-26T18:27:13.003317Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "245ea5a60ff34349",
+   "title": "Retrô - Rio Branco-AC: clube é vice do Acreano, mas celebra volta ao cenário nacional em 2027",
+   "summary": "Santa Cruz-AC vence Rio Branco-AC e fatura título inédito do Campeonato Acreano O Rio Branco-AC encerrou a temporada de 2026 com um misto de frustração pelo título estadual perdido, mas com a certeza de dever cumprido em seu principal objetivo. Apesar do…",
+   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/26/retro-rio-branco-ac-clube-e-vice-do-acreano-mas-celebra-volta-ao-cenario-nacional-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T18:22:43Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "rio-branco-ac",
+    "santa-cruz-ac"
+   ],
+   "club_labels": {
+    "rio-branco-ac": "Rio Branco-AC",
+    "santa-cruz-ac": "Santa Cruz-AC"
+   }
+  },
+  {
+   "id": "074c93591b72f536",
+   "title": "Destaque da Inter de Milão B, alagoano comenta fase de goleador e destaca versatilidade",
+   "summary": "Alagoano Charlys marca mais gols pela Inter de Milão B O alagoano Charlys, destaque da Inter de Milão B e autor de dois gols no último jogo, na vitória contra o Casarano, por 4 a 0, pela Série C do Campeonato Italaino, comemora a fase de goleador. Alagoano…",
+   "link": "https://ge.globo.com/al/noticia/2026/12/26/destaque-da-inter-de-milao-b-alagoano-comenta-fase-de-goleador-e-destaca-versatilidade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T18:21:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "4d35412517bae9d2",
    "title": "Tadeu se emociona em despedida do Goiás após mais de 400 jogos",
@@ -2631,38 +2671,6 @@
     "palmeiras": "Palmeiras",
     "sao-paulo": "São Paulo"
    }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
