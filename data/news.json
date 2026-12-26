@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T21:22:26.003733Z",
+ "generated_at": "2026-12-26T21:27:14.502915Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d0311d11091199a1",
+   "title": "SAF na Ponte Preta: diretoria prioriza retomada do processo, e oposição vai à Justiça",
+   "summary": "'Do auge à incerteza': o passado e o presente da Ponte Preta A discussão sobre a criação da SAF (Sociedade Anônima do Futebol) na Ponte Preta promete novas polêmicas nos bastidores do Estádio Moisés Lucarelli em 2027. + ge Ponte Preta tem canal no WhatsApp…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/26/saf-na-ponte-preta-diretoria-prioriza-retomada-do-processo-e-oposicao-vai-a-justica.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:25:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
   {
    "id": "faac9fd7bf8bcc7a",
    "title": "\"Preciso do Remo e o Remo precisa de mim\", diz Eduardo Baptista em apresentação oficial",
@@ -2666,21 +2683,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
