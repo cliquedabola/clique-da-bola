@@ -1,9 +1,79 @@
 {
- "generated_at": "2026-12-26T15:02:22.846949Z",
+ "generated_at": "2026-12-26T15:07:23.848280Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:19:01Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:07:23.925884Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:00:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:00:35Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "fa5d166d86e9cd34",
    "title": "Emocionado, Tadeu se despede do Goiás: 'O verde vai comigo'",
@@ -197,59 +267,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:05.225142Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:05.224285Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:05.223756Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
    }
   },
   {
@@ -2555,93 +2572,72 @@
    }
   },
   {
-   "id": "870954d91dd0bfec",
-   "title": "Atlético-PI se torna SAF, e Felipe Machado assume gestão do futebol do clube",
-   "summary": "Atlético-PI se torna SAF, e Felipe Machado assume gestão do futebol do clube; entenda O Atlético-PI concluiu oficialmente o processo para se tornar uma Sociedade Anônima do Futebol (SAF). Com isso, o empresário Felipe Machado, conhecido como Felipinho…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-se-torna-saf-e-felipe-machado-assume-gestao-do-futebol-do-clube.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:05:47Z",
+   "id": "b403753d98324858",
+   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:52:40Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "atletico-pi"
+    "flamengo",
+    "corinthians"
    ],
    "club_labels": {
-    "atletico-pi": "Atlético-PI"
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
    }
   },
   {
-   "id": "7110edaf5a293273",
-   "title": "Botafogo-PB acerta empréstimo do lateral-direito Erick ao Barra-SC",
-   "summary": "CEO do Botafogo-PB detalha planejamento para 2027 O lateral-direito Erick, cria das categorias de base do Botafogo-PB, acertou sua ida para o Barra-SC por empréstimo. Sem espaço na equipe comandada por Victor Ferraz, o jogador foi um pedido do técnico…",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/25/botafogo-pb-acerta-emprestimo-do-lateral-direito-erick-ao-barra-sc.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:02:30Z",
-   "module": "mercado",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "mercado"
+    "futebol-feminino"
    ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "barra-sc"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "barra-sc": "Barra-SC"
-   }
-  },
-  {
-   "id": "088c34c9cd4aed88",
-   "title": "Votação: torcida do Botafogo aprova contratação de Pezzolano; veja",
-   "summary": "Paulo Pezzolano assume o comando do Botafogo para 2027 Paulo Pezzolano chegou ao Botafogo para ser o comandante no processo de reconstrução do clube. A missão principal é o acesso para Série A em 2028. O técnico uruguaio contou com a aprovação de parte da…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/votacao-torcida-do-botafogo-aprova-contratacao-de-pezzolano-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "b006fc72d509e09a",
-   "title": "Enquete: qual seria o melhor presente de Natal para a torcida do Fluminense?",
-   "summary": "Presidente diz que Fluminense não deve investir forte, mas não vai desmanchar o time O Fluminense ainda não fez grandes movimentos nesta janela de transferências. Com foco voltado para a manutenção de peças do elenco atual, o torcedor tricolor deve se…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/enquete-qual-seria-o-melhor-presente-de-natal-para-a-torcida-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T14:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "e661c2eb5798cdf3",
-   "title": "Helinho exalta trabalho de base em Franca e destaca evolução de jovens no NBB",
-   "summary": "David Jackson mostra rotina como jogador do Franca Basquete O técnico Helinho Garcia destacou o trabalho de formação de Franca (SP) para alimentar o time que disputa o NBB. Nesta temporada, dez jogadores oriundos das categorias de base do clube atuam pela…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/25/helinho-exalta-trabalho-de-base-em-franca-e-destaca-uso-de-dez-jovens-no-nbb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T13:54:31Z",
-   "module": "ultimas",
-   "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "be503741cec34aaf",
