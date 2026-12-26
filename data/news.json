@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-26T15:27:15.203269Z",
+ "generated_at": "2026-12-26T15:32:33.775886Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T15:32:34.127745Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "426d38f4000b8ef6",
+   "title": "Sport chega a acordo com Fernando Sobral para redução salarial em 2027",
+   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport chegou a um acordo com o volante Fernando Sobral para a redução salarial do jogador visando a temporada de 2027. O ge apurou que o atleta, que recebia cerca de R$ 300 mil mensais, aceitou uma…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/26/sport-chega-a-acordo-com-fernando-sobral-para-reducao-salarial-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:28:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "98e3d20ab28c07ca",
    "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
@@ -58,21 +92,17 @@
    }
   },
   {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:07:23.925884Z",
+   "id": "8c2da010e0a122db",
+   "title": "Lula critica formação de jogadores e elege Neymar como último craque do Brasil",
+   "summary": "Presidente falou sobre o cenário atual do futebol brasileiro e mundial durante live com o deputado André Janones e fez comparação com décadas anteriores",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/lula-critica-formacao-de-jogadores-e-elege-neymar-como-ultimo-craque-do-brasil/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T15:12:06Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -2576,59 +2606,6 @@
    }
   },
   {
-   "id": "d3b218f455db6605",
-   "title": "Igor Thiago admite deslumbre após Copa do Mundo, mas se vê pronto para voltar à Seleção: 'Tenho muito a ajudar'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17655921/igor-thiago-admite-deslumbre-apos-copa-mundo-mas-pronto-para-voltar-selecao-tenho-muito-ajudar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:12:24.794626Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "c8639b46014991e7",
-   "title": "Santos recebe 10 dias para pagar dívida de R$ 18,5 milhões, e Cuiabá celebra: 'Simples: quem compra, paga'",
-   "summary": "Pendência é relativa à contratação do zagueiro Joaquim, em 2023",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17671917/santos-recebe-10-dias-pagar-divida-185-milhoes-cuiaba-celebra-simples-quem-compra-paga",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T14:12:24.793596Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "b403753d98324858",
-   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:52:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "b57e328824d7de3c",
    "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
    "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
@@ -2659,6 +2636,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "be503741cec34aaf",
