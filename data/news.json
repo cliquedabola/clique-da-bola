@@ -1,9 +1,121 @@
 {
- "generated_at": "2026-12-26T16:22:15.245783Z",
+ "generated_at": "2026-12-26T16:27:20.132274Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:27:20.186885Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:27:20.186468Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:27:20.185981Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "d3fe504521d3c69b",
+   "title": "Fica? Os bastidores de como foi reunião entre Lucas Moura e São Paulo no Natal",
+   "summary": "Futuro de Lucas Moura no São Paulo ainda está em aberto, mas ganhou novos capítulos",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17677763/fica-bastidores-como-foi-reuniao-entre-lucas-moura-sao-paulo-natal",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T16:27:20.185463Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "a81d635e4e49a741",
+   "title": "Flamengo chega a acordo com o River Plate para renovar empréstimo de Juan Sayago",
+   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 O Flamengo acertou a renovação do empréstimo do meia Juan Sayago, de 19 anos, até dezembro de 2027. Ele pertence ao River Plate, da Argentina, e tinha contrato até o fim deste ano. Os termos do…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/flamengo-chega-a-acordo-com-o-river-plate-para-renovar-emprestimo-de-juan-sayago.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T16:20:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "e1f54fea6ea16cb7",
+   "title": "Rei da América 2026: Gómez e Flaco, do Palmeiras, concorrem com Messi e Paredes",
+   "summary": "Flaco López celebra título da Libertadores O zagueiro Gustavo Gómez e o atacante Flaco López, campeões da Conmebol Libertadores pelo Palmeiras, são finalistas do prêmio Rei da América de 2026, concedido pelo jornal \"El País\", do Uruguai. Eles concorrem com os…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/rei-da-america-2026-gomez-e-flaco-do-palmeiras-concorrem-com-messi-e-paredes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T16:18:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "b4c6fb9dcd9eebd7",
    "title": "Coritiba anuncia empréstimo de Guilherme Aquino para clube do Paulistão",
@@ -45,82 +157,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha a contratação do atacante Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:57:30.437336Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:57:30.436896Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:57:30.436414Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "d3fe504521d3c69b",
-   "title": "Fica? Os bastidores de como foi reunião entre Lucas Moura e São Paulo no Natal",
-   "summary": "Futuro de Lucas Moura no São Paulo ainda está em aberto, mas ganhou novos capítulos",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17677763/fica-bastidores-como-foi-reuniao-entre-lucas-moura-sao-paulo-natal",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:57:30.435876Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2581,100 +2617,52 @@
    }
   },
   {
-   "id": "80a059cdba0901d3",
-   "title": "Ronaldinho Gaúcho, Mundial e fuga de rebaixamento: os pedidos dos torcedores ao Papai Noel",
-   "summary": "Papai Noel em shopping no interior de SP O ge entrou em clima de Natal e visitou os shoppings em busca de saber do Papai Noel quais são os pedidos dos torcedores fanáticos de futebol para a data. Entre os desejos estão o título do Mundial, a fuga de…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/25/ronaldinho-gaucho-mundial-e-fuga-de-rebaixamento-os-pedidos-dos-torcedores-ao-papai-noel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:45:18Z",
-   "module": "brasileirao-a",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "brasileirao-a",
-    "estaduais"
+    "futebol-feminino"
    ],
    "clubs": [],
    "club_labels": {}
   },
   {
-   "id": "c70745afc42fec9d",
-   "title": "Gael Rampazzo encerra 2026 com título na Copa São Paulo Light de Kart e vice-campeonato paulista",
-   "summary": "Kartista maranhense radicado em São Paulo encerra temporada de evolução O piloto maranhense Gael Rampazzo encerrou a temporada de 2026 com conquistas importantes no kartismo. O jovem garantiu o título da categoria OKN Júnior Rookie na Copa São Paulo Light de…",
-   "link": "https://ge.globo.com/ma/noticia/2026/12/25/gael-rampazzo-encerra-2026-com-titulo-na-copa-sao-paulo-light-de-kart-e-vice-campeonato-paulista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:43:08Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "estaduais"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "85c9536079d768ab",
-   "title": "Atlético-MG negocia novo empréstimo de dois jogadores para 2027",
-   "summary": "Calendário de Atlético e Cruzeiro para janeiro de 2027 O Atlético-MG negocia um novo empréstimo para dois jogadores que já estavam fora da Cidade do Galo. O volante Paulo Vitor e o meio-campista Robert Santos, que pertencem ao Galo, não devem estar à…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/25/atletico-mg-negocia-novo-emprestimo-de-dois-jogadores-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:42:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "atletico-mg",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "atletico-mg": "Atlético-MG",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "6e57a2ce9c13d471",
-   "title": "Veja as mensagens de Natal dos clubes piauienses em 2026",
-   "summary": "Flamengo-PI faz pausa para o Natal; veja entrevista do técnico Fernando Tonet É tempo de celebração e confraternização. Neste Natal, os clubes piauienses foram às redes sociais para celebrar as conquistas da temporada e desejar boas festas aos torcedores.…",
-   "link": "https://ge.globo.com/pi/noticia/2026/12/25/veja-as-mensagens-de-natal-dos-clubes-piauienses-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:33:32Z",
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo-pi"
+    "flamengo"
    ],
    "club_labels": {
-    "flamengo-pi": "Flamengo-PI"
-   }
-  },
-  {
-   "id": "697010a0cd6db77e",
-   "title": "Léo Goiano destaca evolução do Sampaio Corrêa e projeta clássico: \"Vai exigir um pouco mais\"",
-   "summary": "Atacante nascido em Porto Franco se destaca na pré-temporada do Sampaio O elenco do Sampaio Corrêa se reapresenta neste sábado (26) para dar sequência à preparação de pré-temporada. O Tricolor vem de uma vitória por 6 a 0 sobre o Americano, no terceiro jogo…",
-   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/25/leo-goiano-destaca-evolucao-do-sampaio-correa-e-projeta-classico-vai-exigir-um-pouco-mais.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:26:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "sampaio-correa"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "sampaio-correa": "Sampaio Corrêa"
+    "flamengo": "Flamengo"
    }
   },
   {
