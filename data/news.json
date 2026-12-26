@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:42:31.887601Z",
+ "generated_at": "2026-12-26T22:47:26.311313Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T22:27:25.852734Z",
+   "published_at": "2026-12-26T22:47:26.410284Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -26,7 +26,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T22:27:25.849903Z",
+   "published_at": "2026-12-26T22:47:26.407374Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -47,7 +47,7 @@
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T22:27:25.849425Z",
+   "published_at": "2026-12-26T22:47:26.406909Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -68,7 +68,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T22:27:25.848937Z",
+   "published_at": "2026-12-26T22:47:26.406411Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -87,7 +87,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T22:27:25.848412Z",
+   "published_at": "2026-12-26T22:47:26.405912Z",
    "module": "mercado",
    "categories": [
     "mercado"
