@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-26T05:02:17.277701Z",
+ "generated_at": "2026-12-26T05:07:12.800903Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "53181e44dcf138db",
+   "title": "Supercopa Rei: veja passo a passo de como fazer o reconhecimento facial. Vendas começam dia 28/12",
+   "summary": "A Supercopa Rei entre Flamengo e Palmeiras exige reconhecimento facial de todos os torcedores que forem ao jogo",
+   "link": "https://www.metropoles.com/esportes/supercopa-rei-veja-passo-a-passo-de-como-fazer-o-reconhecimento-facial",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T05:00:10Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "a63c8c51b6598b09",
    "title": "David completa um mês preso; veja como está o caso do atacante do Vasco",
@@ -2591,29 +2612,6 @@
    ],
    "club_labels": {
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "6fb2ff9de3bee3f5",
-   "title": "Técnico do Potiguar destaca intensidade da equipe em vitória de virada sobre o Sousa",
-   "summary": "Técnico Hermes Júnior avalia vitória do Potiguar de Mossoró sobre o Sousa O técnico Hermes Júnior aprovou o desempenho do Potiguar de Mossoró na vitória por 2 a 1 sobre o Sousa, de virada. Neto Esperança e Paulinho marcaram os gols do Time Macho no amistoso…",
-   "link": "https://ge.globo.com/rn/futebol/times/potiguar-de-mossoro/noticia/2026/12/24/tecnico-do-potiguar-destaca-intensidade-da-equipe-em-vitoria-de-virada-sobre-o-sousa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:36:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "potiguar-de-mossoro",
-    "sousa"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "potiguar-de-mossoro": "Potiguar de Mossoro",
-    "sousa": "Sousa"
    }
   },
   {
