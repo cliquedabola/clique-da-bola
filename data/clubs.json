@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 132,
+ "count": 133,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -155,6 +155,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-23"
+  },
+  "batalhao": {
+   "name": "Batalhao",
+   "aliases": [
+    "batalhao"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-26"
   },
   "bela-vista-to": {
    "name": "Bela Vista-TO",

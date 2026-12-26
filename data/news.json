@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T20:42:22.065530Z",
+ "generated_at": "2026-12-26T20:47:14.250441Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0330959573c1e518",
+   "title": "Com ‘Max Verstappen’ na lista, Batalhão divulga relacionados para a Copinha 2027",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O time da Polícia Militar do Tocantins, o Batalhão FC, vai encarar a Copinha pela segunda vez na história. A novidade na lista divulgada pela diretoria neste sábado (26) ficou por conta do atacante…",
+   "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2026/12/26/com-max-verstappen-na-lista-batalhao-divulga-relacionados-para-a-copinha-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:41:51Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "batalhao"
+   ],
+   "club_labels": {
+    "batalhao": "Batalhao"
+   }
+  },
   {
    "id": "4a5c77352e9fc807",
    "title": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja",
@@ -53,6 +72,23 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "a857ab0835c7e849",
+   "title": "Alvo do Benfica, Arroyo fala sobre futuro no Cruzeiro: “Ainda sou jogador”",
+   "summary": "Atacante equatoriano de 20 anos comentou rumores de transferência e deixou as negociações nas mãos de seu empresário e de sua família; Roma também estaria interessada",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/alvo-do-benfica-arroyo-fala-sobre-futuro-no-cruzeiro-ainda-sou-jogador/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T20:27:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2651,42 +2687,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "e94f2e0689d9a9b7",
-   "title": "Lembra dessa? Presente de Natal do CSA para a Série A saiu do clube no meio do ano",
-   "summary": "Patrick Fabiano chegou a marcar quatro gols na Copa do Nordeste Era 24 de dezembro de 2018. Em um vídeo postado em uma rede social, o centroavante Patrick Fabiano retirou o papel do contrato da árvore de Natal para anunciar o acerto com o CSA. – Quero…",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/25/lembra-dessa-presente-de-natal-do-csa-para-serie-a-saiu-do-clube-no-meio-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:01:30Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "e99cdd6266198072",
-   "title": "Waguinho Dias relembra acesso do ABC e destaca importância de elenco enxuto",
-   "summary": "Waguinho Dias relembra acesso do ABC Guilherme Drovas/ABC O acesso do ABC à Série C de 2027 foi construído a partir de decisões que começaram ainda nos primeiros meses da temporada. Ao relembrar a campanha que terminou com a classificação na Arena das Dunas…",
-   "link": "https://ge.globo.com/rn/noticia/2026/12/25/waguinho-dias-relembra-acesso-do-abc-e-destaca-importancia-de-elenco-enxuto.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:57:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "abc"
-   ],
-   "club_labels": {
-    "abc": "ABC"
    }
   },
   {
