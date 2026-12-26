@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T21:02:17.269449Z",
+ "generated_at": "2026-12-26T21:07:13.039128Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "292cd23d3334e0c5",
+   "title": "Atlético-PI anuncia contratação da meia Natalia Hernández, ex-Deportivo Cali, para a temporada de 2027",
+   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a contratação da meia Natalia Hernández, de 21 anos, para a temporada de 2027. A atleta foi anunciada para integrar a equipe que disputará o…",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/26/atletico-pi-anuncia-contratacao-da-meia-natalia-hernandez-ex-deportivo-cali-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T21:05:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "0ba97f1ef7ab3c34",
    "title": "Al-Ahli ativa cláusula de renovação com Matheus Gonçalves em cenário positivo para o Vasco; entenda",
@@ -2673,25 +2692,6 @@
     "abc": "ABC",
     "santa-cruz-rn": "Santa Cruz-RN",
     "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "ee98cf15140cb2ab",
-   "title": "Paraná Clube acerta permanência definitiva de atacante Samuel para 2027",
-   "summary": "30 anos depois: Paraná Clube lança camisa em homenagem à Caio Júnior e ao penta de 97 O atacante Samuel seguirá no Paraná Clube na temporada de 2027. O jogador foi contratado em definitivo pelo Tricolor depois de rescindir com o Guarani, clube pelo qual…",
-   "link": "https://ge.globo.com/pr/futebol/times/parana-clube/noticia/2026/12/25/parana-clube-acerta-permanencia-definitiva-de-samuel-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:19:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "guarani",
-    "parana-clube"
-   ],
-   "club_labels": {
-    "guarani": "Guarani",
-    "parana-clube": "Parana Clube"
    }
   },
   {
