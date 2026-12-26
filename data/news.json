@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-26T13:57:14.586124Z",
+ "generated_at": "2026-12-26T14:02:28.857610Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:02:28.967741Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "0f243123eab3a1f9",
+   "title": "Público do Botafogo-SP em Ribeirão Preto cai 20,2% em 2026",
+   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP registrou queda na presença de torcedores em seu estádio entre as temporadas de 2025 e 2026. No total, 54.446 pagantes compareceram às 23 partidas do clube como mandante em 2026, contra 68.224 em 25 jogos…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/26/publico-do-botafogo-sp-em-ribeirao-preto-cai-202percent-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
   {
    "id": "26beb98aba5a8327",
    "title": "Atlético-PB e Nacional de Patos anunciam amistoso para a pré-temporada de 2027; confira",
@@ -83,7 +119,7 @@
   },
   {
    "id": "19ecd02054fb582a",
-   "title": "Aos 16 anos, Livas Damázio inicia preparação na Austrália para seu primeiro Grand Slam",
+   "title": "Aos 16 anos, Livas Damázio inicia preparação para o Australian Open juvenil",
    "summary": "Match point da vitória de Livas Damázio no Bahia Juniors Cup O cuiabano Livas Damázio iniciou a preparação para a temporada 2027 com o Australian Open juvenil como principal objetivo. Aos 16 anos, o tenista da Rede Tênis começa o calendário na Austrália, onde…",
    "link": "https://ge.globo.com/mt/noticia/2026/12/26/aos-16-anos-livas-damazio-inicia-preparacao-na-australia-para-seu-primeiro-grand-slam.ghtml",
    "source": "GE (Globo Esporte)",
@@ -175,23 +211,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T12:49:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -2543,65 +2562,6 @@
    }
   },
   {
-   "id": "a48f3487f074445b",
-   "title": "De saída do Grêmio, Giovaninha faz balanço positivo da passagem pelo clube: “Saio de lá muito feliz”",
-   "summary": "Giovaninha reúne atletas em jogo festivo em Mogi das Cruzes A atacante Giovaninha, que defendeu o time feminino do Grêmio nas últimas três temporadas, reuniu jogadoras e jovens de Jundiapeba, bairro onde nasceu, em Mogi das Cruzes, para um jogo festivo na…",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/noticia/2026/12/25/de-saida-do-gremio-giovaninha-faz-balanco-positivo-da-passagem-pelo-clube-saio-de-la-muito-feliz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T10:00:01Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "44588507d5d451f4",
-   "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações",
-   "summary": "Verdão se destaca no mercado de transferências enquanto Flamengo, Cruzeiro e rivais paulistas adotam contenção de despesas",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-vai-na-contramao-de-rivais-brasileiros-e-investe-pesado-em-contratacoes/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T08:29:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "0c1c6c42e547f2b0",
-   "title": "São Paulo indica perfil e define prioridades para contratar no mercado",
-   "summary": "Clube busca atletas em fim de contrato e destaques da Série B para reestruturação financeira.",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-indica-perfil-e-define-prioridades-para-contratar-no-mercado/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T08:25:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2635,6 +2595,38 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
