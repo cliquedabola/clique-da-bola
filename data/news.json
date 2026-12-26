@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:52:20.163665Z",
+ "generated_at": "2026-12-26T17:57:15.327184Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -18,6 +18,29 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2f6f46171204bfcb",
+   "title": "CRB apresenta técnico Luizinho Lopes e anuncia mais dois reforços",
+   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B O sábado está sendo movimentado no CRB. Pela manhã, o clube apresentou oficialmente o técnico Luizinho Lopes e anunciou a contratação do meia Robert, ex-Chapecoense, Athletic e Atlético-MG, e…",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/26/crb-apresenta-tecnico-luizinho-lopes-e-anuncia-mais-dois-reforcos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T17:50:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "chapecoense",
+    "crb"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "chapecoense": "Chapecoense",
+    "crb": "CRB"
+   }
   },
   {
    "id": "ff65288786f906c3",
@@ -2649,21 +2672,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
