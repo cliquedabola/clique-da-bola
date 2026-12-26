@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T15:12:17.017573Z",
+ "generated_at": "2026-12-26T15:17:15.396284Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2787,21 +2787,6 @@
    "published_at": "2026-12-21T18:56:00Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "3679c37e3d4dbd8e",
-   "title": "Fifa abre terceira fase de venda de ingressos para Copa feminina no Brasil",
-   "summary": "A Fifa (Federação Internacional de Futebol ) abriu nesta segunda-feira (21) a terceira fase de venda de ingressos para a Copa do Mundo feminina de 2027, que será disputada no Brasil. Leia mais (12/21/2026 - 12h15)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/fifa-abre-terceira-fase-de-venda-da-ingressos-para-copa-feminina-no-brasil.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-21T15:15:00Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
    "clubs": [],
    "club_labels": {}
   }
