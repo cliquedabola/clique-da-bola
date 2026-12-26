@@ -1,12 +1,54 @@
 {
- "generated_at": "2026-12-26T20:57:12.701636Z",
+ "generated_at": "2026-12-26T21:02:17.269449Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "0ba97f1ef7ab3c34",
+   "title": "Al-Ahli ativa cláusula de renovação com Matheus Gonçalves em cenário positivo para o Vasco; entenda",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco teve uma boa notícia na busca por Matheus Gonçalves. O Al-Ahli exerceu a cláusula de renovação automática do atacante: agora, o contrato do atacante, que…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/al-ahli-ativa-clausula-de-renovacao-com-matheus-goncalves-em-cenario-positivo-para-o-vasco-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:58:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "e446f12098ab2484",
+   "title": "Botafogo encaminha contratação de Jair, do Vasco e multicampeão pelo Atlético-MG",
+   "summary": "Volante, que recusou renovar com o Vasco e sondagens da Série A, escolheu o Rio e assina por dois anos com o Glorioso",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T20:51:25Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
    "id": "0330959573c1e518",
-   "title": "Com ‘Max Verstappen’ na lista, time da PM-TO divulga relacionados para a Copinha 2027",
+   "title": "Com ‘Max Verstappen’, time da PM-TO divulga relacionados para a Copinha 2027; veja lista",
    "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O time da Polícia Militar do Tocantins, o Batalhão FC, vai encarar a Copinha pela segunda vez na história. A novidade na lista divulgada pela diretoria neste sábado (26) ficou por conta do atacante…",
    "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2026/12/26/com-max-verstappen-na-lista-batalhao-divulga-relacionados-para-a-copinha-2027.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2650,43 +2692,6 @@
    "club_labels": {
     "guarani": "Guarani",
     "parana-clube": "Parana Clube"
-   }
-  },
-  {
-   "id": "5218e78cef1534c6",
-   "title": "Vojvoda renova com o Fortaleza até o fim de 2027",
-   "summary": "Vojvoda é considerado o maior técnico da história do Fortaleza",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17675603/vojvoda-renova-contrato-fortaleza-ate-o-fim-2027",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T19:06:59Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "8a4821c6b773946e",
-   "title": "Fred faz preleção à la Diniz em título do Fluminense sub-20: \"Coragem para jogar\"",
-   "summary": "Veja bastidores do título da Copa Xerém conquistado pelo Fluminense sob comando de Fred No início de sua trajetória como treinador, o ídolo e ex-atacante do Fluminense Fred conquistou o título da Copa Xerém, torneio sub-20, no final do ano. A preleção do jogo…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/25/fred-faz-prelecao-a-la-diniz-em-titulo-do-fluminense-sub-20-coragem-para-jogar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T19:06:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
