@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T18:52:15.225136Z",
+ "generated_at": "2026-12-26T18:57:14.672185Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2806,19 +2806,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "d5cd76f0f6801d34",
-   "title": "Federação da Índia deve R$ 32 milhões à CBF e às entidades do Uruguai e do Panamá",
-   "summary": "A Federação Indiana de Futebol (AIFF) deve US$ 5,6 milhões (R$ 31,8 milhões na cotação atual) referentes a três amistosos internacionais que o país sediou entre setembro e outubro contra as seleções de Brasil , Uruguai e Panamá . Leia mais (12/21/2026 - 15h56)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/federacao-da-india-deve-r-32-milhoes-a-cbf-e-as-entidades-do-uruguai-e-do-panama.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-21T18:56:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
   }
  ]
 }
