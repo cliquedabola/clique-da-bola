@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T21:57:17.076815Z",
+ "generated_at": "2026-12-26T22:02:15.246243Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b53e7c84d9563731",
+   "title": "Na mira de rivais da Série B, Remo é o clube que mais cresceu em valor de mercado no Brasil nesta década",
+   "summary": "Anresf analisa pedido de oito clubes contra o Remo No centro de uma polêmica com rivais da Série B de 2027, que questionam sua forma de atuar nas negociações, o Remo ganhou um forte argumento técnico nesta semana. Um estudo divulgado pela empresa Sports Value…",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/26/na-mira-de-rivais-da-serie-b-remo-e-o-clube-que-mais-cresceu-em-valor-de-mercado-no-brasil-nesta-decada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T22:00:17Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
   {
    "id": "a44e17dcff3babd2",
    "title": "Amazonense do Al Wasl projeta duelo com CR7 e brinca: \"Que não marque contra a gente\"",
@@ -2665,23 +2684,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
