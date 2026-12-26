@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T11:17:14.721317Z",
+ "generated_at": "2026-12-26T11:22:14.973517Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cc149d82d0a171ab",
+   "title": "Petrolina muda elenco para estrear contra o Santa Cruz; conheça as caras novas",
+   "summary": "Pedro Manta celebra classificação do Petrolina no Pernambucano O Petrolina entra em campo no dia 3 de janeiro para estrear na elite do Campeonato Pernambucano (Turno Frevo) contra o Santa Cruz, no Estádio Paulo Coelho. Terceira colocada no Turno Forró, a Fera…",
+   "link": "https://ge.globo.com/pe/petrolina-regiao/futebol/times/petrolina/noticia/2026/12/26/petrolina-elenco-campeonato-pernambucano-lista-jogadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T11:14:58Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "petrolina"
+   ],
+   "club_labels": {
+    "petrolina": "Petrolina"
+   }
+  },
   {
    "id": "62402628745050e7",
    "title": "Ferroviária fecha primeiro mês de pré-temporada com 6 reforços e na busca por novo diretor",
@@ -2621,23 +2640,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {

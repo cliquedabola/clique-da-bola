@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 125,
+ "count": 126,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -728,6 +728,14 @@
     "papao da curuzu"
    ],
    "source": "cadastro"
+  },
+  "petrolina": {
+   "name": "Petrolina",
+   "aliases": [
+    "petrolina"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-26"
   },
   "ponte-preta": {
    "name": "Ponte Preta",
