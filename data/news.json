@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:27:14.139994Z",
+ "generated_at": "2026-12-26T13:32:31.739566Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2568,61 +2568,6 @@
    }
   },
   {
-   "id": "008bd10fb25f7987",
-   "title": "Noroeste acerta o retorno do atacante Fabrício Daniel",
-   "summary": "Assista a gol de Fabrício Daniel nesta temporada O Noroeste acertou a contratação do atacante Fabrício Daniel, de 29 anos, para a disputa do Campeonato Paulista de 2027. O anúncio foi nesta quinta-feira, véspera de Natal. Com contrato até o fim deste ano com…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/25/noroeste-acerta-o-retorno-do-atacante-fabricio-daniel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T08:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "8352c9fb9cd53e46",
-   "title": "Alvo de europeus, zagueiro do Grêmio mira sequência no Gauchão: \"Quero mostrar meu futebol\"",
-   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação Na mira de clubes europeus, o zagueiro Luis Eduardo, de 18 anos, vai para a terceira temporada com o elenco principal do Grêmio. Ele compõe o grupo de jovens que já treina para os primeiros jogos…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/25/alvo-de-europeus-zagueiro-do-gremio-mira-sequencia-no-gauchao-quero-mostrar-meu-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T08:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "356c8c2f6462591d",
-   "title": "Com orçamento reduzido, Inter planeja mais espaço para a base; veja quem pode ganhar chances",
-   "summary": "Jair Ventura explica como será a gestão com os meninos da base O Inter pretende ampliar a participação das categorias de base no elenco profissional em 2027, a partir do contexto com menos dinheiro para investir e a necessidade de reduzir a folha salarial. A…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/25/com-orcamento-reduzido-inter-planeja-mais-espaco-para-a-base-veja-quem-pode-ganhar-chances.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
    "id": "b403753d98324858",
    "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
    "summary": "",
@@ -2639,6 +2584,55 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
