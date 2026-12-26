@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-26T20:17:15.455302Z",
+ "generated_at": "2026-12-26T20:22:33.255224Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "793f61b368e29ab4",
+   "title": "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia",
+   "summary": "Veja como foi a chegada de Ronald no Fortaleza Alvo do Fortaleza, o volante Ronald recebeu uma proposta do FCSB, antigo Steua Bucareste, da Romênia. A negociação seria por uma liberação do jogador do Grêmio. Neste modelo, o Grêmio permaneceria com percentual…",
+   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/26/alvo-do-fortaleza-volante-do-gremio-tem-proposta-de-clube-da-romenia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:17:31Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "fortaleza"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "1afc18d402cbb6d6",
+   "title": "Coritiba se reapresenta para 2027 com pré-temporada intensa e folga curta no Réveillon; veja imagens",
+   "summary": "Coritiba se reapresenta para temporada 2027 O elenco do Coritiba se reapresentou no CT da Graciosa depois das férias e iniciou os trabalhos para a temporada de 2027 neste sábado (assista abaixo). Com atletas como Jacy, Josué, Tiago Cóser e Breno Lopes, o…",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/26/coritiba-se-reapresenta-para-2027-com-pre-temporada-intensa-e-folga-curta-no-reveillon-veja-imagens.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:14:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "0f491e1efc057fc8",
    "title": "Torcida do Ceará conhece elenco em primeiro treino aberto da temporada de 2027",
@@ -2616,82 +2654,36 @@
    }
   },
   {
-   "id": "d817284bfbd19619",
-   "title": "Walter troca de clube pela quinta vez em 2026 e chega ao 28º da carreira",
-   "summary": "Atacante foi anunciado pelo Grêmio Catanduvense, que disputa a última divisão do Campeonato Paulista; jogador passou por quatro equipes diferentes em 2026",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/walter-troca-de-clube-pela-quinta-vez-em-2026-e-chega-ao-28o-da-carreira/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T18:47:51Z",
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "gremio",
-    "catanduvense"
+    "cruzeiro"
    ],
    "club_labels": {
-    "gremio": "Grêmio",
-    "catanduvense": "Catanduvense"
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
-   "id": "4391f2fb48052842",
-   "title": "Técnico do Castanhal comemora vitórias em jogos contra Tuna e Urumajó: “Muito positivo”",
-   "summary": "Assista aos destaques do esporte paraense no JL1 desta quinta-feira, dia 24 de dezembro O Castanhal concluiu o segundo jogo de preparação para a temporada de 2027 na tarde da última quarta-feira, dia 24, superando o Urumajó por 3 a 1, em duelo disputado no…",
-   "link": "https://ge.globo.com/pa/futebol/times/castanhal/noticia/2026/12/25/tecnico-do-castanhal-comemora-vitorias-em-jogos-contra-tuna-e-urumajo-muito-positivo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:37:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "castanhal"
-   ],
-   "club_labels": {
-    "castanhal": "Castanhal"
-   }
-  },
-  {
-   "id": "f79da44fc2a71131",
-   "title": "Torcida do Flamengo elege vitória sobre o Cruzeiro na Libertadores como o melhor jogo de 2026; veja votação",
-   "summary": "Flamengo 2 x 1 Cruzeiro | Gols | Oitavas de final | CONMEBOL Libertadores 2026 A torcida do Flamengo elegeu a vitória por 2 a 1 sobre o Cruzeiro como o melhor jogo da equipe na temporada 2026. A partida, válida pela volta das oitavas de final da Libertadores…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/torcida-do-flamengo-elege-vitoria-sobre-o-cruzeiro-na-libertadores-como-o-melhor-jogo-de-2026-veja-votacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:37:53Z",
-   "module": "libertadores",
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "libertadores"
+    "futebol-feminino"
    ],
-   "clubs": [
-    "flamengo",
-    "cruzeiro",
-    "vitoria"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "edb37eee2ce8fb23",
-   "title": "Da Ceilândia ao Vasco, Robert Renan celebra raízes e renovação de contrato",
-   "summary": "De férias na Ceilândia (DF), Robert Renan relembrou infância na comunidade e revelou sonho com o Vasco após renovação de contrato",
-   "link": "https://www.metropoles.com/esportes/da-ceilandia-ao-vasco-robert-renan-celebra-raizes-e-renovacao-de-contrato",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-25T18:37:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
