@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:12:33.314002Z",
+ "generated_at": "2026-12-26T14:17:13.920240Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -54,29 +54,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:12:33.396008Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
   },
   {
    "id": "2fd0fcf658c3598f",
@@ -1321,6 +1298,29 @@
    ],
    "club_labels": {
     "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "dec7767279c12407",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito de 35 anos está em fim de contrato com o Tricolor das Laranjeiras e deve reforçar a equipe baiana para a próxima temporada",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-supera-botafogo-e-encaminha-contratacao-de-samuel-xavier-do-fluminense/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-25T19:57:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
    }
   },
   {
