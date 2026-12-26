@@ -1,9 +1,60 @@
 {
- "generated_at": "2026-12-26T12:02:14.786193Z",
+ "generated_at": "2026-12-26T12:07:14.511022Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0d14f73a9254331e",
+   "title": "Ceará define numeração do elenco para 2027; confira lista completa",
+   "summary": "Richardson expõe dívida do Ceará, revela nove meses de direitos de imagem atrasados O Ceará divulgou a lista oficial com o elenco completo e as respectivas numerações. Com 26 nomes, o Vovô conta com 10 jogadores oriundos das categorias de base, seis…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/ceara-define-numeracao-do-elenco-para-2027-confira-lista-completa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:01:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "a27266c21566a048",
+   "title": "Sem espaço na primeira passagem, volante retorna ao Guarani com acesso na bagagem",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C Além das contratações já anunciadas e também aquelas que ainda serão, o Guarani conta com outro tipo de reforço para 2027: jogadores que voltam de empréstimo. É o caso, por…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/26/sem-espaco-na-primeira-passagem-volante-retorna-ao-guarani-com-acesso-na-bagagem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:01:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
+   }
+  },
+  {
+   "id": "bd3043bbaa8b8ae7",
+   "title": "Faltando menos de 10 dias para Copa do BR, Mirandão chega a 80% das obras; Resendão aguarda nova medição",
+   "summary": "Estádio Mirandão teve o gramado elevado em mais de um metro visando acabar com pontos cegos Divulgação/SEJU As obras de reforma do Estádio Mirandão, em Araguaína, entraram na reta final e atingiram 80% de conclusão, restando menos de 10 dias para a estreia do…",
+   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/26/faltando-menos-de-10-dias-para-copa-do-br-mirandao-chega-a-80percent-das-obras-resendao-aguarda-nova-medicao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:00:00Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "f622537817eb0b69",
    "title": "Fenerbahçe, da Turquia, quer a contratação de Álvaro Montoro, do Botafogo",
@@ -2576,57 +2627,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "b403753d98324858",
-   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:52:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
