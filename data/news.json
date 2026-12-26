@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:17:13.920240Z",
+ "generated_at": "2026-12-26T14:22:25.250896Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T14:12:33.406892Z",
+   "published_at": "2026-12-26T14:30:17Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -30,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T14:12:33.396966Z",
+   "published_at": "2026-12-26T14:29:21Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -47,13 +47,74 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T14:12:33.396527Z",
+   "published_at": "2026-12-26T14:22:25.346409Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:22:25.345881Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "5fb27ece829b7f3e",
+   "title": "Atlético-MG aposta em dupla bilionária para o Mineiro",
+   "summary": "Riquelme e Gabriel Veneno, com multas que somam mais de R$ 900 milhões, lideram base do Galo na estreia do Estadual em janeiro",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-aposta-em-dupla-bilionaria-para-o-mineiro/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:16:05Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "97df5d8b6e98eea2",
+   "title": "Dieguinho, promessa do Corinthians, vira alvo de clubes da Série A",
+   "summary": "Jovem atacante de 19 anos busca mais minutos em campo e pode deixar o Timão por empréstimo ou venda, apesar de ter contrato até 2029",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:10:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "2fd0fcf658c3598f",
@@ -1301,29 +1362,6 @@
    }
   },
   {
-   "id": "dec7767279c12407",
-   "title": "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito de 35 anos está em fim de contrato com o Tricolor das Laranjeiras e deve reforçar a equipe baiana para a próxima temporada",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-supera-botafogo-e-encaminha-contratacao-de-samuel-xavier-do-fluminense/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T19:57:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "1517537a97a5a901",
    "title": "Como foi a noite de Natal dos jogadores de Sport, Náutico e Santa Cruz; vejas fotos",
    "summary": "Chamaram o Grinch! Natal dos jogadores com rivalidade e polêmica 🎶Então é Natal... E o que você fez? 🎶 🎄🎅🏻 + Jogadores brasileiros e estrelas do futebol mundial celebram o Natal; veja fotos Hora de reunir a família, tirar aquela foto clássica ao lado da…",
@@ -2525,42 +2563,6 @@
    ],
    "club_labels": {
     "uniao-araguainense": "Uniao Araguainense"
-   }
-  },
-  {
-   "id": "53e9db67f4ff860d",
-   "title": "Presidente do Conselho Fiscal do Figueirense explica pendências com os balanços financeiros",
-   "summary": "Figueirense em 2027 é um ponto de interrogação O Figueirense está com os balanços financeiros de 2024 e 2025 pendentes de divulgação e aprovação. Entre os sites oficiais da Associação e SAF, o último balanço apresentado é o de 2023. Em coletiva na última…",
-   "link": "https://ge.globo.com/sc/futebol/times/figueirense/noticia/2026/12/25/presidente-do-conselho-fiscal-do-figueirense-explica-pendencias-com-os-balancos-financeiros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "figueirense"
-   ],
-   "club_labels": {
-    "figueirense": "Figueirense"
-   }
-  },
-  {
-   "id": "c90b48566634ca40",
-   "title": "Tombense confirma João Vítor e Juanzin e anuncia outros dois reforços para 2027",
-   "summary": "O Tombense anunciou velhos conhecidos e caras novas para 2027. A equipe mineira confirmou os retornos do volante João Vítor e do atacante Juanzin, grande destaque de 2026. Além disso, o Gavião Carcará contratou o zagueiro Marcondes, que já passou pelo clube…",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/tombense/noticia/2026/12/25/tombense-confirma-joao-vitor-e-juanzin-e-anuncia-outros-dois-reforcos-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T11:46:16Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "tombense"
-   ],
-   "club_labels": {
-    "tombense": "Tombense"
    }
   },
   {
