@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T13:37:13.227530Z",
+ "generated_at": "2026-12-26T13:42:15.345435Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7a83b262516b56bf",
+   "title": "Curtinha: Independência unifica elenco neste sábado e faz primeiro treino coletivo em Rio Branco",
+   "summary": "O Independência unifica seu elenco neste sábado (26) para dar início aos treinamentos conjuntos da pré-temporada 2027. O primeiro trabalho coletivo do Tricolor de Aço sob comando unificado será realizado a partir das 16h30, no CT Marinho Monte, localizado no…",
+   "link": "https://ge.globo.com/ac/futebol/times/independencia/noticia/2026/12/26/curtinha-independencia-unifica-elenco-neste-sabado-e-faz-primeiro-treino-coletivo-em-rio-branco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:35:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "independencia"
+   ],
+   "club_labels": {
+    "independencia": "Independencia"
+   }
+  },
   {
    "id": "b3f4af47371725f5",
    "title": "Concórdia anuncia a contratação de meia-atacante para o estadual",
@@ -2617,23 +2634,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",

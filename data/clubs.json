@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 128,
+ "count": 129,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -541,6 +541,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-22"
+  },
+  "independencia": {
+   "name": "Independencia",
+   "aliases": [
+    "independencia"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-26"
   },
   "inter-de-limeira": {
    "name": "Inter de Limeira",
