@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-26T17:42:17.118180Z",
+ "generated_at": "2026-12-26T17:47:29.884796Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "2c9960948c31ee1f",
    "title": "Atacante Nicolas se despede do Criciúma e encaminha acerto com o Avaí",
@@ -350,21 +365,6 @@
    "club_labels": {
     "sport": "Sport"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T15:19:01Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "c678cd1982e4dbff",
@@ -2617,48 +2617,6 @@
    }
   },
   {
-   "id": "372fbdd7b7a950b6",
-   "title": "São Paulo define estratégia de contratações para 2027",
-   "summary": "Clube busca atletas em fim de contrato e destaques de divisões inferiores para reorganizar as finanças",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-define-estrategia-de-contratacoes-para-2027/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-25T15:50:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "21d24d97097a97a0",
-   "title": "Rio Branco-AC e Galvez empatam em amistoso preparatório para a Copa do Brasil",
-   "summary": "Em amistoso preparatório para a Copa do Brasil, Rio Branco-AC e Galvez empataram por 1 a 1 na tarde desta quinta-feira (24), no Estádio Florestinha, na capital acreana. Luan Bahia marcou o gol do Galvez, enquanto Vitor Hugo balançou as redes para o Rio…",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/25/rio-branco-ac-e-galvez-empatam-em-amistoso-preparatorio-para-a-copa-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T15:47:00Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "bahia",
-    "galvez",
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "galvez": "Galvez",
-    "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
    "id": "b57e328824d7de3c",
    "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
    "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
@@ -2673,6 +2631,38 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
