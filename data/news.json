@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-26T07:07:14.463426Z",
+ "generated_at": "2026-12-26T07:12:16.835861Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "84e71d4664c0e5fe",
+   "title": "Campeão por Aracruz e Vitória-ES, Cal Santos terá primeira experiência como técnico no Vilavelhense",
+   "summary": "Vilavelhense 2 x 1 Sport-ES | Gols | 1ª Fase | Copa Espírito Santo 2026 A temporada de 2027 vai marcar um novo capítulo na trajetória de Cal Santos no futebol. Aos 46 anos, o ex-volante terá a primeira oportunidade como treinador principal de uma equipe…",
+   "link": "https://ge.globo.com/es/futebol/times/vilavelhense/noticia/2026/12/26/campeao-por-aracruz-e-vitoria-es-cal-santos-tera-primeira-experiencia-como-tecnico-no-vilavelhense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T07:06:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "vitoria",
+    "sport",
+    "vilavelhense",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "vitoria": "Vitória",
+    "sport": "Sport",
+    "vilavelhense": "Vilavelhense",
+    "espirito-santo": "Espirito Santo"
+   }
+  },
   {
    "id": "dbaf69a4cc3a7dba",
    "title": "Santos aposta na Libertadores para recuperar os mais de 7 mil inscritos perdidos no programa Sócio Rei",
@@ -2607,31 +2632,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "467d1ce0d31eda3a",
-   "title": "Resumo da Central: Richarlison na Turquia, Botafogo com ofertas por Danilo e Grêmio tira joia do Ceará",
-   "summary": "Central do Mercado: Inter anuncia mudança no departamento de futebol feminino Mesmo às vésperas do Natal, a janela de transferências continuou agitada. No Brasil e no mundo. Teve atacante da seleção brasileira acertando ida para o time de Mohamed Salah, na…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/24/resumo-da-central-richarlison-na-turquia-botafogo-com-propostas-por-danilo-e-gremio-tira-joia-do-ceara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:03:13Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "gremio",
-    "botafogo",
-    "ceara",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "botafogo": "Botafogo",
-    "ceara": "Ceará",
-    "central": "Central"
    }
   },
   {
