@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T11:57:15.441593Z",
+ "generated_at": "2026-12-26T12:02:14.786193Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f622537817eb0b69",
+   "title": "Fenerbahçe, da Turquia, quer a contratação de Álvaro Montoro, do Botafogo",
+   "summary": "Grandes times da Europa e América do Sul monitoram a situação de Álvaro Montoro, que deve deixar o Botafogo após queda para Série B",
+   "link": "https://www.metropoles.com/esportes/fenerbahce-da-turquia-quer-a-contratacao-de-alvaro-montoro-do-botafogo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-26T11:58:25Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "027f1a0e70d1cb63",
    "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
@@ -2608,23 +2627,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
