@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-26T13:12:25.470869Z",
+ "generated_at": "2026-12-26T13:17:14.104068Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "19ecd02054fb582a",
+   "title": "Aos 16 anos, Livas Damázio inicia preparação na Austrália para seu primeiro Grand Slam",
+   "summary": "Match point da vitória de Livas Damázio no Bahia Juniors Cup O cuiabano Livas Damázio iniciou a preparação para a temporada 2027 com o Australian Open juvenil como principal objetivo. Aos 16 anos, o tenista da Rede Tênis começa o calendário na Austrália, onde…",
+   "link": "https://ge.globo.com/mt/noticia/2026/12/26/aos-16-anos-livas-damazio-inicia-preparacao-na-australia-para-seu-primeiro-grand-slam.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:13:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "cada24f617af8364",
    "title": "Arsenal volta a se interessar na contratação de Vini Jr.",
@@ -2610,23 +2629,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
