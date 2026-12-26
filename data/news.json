@@ -1,9 +1,60 @@
 {
- "generated_at": "2026-12-26T12:22:15.439897Z",
+ "generated_at": "2026-12-26T12:27:27.279514Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações do Brasil e do mundo",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T12:29:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T12:27:27.585178Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "2a35b0460e69792c",
+   "title": "Conheça cinco promessas do Athletico para ficar de olho no Campeonato Paranaense",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico repete a fórmula deste ano e aposta no time de aspirantes para a disputa do Campeonato Paranaense 2027. A base do elenco é composta por jovens da categoria sub-20, com alguns…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/26/conheca-cinco-promessas-do-athletico-para-ficar-de-olho-no-campeonato-paranaense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T12:21:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "0d14f73a9254331e",
    "title": "Ceará define numeração do elenco para 2027; confira lista completa",
@@ -89,38 +140,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações do Brasil e do mundo",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T11:47:23.994464Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T11:47:23.993012Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -2538,13 +2557,32 @@
    }
   },
   {
-   "id": "f5fc094e1c2063b0",
-   "title": "Independência ou Mineirão? Cruzeiro busca acordo para reduzir gastos em 2027",
-   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens O Cruzeiro deseja mandar alguns jogos do Campeonato Mineiro no Independência para reduzir as despesas com as partidas. O time volta aos gramados no dia 6 de janeiro, contra o Villa Nova, no…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/25/independencia-ou-mineirao-cruzeiro-busca-acordo-para-reduzir-gastos-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
+   "id": "b403753d98324858",
+   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:52:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2555,77 +2593,35 @@
    }
   },
   {
-   "id": "50f494ac7de750ca",
-   "title": "Sávio vira a página de problemas extracampo e garante foco no Santa Cruz",
-   "summary": "Com 30 saídas confirmadas, Santa Cruz muda time inteiro para 2027 Os problemas extracampo existiram, Sávio reconhece, mas fazem parte do passado no que o lateral-esquerdo considera como um novo momento na carreira. + ✅Clique aqui para seguir o novo canal ge…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/25/savio-vira-a-pagina-de-problemas-extracampo-e-garante-foco-no-santa-cruz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "72755b734c4eeb0b",
-   "title": "Sport estreia no Estadual com time sub-20 e avalia dois nomes para comandar a equipe",
-   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O Sport deve iniciar o Campeonato Pernambucano de 2027 com uma equipe formada majoritariamente por jogadores do sub-20. O diretor de futebol Augusto…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/25/sport-vai-estrear-no-estadual-com-time-sub-20-e-avalia-dois-nomes-para-comandar-equipe.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sport",
-    "sousa"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "89d402efd9cdc4c3",
-   "title": "Equilíbrio do elenco, janela, títulos: veja cinco desafios de Joaquín Papa no Flamengo",
-   "summary": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate O técnico Joaquín Papa está prestes a chegar definitivamente ao Rio de Janeiro para assumir o comando do Flamengo. Contratado após a saída de Leonardo Jardim, o uruguaio de 40…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/equilibrio-do-elenco-janela-titulos-veja-cinco-desafios-de-joaquin-papa-no-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
    "clubs": [
     "flamengo"
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "38337a7d9a7d3459",
-   "title": "Santos consegue manter base titular para 2027 em meio às dificuldades no mercado",
-   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 O Santos conseguiu manter a base do time titular para 2027, mesmo diante de um cenário financeiro muito ruim: o clube tem mais de R$ 35 milhões para pagar imediatamente e…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/25/santos-consegue-manter-base-titular-para-2027-em-meio-as-dificuldades-no-mercado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
