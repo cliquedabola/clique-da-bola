@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T20:37:12.716414Z",
+ "generated_at": "2026-12-26T20:42:22.065530Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4a5c77352e9fc807",
+   "title": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja",
+   "summary": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja A vitória do Notts County sobre o Cambridge, por 2 a 0, neste sábado de Boxing Day na Inglaterra, teve um dos lances mais bizarros do ano. Aos 37 minutos, o goleiro Jake Eastwood chutou…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-tem-duas-falhas-em-gol-bizarro-no-boxing-day-da-inglaterra-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:37:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "2e8f065cf6c21f7b",
    "title": "Em preparação para a Copa do Brasil, Oratório já anunciou 22 jogadores para a temporada",
@@ -2671,21 +2688,6 @@
    "club_labels": {
     "abc": "ABC"
    }
-  },
-  {
-   "id": "f365275c9ab29d5b",
-   "title": "FTF divulga calendário do futebol tocantinense para 2027",
-   "summary": "Confira o calendário do futebol tocantinense Elenilson Garcia A Federação Tocantinense de Futebol (FTF) publicou o calendário do futebol tocantinense para 2027, nesta quinta-feira (24). O cronograma prevê 17 competições, sendo nove de nível estadual e oito…",
-   "link": "https://ge.globo.com/to/futebol/noticia/2026/12/25/ftf-divulga-calendario-do-futebol-tocantinense-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:55:17Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
