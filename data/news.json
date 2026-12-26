@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T19:02:15.048595Z",
+ "generated_at": "2026-12-26T19:07:14.363689Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "68d4b045c8cf6f67",
+   "title": "Alliance já investiu cerca de R$ 1,2 milhão no Comercial antes de criação da SAF",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial Antes mesmo da oficialização da Sociedade Anônima do Futebol (SAF), a Alliance Football já desembolsou entre R$ 1,1 milhão e R$ 1,2 milhão no projeto que envolve o Comercial. A informação é de Caian…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/26/alliance-ja-investiu-cerca-de-r-12-milhao-no-comercial-antes-de-criacao-da-saf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:03:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
   {
    "id": "6fc70fa48b5fe066",
    "title": "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic",
