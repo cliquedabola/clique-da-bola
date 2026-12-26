@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 126,
+ "count": 127,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -783,6 +783,14 @@
     "retro fc"
    ],
    "source": "cadastro"
+  },
+  "rio-branco-ac": {
+   "name": "Rio Branco-AC",
+   "aliases": [
+    "rio branco ac"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-26"
   },
   "river-pi": {
    "name": "River-PI",
