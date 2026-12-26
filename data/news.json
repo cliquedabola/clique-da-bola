@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-26T20:12:24.921289Z",
+ "generated_at": "2026-12-26T20:17:15.455302Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0f491e1efc057fc8",
+   "title": "Torcida do Ceará conhece elenco em primeiro treino aberto da temporada de 2027",
+   "summary": "Alex cumprimenta torcida do Ceará em primeiro treino aberto da temporada de 2027 O Ceará abriu as portas de Porangabuçu para receber a torcida no primeiro treino aberto da temporada de 2027, que aconteceu na tarde deste sábado (26). Na ocasião, os alvinegros…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/torcida-do-ceara-conhece-elenco-em-primeiro-treino-aberto-da-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:13:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "e1b37390a08238b8",
+   "title": "Vasco terá ingressos a partir de R$ 150 para jogo contra o Madureira em Manaus",
+   "summary": "Vasco x Madureira - Melhores Momentos do 1º Tempo O Vasco estreia na temporada 2027 em Manaus, diante do Madureira, no próximo dia 13 de janeiro, às 21h30 (de Brasília), pela primeira rodada do Campeonato Carioca. Para a partida na Arena da Amazônia, os…",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/26/vasco-tera-ingressos-a-partir-de-r-150-para-jogo-contra-o-madureira-em-manaus.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T20:09:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "51892c1897085a83",
    "title": "Com Jeffinho, Botafogo se apresenta e inicia preparação para o Carioca",
@@ -2658,38 +2692,6 @@
    "club_labels": {
     "vasco": "Vasco"
    }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
