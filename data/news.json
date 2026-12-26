@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:27:29.050685Z",
+ "generated_at": "2026-12-26T19:32:21.526617Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T19:27:29.172908Z",
+   "published_at": "2026-12-26T19:32:21.729151Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -32,7 +32,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T19:27:29.172440Z",
+   "published_at": "2026-12-26T19:32:21.728704Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -40,6 +40,67 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "e028b7f29b9c812a",
+   "title": "Botafogo fecha a contratação de Jair, do Vasco",
+   "summary": "Aos 17 min do 1º tempo - gol de dentro da área de Jair do Vasco contra o Botafogo O Botafogo fechou, na tarde deste sábado, a contratação do volante Jair, que atuou pelo Vasco nos últimos quatro anos. O volante de 32 anos assinou um contrato válido por duas…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/botafogo-fecha-a-contratacao-de-jair-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:24:44Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "1f66cd8f8f878023",
+   "title": "Vila Nova oficializa contratação do atacante Fabinho, ex-Coritiba",
+   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O Vila Nova oficializou neste sábado (26) a contratação do atacante Fabinho. O jogador assinou contrato válido até 31 de dezembro de 2027 e reforça o elenco colorado na…",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/26/vila-nova-oficializa-contratacao-do-atacante-fabinho-ex-coritiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:22:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "coritiba",
+    "vila-nova",
+    "central"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba",
+    "vila-nova": "Vila Nova",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "215b056d13000856",
+   "title": "Oeirense e Fluminense-PI agendam amistoso durante preparação para a temporada de 2027",
+   "summary": "ge revela mapa de técnicos do futebol piauiense em 2027 Em preparação para a temporada de 2027, o Oeirense e o Fluminense-PI agendaram um amistoso para o dia 29 de dezembro, terça-feira. A partida preparatória será realizada no Clube dos Comerciários, na zona…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/26/oeirense-e-fluminense-pi-agendam-amistoso-durante-preparacao-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:22:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
    }
   },
   {
@@ -2596,59 +2657,6 @@
    ],
    "club_labels": {
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "a31ba9940b3e878f",
-   "title": "Atlético-PI confirma renovação de contrato de atletas para a temporada de 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino Com foco na montagem do elenco para a disputa do Brasileirão Feminino, o Atlético-PI começou a confirmar os nomes das jogadoras que permanecerão no clube para a…",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/25/atletico-pi-confirma-renovacao-de-contrato-de-atletas-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:51:04Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "91c5adb2bb98a840",
-   "title": "Izabelense e Capitão Poço se enfrentam em amistoso de preparação para o Parazão 2027",
-   "summary": "Izabelense se prepara para a elite do Parazão De volta à elite do Campeonato Paraense após um hiato de 33 anos, o Izabelense faz um amistoso de apresentação do seu elenco contra o Capitão Poço na próxima quarta-feira, dia 30, às 15h30. O confronto de…",
-   "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/25/izabelense-e-capitao-poco-se-enfrentam-em-amistoso-de-preparacao-para-o-parazao-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:42:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "a449c9e51eb5c459",
-   "title": "Natal do Vila Nova: veja quem o Tigrão já contratou até agora",
-   "summary": "A torcida do Vila Nova tem muitos motivos para comemorar neste fim de ano. De volta à elite do futebol nacional após 41 anos (conquista garantida após derrotar o rival Atlético-GO nos playoffs de acesso da Série B), o Tigre se movimenta rápido nos bastidores.…",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/25/natal-do-vila-nova-veja-quem-o-tigrao-ja-contratou-ate-agora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T17:40:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-go",
-    "vila-nova"
-   ],
-   "club_labels": {
-    "atletico-go": "Atlético-GO",
-    "vila-nova": "Vila Nova"
    }
   },
   {
