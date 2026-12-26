@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:42:26.616416Z",
+ "generated_at": "2026-12-26T11:47:23.914015Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -11,7 +11,7 @@
    "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T11:42:26.655753Z",
+   "published_at": "2026-12-26T11:47:24.005595Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -28,13 +28,30 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-26T11:42:26.643495Z",
+   "published_at": "2026-12-26T11:47:23.994464Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T11:47:23.993012Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
   },
   {
    "id": "cc149d82d0a171ab",
@@ -2539,25 +2556,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "b63d935532506045",
-   "title": "Presente de Natal? Com nova SAF, Vasco foca em organizar casa antes de contratações de altas cifras",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco está na reta final para sacramentar a mudança da SAF para a Almirante Participações, empresa de Marcos Lamacchia. A venda já está sacramentada e aprovada…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/25/presente-de-natal-com-nova-saf-vasco-foca-em-organizar-casa-antes-de-contratacoes-de-altas-cifras.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T06:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
