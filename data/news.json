@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T15:17:15.396284Z",
+ "generated_at": "2026-12-26T15:22:15.788046Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -18,6 +18,44 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c678cd1982e4dbff",
+   "title": "Treze lidera ranking de maiores públicos pagantes na Paraíba em 2026; confira os números",
+   "summary": "Treze perde todos os pênaltis e é eliminado na Série D O ranking com os 10 maiores públicos pagantes do futebol paraibano em 2026 conta com três times, sendo que dois dominaram a lista: Botafogo-PB e Treze. Porém, foi o Galo quem terminou o ano na liderança…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/26/treze-lidera-ranking-de-maiores-publicos-pagantes-na-paraiba-em-2026-confira-os-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:18:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "dee2677054545a31",
+   "title": "Enquete ge: 80% dos internautas dizem que o IAPE vence Araioses/Olímpia e levanta taça da Copa dos Campeões",
+   "summary": "O IAPE é o favorito dos internautas para conquistar a Super Copa dos Campeões FMF 2026. Em enquete realizada pelo ge, o time recebeu 80% dos votos, enquanto o Araioses/Olímpia ficou com 20% da preferência dos participantes. O resultado aponta uma vantagem do…",
+   "link": "https://ge.globo.com/ma/noticia/2026/12/26/enquete-ge-80percent-dos-internautas-dizem-que-o-iape-vence-araiosesolimpia-e-levanta-taca-da-copa-dos-campeoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:17:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "iape"
+   ],
+   "club_labels": {
+    "iape": "Iape"
+   }
   },
   {
    "id": "d657a19dfee587d8",
@@ -147,7 +185,7 @@
   {
    "id": "df8ca15f01543b1c",
    "title": "São Paulo inicia conversas com Lucas por renovação, mas definição fica para janeiro",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 A reunião natalina entre São Paulo e Lucas, na sexta-feira, no CT da Barra Funda, ainda não definiu o futuro do jogador para 2027. Durante o encontro, ficou decidido que as partes voltarão a…",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 A reunião natalina entre São Paulo e Lucas, na sexta-feira, realizada online, ainda não definiu o futuro do jogador para 2027. Durante o encontro, ficou decidido que as partes voltarão a…",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2621,23 +2659,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "be503741cec34aaf",
