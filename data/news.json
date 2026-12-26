@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T13:52:14.644282Z",
+ "generated_at": "2026-12-26T13:57:14.586124Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "26beb98aba5a8327",
+   "title": "Atlético-PB e Nacional de Patos anunciam amistoso para a pré-temporada de 2027; confira",
+   "summary": "João Neto é confirmado como substituto de Higor César no comando do Atlético-PB Atlético-PB e Nacional de Patos se enfrentarão na 5ª rodada do Campeonato Paraibano 2027. Porém, um pouco antes do confronto oficial, os sertanejos ficarão frente a frente em um…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/26/atletico-pb-e-nacional-de-patos-anunciam-amistoso-para-a-pre-temporada-de-2027-confira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T13:50:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nacional-de-patos"
+   ],
+   "club_labels": {
+    "nacional-de-patos": "Nacional de Patos"
+   }
+  },
   {
    "id": "7a83b262516b56bf",
    "title": "Curtinha: Independência unifica elenco neste sábado e faz primeiro treino coletivo em Rio Branco",
@@ -2619,21 +2636,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
