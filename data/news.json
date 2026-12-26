@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T03:22:16.191368Z",
+ "generated_at": "2026-12-26T03:27:29.873090Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "027f1a0e70d1cb63",
+   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
+   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T01:51:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "22648aec524e082c",
    "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
@@ -19,23 +36,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "027f1a0e70d1cb63",
-   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
-   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T01:02:29.765334Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
@@ -2600,28 +2600,20 @@
    }
   },
   {
-   "id": "3745ce6dfa5fed02",
-   "title": "Primeiro diretor do Bahia na era City, Santoro sai com recordes de venda e compra de jogadores; lista",
-   "summary": "Bahia mira Bruno Spindel, ex-Flamengo e Cruzeiro, para vaga de Cadu Santoro Bahia mira Bruno Spindel, ex-Flamengo e Cruzeiro, para vaga de Cadu Santoro Primeiro diretor de futebol do Bahia na era City, Cadu Santoro deixa o clube para assumir o Atlético-MG.…",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/24/primeiro-diretor-do-bahia-na-era-city-santoro-sai-com-recordes-de-venda-e-compra-de-jogadores-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T19:35:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "flamengo",
-    "atletico-mg",
-    "cruzeiro",
-    "bahia"
+    "flamengo"
    ],
    "club_labels": {
-    "flamengo": "Flamengo",
-    "atletico-mg": "Atlético-MG",
-    "cruzeiro": "Cruzeiro",
-    "bahia": "Bahia"
+    "flamengo": "Flamengo"
    }
   },
   {
