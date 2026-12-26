@@ -1,9 +1,41 @@
 {
- "generated_at": "2026-12-26T19:42:15.236091Z",
+ "generated_at": "2026-12-26T19:47:14.950608Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1167acabadafc426",
+   "title": "Confira tabela detalhada do Campeonato Roraimense 2027",
+   "summary": "O Campeonato Roraimense de Futebol de 2027 começa em exatos 20 dias e a tabela detalhada está definida. A 33ª edição da Era Profissional do Estadual começa no dia 16 de janeiro e termina em 6 de março. Confira a tabela do Roraimense 2027 📱 Siga o canal do ge…",
+   "link": "https://ge.globo.com/rr/futebol/campeonato-roraimense/noticia/2026/12/26/confira-tabela-detalhada-do-campeonato-roraimense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:45:52Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "b4c8d47150d0fba5",
+   "title": "Falcon desiste, e CSA informa novo adversário para último amistoso da pré-temporada",
+   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting O CSA precisou mudar o adversário do último teste da pré-temporada 2027. Neste sábado, o clube azulino informou que o Falcon desistiu do amistoso marcada para o dia 30 deste mês, às…",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/26/falcon-desiste-e-csa-informa-novo-adversario-para-ultimo-amistoso-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:45:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
   {
    "id": "44d6770f8b233821",
    "title": "Berto comenta possibilidade de atuar na lateral no Ceará: “temporada incrível no Nottingham Forest”",
@@ -2659,42 +2691,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "549911f3e04a9d21",
-   "title": "Reforço do Grêmio, Bruno Rodrigues mobiliza redes sociais duas vezes desde anúncio; entenda",
-   "summary": "Reforço do Grêmio aparece com roupas vermelhas e gera repercussão nas redes O atacante Bruno Rodrigues ainda não estreou pelo Grêmio, mas já causou alvoroço nas redes sociais duas vezes nesta semana. Um desabafo e uma foto no Natal causaram repercussão entre…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/25/reforco-do-gremio-bruno-rodrigues-mobiliza-redes-sociais-duas-vezes-apos-anuncio-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T18:06:16Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
