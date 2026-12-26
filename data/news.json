@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:37:14.587826Z",
+ "generated_at": "2026-12-26T08:42:17.272446Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2564,78 +2564,71 @@
    }
   },
   {
-   "id": "858f8cc0d391fa56",
-   "title": "Fifa retira seis transfer bans do Corinthians e anula risco de rebaixamento",
-   "summary": "O Corinthians quitou quase R$ 9 milhões em dívidas que geravam seis transfer bans. No entanto, o clube ainda tem dois remanecentes",
-   "link": "https://www.metropoles.com/esportes/fifa-retira-seis-transfer-bans-do-corinthians-e-anula-risco-de-rebaixamento",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-24T22:03:43Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "2087372c005bdab6",
-   "title": "Menino com doença rara conhece elenco do Corinthians e emociona Garro com agradecimento",
-   "summary": "Torcedor do Corinthians com síndrome rara conhece jogadores e o técnico Seedorf no CT Há dores que nem mesmo a paixão pelo futebol consegue apagar. Mas há alegrias capazes de tornar os dias difíceis um pouco mais leves. Miguel, de 14 anos, aprendeu isso cedo.…",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T22:00:49Z",
+   "id": "b403753d98324858",
+   "title": "Acima de Flamengo ou Corinthians? Como 'pior clube do mundo' quer ter maior programa de sócios do Brasil",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17669450/acima-flamengo-corinthians-como-pior-clube-mundo-quer-ter-maior-programa-socios-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:52:40Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
+    "flamengo",
     "corinthians"
    ],
    "club_labels": {
+    "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
   },
   {
-   "id": "e98a789a72f6ed09",
-   "title": "Grêmio acerta a contratação de centroavante João Klauss",
-   "summary": "Grêmio negocia contratação de João Klauss, do Los Angeles Galaxy O Grêmio acertou a contratação de João Klauss. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e reforça o ataque gremista com contrato de dois anos. Além de Klauss, o…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-24T21:56:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "id": "b57e328824d7de3c",
+   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
+   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:34:37Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "gremio"
+    "cruzeiro"
    ],
    "club_labels": {
-    "gremio": "Grêmio"
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
-   "id": "ebff0d166c5f7492",
-   "title": "“Sem dancinha”: Jair Ventura revela pedido inusitado de Abel Braga no Inter",
-   "summary": "Técnico de 47 anos chega ao Colorado com a missão de reconduzir o clube à Série A do Brasileirão após o rebaixamento na temporada de 2026",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/sem-dancinha-jair-ventura-revela-pedido-inusitado-de-abel-braga-no-inter/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-24T21:47:46Z",
-   "module": "brasileirao-a",
+   "id": "eb77f22def2b48d1",
+   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
+   "summary": "Quatro brasileiras apareceram no top 100",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T20:24:36Z",
+   "module": "futebol-feminino",
    "categories": [
-    "brasileirao-a"
+    "futebol-feminino"
    ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "14389b54a43a4103",
+   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
+   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-24T14:38:52Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "internacional"
+    "flamengo"
    ],
    "club_labels": {
-    "internacional": "Internacional"
+    "flamengo": "Flamengo"
    }
   },
   {
