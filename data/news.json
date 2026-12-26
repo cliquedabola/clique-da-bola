@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:22:25.250896Z",
+ "generated_at": "2026-12-26T14:27:13.521833Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -76,6 +76,49 @@
     "botafogo": "Botafogo",
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "c7810b6de0d77447",
+   "title": "Ex-Ceará e Paraná Clube, goleiro Luís Carlos acerta com o Flamengo-PI para o Piauiense 2027",
+   "summary": "Goleiro Luís Carlos volta a meta do Ceará O Flamengo-PI acertou a contratação do goleiro Luís Carlos para o Campeonato Piauiense 2027. Neste ano, o jogador de 39 anos disputou o Campeonato Paranaense pelo Andraus. O defensor chega ao Fla-PI para suprir a…",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/26/ex-ceara-e-parana-clube-goleiro-luis-carlos-acerta-com-o-flamengo-pi-para-o-piauiense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:18:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "ceara",
+    "flamengo-pi",
+    "parana-clube"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "flamengo-pi": "Flamengo-PI",
+    "parana-clube": "Parana Clube"
+   }
+  },
+  {
+   "id": "2de4ec8311e678b4",
+   "title": "Reforço do Botafogo desembarca no Rio e assina por quatro temporadas",
+   "summary": "Mateo Peralta, meia de 20 anos, chegou ao Rio no Natal e terá vínculo com o Alvinegro até 2030; ex-Danúbio tem 100 jogos e 11 gols na carreira",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/reforco-do-botafogo-desembarca-e-assina-com-o-clube-por-quatro-temporadas/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:16:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
    }
   },
   {
@@ -2599,38 +2642,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
