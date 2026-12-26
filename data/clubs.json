@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 129,
+ "count": 130,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -55,6 +55,14 @@
     "anapolis futebol clube"
    ],
    "source": "cadastro"
+  },
+  "aracatuba": {
+   "name": "Aracatuba",
+   "aliases": [
+    "aracatuba"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-26"
   },
   "asa": {
    "name": "ASA",

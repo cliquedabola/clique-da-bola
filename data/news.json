@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-26T14:47:15.244303Z",
+ "generated_at": "2026-12-26T14:52:15.963817Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fa5d166d86e9cd34",
+   "title": "Emocionado, Tadeu se despede do Goiás: 'O verde vai comigo'",
+   "summary": "Tadeu deve deixar o Goiás e vestir a camisa do Internacional O goleiro Tadeu se despediu oficialmente do Goiás neste sábado (26). Em vídeo publicado nas redes sociais pelo clube, o jogador de 34 anos não segurou as lágrimas ao relembrar a trajetória de oito…",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/26/emocionado-tadeu-se-despede-do-goias-o-verde-vai-comigo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:47:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "goias"
+   ],
+   "club_labels": {
+    "goias": "Goiás"
+   }
+  },
+  {
+   "id": "324bbf296f0c233b",
+   "title": "AEA 54 anos: torcedores mantém viva a história do Araçatuba em meio à reconstrução do clube",
+   "summary": "Associação Esportiva Araçatuba celebra 54 anos de história e paixão da torcida O Araçatuba completou mais um aniversário de fundação no último dia 15 de dezembro, em meio a um dos momentos mais desafiadores de sua história. Após o rebaixamento para a Bezinha…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/aracatuba/noticia/2026/12/26/aea-54-anos-torcedores-mantem-viva-a-historia-do-aracatuba-em-meio-a-reconstrucao-do-clube.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T14:46:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "aracatuba"
+   ],
+   "club_labels": {
+    "aracatuba": "Aracatuba"
+   }
+  },
   {
    "id": "d084d89c9f55237b",
    "title": "Paranaense 2027: veja quem são os técnicos dos 12 times",
@@ -21,6 +55,23 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "21e671ba33576c2f",
+   "title": "Kaio Jorge, do Cruzeiro, é oferecido ao Manchester United; veja análise",
+   "summary": "Fabrizio Romano, especialista em transferências, revela que o atacante foi oferecido, mas seu perfil de centroavante pode não se encaixar no que o clube inglês busca",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/kaio-jorge-do-cruzeiro-e-oferecido-ao-manchester-united-veja-analise/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:43:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -185,6 +236,25 @@
    }
   },
   {
+   "id": "ba993fae11f60a46",
+   "title": "Igor Thiago: “Era muito cru”, revela ex-Cruzeiro e Seleção Brasileira",
+   "summary": "Atualmente no Brentford, jogador foi revelado pelo Cruzeiro e se desenvolveu na Europa até chegar à Seleção Brasileira para 2026",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:25:58Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
    "id": "f2c0a21f0235b5fe",
    "title": "Fora dos planos, Ademir não fica no Bahia em 2027 e tem Botafogo como provável destino",
    "summary": "Aos 11 min do 2º tempo - gol de dentro da área de Ademir do Bahia contra o Atlético-MG Ademir não vai fazer parte do elenco do Bahia em 2026 e tem o Botafogo como o destino mais provável. O atacante de 31 anos chegou a bater metas contratuais que ativaram a…",
@@ -203,6 +273,27 @@
     "atletico-mg": "Atlético-MG",
     "botafogo": "Botafogo",
     "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "b9af09ec1429ef1e",
+   "title": "Botafogo recusa proposta do Athletico-PR por goleiro Gabriel Batista",
+   "summary": "Destaque na reta final do Brasileirão, Gabriel Batista é visto como titular para 2027; Furacão promete nova oferta e valores podem dobrar",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-recusa-proposta-do-athletico-pr-por-goleiro-gabriel-batista/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-26T14:25:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -2552,99 +2643,6 @@
    ],
    "club_labels": {
     "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "a29541c18a617dac",
-   "title": "Retrospectiva 2026: Mirassol vai de sonho a (quase) pesadelo e evita o pior em ano de altos e baixos",
-   "summary": "Mirassol permanece na Série A do Brasileiro Depois de viver um verdadeiro sonho no ano de seu centenário, o Mirassol começou 2026 cercado de expectativa. Afinal, o quarto lugar no Brasileirão anterior e a consequente vaga inédita para a Libertadores ajudaram…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/25/retrospectiva-2026-mirassol-vai-de-sonho-a-quase-pesadelo-e-evita-o-pior-em-ano-de-altos-e-baixos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T13:30:01Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "05ca0f17f1802f96",
-   "title": "Único invicto como mandante no NBB, Unifacisa busca nova vitória para encerrar 2026 em alta",
-   "summary": "Unifacisa perde para Franca e encerra sequência invicta no NBB 2026/2027 O último compromisso da Unifacisa em 2026 será na próxima segunda-feira (28), às 19h30. Único time que ainda não perdeu como mandante na atual temporada do Novo Basquete Brasil (NBB), o…",
-   "link": "https://ge.globo.com/pb/basquete/nbb/noticia/2026/12/25/unico-invicto-como-mandante-no-nbb-unifacisa-busca-nova-vitoria-para-encerrar-2026-em-alta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T13:08:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "1c7cc4432ef7392b",
-   "title": "Fortaleza anuncia renovação de contrato com Vojvoda até dezembro de 2027",
-   "summary": "Presente de Natal para a torcida do Fortaleza. O técnico Juan Pablo Vojvoda segue na equipe até dezembro de 2027",
-   "link": "https://www.metropoles.com/esportes/fortaleza-anuncia-renovacao-de-contrato-com-vojvoda-ate-dezembro-de-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-25T13:04:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "62511db1f5c6ba1c",
-   "title": "Retrospectiva 2026: Treze fracassa no Paraibano, faz aposta ousada e coroa temporada com título",
-   "summary": "Nacional de Patos vence o Treze, mas ambos ficam de fora das semifinais No ano do centenário do Treze, o torcedor alvinegro não teve motivos futebolísticos para comemorar. Após o fracasso no Campeonato Paraibano, a temporada de 2026 caminhava para o mesmo…",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/25/retrospectiva-2026-treze-fracassa-no-paraibano-faz-aposta-ousada-e-coroa-temporada-com-titulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:59:51Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "treze",
-    "nacional-de-patos"
-   ],
-   "club_labels": {
-    "treze": "Treze",
-    "nacional-de-patos": "Nacional de Patos"
-   }
-  },
-  {
-   "id": "c05ba986e7b12d7f",
-   "title": "Jogadores do Bragantino celebram Natal e fazem posts em rede social; veja fotos",
-   "summary": "Bragantino renova contrato do técnico Vagner Mancini Os jogadores do Red Bull Bragantino publicaram fotos da celebração do Natal na véspera da data, na última quinta-feira, 24. Na maioria dos posts, os atletas estão acompanhados de familiares. A equipe…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/25/jogadores-do-bragantino-celebram-natal-e-fazem-posts-em-rede-social-veja-fotos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-25T12:52:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bragantino"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino"
    }
   },
   {
