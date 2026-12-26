@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-26T19:37:16.195322Z",
+ "generated_at": "2026-12-26T19:42:15.236091Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "44d6770f8b233821",
+   "title": "Berto comenta possibilidade de atuar na lateral no Ceará: “temporada incrível no Nottingham Forest”",
+   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Em tarde de treino aberto, o Ceará aproveitou a ocasião para apresentar oficialmente os jogadores Berto e Lucas Marques à imprensa. Na ocasião, o atacante português comentou sua…",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/berto-comenta-possibilidade-de-atuar-na-lateral-no-ceara-temporada-incrivel-no-nottingham-forest.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T19:35:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "ceara",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará",
+    "central": "Central"
+   }
+  },
   {
    "id": "8e1968f7e17da8af",
    "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
@@ -440,7 +461,7 @@
   {
    "id": "f60dc6cfa1ce16c8",
    "title": "Justiça suspende restrições, CBF nega volta ao associativo e Amazonas segue com 17 transfer bans; entenda",
-   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Amazonas FC conseguiu uma decisão favorável na Justiça do Trabalho em um processo envolvendo uma dívida trabalhista da SAF com o jogador Jorge Andrés Roa Jiménez. O desembargador José…",
+   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Amazonas FC, representado pelos advogados Lucas Martins Guedes, Yanna Corrêa e Gabriel Bastos de Castro, conseguiu uma decisão favorável na Justiça do Trabalho em um processo envolvendo uma…",
    "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/26/justica-suspende-restricoes-cbf-nega-volta-ao-associativo-e-amazonas-segue-com-17-transfer-bans-entenda.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2675,21 +2696,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
