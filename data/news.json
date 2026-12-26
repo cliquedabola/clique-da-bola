@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-26T01:17:13.873563Z",
+ "generated_at": "2026-12-26T01:22:15.807455Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "22648aec524e082c",
+   "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
+   "summary": "Initial plugin text O retorno não poderia ter sido em melhor estilo. De volta a Los Angeles pela primeira vez desde que deixou os Lakers no fim da temporada passada, LeBron James foi um dos destaques da vitória do Philadelphia 76ers sobre o time da casa por…",
+   "link": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/lebron-james-comanda-vitoria-dos-sixers-no-reencontro-com-os-lakers-em-los-angeles.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T01:16:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "027f1a0e70d1cb63",
    "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
@@ -2605,23 +2622,6 @@
     "atletico-mg": "Atlético-MG",
     "cruzeiro": "Cruzeiro",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
