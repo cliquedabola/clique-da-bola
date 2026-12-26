@@ -1,9 +1,72 @@
 {
- "generated_at": "2026-12-26T15:37:13.504475Z",
+ "generated_at": "2026-12-26T15:42:17.551651Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9b7a742ebdb7f82b",
+   "title": "Elton Bassi avalia primeiro teste do Galvez e vê estreia na Copa do Brasil como “uma final”",
+   "summary": "Rio Branco-AC e Galvez iniciam pré-temporada de olho nos confrontos da Copa do Brasil O Galvez segue em ritmo intenso de preparação para a temporada de 2027. Após o empate por 1 a 1 no jogo-treino contra o Rio Branco-AC, na última quinta-feira (24), o técnico…",
+   "link": "https://ge.globo.com/ac/futebol/times/galvez/noticia/2026/12/26/elton-bassi-avalia-primeiro-teste-do-galvez-e-projeta-estreia-na-copa-do-brasil-uma-final.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:38:11Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "galvez",
+    "rio-branco-ac"
+   ],
+   "club_labels": {
+    "galvez": "Galvez",
+    "rio-branco-ac": "Rio Branco-AC"
+   }
+  },
+  {
+   "id": "fc77e07d204e8ef3",
+   "title": "Tem proposta? Arroyo responde sobre futuro no Cruzeiro",
+   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens Antes de embarcar de volta ao Brasil, para se reapresentar ao Cruzeiro, Keny Arroyo concedeu entrevista no Equador. O atacante respondeu se tem propostas para deixar o time de Belo Horizonte. +…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/26/tem-proposta-arroyo-responde-sobre-futuro-no-cruzeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:36:46Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "d6f862edc9d90f01",
+   "title": "Quem vende mais? Sampaio e MAC iniciam venda de ingressos para Samará; veja locais e horários",
+   "summary": "Os torcedores de Sampaio Corrêa e Maranhão Atlético Clube já podem se programar para garantir presença no amistoso entre as equipes, marcado para quarta-feira (30), às 16h, no estádio Nhozinho Santos. Os dois clubes divulgaram os locais e horários de venda…",
+   "link": "https://ge.globo.com/ma/noticia/2026/12/26/quem-vende-mais-sampaio-e-mac-iniciam-venda-de-ingressos-para-samara-veja-locais-e-horarios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-26T15:35:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "sampaio-correa",
+    "maranhao"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "sampaio-correa": "Sampaio Corrêa",
+    "maranhao": "Maranhao"
+   }
+  },
   {
    "id": "d657a19dfee587d8",
    "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
@@ -482,7 +545,7 @@
   {
    "id": "2fd0fcf658c3598f",
    "title": "Athletico tenta a contratação do goleiro Gabriel Batista, do Botafogo",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título Em busca de goleiro no mercado, o Athletico tenta a contratação de Gabriel Batista, do Botafogo. Uma primeira investida do Furacão foi recusada, mas a diretoria rubro-negra ainda não…",
+   "summary": "Defesas de Gabriel Batista no Brasileirão 2026 Em busca de goleiro no mercado, o Athletico tenta a contratação de Gabriel Batista, do Botafogo. Uma primeira investida do Furacão foi recusada, mas a diretoria rubro-negra ainda não abriu mão da negociação.…",
    "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/26/athletico-tenta-a-contratacao-do-goleiro-gabriel-batista-do-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -740,10 +803,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "rio-branco-ac"
+    "rio-branco-ac",
+    "galvez"
    ],
    "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC"
+    "rio-branco-ac": "Rio Branco-AC",
+    "galvez": "Galvez"
    }
   },
   {
@@ -2372,11 +2437,13 @@
    ],
    "clubs": [
     "bahia",
-    "rio-branco-ac"
+    "rio-branco-ac",
+    "galvez"
    ],
    "club_labels": {
     "bahia": "Bahia",
-    "rio-branco-ac": "Rio Branco-AC"
+    "rio-branco-ac": "Rio Branco-AC",
+    "galvez": "Galvez"
    }
   },
   {
@@ -2603,55 +2670,6 @@
    ],
    "club_labels": {
     "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "b57e328824d7de3c",
-   "title": "Ídolo do Cruzeiro, Natal brilhou contra Pelé e hoje é cobrado em mais de R$ 160 mil por dívida em hospital",
-   "summary": "Ex-jogador concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17670493/idolo-cruzeiro-natal-brilhou-contra-pele-hoje-e-cobrado-mais-160-mil-divida-hospital",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:34:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "eb77f22def2b48d1",
-   "title": "Ranking de melhores jogadoras do mundo fica sem Marta e tem melhor brasileira em 45º lugar",
-   "summary": "Quatro brasileiras apareceram no top 100",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17674457/ranking-melhores-jogadoras-mundo-fica-sem-marta-tem-melhor-brasileira-45-lugar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T20:24:36Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "14389b54a43a4103",
-   "title": "Landim revela qual treinador se irritou e quis barrar Filipe Luís no Flamengo: 'Fica querendo ser técnico em campo'",
-   "summary": "Ex-presidente do Flamengo concedeu entrevista exclusiva à ESPN",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17671889/landim-filipe-luis-flamengo-irritou-treinador-barrar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-24T14:38:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
