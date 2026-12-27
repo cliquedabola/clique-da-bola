@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-27T08:02:14.262636Z",
+ "generated_at": "2026-12-27T08:07:26.830863Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1a2738ec97749044",
+   "title": "Qual foi o gol mais bonito do Inter em 2026? Veja os vídeos e vote",
+   "summary": "ge Inter avalia rebaixamento: \"Não conseguiu um elenco à altura do clube\" O ano de 2026 não terminou da melhor forma para o Inter. Mas o ge quer saber: qual foi o gol mais bonito do Inter na temporada? Separamos 15 pinturas dos 78 gols marcados pelo Colorado…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/qual-foi-o-gol-mais-bonito-do-inter-em-2026-veja-os-videos-e-vote.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "ac7a3acfd2562f13",
+   "title": "Qual foi o gol mais bonito do Grêmio em 2026? Veja os vídeos e vote",
+   "summary": "Central do Mercado: Grêmio deve anunciar a contratação de João Klauss em breve O ano de 2025 termina hoje e o ge quer saber: qual foi o gol mais bonito do Grêmio na temporada? Separamos 15 pinturas dos 87 gols marcados pelo Tricolor no ano para você escolher…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/27/qual-foi-o-gol-mais-bonito-do-gremio-em-2026-veja-os-videos-e-vote.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "e6a1421f8c0b7049",
    "title": "Técnico do City cogita barrar Donnarumma: \"Não podemos continuar levando gols bobos\"",
@@ -2645,54 +2681,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "5aa6a954abb0b7af",
-   "title": "Centroavante da MLS reabre disputa pela posição no Grêmio após saída de Carlos Vinicius",
-   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação A chegada de João Klauss no Grêmio reabre a disputa para a posição de centroavante titular, aberta depois da saída do artilheiro Carlos Vinicius para o Vasco. O reforço de 29 anos, por enquanto…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/26/centroavante-da-mls-reabre-disputa-pela-posicao-no-gremio-apos-saida-de-carlos-vinicius.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T08:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "vasco",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "vasco": "Vasco",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "84e71d4664c0e5fe",
-   "title": "Campeão por Aracruz e Vitória-ES, Cal Santos terá primeira experiência como técnico no Vilavelhense",
-   "summary": "Vilavelhense 2 x 1 Sport-ES | Gols | 1ª Fase | Copa Espírito Santo 2026 A temporada de 2027 vai marcar um novo capítulo na trajetória de Cal Santos no futebol. Aos 46 anos, o ex-volante terá a primeira oportunidade como treinador principal de uma equipe…",
-   "link": "https://ge.globo.com/es/futebol/times/vilavelhense/noticia/2026/12/26/campeao-por-aracruz-e-vitoria-es-cal-santos-tera-primeira-experiencia-como-tecnico-no-vilavelhense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:06:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "vitoria",
-    "sport",
-    "vilavelhense",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "vitoria": "Vitória",
-    "sport": "Sport",
-    "vilavelhense": "Vilavelhense",
-    "espirito-santo": "Espirito Santo"
    }
   },
   {
