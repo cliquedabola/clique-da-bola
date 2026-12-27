@@ -65,6 +65,7 @@ _OTHER_SPORTS = (
     "volei", "basquete", "tenis", "formula-1", "formula 1", "f1", "mma",
     "ufc", "boxe", "surf", "skate", "ginastica", "natacao", "atletismo",
     "ciclismo", "golfe", "nba", "nfl", "olimpiadas", "paralimpiadas",
+    "nbb", "futsal", "handebol", "superliga",
 )
 
 def _metropoles(link, title, cats):
@@ -408,6 +409,26 @@ _OTHER_SPORT_TERMS = (
     "esqui", "olimpiadas", "paralimpiadas", "futsal", "handebol",
     "rugby", "beisebol", "hoquei", "motogp", "stock car", "superliga",
     "jungle fight",
+    # basquete: o NBB escapava porque clubes como Cruzeiro/Botafogo
+    # tambem tem time de basquete e contavam como relevancia (27/12/2026)
+    "nbb", "lnb", "wnba", "liga nacional de basquete", "copa super 8",
+    "liga de basquete feminino", "campeonato brasileiro de basquete",
+    "liga nacional de volei", "superliga de volei", "mundial de volei",
+    "liga nacional de futsal", "lnfs", "mundial de futsal",
+    "liga nacional de handebol", "roland garros", "wimbledon",
+    "copa davis", "grand slam",
+    # resumos multiesportivos das editorias regionais do GE
+    "destaques do esporte", "principais destaques do esporte",
+)
+# Segmentos de URL de outros esportes (ex.: ge.globo.com/basquete/nbb/...).
+# Vale mesmo com clube de futebol citado: o portal e so de futebol.
+_OTHER_SPORT_URL = (
+    "/basquete/", "/volei/", "/tenis/", "/formula-1/", "/formula-e/",
+    "/mma/", "/ufc/", "/surf/", "/skate/", "/natacao/", "/atletismo/",
+    "/ciclismo/", "/golfe/", "/futsal/", "/handebol/", "/ginastica/",
+    "/boxe/", "/rugby/", "/olimpiadas/", "/jogos-olimpicos/",
+    "/motogp/", "/stock-car/", "/beisebol/", "/hoquei/", "/judo/",
+    "/triatlo/", "/maratona/", "/esportes-radicais/", "/nba/",
 )
 _FOREIGN_TERMS = (
     "premier league", "la liga", "champions league", "liga dos campeoes",
@@ -731,6 +752,10 @@ def classify(title: str, summary: str, link: str,
 
     hay_all = " ".join(h for h, _ in fields)
     other_sport = any(_phrase_in(t, title_hay) for t in _OTHER_SPORT_TERMS)
+    link_low = (link or "").lower()
+    if "/futebol" not in link_low and any(
+            seg in link_low for seg in _OTHER_SPORT_URL):
+        other_sport = True
     foreign = any(_phrase_in(t, hay_all) for t in _FOREIGN_TERMS)
     br_context = any(_phrase_in(t, hay_all) for t in _BR_CONTEXT_TERMS)
     relevant = bool(categories or clubs or br_context)
