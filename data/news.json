@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-27T21:17:12.854656Z",
+ "generated_at": "2026-12-27T21:22:15.477494Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "031de6d4be45bc67",
+   "title": "Santa Cruz anuncia contratação de zagueiro Ricardo Silva, ex-América-MG",
+   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz anunciou neste domingo mais uma contratação para 2027. Trata-se do zagueiro Ricardo Silva, de 34 anos, e que disputou as últimas cinco temporadas pelo…",
+   "image": "https://s2-ge.glbimg.com/EHo9VXQfTvv3CF2dWKLytlYnYSg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/Y/C/5sAn6HTLqvBwe9r7Qk2Q/53813148949-b910b34be2-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/27/santa-cruz-anuncia-contratacao-de-zagueiro-ricardo-silva-ex-america-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T21:13:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "america-mg",
+    "nautico",
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "america-mg": "América-MG",
+    "nautico": "Náutico",
+    "santa-cruz": "Santa Cruz"
+   }
+  },
   {
    "id": "a5f4e64936616870",
    "title": "Piauiense Valéria se despede do Internacional após título da Copa do Brasil Feminina 2026",
@@ -23,7 +49,7 @@
   {
    "id": "06338da9f469de3f",
    "title": "Léo Ortiz revela empolgação do elenco com chegada de Papa ao Flamengo e projeta início corrido em 2027",
-   "summary": "O zagueiro Léo Ortiz revelou a empolgação do elenco do Flamengo com a chegada de Joaquín Papa ao comando da equipe. O treinador entrou em contato com os jogadores, que demonstraram confiança com o novo comandante para 2027. O defensor participa do Jogo das…",
+   "summary": "Leo Ortiz revela conversa com Joaquín Papa e fala da emoção de encontro com Zico O zagueiro Léo Ortiz revelou a empolgação do elenco do Flamengo com a chegada de Joaquín Papa ao comando da equipe. O treinador entrou em contato com os jogadores, que…",
    "image": "https://s2-ge.glbimg.com/53BM77zGNm8jmr2Bh0AOcdupNa0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/P/ErI16kT0yL2brK1Z5ihA/agif26102302080149.jpg",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/leo-ortiz-revela-empolgacao-do-elenco-com-chegada-de-papa-ao-flamengo-e-projeta-inicio-corrido-em-2027.ghtml",
    "source": "GE (Globo Esporte)",
@@ -34,12 +60,10 @@
     "mercado"
    ],
    "clubs": [
-    "flamengo",
-    "confianca"
+    "flamengo"
    ],
    "club_labels": {
-    "flamengo": "Flamengo",
-    "confianca": "Confiança"
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -2891,24 +2915,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "68d4b045c8cf6f67",
-   "title": "Alliance já investiu cerca de R$ 1,2 milhão no Comercial antes de criação da SAF",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial Antes mesmo da oficialização da Sociedade Anônima do Futebol (SAF), a Alliance Football já desembolsou entre R$ 1,1 milhão e R$ 1,2 milhão no projeto que envolve o Comercial. A informação é de Caian…",
-   "image": "https://s2-ge.glbimg.com/gxQnU_d507_4Xjd7s7NJfiOhm4w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/2/dQk4vBSq2YEkYI2fMtmQ/whatsapp-image-2026-10-29-at-18.56.10.jpeg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/26/alliance-ja-investiu-cerca-de-r-12-milhao-no-comercial-antes-de-criacao-da-saf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:03:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
    }
   },
   {
