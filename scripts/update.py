@@ -1214,7 +1214,16 @@ def main() -> int:
             statuses.append(entry)
             continue
         try:
-            body, http_status = fetch(source["url"],
+            fetch_url = source["url"]
+            if source["id"] == "espn":
+                # A ESPN Brasil responde 200 com corpo vazio de forma
+                # intermitente para o GitHub Actions (27/12/2026: ok em
+                # algumas coletas, vazio na maioria), embora o feed abra
+                # no navegador. O parametro anti-cache muda a chave de
+                # cache do CDN e forca uma resposta nova do feed; a URL
+                # canonica continua sendo a registrada no status.
+                fetch_url += f"?cb={int(now.timestamp())}"
+            body, http_status = fetch(fetch_url,
                                       "application/rss+xml, application/xml, text/xml")
             items = parse_feed(body, source, registry)
             fresh.extend(items)
