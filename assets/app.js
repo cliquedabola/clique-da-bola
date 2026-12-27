@@ -214,7 +214,7 @@ function renderMatches(data) {
     `${data.note || ""} Última coleta: ${fmtDate(data.generated_at)} (Brasília). Fonte: ${data.source || "TheSportsDB"}.`;
 }
 
-const QUIZ_URL = "https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY";
+const QUIZ_URL = "quiz.html";
 function renderMenu() {
   const list = $("#menu-list");
   list.innerHTML = MODULES.map(([id, label]) => {
