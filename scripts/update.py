@@ -1264,19 +1264,42 @@ def main() -> int:
         statuses.append(entry)
 
     # imagens: reaproveita a ja conhecida da coleta anterior (cache pelo
-    # link) e, para as novas sem imagem no feed, busca o og:image da
-    # materia, com teto por rodada para nao pesar nas fontes. O que
-    # ficar sem imagem nesta rodada tenta de novo na proxima.
+    # link) e, para as sem imagem no feed, busca o og:image da materia,
+    # com teto por rodada para nao pesar nas fontes. Tentativa que falha
+    # fica registrada (og_tried_at) e so repete depois de 12h, para nao
+    # gastar o teto toda rodada nas mesmas materias sem og:image.
     prev_images = {canonical_link(i["link"]): i["image"]
                    for i in prev_items if i.get("image") and i.get("link")}
-    og_budget = 30
+    prev_tried = {canonical_link(i["link"]): i["og_tried_at"]
+                  for i in prev_items if i.get("og_tried_at") and i.get("link")}
+    og_budget = 40
+
+    def og_due(item) -> bool:
+        tried = item.get("og_tried_at", "")
+        if not tried:
+            return True
+        try:
+            when = datetime.fromisoformat(tried.replace("Z", "+00:00"))
+        except Exception:
+            return True
+        return now - when > timedelta(hours=12)
+
+    def try_og(item) -> None:
+        nonlocal og_budget
+        if item.get("image") or og_budget <= 0 or not og_due(item):
+            return
+        og_budget -= 1
+        item["og_tried_at"] = now.isoformat().replace("+00:00", "Z")
+        item["image"] = fetch_og_image(item["link"])
+
     for item in sorted(fresh, key=lambda i: i["published_at"], reverse=True):
         if item.get("image"):
             continue
-        item["image"] = prev_images.get(canonical_link(item["link"]), "")
-        if not item["image"] and og_budget > 0:
-            og_budget -= 1
-            item["image"] = fetch_og_image(item["link"])
+        key = canonical_link(item["link"])
+        item["image"] = prev_images.get(key, "")
+        if not item["image"] and prev_tried.get(key):
+            item["og_tried_at"] = prev_tried[key]
+        try_og(item)
 
     # merge: novas primeiro; antigas preservam fontes que falharam
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
@@ -1323,6 +1346,13 @@ def main() -> int:
         if len(merged) >= MAX_NEWS:
             break
     merged.sort(key=lambda i: i["published_at"], reverse=True)
+    # noticias preservadas de coletas anteriores (ja fora do feed) tambem
+    # ganham a busca de og:image, com o teto que sobrou da rodada: sem
+    # isso, item antigo sem foto ficava sem foto para sempre.
+    for item in merged:
+        if og_budget <= 0:
+            break
+        try_og(item)
 
     if merged:
         save_json(DATA / "news.json", {
