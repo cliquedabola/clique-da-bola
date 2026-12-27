@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:42:14.968582Z",
+ "generated_at": "2026-12-27T05:47:23.074770Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -92,6 +92,29 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "40ff7d1b5423b00e",
+   "title": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
+   "summary": "Jogador de 26 anos está com pouco espaço no Vasco",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T01:41:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians",
+    "sao-paulo",
+    "vasco",
+    "fortaleza"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco",
+    "fortaleza": "Fortaleza"
    }
   },
   {
@@ -2692,28 +2715,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "6619e7ffc88d7c36",
-   "title": "São Paulo empresta lateral a novidade do Brasileirão",
-   "summary": "São Paulo emprestou o lateral-direito Mailton ao Vila Nova-GO, que volta a jogar a Série A depois de 41 anos em 2027",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17674348/sao-paulo-empresta-lateral-mailton-ao-vila-nova-em-meio-a-busca-por-reforcos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a",
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vila-nova"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vila-nova": "Vila Nova"
    }
   },
   {
