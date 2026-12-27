@@ -1,43 +1,9 @@
 {
- "generated_at": "2026-12-27T16:47:13.271577Z",
+ "generated_at": "2026-12-27T16:52:31.243836Z",
  "timezone": "America/Sao_Paulo",
  "count": 147,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "dfa6ce7dbc3696d0",
-   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T16:56:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T16:42:27.377547Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
   {
    "id": "11ecd1acfe3bbdee",
    "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
@@ -46,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17680070/sao-paulo-chega-acordo-vasco-acerta-contratacao-adson-ex-corinthians",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-27T16:42:27.377072Z",
+   "published_at": "2026-12-27T17:01:24Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -60,6 +26,40 @@
     "corinthians": "Corinthians",
     "sao-paulo": "São Paulo",
     "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T17:01:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "dfa6ce7dbc3696d0",
+   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:52:31.463920Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
    }
   },
   {
@@ -380,7 +380,9 @@
    "club_labels": {
     "corinthians": "Corinthians",
     "sao-paulo": "São Paulo"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0525%2Fr858872_1296x729_16%2D9.jpg"
   },
   {
    "id": "8e85caf1c0d6f978",
@@ -1331,7 +1333,9 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": ""
   },
   {
    "id": "06dd849651aa7918",
@@ -1400,7 +1404,9 @@
     "sao-paulo": "São Paulo",
     "vasco": "Vasco",
     "fortaleza": "Fortaleza"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1221%2Fr1762853_1296x729_16%2D9.jpg"
   },
   {
    "id": "e2e100f9bb90ab55",
@@ -1417,7 +1423,9 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764464_1296x729_16%2D9.jpg"
   },
   {
    "id": "01e0066145208dc3",
@@ -1510,7 +1518,9 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": ""
   },
   {
    "id": "d817b85feb3bce35",
@@ -1529,7 +1539,9 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ibrahima-dione-e1798322500601.jpg?w=1200&h=630&crop=1"
   },
   {
    "id": "1815aec77d767264",
@@ -1546,7 +1558,9 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": ""
   },
   {
    "id": "b53e7c84d9563731",
@@ -1721,7 +1735,9 @@
     "atletico-mg": "Atlético-MG",
     "botafogo": "Botafogo",
     "vasco": "Vasco"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/chapecoense-vasco-e1794699089369.jpeg?w=1024&h=576&crop=1"
   },
   {
    "id": "0330959573c1e518",
@@ -1794,7 +1810,9 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": ""
   },
   {
    "id": "a857ab0835c7e849",
@@ -1811,7 +1829,9 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/11/arroyo-e1763949201403.jpg?w=1200&h=630&crop=1"
   },
   {
    "id": "793f61b368e29ab4",
@@ -1852,7 +1872,9 @@
    ],
    "club_labels": {
     "gremio": "Grêmio"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/55582513767_33c3b9f984_o-e1798316069404.jpg?w=1200&h=630&crop=1"
   },
   {
    "id": "1afc18d402cbb6d6",
@@ -2201,7 +2223,9 @@
    "club_labels": {
     "gremio": "Grêmio",
     "uberlandia": "Uberlandia"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:52:31.243836Z",
+   "image": "https://s2-ge.glbimg.com/egfbEqEkXOUWakQptiLN5ibNFt4=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/G/x143EeRKqgeUhC9MhLjg/untitled-design-2-.jpg"
   },
   {
    "id": "8ba99acbc0cab0ed",
