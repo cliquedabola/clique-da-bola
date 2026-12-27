@@ -1,13 +1,69 @@
 {
- "generated_at": "2026-12-27T19:47:18.209393Z",
+ "generated_at": "2026-12-27T19:52:15.434695Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "c05ae2f910cb45ef",
+   "title": "Futura SAF do Comercial projeta clube com estrutura de Série C do Brasileiro",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O empresário Caian Oliveira, um dos sócios da Alliance Football, afirmou que o primeiro objetivo do projeto da SAF é transformar o Comercial em um clube com estrutura para alcançar a Série C do…",
+   "image": "https://s2-ge.glbimg.com/Ip8VEbGeIqvD_SfC5aqVXYQxk84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/w/vDMXAkTpAwFtcSjKrxcA/whatsapp-image-2026-07-21-at-13.08.10-1-.jpeg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/27/futura-saf-do-comercial-projeta-clube-com-estrutura-de-serie-c-do-brasileiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:46:20Z",
+   "module": "brasileirao-c",
+   "categories": [
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
+  {
+   "id": "60a59e9a639668b0",
+   "title": "Afastado por problemas pessoais, zagueiro do Atlético-MG comenta futuro",
+   "summary": "Amigo oculto do GE: Ana Patrícia tira o Galo Doido, mascote do Atlético, que tira Maurício O zagueiro Lyanco comentou o futuro no Atlético-MG. Na reta final da temporada 2026, o defensor de 29 anos ficou afastado dos gramados por problemas pessoais. Lyanco…",
+   "image": "https://s2-ge.glbimg.com/glLjLw5xvV2sbGBQ5fbr8x2Mc5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/H/AAfAz1TdKWIJnA2FJQFw/55680758379-e5d1461f60-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/afastado-por-problemas-pessoais-zagueiro-do-atletico-mg-comenta-futuro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:45:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "682d6b3ac37824a9",
+   "title": "Luciano Lessa analisa pré-temporada do CSA e projeta evolução do elenco",
+   "summary": "Luciano Lessa avalia pré-temporada do CSA O CSA disputa no próximo dia 30 o último amistoso previsto da pré-temporada, em São Luís do Quitunde, contra o América de Propriá-SE. Falcon desiste, e CSA informa novo adversário para último amistoso da pré-temporada…",
+   "image": "https://s2-ge.glbimg.com/ekHDJGSV7N8VfnBIxov9_nbKLrs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/U/MENEKzT8KCiVlyWXALRg/captura-de-tela-2026-12-27-162246.png",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/27/luciano-lessa-analisa-pre-temporada-do-csa-e-projeta-evolucao-do-elenco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:42:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
    "id": "8ad35525d791d131",
    "title": "Cristian revela conversas para trabalhar na base do Corinthians: \"Este convite não posso falar não\"",
-   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter tido conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do…",
+   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do clube e…",
    "image": "https://s2-ge.glbimg.com/8ze6ut7_Nfp5F83ZDjWISfa423c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/g/qteXn7T8qvopupjOyTCA/image00017.jpeg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/cristian-revela-conversas-para-trabalhar-na-base-do-corinthians-este-convite-nao-posso-falar-nao.ghtml",
    "source": "GE (Globo Esporte)",
@@ -144,7 +200,7 @@
   },
   {
    "id": "0771a60e3448b73c",
-   "title": "Atlético-AC e Galvez empataram em amistoso de pré-temporada no Florestinha",
+   "title": "Atlético-AC e Galvez empatam em amistoso de pré-temporada no Florestinha",
    "summary": "Atlético-AC e Galvez empataram por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson Paranã abriu o placar para o Galo Carijó e o meia-atacante Marcelinho Jr. deixou tudo igual. Atlético-AC x…",
    "image": "https://s2-ge.glbimg.com/l5CnZQoqj57HJzg1Y2icTWI-WVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/Q/VavgbPTkStUuA883X2pg/fut-835-de-1664-.jpg.jpeg",
    "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/27/atletico-ac-e-galvez-empataram-em-amistoso-de-pre-temporada-no-florestinha.ghtml",
@@ -2836,73 +2892,6 @@
    },
    "og_tried_at": "2026-12-27T16:57:15.400834Z",
    "image": "https://s2-ge.glbimg.com/qkF4HIcpWTb-kWfrNK2Dfoe_FnU=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/X/KyuR2vREWcNLZ1Bqir7Q/55715179812-45579f9b8e-k.jpg"
-  },
-  {
-   "id": "2f6f46171204bfcb",
-   "title": "CRB apresenta técnico Luizinho Lopes e anuncia mais três reforços",
-   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B O sábado foi movimentado no CRB. O clube apresentou oficialmente o técnico Luizinho Lopes e anunciou a contratação do meia Robert, ex-Chapecoense, Athletic e Atlético-MG, do zagueiro Abner, do…",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/26/crb-apresenta-tecnico-luizinho-lopes-e-anuncia-mais-dois-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T17:50:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "chapecoense",
-    "crb"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "chapecoense": "Chapecoense",
-    "crb": "CRB"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/vJ5mLT9XOdLTGnlIGFxRaLBMdtw=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/7/8BKZQ6TtWAsDdQvssBOg/55727822152-31c2b6b246-k.jpg"
-  },
-  {
-   "id": "ff65288786f906c3",
-   "title": "Tottenham vence Bournemouth no Boxing Day e interrompe sequência negativa na Premier League",
-   "summary": "Spurs garantem vitória por 1 a 0 na 17ª rodada com gol de James Maddison e chegam a 23 pontos; equipe não vencia há cinco rodadas na competição",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/tottenham-vence-bournemouth-no-boxing-day-e-interrompe-sequencia-negativa-na-premier-league/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T17:44:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/James-Maddison-tottenham-e1798306898199.webp?w=1200&h=630&crop=1"
-  },
-  {
-   "id": "2c9960948c31ee1f",
-   "title": "Atacante Nicolas se despede do Criciúma e encaminha acerto com o Avaí",
-   "summary": "Avaí apresenta os primeiros reforços para 2027 O atacante Nicolas, que encerrou o vínculo e se despediu do Criciúma, tem negociações avançadas com o Avaí. O jogador de 37 anos chegou ao Tigre em 2025 e foi um dos artilheiros da equipe desde então. Conforme…",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/26/atacante-nicolas-se-despede-do-criciuma-e-negocia-com-o-avai.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T17:14:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "criciuma",
-    "avai"
-   ],
-   "club_labels": {
-    "criciuma": "Criciúma",
-    "avai": "Avaí"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/3K-NjXLiHHmjqi62tqguHxr-aII=/3120x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/2/2vYdQrTO6fW7bnVxeHMg/2700-20517.jpg"
   },
   {
    "id": "be503741cec34aaf",
