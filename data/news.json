@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-27T10:02:21.559484Z",
+ "generated_at": "2026-12-27T10:07:13.915229Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "839ae7e29e5b3471",
+   "title": "Retrospectiva 2026: recuperação e frustração deixam sensação de \"poderia mais\" no Manauara",
+   "summary": "Manauara inicia planejamento para 2027 O Manauara encerra 2026 com uma temporada de altos e baixos. Entre a recuperação no Campeonato Amazonense, a campanha histórica na Copa do Brasil e a boa trajetória na primeira fase da Série D, o Robô viveu momentos de…",
+   "link": "https://ge.globo.com/am/futebol/times/manauara/noticia/2026/12/27/retrospectiva-2026-recuperacao-e-frustracao-deixam-sensacao-de-poderia-mais-no-manauara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T10:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "manauara",
+    "altos"
+   ],
+   "club_labels": {
+    "manauara": "Manauara",
+    "altos": "Altos"
+   }
+  },
   {
    "id": "1a2738ec97749044",
    "title": "Qual foi o gol mais bonito do Inter em 2026? Veja os vídeos e vote",
@@ -2662,25 +2681,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "2cf3978d962883ce",
-   "title": "Inter aposta em reforços conhecidos de Jair Ventura e executivo para 2027",
-   "summary": "Exclusivo no GE: Jair Ventura fala sobre os planos para o Inter O Inter aposta em jogadores conhecidos da nova comissão técnica e da direção de futebol para montar o elenco de 2027. As contratações encaminhadas têm um ponto em comum: a maioria dos atletas…",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/26/inter-aposta-em-reforcos-conhecidos-de-jair-ventura-e-executivo-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T08:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
    }
   },
   {
