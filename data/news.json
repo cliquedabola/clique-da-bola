@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-27T18:42:16.233615Z",
+ "generated_at": "2026-12-27T18:47:13.367619Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8fde502e7c5f2e26",
+   "title": "De volta ao Paysandu, Alex Silva cita amadurecimento e avisa sobre estreia: \"Pronto desde que nasci",
+   "summary": "Após três dias de folga, Paysandu se reapresenta neste sábado (26) na Curuzu Após a pausa para os atletas aproveitarem o Natal em família, o Paysandu retornou os treinamentos visando o inicio do Campeonato Paraense. Em nova passagem pelo clube bicolor, o…",
+   "image": "https://s2-ge.glbimg.com/Z7JYQLbbD82UhDZGa_0S53GtG58=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/6/TemSIfT6iaNIghRr0OVQ/55699895345-f1bd849124-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/27/de-volta-ao-paysandu-alex-silva-cita-amadurecimento-e-avisa-sobre-estreia-pronto-desde-que-nasci.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T18:40:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
   {
    "id": "184a390f45ef2bc5",
    "title": "Atleta brasileira presa na Rússia volta ao Brasil depois de acordo que extraditou cidadão russo",
@@ -2879,29 +2897,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/Tadeu-goleiro-do-Goias-e1778677673415.webp?w=660&h=372&crop=1"
-  },
-  {
-   "id": "9b7a742ebdb7f82b",
-   "title": "Elton Bassi avalia primeiro teste do Galvez e vê estreia na Copa do Brasil como “uma final”",
-   "summary": "Rio Branco-AC e Galvez iniciam pré-temporada de olho nos confrontos da Copa do Brasil O Galvez segue em ritmo intenso de preparação para a temporada de 2027. Após o empate por 1 a 1 no jogo-treino contra o Rio Branco-AC, na última quinta-feira (24), o técnico…",
-   "link": "https://ge.globo.com/ac/futebol/times/galvez/noticia/2026/12/26/elton-bassi-avalia-primeiro-teste-do-galvez-e-projeta-estreia-na-copa-do-brasil-uma-final.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T15:38:11Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "galvez",
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "galvez": "Galvez",
-    "rio-branco-ac": "Rio Branco-AC"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/2ASSjNYL5o2LHIv1OdOYk6Buz7w=/2784x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/l/G3A8ihToCzUDuZLZdlAg/7274.jpg"
   },
   {
    "id": "be503741cec34aaf",
