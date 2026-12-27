@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-27T22:07:15.215833Z",
+ "generated_at": "2026-12-27T22:12:14.438441Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1088456d0d6b9550",
+   "title": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
+   "summary": "Central do Mercado: São Paulo e Santos tentam contratações para 2027 Passado o recesso do Natal, o Resumo da Central está de volta trazendo o apanhado do que movimentou o mercado da bola no futebol brasileiro nos últimos dias. E teve muita coisa! +Confira o…",
+   "image": "https://s2-ge.glbimg.com/neQ6yNYxMeiNiNpiCFnXcMi5O5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/v/3gDWcFRWCOIhOkwCZaaA/afp-20261014-d37r7wd-v1-midres-fblsudamericanabocavasco.jpg",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:03:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "santos",
+    "central"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "central": "Central"
+   }
+  },
   {
    "id": "720f8470abe18187",
    "title": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca longevidade do técnico",
@@ -2895,28 +2919,6 @@
     "gremio": "Grêmio",
     "ceara": "Ceará",
     "central": "Central"
-   }
-  },
-  {
-   "id": "e028b7f29b9c812a",
-   "title": "Botafogo fecha a contratação de Jair, do Vasco",
-   "summary": "Aos 17 min do 1º tempo - gol de dentro da área de Jair do Vasco contra o Botafogo O Botafogo fechou, na tarde deste sábado, a contratação do volante Jair, que atuou pelo Vasco nos últimos quatro anos. O volante de 32 anos assinou um contrato válido por duas…",
-   "image": "https://s2-ge.glbimg.com/nXABpPNXxRdKpeaqBcgNsFIMpGw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/V/y3PqcFSkAxL5DzcBQBMg/dur-6257.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/botafogo-fecha-a-contratacao-de-jair-do-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:24:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
