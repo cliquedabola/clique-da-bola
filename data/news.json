@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-27T19:37:16.825407Z",
+ "generated_at": "2026-12-27T19:42:15.512793Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8ad35525d791d131",
+   "title": "Cristian revela conversas para trabalhar na base do Corinthians: \"Este convite não posso falar não\"",
+   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter tido conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do…",
+   "image": "https://s2-ge.glbimg.com/8ze6ut7_Nfp5F83ZDjWISfa423c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/g/qteXn7T8qvopupjOyTCA/image00017.jpeg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/cristian-revela-conversas-para-trabalhar-na-base-do-corinthians-este-convite-nao-posso-falar-nao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:40:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "20b9e39c7fed84db",
+   "title": "Zico explica polêmica com show da Xuxa no Maracanã e volta a criticar consórcio: \"Insensibilidade\"",
+   "summary": "Zico, sobre polêmica com a Xuxa: \"Foi brincadeira. Não fiquei chateado com ela\" Ídolo do Flamengo, Zico voltou a falar sobre a situação do veto do Maracanã ao Jogo das Estrelas, que está sendo realizado neste domingo, no Pacaembu. O ex-camisa 10 explicou a…",
+   "image": "https://s2-ge.glbimg.com/GXjBsjhrkXil0wb_Gb7ZgxYYheo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/6/nOV9dHRmGkUNthold6nA/rib7742.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/zico-explica-polemica-com-show-da-xuxa-no-maracana-e-volta-a-criticar-consorcio-insensibilidade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:40:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "6e4c51bc5b252c18",
+   "title": "Mirassol se reapresenta para a temporada de 2027",
+   "summary": "Trocas entre Mirassol e Novorizontino geram polêmica, mas são comuns na região O Mirassol se reapresentou neste domingo para iniciar a preparação para a temporada de 2027. Este foi o primeiro trabalho oficial com o técnico Mozart, que retornou ao clube para a…",
+   "image": "https://s2-ge.glbimg.com/CkGYTFXKmiZp5z_AtzKNY8QnsRU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/P/Nr28X7SqmRf8tv5e5PIg/966497325-1657713376385713-7134360039143700114-n.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/mirassol-se-reapresenta-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:36:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "novorizontino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino",
+    "mirassol": "Mirassol"
+   }
+  },
   {
    "id": "1ddc7cf5c854d98c",
    "title": "Bahia anuncia espanhol do Grupo City como novo diretor de futebol",
@@ -2847,65 +2903,6 @@
    },
    "og_tried_at": "2026-12-27T16:57:15.400834Z",
    "image": "https://s2-ge.glbimg.com/3K-NjXLiHHmjqi62tqguHxr-aII=/3120x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/2/2vYdQrTO6fW7bnVxeHMg/2700-20517.jpg"
-  },
-  {
-   "id": "a75771f39620480f",
-   "title": "Conheça os membros da comissão técnica de Pezzolano no Botafogo",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes Paulo Pezzolano chega ao Botafogo acompanhado de três novos profissionais na comissão técnica. Além dos membros fixos do corpo técnico, o uruguaio trará um auxiliar técnico…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/conheca-os-membros-da-comissao-tecnica-de-pezzolano-no-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T17:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/Z0C6OkBSWqLwYIhwwZZQwbR05Fw=/6000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/Q/N8NNQLStSWjBWdXi0JcQ/agif26091217431739.jpg"
-  },
-  {
-   "id": "d3fe504521d3c69b",
-   "title": "Fica? Os bastidores de como foi reunião entre Lucas Moura e São Paulo no Natal",
-   "summary": "Futuro de Lucas Moura no São Paulo ainda está em aberto, mas ganhou novos capítulos",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17677763/fica-bastidores-como-foi-reuniao-entre-lucas-moura-sao-paulo-natal",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T16:48:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": ""
-  },
-  {
-   "id": "f60dc6cfa1ce16c8",
-   "title": "Justiça suspende restrições, CBF nega volta ao associativo e Amazonas segue com 17 transfer bans; entenda",
-   "summary": "Temporada 2027: Aderbal Lana é a solução do Amazonas para o Barezão O Amazonas FC, representado pelos advogados Lucas Martins Guedes, Yanna Corrêa e Gabriel Bastos de Castro, conseguiu uma decisão favorável na Justiça do Trabalho em um processo envolvendo uma…",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/26/justica-suspende-restricoes-cbf-nega-volta-ao-associativo-e-amazonas-segue-com-17-transfer-bans-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T16:46:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "amazonas"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/K_cFNub-9TW3kM_26Pxmh_qCYV0=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/K/h3u52CQ0KnQpU754MnjQ/gemini-generated-image-16c99eaf804659bb.jpeg"
   },
   {
    "id": "be503741cec34aaf",
