@@ -1,9 +1,22 @@
 {
- "generated_at": "2026-12-27T15:37:13.691320Z",
+ "generated_at": "2026-12-27T15:42:14.599641Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "68f2c893b56fed72",
+   "title": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
+   "summary": "Cafu ficou conhecido na Itália como \"Il Pendolino\", ou Trem Expresso, em referência às arrancadas rápidas e implacáveis que marcaram sua carreira. Leia mais (12/27/2026 - 12h37)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/por-que-jogadores-brasileiros-estao-abandonando-a-arte-dos-apelidos-no-futebol.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-27T15:37:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "ff8b9b820caa0fa8",
    "title": "Atlético de Santa Rita anuncia Wesley Gonçalves como técnico para o Paraibano 2027",
@@ -2675,23 +2688,6 @@
    ],
    "club_labels": {
     "nacional-de-patos": "Nacional de Patos"
-   }
-  },
-  {
-   "id": "7a83b262516b56bf",
-   "title": "Curtinha: Independência unifica elenco neste sábado e faz primeiro treino coletivo em Rio Branco",
-   "summary": "O Independência unifica seu elenco neste sábado (26) para dar início aos treinamentos conjuntos da pré-temporada 2027. O primeiro trabalho coletivo do Tricolor de Aço sob comando unificado será realizado a partir das 16h30, no CT Marinho Monte, localizado no…",
-   "link": "https://ge.globo.com/ac/futebol/times/independencia/noticia/2026/12/26/curtinha-independencia-unifica-elenco-neste-sabado-e-faz-primeiro-treino-coletivo-em-rio-branco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:35:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "independencia"
-   ],
-   "club_labels": {
-    "independencia": "Independencia"
    }
   },
   {
