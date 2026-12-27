@@ -1,9 +1,50 @@
 {
- "generated_at": "2026-12-27T11:02:16.907129Z",
+ "generated_at": "2026-12-27T11:07:14.162027Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6630fea0f5021b45",
+   "title": "Edmundo, Bolasie, Loco Abreu e mais: as históricas transferências inesperadas do futebol catarinense",
+   "summary": "Kleberson é o novo treinador do Figueirense Não é de hoje que o futebol catarinense protagoniza movimentações inusitadas e surpreendentes no mercado da bola. A transferência impactante mais recente foi a do técnico Kleberson, pentacampeão mundial como jogador…",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/27/edmundo-bolasie-loco-abreu-e-mais-as-historicas-transferencias-inesperadas-do-futebol-catarinense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "figueirense"
+   ],
+   "club_labels": {
+    "figueirense": "Figueirense"
+   }
+  },
+  {
+   "id": "dda6e3c43ae728ec",
+   "title": "Athletico anuncia a contratação de Luan Cândido como primeiro reforço para 2027",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico anunciou a contratação de Luan Cândido como primeiro reforço para 2027. O defensor atuou pelo Vitória em 2026 e assinou vínculo com o Furacão por duas temporadas. Athletico…",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/27/athletico-anuncia-a-contratacao-de-luan-candido-como-primeiro-reforco-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T10:58:38Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "athletico-pr",
+    "vitoria"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "f5cf33c00263dba9",
    "title": "Coritiba rejeita oferta do Santos, aumenta pedida por Jacy e busca renovação",
@@ -2643,46 +2684,6 @@
    ],
    "club_labels": {
     "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "b3d1ac0fceca9af5",
-   "title": "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará",
-   "summary": "Noroeste anuncia retorno do atacante Fabrício Daniel para o Paulistão 2027 O Noroeste anunciou a contratação do lateral-esquerdo Eric Melo nesta sexta-feira de Natal. O jogador, que também pode atuar como volante, defendeu o Ceará e o Cuiabá nesta temporada.…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/26/noroeste-anuncia-a-contratacao-do-lateral-eric-melo-ex-cuiaba-e-ceara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T08:02:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ceara",
-    "cuiaba",
-    "noroeste"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "cuiaba": "Cuiabá",
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "80e4e1f1e057c0d4",
-   "title": "À CNN, Guto Ferreira revela “segredo” para acesso do Vila Nova após 41 anos",
-   "summary": "Ao CNN Esportes S/A deste domingo (27), técnico que encerrou jejum do clube goiano detalhou o trabalho realizado durante a campanha na Série B",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/a-cnn-guto-ferreira-revela-segredo-para-acesso-do-vila-nova-apos-41-anos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T08:00:57Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vila-nova"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova"
    }
   },
   {
