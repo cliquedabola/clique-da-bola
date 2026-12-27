@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-27T16:02:15.348554Z",
+ "generated_at": "2026-12-27T16:07:14.369320Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ec33f260cf1bcf01",
+   "title": "Ancelotti em home office, bem longe do Brasil",
+   "summary": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-27T16:01:00Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "727f9e4800de817b",
    "title": "Luminense anuncia contratação do meia Willyam Bolinha para o Campeonato Maranhense de 2027",
@@ -2673,25 +2688,6 @@
     "ceara": "Ceará",
     "flamengo-pi": "Flamengo-PI",
     "parana-clube": "Parana Clube"
-   }
-  },
-  {
-   "id": "2de4ec8311e678b4",
-   "title": "Reforço do Botafogo desembarca no Rio e assina por quatro temporadas",
-   "summary": "Mateo Peralta, meia de 20 anos, chegou ao Rio no Natal e terá vínculo com o Alvinegro até 2030; ex-Danúbio tem 100 jogos e 11 gols na carreira",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/reforco-do-botafogo-desembarca-e-assina-com-o-clube-por-quatro-temporadas/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:16:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
