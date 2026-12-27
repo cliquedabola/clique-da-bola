@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T17:57:16.485942Z",
+ "generated_at": "2026-12-27T18:02:15.005279Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "94ba7a3a63b739f4",
+   "title": "Torcida do Fluminense escolhe permanência de Martinelli como melhor \"presente de Natal\" para 2027",
+   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras Se fosse possível escolher um presente de Natal, a torcida do Fluminense já tem seu preferido: a permanência de Martinelli. O volante tricolor é um dos principais ativos do clube e…",
+   "image": "https://s2-ge.glbimg.com/NdR0FZ1d390kCO9UCzwRqP0_Siw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/G/r/DrY5B9QcACpEH9FzAAXA/54970083239-ff2f2cf2d6-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/torcida-do-fluminense-escolhe-permanencia-de-martinelli-como-melhor-presente-de-natal-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:56:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "fluminense"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "2bb085e5ef96430b",
    "title": "Marroquim comenta mudança de perfil nas novas contratações do CRB: \"Tem que se reinventar\"",
@@ -2892,25 +2912,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://s2-ge.glbimg.com/YTkfKaOqhZGJPoJ7rQ0pvHiRPW4=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/t/2vle8CRwWE1c7ppmuZUQ/20261226-123307.jpg.jpeg"
-  },
-  {
-   "id": "426d38f4000b8ef6",
-   "title": "Sport chega a acordo com Fernando Sobral para redução salarial em 2027",
-   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport chegou a um acordo com o volante Fernando Sobral para a redução salarial do jogador para a temporada de 2027. O ge apurou que o atleta, que recebia cerca de R$ 300 mil mensais, aceitou uma…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/26/sport-chega-a-acordo-com-fernando-sobral-para-reducao-salarial-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T15:28:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/6WsPe8lEuygsIb7QhJyUIy3UQoM=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/H/K8fCBsR16bEu2IFRo2cQ/55603948688-ee2ada5f7d-k.jpg"
   },
   {
    "id": "be503741cec34aaf",
