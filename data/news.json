@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T16:57:15.400834Z",
+ "generated_at": "2026-12-27T17:02:18.260622Z",
  "timezone": "America/Sao_Paulo",
- "count": 148,
+ "count": 147,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2533,7 +2533,9 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/qyr7Aebm5BxlfVVCziPsE4x2Ptc=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/43/88/15358843"
   },
   {
    "id": "e1f54fea6ea16cb7",
@@ -2550,7 +2552,9 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/jherQxVHCRvMv07gAiPRuSZSjgY=/3912x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/p/IJtXvAQeejO8QZDd6tPQ/rib5352.jpg"
   },
   {
    "id": "b4c6fb9dcd9eebd7",
@@ -2572,7 +2576,9 @@
    "club_labels": {
     "coritiba": "Coritiba",
     "avai": "Avaí"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/fx_TA_auZKOf8_4wjG8Ed_FqOKw=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/3/auS6beRJKzLA51k45MZw/coxa-jp-pacheco-5-2-1-.jpg"
   },
   {
    "id": "a249de4ea49f14fa",
@@ -2593,7 +2599,9 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/FdbMCgqiwA-UPfMlyUFV99ga7OE=/3000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/T/UPaTGzSnyA8lo6EEfscA/agif26030122330997.jpg"
   },
   {
    "id": "007b75f76156e83d",
@@ -2610,7 +2618,9 @@
    ],
    "club_labels": {
     "goias": "Goiás"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/Tadeu-goleiro-do-Goias-e1778677673415.webp?w=660&h=372&crop=1"
   },
   {
    "id": "9b7a742ebdb7f82b",
@@ -2631,7 +2641,9 @@
    "club_labels": {
     "galvez": "Galvez",
     "rio-branco-ac": "Rio Branco-AC"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/2ASSjNYL5o2LHIv1OdOYk6Buz7w=/2784x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/l/G3A8ihToCzUDuZLZdlAg/7274.jpg"
   },
   {
    "id": "fc77e07d204e8ef3",
@@ -2650,7 +2662,9 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/oadHkmhWRhJwpHqfUVh2lvh0UOI=/2738x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/sgjvxkRCC3mIBZsN8mmQ/agif26102919505222.jpg"
   },
   {
    "id": "d6f862edc9d90f01",
@@ -2673,7 +2687,9 @@
     "santos": "Santos",
     "sampaio-correa": "Sampaio Corrêa",
     "maranhao": "Maranhao"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/YTkfKaOqhZGJPoJ7rQ0pvHiRPW4=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/t/2vle8CRwWE1c7ppmuZUQ/20261226-123307.jpg.jpeg"
   },
   {
    "id": "426d38f4000b8ef6",
@@ -2690,7 +2706,9 @@
    ],
    "club_labels": {
     "sport": "Sport"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/6WsPe8lEuygsIb7QhJyUIy3UQoM=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/H/K8fCBsR16bEu2IFRo2cQ/55603948688-ee2ada5f7d-k.jpg"
   },
   {
    "id": "c678cd1982e4dbff",
@@ -2711,7 +2729,9 @@
     "botafogo": "Botafogo",
     "botafogo-pb": "Botafogo-PB",
     "treze": "Treze"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/ZXKQX9I4Jaa9TO5l_0LCP_EBi5A=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/C/4fAB19Sd2b7Xw7Qxd9SA/treze-x-sao-jose.jpeg"
   },
   {
    "id": "dee2677054545a31",
@@ -2728,7 +2748,9 @@
    ],
    "club_labels": {
     "iape": "Iape"
-   }
+   },
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://s2-ge.glbimg.com/SXbCkvzobaxjICA6CiBf8lpfnfk=/1440x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/K/B/TSIhqkRx6nStRAoVhunQ/snapinsta.to-564913024-18115616494541015-8815762720825189936-n.jpg"
   },
   {
    "id": "8c2da010e0a122db",
@@ -2741,7 +2763,9 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [],
-   "club_labels": {}
+   "club_labels": {},
+   "og_tried_at": "2026-12-27T17:02:18.260622Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/lula-live-janones-neymar-craque-e1798296805544.png?w=966&h=543&crop=1"
   },
   {
    "id": "fa5d166d86e9cd34",
@@ -2921,24 +2945,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "07a243713b699d15",
-   "title": "Quem é quem na equipe médica condenada pela morte de Maradona",
-   "summary": "Um médico de confiança, um especialista em dependência química para desintoxicar Diego Maradona , um coordenador de enfermagem que não o viu uma única vez: estes são os profissionais da saúde considerados culpados pela morte da lenda do futebol argentino .…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/22/17979568666b2aa50246bd1_1797956866_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/quem-e-quem-na-equipe-medica-condenada-pela-morte-de-maradona.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-22T17:01:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "confianca"
-   ],
-   "club_labels": {
-    "confianca": "Confiança"
-   }
   }
  ]
 }
