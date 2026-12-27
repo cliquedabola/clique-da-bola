@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-27T12:02:14.981674Z",
+ "generated_at": "2026-12-27T12:07:13.629271Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4b28012f265208a9",
+   "title": "Retrospectiva 2026: Noroeste mantém vaga na elite paulista, mas fecha ano sem calendário para 2027",
+   "summary": "Noroeste anuncia lateral-direito Weverton como segundo reforço oficial para 2027 A temporada de 2026 do Noroeste pode ser resumida em uma palavra: empate. O Alvirrubro terminou exatamente metade dos seus 30 jogos no ano com igualdade no placar, lutou…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/27/retrospectiva-2026-noroeste-mantem-vaga-na-elite-paulista-mas-fecha-ano-sem-calendario-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T12:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "f21964a07b461b09",
+   "title": "Como é o acordo que fez atacante retirar ação contra o Guarani na Justiça",
+   "summary": "Proposta é aprovada e Roberto Graziano terá 90% da SAF do Guarani Um acordo envolvendo Guarani, Kewen e Tombense, novo clube do atacante, causou a retirada da ação do jogador na Justiça contra o Bugre. + ✅Clique aqui para seguir o novo canal ge Guarani no…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/27/como-e-o-acordo-que-fez-atacante-retirar-acao-contra-o-guarani-na-justica.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T12:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "guarani",
+    "tombense"
+   ],
+   "club_labels": {
+    "guarani": "Guarani",
+    "tombense": "Tombense"
+   }
+  },
+  {
+   "id": "0c965b592cff6ae6",
+   "title": "Retrospectiva 2026: Tocantinópolis vence o Estadual, mas amarga quedas precoces nas competições nacionais",
+   "summary": "Tocantinópolis é campeão Tocantinense 2026 FTF/Divulgação O ano de 2026 do Tocantinópolis foi marcado por sentimentos distintos dentro de campo. Se por um lado o clube celebrou a conquista de seu heptacampeonato estadual de forma invicta, por outro, amargou…",
+   "link": "https://ge.globo.com/to/futebol/times/tocantinopolis/noticia/2026/12/27/retrospectiva-2026-tocantinopolis-vence-o-estadual-mas-amarga-quedas-precoces-nas-competicoes-nacionais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T12:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "tocantinopolis"
+   ],
+   "club_labels": {
+    "tocantinopolis": "Tocantinopolis"
+   }
+  },
   {
    "id": "810730e7756f384d",
    "title": "Retrospectiva 2026: Serra Branca avança no cenário nacional e bate na trave por título estadual",
@@ -2627,61 +2685,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "f622537817eb0b69",
-   "title": "Fenerbahçe, da Turquia, quer a contratação de Álvaro Montoro, do Botafogo",
-   "summary": "Grandes times da Europa e América do Sul monitoram a situação de Álvaro Montoro, que deve deixar o Botafogo após queda para Série B",
-   "link": "https://www.metropoles.com/esportes/fenerbahce-da-turquia-quer-a-contratacao-de-alvaro-montoro-do-botafogo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T11:58:25Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "027f1a0e70d1cb63",
-   "title": "Vini Jr diz que só voltaria para o Fla no Brasil",
-   "summary": "Vini Jr voltou a reforçar sua identificação com o Flamengo e o desejo de voltar ao Rubro-Negro",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17675634/vini-jr-so-acompanha-flamengo-brasil-descarta-jogar-outro-clube-pais-ai-nao-da",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T11:47:24.005595Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "cc149d82d0a171ab",
-   "title": "Petrolina muda elenco para estrear contra o Santa Cruz; conheça as caras novas",
-   "summary": "Pedro Manta celebra classificação do Petrolina no Pernambucano O Petrolina entra em campo no dia 3 de janeiro para estrear na elite do Campeonato Pernambucano (Turno Frevo) contra o Santa Cruz, no Estádio Paulo Coelho. Terceira colocada no Turno Forró, a Fera…",
-   "link": "https://ge.globo.com/pe/petrolina-regiao/futebol/times/petrolina/noticia/2026/12/26/petrolina-elenco-campeonato-pernambucano-lista-jogadores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T11:14:58Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "petrolina"
-   ],
-   "club_labels": {
-    "petrolina": "Petrolina"
-   }
   },
   {
    "id": "be503741cec34aaf",
