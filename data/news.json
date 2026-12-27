@@ -1,9 +1,70 @@
 {
- "generated_at": "2026-12-27T14:12:16.514337Z",
+ "generated_at": "2026-12-27T14:17:26.585257Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f501763542fcba1a",
+   "title": "São Paulo oficializa proposta por atacante ex-Corinthians; veja bastidores",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17679863/sao-paulo-oficializa-proposta-por-atacante-ex-corinthians-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T14:32:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "8e85caf1c0d6f978",
+   "title": "Coritiba contrata ex-Botafogo e Bahia como auxiliar técnico permanente; veja detalhes",
+   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba contratou o auxiliar técnico Felipe Lucena para integrar a comissão permanente do clube para a temporada de 2027. O profissional, que fará sua segunda passagem no Coxa, iniciou os trabalhos neste sábado…",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/27/coritiba-contrata-ex-botafogo-e-bahia-como-auxiliar-tecnico-permanente-veja-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T14:12:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia",
+    "coritiba"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia",
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "ad21f96f51f901e4",
+   "title": "Sabe tudo do ano do Vasco? Faça o quiz sobre a temporada do clube e teste sua memória",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Sabe tudo sobre a temporada do Vasco? A equipe comandada por Pedro Emanuel terminou o ano com desempenho animador e se prepara para se reapresentar nesta segunda-feira para…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sabe-tudo-do-ano-do-vasco-faca-o-quiz-sobre-a-temporada-do-clube-e-teste-sua-memoria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T14:07:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "ded5e52f1b869d21",
    "title": "Joia 2027: Riquelmy, o zagueiro que virou atacante e tem John Kennedy, do Fluminense, como ídolo",
@@ -2633,65 +2694,6 @@
    "club_labels": {
     "concordia": "Concordia",
     "central": "Central"
-   }
-  },
-  {
-   "id": "5e96b6a6bd6ea26c",
-   "title": "Fluminense e Vitória chegam a acordo pela venda de Samuel Xavier",
-   "summary": "Lateral deixa o Fluminense após seis temporadas e 277 jogos em Laranjeiras; jogador estava na conquista inédita da Libertadores 2023",
-   "link": "https://www.metropoles.com/esportes/fluminense-e-vitoria-chegam-a-acordo-pela-venda-de-samuel-xavier",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T13:17:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "19ecd02054fb582a",
-   "title": "Aos 16 anos, Livas Damázio inicia preparação para o Australian Open juvenil",
-   "summary": "Match point da vitória de Livas Damázio no Bahia Juniors Cup O cuiabano Livas Damázio iniciou a preparação para a temporada 2027 com o Australian Open juvenil como principal objetivo. Aos 16 anos, o tenista da Rede Tênis começa o calendário na Austrália, onde…",
-   "link": "https://ge.globo.com/mt/noticia/2026/12/26/aos-16-anos-livas-damazio-inicia-preparacao-na-australia-para-seu-primeiro-grand-slam.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:13:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "cada24f617af8364",
-   "title": "Arsenal volta a se interessar na contratação de Vini Jr.",
-   "summary": "Atacante do Real Madrid recusou a oferta da equipe londrina em julho e renovou contrato com o time espanhol até 2032",
-   "link": "https://www.metropoles.com/esportes/arsenal-volta-a-se-interessar-na-contratacao-de-vini-jr",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T13:00:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "londrina"
-   ],
-   "club_labels": {
-    "londrina": "Londrina"
    }
   },
   {
