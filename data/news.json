@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T13:12:23.997781Z",
+ "generated_at": "2026-12-27T13:17:14.819067Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4ddf5e8ae2c89c9c",
+   "title": "Maracanã começa a instalação de novo gramado para 2027; veja foto",
+   "summary": "O Maracanã vai começar 2027 de grama nova. O consórcio gerido por Flamengo e Fluminense, que administram o estádio, iniciou neste domingo a troca do gramado para o formato Celebration Hybrid. O primeiro jogo previsto para o próximo ano será o clássico entre…",
+   "link": "https://ge.globo.com/rj/futebol/campeonato-carioca/noticia/2026/12/27/maracana-comeca-a-instalacao-de-novo-gramado-para-2027-veja-foto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T13:10:15Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "7cb56b0fcf8a6b1c",
    "title": "Como o Botafogo pretende enxugar em mais de R$ 10 milhões a folha salarial para 2027",
@@ -2667,25 +2688,6 @@
    "club_labels": {
     "rio-branco-ac": "Rio Branco-AC",
     "galvez": "Galvez"
-   }
-  },
-  {
-   "id": "2a35b0460e69792c",
-   "title": "Conheça cinco promessas do Athletico para ficar de olho no Campeonato Paranaense",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico repete a fórmula deste ano e aposta no time de aspirantes para a disputa do Campeonato Paranaense 2027. A base do elenco é composta por jovens da categoria sub-20, com alguns…",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/26/conheca-cinco-promessas-do-athletico-para-ficar-de-olho-no-campeonato-paranaense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:21:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
