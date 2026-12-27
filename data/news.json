@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T00:12:15.846158Z",
+ "generated_at": "2026-12-27T00:17:13.815799Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2801,25 +2801,6 @@
    ],
    "club_labels": {
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "e79f1448a2b26aa5",
-   "title": "Neymar renova com o Santos até o fim de 2027",
-   "summary": "O Santos anunciou na noite desta segunda-feira (21) a renovação do contrato de Neymar , 34, para o próximo ano. Leia mais (12/21/2026 - 21h16)",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/neymar-renova-com-o-santos-ate-o-fim-de-2027.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-22T00:16:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   }
  ]
