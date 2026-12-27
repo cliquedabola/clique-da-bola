@@ -1,13 +1,51 @@
 {
- "generated_at": "2026-12-27T11:27:14.282219Z",
+ "generated_at": "2026-12-27T11:32:32.342750Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "c67389492db45beb",
+   "title": "Saiba o motivo da ausência de Gabigol na apresentação do Cruzeiro na Toca da Raposa II",
+   "summary": "Atacante tem contrato de empréstimo com o Santos até 31 de dezembro e é esperado no CT celeste apenas em 2 de janeiro",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/saiba-o-motivo-da-ausencia-de-gabigol-na-apresentacao-do-cruzeiro-na-toca-da-raposa-ii/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-27T11:28:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "d233f13a430b0863",
+   "title": "Reforço de impacto, Fred terá “ano cheio” para se consolidar como ícone do Atlético-MG",
+   "summary": "Contratado em 2026, meio-campista inicia primeira temporada completa buscando consolidar protagonismo e se tornar um dos grandes nomes do clube",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/reforco-de-impacto-fred-tera-ano-cheio-para-se-consolidar-como-icone-do-atletico/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-27T11:20:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
    "id": "7eace83ace2be1ea",
    "title": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
-   "summary": "Cartola | Yildiz guarda dois gols, faz 18.20 e é o maior pontuador de domingo na rodada #2 La Gazzetta dello Sport, + ✅Clique aqui para seguir o canal ge Futebol Internacional no WhatsApp \"O Luis Enrique é o grande nome deste projeto do PSG\", diz Grafite",
+   "summary": "Cartola | Yildiz guarda dois gols, faz 18.20 e é o maior pontuador de domingo na rodada #2 O Paris Saint-Germain está disposto a investir alto para contratar Kenan Yildiz, da Juventus. Segundo informações do jornal \"La Gazzetta dello Sport\", o PSG prepara uma…",
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -21,6 +59,25 @@
    ],
    "club_labels": {
     "sport": "Sport"
+   }
+  },
+  {
+   "id": "2ba77db0f717b7ef",
+   "title": "Ex-Flamengo e Cruzeiro, Leonardo Jardim é cotado para assumir seleção africana, diz jornal",
+   "summary": "Técnico português, que passou por Cruzeiro e Flamengo, é cotado para substituir Brahim Hemdani",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/ex-flamengo-e-cruzeiro-leonardo-jardim-e-cotado-para-assumir-selecao-africana-diz-jornal/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-27T11:08:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2622,68 +2679,6 @@
    ],
    "club_labels": {
     "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "23444cc2e24ccecc",
-   "title": "Emprestado pelo Atlético-MG, volante teve primeira passagem no Criciúma interrompida por lesão",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O volante Paulo Vitor, de 22 anos, está de volta ao Criciúma para a sua segunda passagem no clube. Ele chega ao Tigre por empréstimo junto ao Atlético-MG. Em 2026 ele atuou pelo Avaí, e agora chega…",
-   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/26/emprestado-pelo-atletico-mg-volante-teve-primeira-passagem-no-criciuma-interrompida-por-lesao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T11:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "criciuma",
-    "avai",
-    "central"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "criciuma": "Criciúma",
-    "avai": "Avaí",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "42933062d2e140a4",
-   "title": "Após temporada com menor calendário em 20 anos, Bahia pode fazer até 73 jogos em 2027",
-   "summary": "Segue o BAba faz balanço de ano do Bahia Depois da temporada com menos jogos desde 2005, o Bahia volta a ter possibilidade de calendário cheio em 2027. Classificado para a fase de grupos da Libertadores, o Tricolor pode ir a campo até 73 vezes, 20 a mais que…",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/26/apos-temporada-com-menor-calendario-em-20-anos-bahia-pode-fazer-ate-73-jogos-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T10:41:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "3745b2a2874e4d93",
-   "title": "Retrospectiva 2026: Ituano vê sonho dos acessos virar pesadelo pelo segundo ano seguido",
-   "summary": "Ituano anuncia contratação do meia Flávio Mendonça para a temporada O Ituano começou 2026 com duas metas bem definidas: voltar à elite do Campeonato Paulista e conquistar o acesso à Série B do Campeonato Brasileiro. Com planejamento antecipado, reforços…",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/26/retrospectiva-2026-ituano-ve-sonho-dos-acessos-virar-pesadelo-pelo-segundo-ano-seguido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T10:20:06Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "ituano"
-   ],
-   "club_labels": {
-    "ituano": "Ituano"
    }
   },
   {
