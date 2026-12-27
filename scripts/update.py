@@ -45,7 +45,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-USER_AGENT = "CliqueDaBola/1.0 (portal de futebol; +https://github.com/cliquedabola/clique-da-bola)"
+# Formato "Mozilla/5.0 (compatible; ...)" mantendo a identificacao do
+# portal: com o UA cru anterior, a ESPN Brasil passou a responder 200
+# com corpo vazio para o GitHub Actions (27/12/2026), embora o feed
+# abra normalmente no navegador.
+USER_AGENT = "Mozilla/5.0 (compatible; CliqueDaBola/1.0; +https://cliquedabola.com.br)"
 TIMEOUT = 20
 MAX_BYTES = 6_000_000
 MAX_NEWS = 150
@@ -751,7 +755,8 @@ def fetch(url: str, accept: str) -> tuple[bytes, int]:
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={
-                "User-Agent": USER_AGENT, "Accept": accept})
+                "User-Agent": USER_AGENT, "Accept": accept,
+                "Accept-Language": "pt-BR,pt;q=0.9"})
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 body = resp.read(MAX_BYTES + 1)
                 if len(body) > MAX_BYTES:
