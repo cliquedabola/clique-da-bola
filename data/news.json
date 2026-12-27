@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T20:22:24.875192Z",
+ "generated_at": "2026-12-27T20:27:14.615122Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2959,28 +2959,6 @@
    ],
    "club_labels": {
     "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "88933e5196068ab7",
-   "title": "Fla e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-   "summary": "Flamengo e Palmeiras disputarão a Supercopa Rei, o primeiro título de 2027, em 24 de janeiro (um domingo), no Estádio Mané Garricha, em Brasília (DF). O anúncio foi feito nesta terça-feira (22) pela CBF. A decisão em jogo único colocará frente a frente os…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713155&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fla-e-palmeiras-abrem-2027-com-decisao-da-supercopa-rei-em-brasilia",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-22T20:25:00Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   }
  ]
