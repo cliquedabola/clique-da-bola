@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-27T13:47:13.803939Z",
+ "generated_at": "2026-12-27T13:52:15.666523Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a8c5e04fa68a53e8",
+   "title": "Com Célio Ivan no comando técnico, Plácido de Castro inicia pré-temporada neste domingo",
+   "summary": "O Plácido de Castro dá o pontapé inicial em sua preparação para o Campeonato Acreano neste domingo. Sob o comando do técnico Célio Ivan, 18 atletas (16 profissionais e dois da base) iniciam os treinamentos no Estádio Ferreirão, no interior do estado, focados…",
+   "link": "https://ge.globo.com/ac/futebol/times/placido-de-castro/noticia/2026/12/27/com-celio-ivan-no-comando-tecnico-placido-de-castro-inicia-pre-temporada-neste-domingo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T13:46:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "placido-de-castro"
+   ],
+   "club_labels": {
+    "placido-de-castro": "Placido de Castro"
+   }
+  },
   {
    "id": "4ddf5e8ae2c89c9c",
    "title": "Maracanã começa a instalação de novo gramado para 2027; veja foto",
@@ -2669,25 +2686,6 @@
    "club_labels": {
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "b317314ba5cce75f",
-   "title": "Nei Silva diz que atletas estão “entendendo a ideia” e quer Rio Branco-AC protagonista em 2027",
-   "summary": "Rio Branco-AC e Galvez iniciam pré-temporada de olho nos confrontos da Copa do Brasil Atual vice-campeão acreano, o Rio Branco-AC corre contra o tempo para dar início a uma temporada de calendário cheio em 2027, que inclui as disputas da Copa do Brasil…",
-   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/26/nei-silva-diz-que-atletas-estao-entendendo-a-ideia-e-quer-rio-branco-ac-protagonista-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:28:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "rio-branco-ac",
-    "galvez"
-   ],
-   "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC",
-    "galvez": "Galvez"
    }
   },
   {
