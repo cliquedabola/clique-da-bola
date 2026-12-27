@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-27T00:32:16.689806Z",
+ "generated_at": "2026-12-27T00:37:14.897959Z",
  "timezone": "America/Sao_Paulo",
  "count": 149,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "01e0066145208dc3",
+   "title": "Manchester City supera falha de Donnarumma e vence Newcastle fora de casa",
+   "summary": "Haaland marca pelo sétimo jogo seguido, goleiro italiano entrega o empate, mas Jeremy Doku garante a vitória",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T00:31:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "bf2264b14d19d7fb",
    "title": "Piauiense 2027: veja quais clubes estão há mais tempo sem conquistar o título estadual",
@@ -171,23 +188,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "01e0066145208dc3",
-   "title": "Manchester City supera falha de Donnarumma e vence Newcastle fora de casa",
-   "summary": "Haaland marca pelo sétimo jogo seguido, goleiro italiano entrega o empate, mas Jeremy Doku garante a vitória",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T22:15:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
    }
   },
   {
@@ -960,8 +960,8 @@
   },
   {
    "id": "2f6f46171204bfcb",
-   "title": "CRB apresenta técnico Luizinho Lopes e anuncia mais dois reforços",
-   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B O sábado está sendo movimentado no CRB. Pela manhã, o clube apresentou oficialmente o técnico Luizinho Lopes e anunciou a contratação do meia Robert, ex-Chapecoense, Athletic e Atlético-MG, e…",
+   "title": "CRB apresenta técnico Luizinho Lopes e anuncia mais três reforços",
+   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B O sábado foi movimentado no CRB. O clube apresentou oficialmente o técnico Luizinho Lopes e anunciou a contratação do meia Robert, ex-Chapecoense, Athletic e Atlético-MG, do zagueiro Abner, do…",
    "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/26/crb-apresenta-tecnico-luizinho-lopes-e-anuncia-mais-dois-reforcos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
