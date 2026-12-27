@@ -7,6 +7,11 @@
 <meta name="description" content="Quiz da Bola, da Clique da Bola: perguntas de todos os times e da Seleção Brasileira, DNA do Torcedor com perguntas do seu time e Ranking da Torcida.">
 <meta name="theme-color" content="#063d20">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="quiz-manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quiz da Bola">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{min-height:100vh;background:#042d17;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -25,6 +30,8 @@
   .mode span{color:#cfe8d8;font-size:14px;line-height:1.4}
   footer{margin-top:28px;color:#8fb8a0;font-size:14px}
   footer a{color:#f5c518;text-decoration:none;font-weight:700}
+  button.install{display:none;width:100%;margin-top:14px;background:none;border:2px solid #f5c518;color:#f5c518;
+    font-weight:800;font-size:16px;padding:14px;border-radius:999px;cursor:pointer;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -37,7 +44,23 @@
     <div class="mode"><strong>DNA do Torcedor</strong><span>Só o seu time</span></div>
   </div>
   <a class="play" href="https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY">Entrar em campo</a>
+  <button class="install" id="install-btn" type="button">📲 Instalar o app</button>
   <footer>Um jogo da <a href="./">Clique da Bola</a> · @cliquedabola</footer>
 </main>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("quiz-sw.js");
+let deferredPrompt = null;
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault(); deferredPrompt = e;
+  document.getElementById("install-btn").style.display = "block";
+});
+document.getElementById("install-btn").addEventListener("click", async () => {
+  if (!deferredPrompt) return;
+  deferredPrompt.prompt();
+  await deferredPrompt.userChoice;
+  deferredPrompt = null;
+  document.getElementById("install-btn").style.display = "none";
+});
+</script>
 </body>
 </html>
