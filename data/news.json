@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T16:42:27.093871Z",
+ "generated_at": "2026-12-27T16:47:13.271577Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 147,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -140,44 +140,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "f73763c83aa36ed2",
-   "title": "Franca vira sobre Osasco no último quarto e chega à 11ª vitória seguida no NBB",
-   "summary": "Brasília 68 x 75 Franca | Melhores momentos | 20ª rodada | NBB 2026/27 Com uma virada no último quarto, o Sesi Franca venceu o Osasco por 79 a 67, na tarde deste domingo, no Geodésico, em Osasco (SP), pelo Novo Basquete Brasil (NBB). Foi o penúltimo jogo dos…",
-   "image": "https://s2-ge.glbimg.com/bBQ8yyQmp2wzxtba_1FP6z2bQ18=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/P/BwFeVHRhe8vna6IDwBeQ/whatsapp-image-2026-12-27-at-12.33.08-1-.jpeg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/27/franca-vira-sobre-o-osasco-no-ultimo-quarto-e-chega-a-11a-vitoria-seguida-no-nbb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T16:25:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "bbffbde94e5dc41b",
-   "title": "Cruzeiro vence o Botafogo de virada no NBB",
-   "summary": "Cruzeiro 91 x 77 Botafogo | Melhores momentos | 12ª rodada | NBB 2026/27 O Cruzeiro segue vivo na busca por uma vaga na Copa Super 8. Neste domingo, a equipe mineira derrotou o Botafogo de virada por 91 a 77 no NBB, subindo para a 10ª colocação da tabela e…",
-   "image": "https://s2-ge.glbimg.com/zBNtjSAd-RQPpae6OhpMKpvZIr8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/t/knr8elTJKJaKlUfZ9JCA/1k0a2691-scaled-e1796689998271-768x604.jpg",
-   "link": "https://ge.globo.com/basquete/nbb/noticia/2026/12/27/cruzeiro-vence-o-botafogo-de-virada-no-nbb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T16:21:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro",
-    "botafogo"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -733,22 +695,6 @@
     "vitoria": "Vitória",
     "central": "Central"
    }
-  },
-  {
-   "id": "cc24fbdec2275624",
-   "title": "Acre no ge: veja os principais destaques do esporte acreano na última semana",
-   "summary": "O ge apresenta os principais destaques do esporte acreano durante a semana, entre domingo (20) e este sábado (26). + 🔍 Adicione o ge nas suas fontes favoritas do Google Domingo (20/12) Real Sociedade bate Assermurb e é campeão invicto do Acreano de Futsal…",
-   "image": "https://s2-ge.glbimg.com/hrcPPSu_YIAn9ZUn5ZxQE2QiIUc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/A/gDiAm0RLS1RJgiSReJaA/whatsapp-image-2026-12-20-at-01.32.40.jpeg",
-   "link": "https://ge.globo.com/ac/noticia/2026/12/27/acre-no-ge-veja-os-principais-destaques-do-esporte-acreano-na-ultima-semana.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T12:08:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "4b28012f265208a9",
