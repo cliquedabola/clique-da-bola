@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-27T21:52:17.192921Z",
+ "generated_at": "2026-12-27T21:57:13.132578Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8460c337f11ac07a",
+   "title": "Altos vence o Lago Verde-MA por 2 a 0 em terceiro amistoso da pré-temporada para 2027",
+   "summary": "Altos 2 x 0 Lago Verde l Gols l Amistoso O Altos conquistou sua primeira vitória na pré-temporada para 2027. Na tarde deste domingo, no estádio Felipão, em Altos, o Jacaré venceu o Lago Verde, do Maranhão, por 2 a 0, em seu terceiro amistoso preparatório. Os…",
+   "image": "https://s2-ge.glbimg.com/MS7XmbPygyZofSRNDORePEEnauQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/v/rdeqPkTniFQvFa2dF6aQ/whatsapp-image-2026-12-27-at-18.02.33-1-.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/27/altos-vence-o-lago-verde-ma-por-2-a-0-em-terceiro-amistoso-da-pre-temporada-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T21:55:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "altos",
+    "lago-verde",
+    "maranhao"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "altos": "Altos",
+    "lago-verde": "Lago Verde",
+    "maranhao": "Maranhao"
+   }
+  },
   {
    "id": "6b1fa3bc34c8971c",
    "title": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
@@ -2877,24 +2901,6 @@
     "coritiba": "Coritiba",
     "vila-nova": "Vila Nova",
     "central": "Central"
-   }
-  },
-  {
-   "id": "215b056d13000856",
-   "title": "Oeirense e Fluminense-PI agendam amistoso durante preparação para a temporada de 2027",
-   "summary": "ge revela mapa de técnicos do futebol piauiense em 2027 Em preparação para a temporada de 2027, o Oeirense e o Fluminense-PI agendaram um amistoso para o dia 29 de dezembro, terça-feira. A partida preparatória será realizada no Clube dos Comerciários, na zona…",
-   "image": "https://s2-ge.glbimg.com/rltH8BI54MNjh8amJJVa0mGRkZE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/g/K1Ew28SBWjQhpJrE7p9A/new-project-1-.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/26/oeirense-e-fluminense-pi-agendam-amistoso-durante-preparacao-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:22:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
