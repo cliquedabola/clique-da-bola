@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:07:15.062961Z",
+ "generated_at": "2026-12-27T05:12:18.135792Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -25,6 +25,31 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "06dd849651aa7918",
+   "title": "Botafogo tenta Lavega, do Fluminense, para abater dívida por Savarino",
+   "summary": "Aos 19 min do 2º tempo - gol de dentro da área de Lavega do Coritiba contra o Bahia Depois de fracassar nas tentativas de contratar Samuel Xavier, que está a caminho do Vitória, o Botafogo mira outro jogador do Fluminense para 2027: Joaquín Lavega. O clube…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T05:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "bahia",
+    "coritiba",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "bahia": "Bahia",
+    "coritiba": "Coritiba",
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2685,25 +2710,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "bdb2ba719420b597",
-   "title": "Lucas Rodrigues: Vasco se irrita com Goiás por demora",
-   "summary": "Jogador de 19 anos tinha tudo acertado com o Cruzmaltino, mas time goiano tem dificultado a venda",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17672469/vasco-irrita-demora-goias-concluir-negociacoes-lucas-rodrigues",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "goias": "Goiás"
    }
   },
   {
