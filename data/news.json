@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:12:17.972142Z",
+ "generated_at": "2026-12-27T16:17:15.308616Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -116,6 +116,25 @@
    ],
    "club_labels": {
     "serra-branca": "Serra Branca"
+   }
+  },
+  {
+   "id": "208bf8385932f13d",
+   "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: “Tive conversa”",
+   "summary": "Treinador comandou o Corinthians em 43 partidas e está sem equipe desde que deixou a seleção da Albânia, que não conseguiu a classificação para a Copa do Mundo de 2026",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-conversa/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-27T15:56:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    }
   },
   {
@@ -2664,27 +2683,6 @@
     "atletico-mg": "Atlético-MG",
     "botafogo": "Botafogo",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "b9af09ec1429ef1e",
-   "title": "Botafogo recusa proposta do Athletico-PR por goleiro Gabriel Batista",
-   "summary": "Destaque na reta final do Brasileirão, Gabriel Batista é visto como titular para 2027; Furacão promete nova oferta e valores podem dobrar",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-recusa-proposta-do-athletico-pr-por-goleiro-gabriel-batista/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:25:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
