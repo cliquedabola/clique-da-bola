@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-27T16:27:23.865441Z",
+ "generated_at": "2026-12-27T16:32:14.929476Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3eb69a3b82ba868e",
+   "title": "João Pedro faz hat-trick no retorno à titularidade, e Chelsea vence o Coventry",
+   "summary": "Brasileiro, que ficou dois meses parado por lesão, brilha e garante vitória. Porém, deixa o campo com dores",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:30:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "22f319c3923f68f3",
+   "title": "Inter recebe sondagem do mercado árabe por Sanabria; saiba mais",
+   "summary": "Exclusivo no GE: Jair Ventura fala sobre os planos para o Inter O Internacional recebeu uma sondagem do mercado árabe pelo atacante Sanabria. A informação foi confirmada pelo executivo de futebol Júlio Rondinelli neste domingo, em entrevista à Rádio Gaúcha.…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-recebe-sondagem-do-mercado-arabe-por-sanabria-saiba-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:28:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
@@ -50,6 +86,23 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-27T16:27:23.941209Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "f73763c83aa36ed2",
+   "title": "Franca vira sobre Osasco no último quarto e chega à 11ª vitória seguida no NBB",
+   "summary": "Brasília 68 x 75 Franca | Melhores momentos | 20ª rodada | NBB 2026/27 Com uma virada no último quarto, o Sesi Franca venceu o Osasco por 79 a 67, na tarde deste domingo, no Geodésico, em Osasco (SP), pelo Novo Basquete Brasil (NBB). Foi o penúltimo jogo dos…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/27/franca-vira-sobre-o-osasco-no-ultimo-quarto-e-chega-a-11a-vitoria-seguida-no-nbb.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:25:53Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -268,8 +321,8 @@
   },
   {
    "id": "ff8b9b820caa0fa8",
-   "title": "Atlético de Santa Rita anuncia Wesley Gonçalves como técnico para o Paraibano 2027",
-   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! O Atlético de Santa Rita anunciou, neste domingo, a contratação de Wesley Gonçalves como novo treinador da equipe para a disputa da 1ª divisão do Campeonato Paraibano de 2027. O profissional, de 42 anos, é…",
+   "title": "Atlético de Santa Rita anuncia Wescley Gonçalves como técnico para o Paraibano 2027",
+   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! O Atlético de Santa Rita anunciou, neste domingo, a contratação de Wescley Gonçalves como novo treinador da equipe para a disputa da 1ª divisão do Campeonato Paraibano de 2027. O profissional, de 42 anos, é…",
    "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/27/atletico-de-santa-rita-anuncia-wesley-goncalves-como-tecnico-para-o-paraibano-2027.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2634,57 +2687,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "78ddf6ab11d1073e",
-   "title": "Aston Villa vence o Leeds com gol contra bizarro e fica perto do G-4 da Premier League",
-   "summary": "A tradicional rodada de Boxing Day na Premier League começou com vitória do Aston Villa sobre o Leeds por 2 a 0, em Birmingham. O primeiro jogo deste sábado, dia seguinte ao Natal, teve o placar aberto por Nicolas Jackson e contou com um gol contra bizarro…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/26/aston-villa-vence-o-leeds-com-gol-contra-bizarro-e-fica-perto-do-g-4-da-premier-league.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:39:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "a5c6b6aeea1979ed",
-   "title": "Aston Villa vence o Leeds com gol contra bizarro e entra no G-5 da Premier League",
-   "summary": "A tradicional rodada de Boxing Day na Premier League começou com vitória do Aston Villa sobre o Leeds por 2 a 0, em Birmingham. O primeiro jogo deste sábado, dia seguinte ao Natal, teve o placar aberto por Nicolas Jackson e contou com um gol contra bizarro…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/26/aston-villa-vence-o-leeds-com-gol-contra-bizarro-e-entra-no-g-5-da-premier-league.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:39:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
