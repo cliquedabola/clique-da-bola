@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-27T20:02:17.091942Z",
+ "generated_at": "2026-12-27T20:07:14.524809Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "400f56ac0724e95b",
+   "title": "Ex-Gama-DF, zagueiro de 36 anos reforça Humaitá na próxima temporada",
+   "summary": "Rede Amazônica e FFAC fecham acordo de 5 anos para transmissão do Campeonato Acreano O experiente zagueiro Rafael Lima, 36 anos, ex-Gama-DF, é a nova contratação do Humaitá para a próxima temporada. O acerto com o jogador foi oficializado nesse sábado (26).…",
+   "image": "https://s2-ge.glbimg.com/Anv_9Y5lYOjngZXXEoVtJD7hL3M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/A/7HYQv3T3W3PWctkO0FOw/whatsapp-image-2026-12-26-at-12.35.04.jpeg",
+   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/27/ex-gama-df-zagueiro-de-36-anos-reforca-humaita-na-proxima-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T20:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "humaita"
+   ],
+   "club_labels": {
+    "humaita": "Humaitá"
+   }
+  },
+  {
+   "id": "60eadae222fd1beb",
+   "title": "Em amistoso em preparação ao Paraense, Tuna Luso vence o Cametá",
+   "summary": "Assista aos destaques do esporte paraense no JL1 deste sábado, 26 de dezembro de 2026 A Tuna Luso deu um passo importante na sua pré-temporada. Em clássico regional disputado em amistoso preparatório na manhã deste domingo, dia 27, em Belém, a Águia Guerreira…",
+   "image": "https://s2-ge.glbimg.com/RE4Y9jGHXq8oDXR5rSP5SuS-h9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/O/PsINzrRcK41kZmGr2asw/whatsapp-image-2026-12-20-at-17.10.00.jpeg",
+   "link": "https://ge.globo.com/pa/futebol/times/tuna-luso/noticia/2026/12/27/em-amistoso-em-preparacao-ao-paraense-tuna-luso-vence-o-cameta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:56:58Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "tuna-luso"
+   ],
+   "club_labels": {
+    "tuna-luso": "Tuna Luso"
+   }
+  },
   {
    "id": "e4d094db3f7eb23f",
    "title": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
@@ -2856,41 +2896,6 @@
    },
    "og_tried_at": "2026-12-27T16:57:15.400834Z",
    "image": "https://s2-ge.glbimg.com/20bZooBf1tbU862vFzVlnH2DdJQ=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/t/Sn9rHfSImmwnCO6Ryoxw/playergallery780947-2026-12-20-26851928160796.3.jpg-1024x683.jpg"
-  },
-  {
-   "id": "4d35412517bae9d2",
-   "title": "Tadeu se emociona em despedida do Goiás após mais de 400 jogos",
-   "summary": "Ídolo do Goiás, goleiro Tadeu está acertado com o Internacional para a disputa da Série B em 2027; arqueiro defendeu a equipe por sete anos",
-   "link": "https://www.metropoles.com/esportes/tadeu-se-emociona-em-despedida-do-goias-apos-mais-de-400-jogos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T18:13:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "goias"
-   ],
-   "club_labels": {
-    "goias": "Goiás"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": ""
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
