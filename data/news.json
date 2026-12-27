@@ -1,28 +1,47 @@
 {
- "generated_at": "2026-12-27T12:22:16.872008Z",
+ "generated_at": "2026-12-27T12:27:27.913158Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "id": "2bd1e175544f9d31",
+   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
+   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-27T12:17:30.127118Z",
+   "published_at": "2026-12-27T12:41:49Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
     "botafogo",
-    "bahia"
+    "vasco"
    ],
    "club_labels": {
     "botafogo": "Botafogo",
-    "bahia": "Bahia"
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "72fe772d5104a29c",
+   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
+   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T12:41:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -32,7 +51,7 @@
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-27T12:17:30.126634Z",
+   "published_at": "2026-12-27T12:41:49Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -47,43 +66,24 @@
    }
   },
   {
-   "id": "72fe772d5104a29c",
-   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
-   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-27T12:17:30.126104Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T12:17:30.125626Z",
+   "published_at": "2026-12-27T12:41:49Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
     "botafogo",
-    "vasco"
+    "bahia"
    ],
    "club_labels": {
     "botafogo": "Botafogo",
-    "vasco": "Vasco"
+    "bahia": "Bahia"
    }
   },
   {
