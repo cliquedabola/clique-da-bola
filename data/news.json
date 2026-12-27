@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T19:22:14.918019Z",
+ "generated_at": "2026-12-27T19:27:13.292204Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "afd6a67355ce43db",
+   "title": "Nacional-AM mantém apenas três dos 10 jogadores que mais atuaram em 2026 para a temporada 2027; veja",
+   "summary": "Nacional busca receita local para 2027 O Nacional-AM decidiu mudar bastante a composição do elenco para 2027, ano em que marcará seu retorno à Série C do Campeonato Brasileiro após 20 anos. Diferentemente do planejamento adotado para a temporada passada, o…",
+   "image": "https://s2-ge.glbimg.com/7FDIMPNLWBZ4LObYazGRBagENUI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/B/eBynDVTNGm0NF4kBO9QA/whatsapp-image-2026-12-18-at-11.46.11.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/27/nacional-am-mantem-apenas-tres-dos-10-jogadores-que-mais-atuaram-em-2026-para-a-temporada-2027-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:21:16Z",
+   "module": "brasileirao-c",
+   "categories": [
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
   {
    "id": "0771a60e3448b73c",
    "title": "Atlético-AC e Galvez empataram em amistoso de pré-temporada no Florestinha",
@@ -2887,30 +2907,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://s2-ge.glbimg.com/jherQxVHCRvMv07gAiPRuSZSjgY=/3912x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/p/IJtXvAQeejO8QZDd6tPQ/rib5352.jpg"
-  },
-  {
-   "id": "b4c6fb9dcd9eebd7",
-   "title": "Coritiba anuncia empréstimo de Guilherme Aquino para clube do Paulistão",
-   "summary": "Josué fala pela primeira vez após renovar com o Coritiba O Coritiba confirmou o empréstimo do zagueiro Guilherme Aquino à Portuguesa. O jogador, que passou a temporada de 2026 no Avaí, assinou com a Lusa até o fim de 2027. O clube tem o Paulistão, a Copa do…",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/26/coritiba-anuncia-emprestimo-de-guilherme-aquino-para-clube-do-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T16:09:39Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "coritiba",
-    "avai"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba",
-    "avai": "Avaí"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/fx_TA_auZKOf8_4wjG8Ed_FqOKw=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/3/auS6beRJKzLA51k45MZw/coxa-jp-pacheco-5-2-1-.jpg"
   },
   {
    "id": "be503741cec34aaf",
