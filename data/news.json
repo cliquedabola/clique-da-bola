@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-26T23:57:15.912986Z",
+ "generated_at": "2026-12-27T00:02:28.668988Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bf2264b14d19d7fb",
+   "title": "Piauiense 2027: veja quais clubes estão há mais tempo sem conquistar o título estadual",
+   "summary": "Confira as imagens do arbitral do Campeonato Piauiense 2027 Com oito clubes na disputa pelo título do Campeonato Piauiense de 2027, apenas cinco das equipes participantes conhecem o caminho para levantar a taça do torneio. No entanto, algumas delas enfrentam…",
+   "link": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/26/piauiense-2027-veja-quais-clubes-estao-ha-mais-tempo-sem-conquistar-o-titulo-estadual.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T00:01:48Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
@@ -2667,25 +2682,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d822a4a27f533b42",
-   "title": "Corinthians negocia saída de Gui Negão a clube turco",
-   "summary": "Corinthians recebeu uma proposta do Erzurumspor pelo empréstimo do atacante Gui Negão",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17671141/com-aval-seedorf-corinthians-negocia-emprestimo-gui-negao-clube-turco-por-ate-22-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
