@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-27T13:02:15.900426Z",
+ "generated_at": "2026-12-27T13:07:15.021099Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7cb56b0fcf8a6b1c",
+   "title": "Como o Botafogo pretende enxugar em mais de R$ 10 milhões a folha salarial para 2027",
+   "summary": "Gatito abre as portas para volta ao Botafogo na Série B: \"Estarei à disposição\" O rebaixamento para Série B fará o Botafogo vai reduzir a folha salarial pela metade. O planejamento de 2027 é cortar pelo menos 10 milhões de gastos em relação a dezembro deste…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/como-o-botafogo-pretende-enxugar-em-mais-de-r-10-milhoes-a-folha-salarial-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "2bd1e175544f9d31",
    "title": "Botafogo acerta contratação do volante Jair, do Vasco",
@@ -2669,23 +2686,6 @@
    ],
    "club_labels": {
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "0d14f73a9254331e",
-   "title": "Ceará define numeração do elenco para 2027; confira lista completa",
-   "summary": "Richardson expõe dívida do Ceará, revela nove meses de direitos de imagem atrasados O Ceará divulgou a lista oficial com o elenco completo e as respectivas numerações. Com 26 nomes, o Vovô conta com 10 jogadores oriundos das categorias de base, seis…",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/ceara-define-numeracao-do-elenco-para-2027-confira-lista-completa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:01:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
    }
   },
   {
