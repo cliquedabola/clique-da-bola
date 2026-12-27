@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-27T22:27:14.933933Z",
+ "generated_at": "2026-12-27T22:32:15.538804Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2177fb4db73d0923",
+   "title": "Bernard lamenta temporada ruim e faz pedido: \"Que 2027 seja o ano do Galo\"",
+   "summary": "Cria do Atlético-MG, Bernard enalteceu desempenho individual, com 11 gols marcados, mas lamentou fracassos nas copas",
+   "image": "https://images.metroimg.com/2026/08/bernard-atletico-mg.jpg",
+   "link": "https://www.metropoles.com/esportes/bernard-lamenta-temporada-ruim-e-faz-desejo-que-2027-seja-o-ano-do-galo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-27T22:29:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "ad5b95f1bb596a64",
+   "title": "Atlético-PI acerta com atacante colombiana Maria Torres, ex-Santa Fé e Millonarios, para 2027",
+   "summary": "Aos 23 min do 2º tempo - assistência de María Torres do Santa Fe Feminino contra o Palmeiras O Atlético-PI acertou a contratação da atacante colombiana Maria Torres para a próxima temporada. Aos 20 anos, a jogadora acumula passagens por Millonarios…",
+   "image": "https://s2-ge.glbimg.com/7foE9g60GbVoRUQPEQ-HUE2JZ9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/s/gtPLuGTkAqYdwtT0BC9Q/snapinsta-ai-ddzrnxujlba-1-.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/27/atletico-pi-acerta-com-atacante-colombiana-maria-torres-ex-santa-fe-e-millonarios-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:27:53Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "palmeiras",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "atletico-pi": "Atlético-PI"
+   }
+  },
+  {
+   "id": "78db56a85414f009",
+   "title": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
+   "summary": "Giay e Flaco López, amigos e artilheiros em 2026, a dupla carisma do Palmeiras Flaco López foi homenageado em San Lorenzo, cidade em que nasceu na Argentina. O atacante do Palmeiras participou da inauguração de um mural com imagens de diferentes etapas de sua…",
+   "image": "https://s2-ge.glbimg.com/E0TWu4QQsuIaXPDoLGmPmrF-SfY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/1/pmwaurT82kfm2pOjXajA/saveclip.app-985193436-17958987831341057-549101167952653952-n.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:24:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "c786d92ae9dab8ff",
    "title": "Náutico anuncia contratação do zagueiro Anderson Jesus, ex-Vila Nova",
@@ -2858,46 +2916,6 @@
    }
   },
   {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "c1c6c5800edccb73",
    "title": "Flaco López e Gómez, do Palmeiras, disputam prêmio Rei da América com Messi",
    "summary": "O atacante Flaco López e o zagueiro Gustavo Gómez , do Palmeiras , são finalistas do prêmio Rei da América 2026, que elege o melhor jogador do continente. Eles concorrem com os argentinos Lionel Messi , do Inter Miami, e Leandro Paredes, do Boca Juniors. Leia…",
@@ -2914,22 +2932,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "1167acabadafc426",
-   "title": "Confira tabela detalhada do Campeonato Roraimense 2027",
-   "summary": "O Campeonato Roraimense de Futebol de 2027 começa em exatos 20 dias e a tabela detalhada está definida. A 33ª edição da Era Profissional do Estadual começa no dia 16 de janeiro e termina em 6 de março. Confira a tabela do Roraimense 2027 📱 Siga o canal do ge…",
-   "image": "https://s2-ge.glbimg.com/HlXb0ITHEcywR9BBMMEoueexUoo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/y/W2Ha7iSXqwRyYUNBEY6Q/tacacampeonatororaimense.png",
-   "link": "https://ge.globo.com/rr/futebol/campeonato-roraimense/noticia/2026/12/26/confira-tabela-detalhada-do-campeonato-roraimense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:45:52Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "968361bcd57a13b0",
