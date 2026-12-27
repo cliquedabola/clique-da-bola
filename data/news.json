@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-27T13:57:13.071207Z",
+ "generated_at": "2026-12-27T14:02:17.622225Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "56c00969e8a17cd3",
+   "title": "Criciúma aceita proposta, e Gui Lobo deve ser anunciado na Chapecoense em breve",
+   "summary": "Nicolas pode trocar o Criciúma pelo Avaí Criciúma e Chapecoense chegaram a um acordo pela negociação do volante Gui Lobo e o atleta deve ser anunciado em breve pelo time do Oeste. As partes vinham negociando há algumas semanas e o jogador vai em definitivo…",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/27/criciuma-aceita-proposta-e-gui-lobo-deve-ser-anunciado-na-chapecoense-em-breve.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T13:56:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "criciuma",
+    "chapecoense",
+    "avai"
+   ],
+   "club_labels": {
+    "criciuma": "Criciúma",
+    "chapecoense": "Chapecoense",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "a8c5e04fa68a53e8",
    "title": "Com Célio Ivan no comando técnico, Plácido de Castro inicia pré-temporada neste domingo",
@@ -2666,27 +2689,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "d8ad47f5a7b618a9",
-   "title": "Vitória encaminha contratação de Samuel Xavier, que deve deixar o Fluminense",
-   "summary": "Guga ganhou posição de Samuel Xavier na lateral direita do Flu O lateral direito Samuel Xavier, do Fluminense, está muito perto de assinar com o Vitória. Nos últimos dias, o jogador de 36 anos recebeu propostas de alguns clubes das séries A e B e também ficou…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/vitoria-encaminha-contratacao-de-samuel-xavier-que-deve-deixar-o-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:38:02Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
   },
   {
    "id": "be503741cec34aaf",
