@@ -756,6 +756,14 @@ def fetch(url: str, accept: str) -> tuple[bytes, int]:
                 body = resp.read(MAX_BYTES + 1)
                 if len(body) > MAX_BYTES:
                     raise ValueError("resposta maior que o limite de seguranca")
+                if not body.strip():
+                    # Algumas fontes (ex.: ESPN Brasil em 27/12/2026)
+                    # respondem 200 com corpo vazio de forma intermitente
+                    # para o GitHub Actions. Sem retry, isso virava
+                    # ParseError e a fonte ficava fora ate a proxima
+                    # coleta; tratando como falha repetivel, o backoff
+                    # abaixo tenta de novo na mesma rodada.
+                    raise ValueError("resposta vazia do servidor")
                 return body, resp.status
         except urllib.error.HTTPError as e:
             last_err = e
@@ -1118,7 +1126,9 @@ def main() -> int:
             entry.update(status="ok", items=len(items), http_status=http_status)
             print(f"[ok]   {source['name']}: {len(items)} noticias de futebol")
         except Exception as e:
-            code = getattr(e, "code", None)
+            # So HTTPError tem codigo HTTP; ParseError tambem tem .code
+            # (codigo interno do expat) e ja apareceu como http_status=3.
+            code = e.code if isinstance(e, urllib.error.HTTPError) else None
             entry.update(status="erro", http_status=code,
                          error=f"{type(e).__name__}: {e}"[:300])
             print(f"[erro] {source['name']}: {entry['error']}", file=sys.stderr)
