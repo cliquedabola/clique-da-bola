@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-27T19:57:12.793027Z",
+ "generated_at": "2026-12-27T20:02:17.091942Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e4d094db3f7eb23f",
+   "title": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
+   "summary": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate O técnico Joaquín Papa alterou o voo e antecipou a chegada ao Rio de Janeiro para este domingo. A decisão se deu para que o uruguaio inicie algumas reuniões no Flamengo já a…",
+   "image": "https://s2-ge.glbimg.com/y1-Nl_QUOj-R8iGsYWRRwLo-xqA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/H/UYa4u9SSGSC1VIl6eYQQ/papa-3.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/papa-antecipa-voo-e-chega-ao-rio-de-janeiro-para-iniciar-trabalho-no-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:55:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "c05ae2f910cb45ef",
    "title": "Futura SAF do Comercial projeta clube com estrutura de Série C do Brasileiro",
@@ -63,7 +81,7 @@
   {
    "id": "8ad35525d791d131",
    "title": "Cristian revela conversas para trabalhar na base do Corinthians: \"Este convite não posso falar não\"",
-   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do clube e…",
+   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do clube…",
    "image": "https://s2-ge.glbimg.com/8ze6ut7_Nfp5F83ZDjWISfa423c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/g/qteXn7T8qvopupjOyTCA/image00017.jpeg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/cristian-revela-conversas-para-trabalhar-na-base-do-corinthians-este-convite-nao-posso-falar-nao.ghtml",
    "source": "GE (Globo Esporte)",
@@ -201,7 +219,7 @@
   {
    "id": "0771a60e3448b73c",
    "title": "Atlético-AC e Galvez empatam em amistoso de pré-temporada no Florestinha",
-   "summary": "Atlético-AC e Galvez empataram por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson Paranã abriu o placar para o Galo Carijó e o meia-atacante Marcelinho Jr. deixou tudo igual. Atlético-AC x…",
+   "summary": "Atlético-AC e Galvez empataram por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson abriu o placar para o Galo Carijó e o meia-atacante Marcelinho Jr. deixou tudo igual. Atlético-AC x Galvez -…",
    "image": "https://s2-ge.glbimg.com/l5CnZQoqj57HJzg1Y2icTWI-WVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/Q/VavgbPTkStUuA883X2pg/fut-835-de-1664-.jpg.jpeg",
    "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/27/atletico-ac-e-galvez-empataram-em-amistoso-de-pre-temporada-no-florestinha.ghtml",
    "source": "GE (Globo Esporte)",
@@ -501,7 +519,7 @@
   {
    "id": "c33a2fc5c55d2dca",
    "title": "Goiás negocia a contratação do goleiro Santos, do Athletico-PR",
-   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás abriu conversas para contratar o goleiro Santos, que pertence ao Fortaleza e jogou as últimas duas temporadas emprestado ao Athletico-PR. Segundo apuração do ge, o experiente jogador é…",
+   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás abriu conversas para contratar o goleiro Santos, que pertence ao Fortaleza e jogou as últimas duas temporadas emprestado ao Athletico-PR. Segundo apuração do ge, o jogador de 36 anos é…",
    "image": "https://s2-ge.glbimg.com/-EfD_twZbdtS6y1w2We_Ych7_9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/b/aGJ2PlQVau0jAITzJ7oA/agif2608301238089.jpg",
    "link": "https://ge.globo.com/go/futebol/noticia/2026/12/27/goias-sonda-goleiro-santos-do-athletico-pr.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2873,25 +2891,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "df89903ac1afd96f",
-   "title": "Como técnico do sub-20 do Atlético-MG projeta atacante elogiado por ex-Real Madrid",
-   "summary": "Técnico do Sub-20 elogia Veneno, do Atlético-MG Técnico do sub-20 do Atlético-MG, Henrique Teixeira elogiou Gabriel Veneno, destaque da base e projetou a participação do atacante no profissional. O comandante citou o conselho que dá aos jovens e comentou o…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/como-tecnico-do-sub-20-do-atletico-mg-projeta-atacante-elogiado-por-ex-real-madrid.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T17:53:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/qkF4HIcpWTb-kWfrNK2Dfoe_FnU=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/X/KyuR2vREWcNLZ1Bqir7Q/55715179812-45579f9b8e-k.jpg"
   },
   {
    "id": "be503741cec34aaf",
