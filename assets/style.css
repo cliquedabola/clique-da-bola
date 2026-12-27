@@ -240,3 +240,20 @@ main{padding:.9rem 0 2rem}
   .card h3{font-size:.98rem}
   footer{padding:1.2rem 0;font-size:.85rem}
 }
+
+/* miniaturas das fontes (2026-12-27): destaque com imagem grande,
+   cards com miniatura lateral, sem perder o visual compacto */
+.hero{padding:0;overflow:hidden}
+.hero-img{display:block}
+.hero-img img{display:block;width:100%;aspect-ratio:16/9;max-height:420px;
+  object-fit:cover;object-position:center 20%}
+.hero-body{display:block;padding:clamp(1rem,3vw,1.7rem)}
+.card-top{display:flex;gap:.75rem;align-items:flex-start;min-width:0}
+.card-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:.45rem}
+.card-thumb{flex:none;display:block}
+.card-thumb img{display:block;width:104px;height:78px;border-radius:10px;
+  object-fit:cover;object-position:center 20%;background:var(--surface-2)}
+@media(max-width:640px){
+  .hero-body{padding:1rem}
+  .card-thumb img{width:92px;height:69px}
+}

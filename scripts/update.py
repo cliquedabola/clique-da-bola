@@ -827,6 +827,95 @@ def child_text(item: ET.Element, names: tuple[str, ...]) -> str:
             return child.get("href", "").strip()
     return ""
 
+_IMG_EXT = (".jpg", ".jpeg", ".png", ".webp", ".avif")
+_IMG_SKIP = ("logo", "avatar", "icon", "favicon", "placeholder",
+             "pixel", "tracking", "blank.", "spacer")
+
+def _valid_image(url: str) -> str:
+    url = html.unescape((url or "").strip())
+    if not url.startswith(("http://", "https://")):
+        return ""
+    low = url.lower()
+    if any(s in low for s in _IMG_SKIP):
+        return ""
+    return url
+
+def extract_image(item: ET.Element) -> str:
+    """URL da imagem da noticia no feed (miniatura da fonte, sem baixar).
+
+    Procura, nesta ordem: media:content/media:thumbnail (maior largura),
+    enclosure de imagem, itunes:image e a primeira <img> da descricao ou
+    do conteudo. Retorna "" quando o feed nao traz imagem utilizavel.
+    """
+    best, best_w = "", -1
+    for el in item.iter():
+        tag = el.tag.rsplit("}", 1)[-1].lower()
+        if tag in ("content", "thumbnail") and el.get("url"):
+            medium = (el.get("medium") or "").lower()
+            mime = (el.get("type") or "").lower()
+            if medium and medium != "image":
+                continue
+            if mime and not mime.startswith("image/"):
+                continue
+            url = _valid_image(el.get("url", ""))
+            if not url:
+                continue
+            try:
+                width = int(el.get("width") or 0)
+            except ValueError:
+                width = 0
+            if width and width < 120:
+                continue  # miniatura pequena demais / pixel de rastreio
+            if width > best_w:
+                best, best_w = url, width
+    if best:
+        return best
+    for el in item.iter():
+        tag = el.tag.rsplit("}", 1)[-1].lower()
+        if tag == "enclosure" and el.get("url"):
+            mime = (el.get("type") or "").lower()
+            url = _valid_image(el.get("url", ""))
+            if url and (mime.startswith("image/")
+                        or url.lower().split("?")[0].endswith(_IMG_EXT)):
+                return url
+        if tag == "image" and el.get("href"):
+            url = _valid_image(el.get("href", ""))
+            if url:
+                return url
+    for el in item.iter():
+        tag = el.tag.rsplit("}", 1)[-1].lower()
+        if tag in ("description", "summary", "encoded") and el.text:
+            for m in re.finditer(
+                    r"<img[^>]+(?:src|data-src)\s*=\s*[\"']([^\"']+)[\"']",
+                    el.text, re.IGNORECASE):
+                url = _valid_image(m.group(1))
+                if url:
+                    return url
+    return ""
+
+def fetch_og_image(link: str) -> str:
+    """og:image da materia (imagem de compartilhamento da propria fonte).
+
+    Fallback para feeds sem imagem no item (ex.: ESPN Brasil). Le so o
+    comeco do HTML, uma tentativa, timeout curto; qualquer falha vira "".
+    """
+    try:
+        req = urllib.request.Request(link, headers={
+            "User-Agent": USER_AGENT, "Accept": "text/html",
+            "Accept-Language": "pt-BR,pt;q=0.9"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            body = resp.read(400_000).decode("utf-8", "ignore")
+    except Exception:
+        return ""
+    for pattern in (
+            r'property=["\']og:image["\'][^>]*content=["\']([^"\']+)',
+            r'content=["\']([^"\']+)["\'][^>]*property=["\']og:image["\']',
+            r'name=["\']twitter:image["\'][^>]*content=["\']([^"\']+)'):
+        m = re.search(pattern, body, re.IGNORECASE)
+        if m:
+            return _valid_image(m.group(1))
+    return ""
+
 def parse_feed(body: bytes, source: dict, registry: dict) -> list[dict]:
     if b"<!ENTITY" in body[:20000].upper():
         raise ValueError("feed com ENTITY recusado por seguranca")
@@ -854,6 +943,7 @@ def parse_feed(body: bytes, source: dict, registry: dict) -> list[dict]:
             "id": hashlib.sha1(canonical_link(link).encode()).hexdigest()[:16],
             "title": title,
             "summary": summary,
+            "image": extract_image(item),
             "link": link,
             "source": source["name"],
             "source_id": source["id"],
@@ -1139,6 +1229,21 @@ def main() -> int:
             print(f"[erro] {source['name']}: {entry['error']}", file=sys.stderr)
         statuses.append(entry)
 
+    # imagens: reaproveita a ja conhecida da coleta anterior (cache pelo
+    # link) e, para as novas sem imagem no feed, busca o og:image da
+    # materia, com teto por rodada para nao pesar nas fontes. O que
+    # ficar sem imagem nesta rodada tenta de novo na proxima.
+    prev_images = {canonical_link(i["link"]): i["image"]
+                   for i in prev_items if i.get("image") and i.get("link")}
+    og_budget = 30
+    for item in sorted(fresh, key=lambda i: i["published_at"], reverse=True):
+        if item.get("image"):
+            continue
+        item["image"] = prev_images.get(canonical_link(item["link"]), "")
+        if not item["image"] and og_budget > 0:
+            og_budget -= 1
+            item["image"] = fetch_og_image(item["link"])
+
     # merge: novas primeiro; antigas preservam fontes que falharam
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
     merged, seen_links, seen_titles = [], set(), set()
@@ -1189,8 +1294,9 @@ def main() -> int:
         save_json(DATA / "news.json", {
             "generated_at": now.isoformat().replace("+00:00", "Z"),
             "timezone": "America/Sao_Paulo", "count": len(merged),
-            "note": "Títulos e resumos curtos dos feeds RSS das fontes; "
-                    "a matéria completa está no link original de cada notícia.",
+            "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das "
+                    "fontes; a matéria completa está no link original de "
+                    "cada notícia.",
             "items": merged,
         })
     else:

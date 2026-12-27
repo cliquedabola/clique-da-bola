@@ -133,6 +133,17 @@ function filtered() {
   });
 }
 
+// Miniatura da fonte (URL do feed, carregada direto da fonte). Sem imagem
+// valida ou com erro de carga, o card volta a ser so texto, sem buraco.
+function thumbHTML(item, cls) {
+  const src = String(item.image || "");
+  if (!/^https:\/\//.test(src)) return "";
+  return `<span class="${cls}"><img src="${esc(src)}" alt="" aria-hidden="true"
+    loading="lazy" decoding="async" referrerpolicy="no-referrer"
+    title="Foto: ${esc(item.source)}"
+    onerror="this.parentElement.remove()"></span>`;
+}
+
 function renderNews() {
   const items = filtered();
   const heroBox = $("#hero"), grid = $("#news-grid"), empty = $("#news-empty");
@@ -148,12 +159,19 @@ function renderNews() {
   empty.hidden = true;
   const [first, ...rest] = items;
   heroBox.innerHTML = `<a class="hero" href="${esc(first.link)}" target="_blank" rel="noopener noreferrer">
+      ${thumbHTML(first, "hero-img")}
+      <span class="hero-body">
       <span class="kicker">Destaque</span><h2>${esc(first.title)}</h2>
-      ${first.summary ? `<p>${esc(first.summary)}</p>` : ""}${metaHTML(first)}</a>`;
+      ${first.summary ? `<p>${esc(first.summary)}</p>` : ""}${metaHTML(first)}</span></a>`;
   grid.innerHTML = rest.map((item) => `<article class="card">
       ${metaHTML(item)}
-      <h3><a href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
-      ${item.summary ? `<p>${esc(item.summary)}</p>` : "<p></p>"}
+      <div class="card-top">
+        <div class="card-text">
+          <h3><a href="${esc(item.link)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
+          ${item.summary ? `<p>${esc(item.summary)}</p>` : ""}
+        </div>
+        ${thumbHTML(item, "card-thumb")}
+      </div>
       ${tagsHTML(item)}
       <a class="read" href="${esc(item.link)}" target="_blank" rel="noopener noreferrer"
          aria-label="Ler matéria completa em ${esc(item.source)}: ${esc(item.title)}">Ler na fonte →</a>
