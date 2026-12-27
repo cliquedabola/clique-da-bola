@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T10:47:13.979920Z",
+ "generated_at": "2026-12-27T10:52:16.333118Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f5cf33c00263dba9",
+   "title": "Coritiba rejeita oferta do Santos, aumenta pedida por Jacy e busca renovação",
+   "summary": "Santos faz proposta oficial por Jacy O Coritiba avaliou e recusou a proposta do Santos pelo zagueiro Jacy e segue buscando uma renovação de contrato com o atleta. O time paulista ofereceu cerca de 2,5 milhões de euros, mais uma bonificação caso o zagueiro…",
+   "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/27/coritiba-rejeita-oferta-do-santos-aumenta-pedida-por-jacy-e-busca-renovacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T10:45:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "coritiba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "839ae7e29e5b3471",
    "title": "Retrospectiva 2026: recuperação e frustração deixam sensação de \"poderia mais\" no Manauara",
@@ -2662,25 +2683,6 @@
    ],
    "club_labels": {
     "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "6f84a119deb7e5c5",
-   "title": "De \"muito cru\" no Cruzeiro ao sonho da Seleção: Igor Thiago conta bastidores com Ancelotti na Copa",
-   "summary": "Igor Thiago estrela campanha do Brentford em parceira com o filme Kingsman Nos tempos de Cruzeiro, Igor Thiago tinha o hábito de observar os companheiros de treino. Prestava atenção na maneira como dominavam a bola, finalizavam e executavam movimentos que…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T08:00:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
