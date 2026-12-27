@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-27T22:02:16.556278Z",
+ "generated_at": "2026-12-27T22:07:15.215833Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "720f8470abe18187",
+   "title": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca longevidade do técnico",
+   "summary": "Botafogo-SP inicia preparação para 2027 Reforço do Botafogo-SP para 2027, o meio-campista Gustavo Barreto listou as características do técnico Cláudio Tencati ao comentar a nova parceria em Ribeirão Preto. O jogador atuou sob o comando do treinador no…",
+   "image": "https://s2-ge.glbimg.com/nB9VhdZ6BUKLTqfX2KfR0SOIqxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/f/p3c5NHQwWO1g3UIcoKsQ/55703155575-dc9ca258f1-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/27/reforco-do-botafogo-sp-elogia-tencatismo-e-destaca-longevidade-do-tecnico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T21:59:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
+  {
+   "id": "d70dfb35a220d2e7",
+   "title": "▶️ Veja os amistosos do Altos nesta pré-temporada para 2027",
+   "summary": "",
+   "image": "https://s2-ge.glbimg.com/HoLDXnfXxw_T9l0JLPrK1yd5pY4=/s01.video.glbimg.com/deo/vi/13/72/15347213",
+   "link": "https://ge.globo.com/pi/futebol/times/altos/playlist/-veja-os-amistosos-do-altos-nesta-pre-temporada-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T21:58:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "altos"
+   ],
+   "club_labels": {
+    "altos": "Altos"
+   }
+  },
   {
    "id": "8460c337f11ac07a",
    "title": "Altos vence o Lago Verde-MA por 2 a 0 em terceiro amistoso da pré-temporada para 2027",
@@ -2880,30 +2920,6 @@
    }
   },
   {
-   "id": "1f66cd8f8f878023",
-   "title": "Vila Nova oficializa contratação do atacante Fabinho, ex-Coritiba",
-   "summary": "Central do Mercado: veja a entrevista exclusiva de Alarcon Pacheco, diretor do Vila Nova O Vila Nova oficializou neste sábado (26) a contratação do atacante Fabinho. O jogador assinou contrato válido até 31 de dezembro de 2027 e reforça o elenco colorado na…",
-   "image": "https://s2-ge.glbimg.com/INDiHds86o6IJG4lLOwE9pOrJ98=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/z/X5Y3XBTG2BU0MruIRCRw/whatsapp-image-2026-12-26-at-16.11.08.jpeg",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/26/vila-nova-oficializa-contratacao-do-atacante-fabinho-ex-coritiba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:22:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "coritiba",
-    "vila-nova",
-    "central"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba",
-    "vila-nova": "Vila Nova",
-    "central": "Central"
-   }
-  },
-  {
    "id": "968361bcd57a13b0",
    "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
    "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai. Os atletas do time paulista…",
@@ -2974,24 +2990,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "a3a1775bf6b052e8",
-   "title": "Projeto usa IA para simular final entre Chapecoense e Atlético Nacional em homenagem às vítimas",
-   "summary": "Dez anos após a tragédia da Chapecoense , a inteligência artificial (IA) recriará a final da Copa Sul-Americana que a equipe brasileira nunca disputou contra o Atlético Nacional, da Colômbia , em um projeto que arrecadará fundos em apoio às famílias das…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/22/17979757476b2aeec3de8e4_1797975747_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/projeto-usa-ia-para-simular-final-entre-chapecoense-e-atletico-nacional-em-homenagem-as-vitimas.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-22T22:04:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "chapecoense"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense"
-   }
   }
  ]
 }
