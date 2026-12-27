@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T23:02:16.099979Z",
+ "generated_at": "2026-12-27T23:07:12.973138Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "64a75c931e898823",
+   "title": "Corinthians encaminha venda de André para o Napoli por 11 milhões de euros",
+   "summary": "Veja lances do volante André pelo Corinthians O Corinthians encaminhou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual) e espera o envio do contrato de transferência pelo clube italiano para…",
+   "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T23:01:16Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "e7e8bc6a2aaf80ad",
    "title": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
@@ -2901,24 +2921,6 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "e1b37390a08238b8",
-   "title": "Vasco terá ingressos a partir de R$ 150 para jogo contra o Madureira em Manaus",
-   "summary": "Vasco x Madureira - Melhores Momentos do 1º Tempo O Vasco estreia na temporada 2027 em Manaus, diante do Madureira, no próximo dia 13 de janeiro, às 21h30 (de Brasília), pela primeira rodada do Campeonato Carioca. Para a partida na Arena da Amazônia, os…",
-   "image": "https://s2-ge.glbimg.com/puXWrCDMS4IQe-3z7xTszD4PQqM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/s/s/Io7ew5Rz2hNWvmaf2fOQ/whatsapp-image-2025-01-23-at-22.26.58.jpeg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/26/vasco-tera-ingressos-a-partir-de-r-150-para-jogo-contra-o-madureira-em-manaus.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:09:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
