@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T15:47:12.457241Z",
+ "generated_at": "2026-12-27T15:52:16.862879Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dd3e141a5c5246fc",
+   "title": "Moto Club e Luminense empatam sem gols em jogo-treino de pré-temporada",
+   "summary": "Reforço do Moto Club, Bernardo fala ao Bom Dia Mirante sobre a temporada O Moto Club realizou seu segundo jogo-treino da pré-temporada e empatou em 0 a 0 com o Luminense. O confronto foi disputado no CT Pereira dos Santos, em São José de Ribamar, e contou com…",
+   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/27/moto-club-e-luminense-empatam-sem-gols-em-jogo-treino-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T15:45:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "moto-club",
+    "luminense"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "moto-club": "Moto Club",
+    "luminense": "Luminense"
+   }
+  },
   {
    "id": "68f2c893b56fed72",
    "title": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
@@ -2671,23 +2692,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "26beb98aba5a8327",
-   "title": "Atlético-PB e Nacional de Patos anunciam amistoso para a pré-temporada de 2027; confira",
-   "summary": "João Neto é confirmado como substituto de Higor César no comando do Atlético-PB Atlético-PB e Nacional de Patos se enfrentarão na 5ª rodada do Campeonato Paraibano 2027. Porém, um pouco antes do confronto oficial, os sertanejos ficarão frente a frente em um…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/26/atletico-pb-e-nacional-de-patos-anunciam-amistoso-para-a-pre-temporada-de-2027-confira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:50:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nacional-de-patos"
-   ],
-   "club_labels": {
-    "nacional-de-patos": "Nacional de Patos"
    }
   },
   {
