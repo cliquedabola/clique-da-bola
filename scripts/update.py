@@ -28,6 +28,7 @@ registrado no status - o portal nunca inventa dados.
 """
 from __future__ import annotations
 
+import gzip
 import hashlib
 import html
 import json
@@ -774,16 +775,23 @@ def classify(title: str, summary: str, link: str,
             "scores": scores, "in_scope": in_scope}
 
 # ------------------------------------------------------------------- rede
-def fetch(url: str, accept: str) -> tuple[bytes, int]:
+def fetch(url: str, accept: str,
+          extra_headers: dict | None = None) -> tuple[bytes, int]:
     """GET com timeout e retry com backoff. Retorna (corpo, http_status)."""
     last_err: Exception | None = None
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": USER_AGENT, "Accept": accept,
-                "Accept-Language": "pt-BR,pt;q=0.9"})
+            headers = {"User-Agent": USER_AGENT, "Accept": accept,
+                       "Accept-Language": "pt-BR,pt;q=0.9",
+                       "Accept-Encoding": "gzip"}
+            if extra_headers:
+                headers.update(extra_headers)
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 body = resp.read(MAX_BYTES + 1)
+                if resp.headers.get("Content-Encoding", "").lower() == "gzip" \
+                        and body:
+                    body = gzip.decompress(body)
                 if len(body) > MAX_BYTES:
                     raise ValueError("resposta maior que o limite de seguranca")
                 if not body.strip():
@@ -1248,8 +1256,17 @@ def main() -> int:
                 # cache do CDN e forca uma resposta nova do feed; a URL
                 # canonica continua sendo a registrada no status.
                 fetch_url += f"?cb={int(now.timestamp())}"
-            body, http_status = fetch(fetch_url,
-                                      "application/rss+xml, application/xml, text/xml")
+            if source["id"] == "espn":
+                # Cabecalhos completos (UA continua identificado): a
+                # ESPN responde corpo vazio para parte das requisicoes
+                # do GitHub Actions, embora o feed abra no navegador.
+                body, http_status = fetch(
+                    fetch_url, "*/*",
+                    {"Referer": "https://www.espn.com.br/"})
+            else:
+                body, http_status = fetch(
+                    fetch_url,
+                    "application/rss+xml, application/xml, text/xml")
             items = parse_feed(body, source, registry)
             fresh.extend(items)
             entry.update(status="ok", items=len(items), http_status=http_status)
