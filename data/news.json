@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T11:57:12.656407Z",
+ "generated_at": "2026-12-27T12:02:14.981674Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "810730e7756f384d",
+   "title": "Retrospectiva 2026: Serra Branca avança no cenário nacional e bate na trave por título estadual",
+   "summary": "Treze e Serra Branca decidem Copa Paraíba amanhã O Serra Branca teve uma temporada de 2026 marcante para a história do clube. Pelo terceiro ano consecutivo, o Carcará do Cariri chegou à semifinal do Campeonato Paraibano, mas foi a estreia em competições…",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/27/retrospectiva-2026-serra-branca-avanca-no-cenario-nacional-e-bate-na-trave-por-titulo-estadual.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T11:56:59Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "treze",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "treze": "Treze",
+    "serra-branca": "Serra Branca"
+   }
+  },
   {
    "id": "7c99e936dc7b1a3f",
    "title": "Botafogo encaminha contratação de Ademir, do Bahia",
@@ -2660,25 +2681,6 @@
    ],
    "club_labels": {
     "petrolina": "Petrolina"
-   }
-  },
-  {
-   "id": "62402628745050e7",
-   "title": "Ferroviária fecha primeiro mês de pré-temporada com 6 reforços e na busca por novo diretor",
-   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária completou um mês de pré-temporada neste sábado. No mercado da bola, o clube já oficializou seis reforços, mas ainda busca ao menos mais três contratações para o…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/26/ferroviaria-fecha-primeiro-mes-de-pre-temporada-com-6-reforcos-e-na-busca-por-novo-diretor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T11:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária"
    }
   },
   {
