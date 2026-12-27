@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:02:15.005279Z",
+ "generated_at": "2026-12-27T18:07:15.249502Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -84,6 +84,24 @@
    "club_labels": {
     "juventude": "Juventude",
     "hercilio-luz": "Hercílio Luz"
+   }
+  },
+  {
+   "id": "6bf494c10ab6e2e6",
+   "title": "João Pedro faz hat-trick e Chelsea volta a vencer na Premier League",
+   "summary": "Atacante brasileiro brilhou ao marcar os três gols da vitória por 3 a 1 sobre o Coventry City, encerrando jejum do time na competição",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1249649646-e1696962848617.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/joao-pedro-faz-hat-trick-e-chelsea-volta-a-vencer-na-premier-league/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-27T17:44:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2887,31 +2905,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://s2-ge.glbimg.com/oadHkmhWRhJwpHqfUVh2lvh0UOI=/2738x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/sgjvxkRCC3mIBZsN8mmQ/agif26102919505222.jpg"
-  },
-  {
-   "id": "d6f862edc9d90f01",
-   "title": "Quem vende mais? Sampaio e MAC iniciam venda de ingressos para Samará; veja locais e horários",
-   "summary": "Os torcedores de Sampaio Corrêa e Maranhão Atlético Clube já podem se programar para garantir presença no amistoso entre as equipes, marcado para quarta-feira (30), às 16h, no estádio Nhozinho Santos. Os dois clubes divulgaram os locais e horários de venda…",
-   "link": "https://ge.globo.com/ma/noticia/2026/12/26/quem-vende-mais-sampaio-e-mac-iniciam-venda-de-ingressos-para-samara-veja-locais-e-horarios.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T15:35:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "sampaio-correa",
-    "maranhao"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "sampaio-correa": "Sampaio Corrêa",
-    "maranhao": "Maranhao"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/YTkfKaOqhZGJPoJ7rQ0pvHiRPW4=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/t/2vle8CRwWE1c7ppmuZUQ/20261226-123307.jpg.jpeg"
   },
   {
    "id": "be503741cec34aaf",
