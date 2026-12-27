@@ -1,9 +1,83 @@
 {
- "generated_at": "2026-12-27T16:22:15.335833Z",
+ "generated_at": "2026-12-27T16:27:23.865441Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:27:23.943201Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "11ecd1acfe3bbdee",
+   "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17680070/sao-paulo-chega-acordo-vasco-acerta-contratacao-adson-ex-corinthians",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:27:23.942742Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "dfa6ce7dbc3696d0",
+   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
+   "summary": "",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:27:23.941209Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "bbffbde94e5dc41b",
+   "title": "Cruzeiro vence o Botafogo de virada no NBB",
+   "summary": "Cruzeiro 91 x 77 Botafogo | Melhores momentos | 12ª rodada | NBB 2026/27 O Cruzeiro segue vivo na busca por uma vaga na Copa Super 8. Neste domingo, a equipe mineira derrotou o Botafogo de virada por 91 a 77 no NBB, subindo para a 10ª colocação da tabela e…",
+   "link": "https://ge.globo.com/basquete/nbb/noticia/2026/12/27/cruzeiro-vence-o-botafogo-de-virada-no-nbb.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:21:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "botafogo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "5e0bb516343a8de8",
    "title": "Avaí contrata zagueiro colombiano para 2027",
@@ -1265,21 +1339,6 @@
    "module": "estaduais",
    "categories": [
     "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: siga em tempo real as principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T23:11:38Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
    ],
    "clubs": [],
    "club_labels": {}
@@ -2612,44 +2671,6 @@
    }
   },
   {
-   "id": "295b8b9c1e53ce3f",
-   "title": "Casa de praia do goleiro Weverton vira atração em SC e reúne fila de torcedores",
-   "summary": "Weverton, do Grêmio, celebra a conquista do prêmio de melhor goleiro do Brasileirão 2026! O goleiro Weverton, ídolo do Palmeiras e atual jogador do Grêmio, faz o período de descanso e preparação para a temporada de 2027 em sua casa de praia na cidade de…",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/26/casa-de-praia-do-goleiro-weverton-vira-atracao-em-sc-e-reune-fila-de-torcedores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:38:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "gremio"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "9a1cfea01046256f",
-   "title": "Grêmio acerta com atacante que estava na MLS",
-   "summary": "João Klauss, de 29 anos, é o novo reforço do Grêmio",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17675686/gremio-acerta-contratacao-joao-klauss",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:30:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
    "id": "2ad70c2934637814",
    "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
    "summary": "",
@@ -2664,25 +2685,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "ba993fae11f60a46",
-   "title": "Igor Thiago: “Era muito cru”, revela ex-Cruzeiro e Seleção Brasileira",
-   "summary": "Atualmente no Brentford, jogador foi revelado pelo Cruzeiro e se desenvolveu na Europa até chegar à Seleção Brasileira para 2026",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/igor-thiago-era-muito-cru-revela-ex-cruzeiro-e-selecao-brasileira/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:25:58Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
