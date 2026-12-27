@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-27T17:32:16.161615Z",
+ "generated_at": "2026-12-27T17:37:13.314980Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "507cdc9acffc94d8",
+   "title": "Cruzeiro inicia trabalhos para 2027; confira as novidades do elenco",
+   "summary": "Cruzeiro se reapresenta para a temporada 2027 Os jogadores do Cruzeiro se reapresentaram neste domingo, após 24 dias de férias. Sem reforços, o time conta com o retorno de alguns emprestados e garotos da base. A Raposa volta aos gramados no dia 6 de janeiro…",
+   "image": "https://s2-ge.glbimg.com/qvpC88NE0YeA5s6K0-vpCb5cWN4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/O/kZKBZcQnu43cQcPBKBAg/hajmbywwgaemah6.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/27/cruzeiro-inicia-trabalhos-para-2027-confira-as-novidades-do-elenco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:28:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "2418cd866fe8366c",
    "title": "Athletico-PR: Luan Cândido assina com o Furacão para 2027 sem custos",
@@ -2892,27 +2910,6 @@
    },
    "og_tried_at": "2026-12-27T17:07:17.747927Z",
    "image": "https://s2-ge.glbimg.com/yW3pY1hB2mQ5tokcTylemVmvFeo=/3328x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/n/z/umiElLRcefBZmcbN6kEg/whatsapp-image-2025-04-11-at-22.18.39-1-.jpeg"
-  },
-  {
-   "id": "d084d89c9f55237b",
-   "title": "Paranaense 2027: veja quem são os técnicos dos 12 times",
-   "summary": "Coritiba confirma Guila Bossle como treinador para 2027 O Campeonato Paranaense começa mais cedo , no dia 3 de janeiro os clubes entram em campo para dar a largada na competição. Os 12 times participantes já têm seus técnicos confirmados e, em relação à…",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/noticia/2026/12/26/paranaense-2027-veja-quem-sao-os-tecnicos-dos-12-times.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:44:08Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   },
-   "og_tried_at": "2026-12-27T17:07:17.747927Z",
-   "image": "https://s2-ge.glbimg.com/CsF6-vZow_MprQN95FYDz-2il6E=/2000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/l/tAPRTrRNOnAvrHsPNMcA/colagem-1798296154356.jpg"
   },
   {
    "id": "be503741cec34aaf",
