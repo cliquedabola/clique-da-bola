@@ -263,3 +263,10 @@ main{padding:.9rem 0 2rem}
 @media(min-width:641px){
   .hero-img img{max-height:300px}
 }
+
+/* destaque na web: foto ao lado do texto, bem menor (pedido 27/12/2026) */
+@media(min-width:900px){
+  .hero:has(.hero-img){display:grid;grid-template-columns:40% 60%;align-items:stretch}
+  .hero:has(.hero-img) .hero-img img{height:100%;max-height:300px;aspect-ratio:auto}
+  .hero:has(.hero-img) .hero-body{display:flex;flex-direction:column;justify-content:center}
+}
