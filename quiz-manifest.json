@@ -1,0 +1,14 @@
+{
+  "name": "Quiz da Bola — Clique da Bola",
+  "short_name": "Quiz da Bola",
+  "description": "Perguntas de todos os times e da Seleção Brasileira, DNA do Torcedor e Ranking da Torcida.",
+  "lang": "pt-BR",
+  "start_url": "quiz.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#042d17",
+  "theme_color": "#063d20",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
