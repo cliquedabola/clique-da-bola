@@ -1,12 +1,68 @@
 {
- "generated_at": "2026-12-27T18:52:15.582921Z",
+ "generated_at": "2026-12-27T19:12:14.652028Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "0771a60e3448b73c",
+   "title": "Atlético-AC e Galvez empataram em amistoso de pré-temporada no Florestinha",
+   "summary": "Atlético-AC e Galvez empataram por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson Paranã abriu o placar para o Galo Carijó e o meia-atacante Marcelinho Jr. deixou tudo igual. Atlético-AC x…",
+   "image": "https://s2-ge.glbimg.com/l5CnZQoqj57HJzg1Y2icTWI-WVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/Q/VavgbPTkStUuA883X2pg/fut-835-de-1664-.jpg.jpeg",
+   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/27/atletico-ac-e-galvez-empataram-em-amistoso-de-pre-temporada-no-florestinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:03:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-ac",
+    "galvez"
+   ],
+   "club_labels": {
+    "atletico-ac": "Atletico-AC",
+    "galvez": "Galvez"
+   }
+  },
+  {
+   "id": "73f4ee16861c33cc",
+   "title": "Times do TO enfrentam equipes de MT pela 1ª vez na Copa do Brasil; veja retrospecto em outros torneios",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 Os confrontos de União e Gurupi pela primeira fase da Copa do Brasil de 2027 reservam uma curiosidade inédita para o futebol do Tocantins. Em 96 partidas disputadas ao longo da história do torneio…",
+   "image": "https://s2-ge.glbimg.com/18gDD5XFVFJ9_4hwRDD2mEjxbzA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/v/a/Ap4fH5RiAj72tGSgFknw/whatsapp-image-2024-06-08-at-18.13.16.jpeg",
+   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/27/times-do-to-enfrentam-equipes-de-mt-pela-1a-vez-na-copa-do-brasil-veja-retrospecto-em-outros-torneios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T18:59:38Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "29d4c49146bc046a",
+   "title": "São Paulo acerta com Rafael Guanaes como novo treinador a partir de 2027",
+   "summary": "Rafael Guanaes vai assumir o cargo a partir de 1º de janeiro de 2027, após a saída de Dorival Júnior",
+   "image": "https://images.metroimg.com/2026/12/rafael-guanaes-scaled.jpg",
+   "link": "https://www.metropoles.com/esportes/sao-paulo-acerta-com-rafael-guanaes-como-novo-treinador-a-partir-de-2027",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-27T18:53:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
    "id": "8fde502e7c5f2e26",
-   "title": "De volta ao Paysandu, Alex Silva cita amadurecimento e avisa sobre estreia: \"Pronto desde que nasci",
+   "title": "De volta ao Paysandu, Alex Silva cita amadurecimento e avisa sobre estreia: \"Pronto desde que nasci\"",
    "summary": "Após três dias de folga, Paysandu se reapresenta neste sábado (26) na Curuzu Após a pausa para os atletas aproveitarem o Natal em família, o Paysandu retornou os treinamentos visando o inicio do Campeonato Paraense. Em nova passagem pelo clube bicolor, o…",
    "image": "https://s2-ge.glbimg.com/Z7JYQLbbD82UhDZGa_0S53GtG58=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/6/TemSIfT6iaNIghRr0OVQ/55699895345-f1bd849124-k.jpg",
    "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/27/de-volta-ao-paysandu-alex-silva-cita-amadurecimento-e-avisa-sobre-estreia-pronto-desde-que-nasci.ghtml",
@@ -444,8 +500,8 @@
   {
    "id": "5e0bb516343a8de8",
    "title": "Avaí contrata zagueiro colombiano para 2027",
-   "summary": "O zagueiro colombiano Juan Ocampo é o novo reforço do Avaí para 2027. O Leão da Ilha anunciou oficialmente o atleta para disputar a Série C do Brasileiro, Campeonato Catarinense e Copa do Brasil. +Avaí 2027: contratações, renovações e quem sai do clube Juan…",
-   "image": "https://s2-ge.glbimg.com/3b8n3FF9h8Q5yTTDV7P11Pm1rgU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/G/upAQ6gSjA9GAQ0VsbBLA/images.jfif",
+   "summary": "O zagueiro colombiano Juan Ocampo é o novo reforço do Avaí para 2027. O Leão da Ilha anunciou oficialmente o atleta para disputar a Série C do Brasileiro, Campeonato Catarinense e Copa do Brasil. +Avaí 2027: contratações, renovações e quem sai do clube Avaí…",
+   "image": "https://s2-ge.glbimg.com/7FE2DvnpcqDlbA08oAPPjZ_JfqI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/h/HFHgcAQ3CcwLvYA89MFg/whatsapp-image-2026-12-27-at-14.05.15.jpeg",
    "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/27/avai-contrata-zagueiro-colombiano-para-2027.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2857,48 +2913,6 @@
    "image": "https://s2-ge.glbimg.com/fx_TA_auZKOf8_4wjG8Ed_FqOKw=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/3/auS6beRJKzLA51k45MZw/coxa-jp-pacheco-5-2-1-.jpg"
   },
   {
-   "id": "a249de4ea49f14fa",
-   "title": "São Paulo tem interesse em Jemmes, do Fluminense, mas modelo de negócio esfria conversas",
-   "summary": "Desarmes e lances de Jemmes no Brasileirão 2026 O São Paulo demonstrou interesse na contratação de Jemmes, do Fluminense, mas as negociações pelo jogador de 26 anos estão travadas. O defensor foi um pedido de Rafael Guanaes, novo técnico do São Paulo, com…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/sao-paulo-tem-interesse-em-jemmes-do-fluminense-mas-modelo-de-negocio-esfria-conversas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T16:04:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/FdbMCgqiwA-UPfMlyUFV99ga7OE=/3000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/T/UPaTGzSnyA8lo6EEfscA/agif26030122330997.jpg"
-  },
-  {
-   "id": "007b75f76156e83d",
-   "title": "Tadeu se despede do Goiás com choro e reforça o Internacional",
-   "summary": "Ídolo do Goiás vai às lágrimas em despedida e é reforço do Internacional para a Série B de 2027",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/tadeu-se-despede-do-goias-com-choro-e-reforca-o-internacional/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T15:55:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "goias"
-   ],
-   "club_labels": {
-    "goias": "Goiás"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/Tadeu-goleiro-do-Goias-e1778677673415.webp?w=660&h=372&crop=1"
-  },
-  {
    "id": "be503741cec34aaf",
    "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
    "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
@@ -2991,20 +3005,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "863c6a84add99698",
-   "title": "Os novos tempos do futebol",
-   "summary": "O futebol brasileiro está de férias, mas a bola continua rolando na Europa. O Barcelona é a equipe que tem jogado o melhor futebol. Dos times europeus, é o que marca mais à frente e que troca mais passes no campo adversário. Isso melhora a compactação, o…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/22/17979651686b2ac5709b09d_1797965168_3x2_xl.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/tostao/2026/12/os-novos-tempos-do-futebol.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-22T19:05:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
   }
  ]
 }
