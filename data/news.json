@@ -1,9 +1,26 @@
 {
- "generated_at": "2026-12-27T00:57:15.587259Z",
+ "generated_at": "2026-12-27T01:02:25.260679Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e2e100f9bb90ab55",
+   "title": "Técnico do City fala em 'dar um tempo' para Donnarumma após novo erro: 'Não podemos continuar sofrendo gols bobos'",
+   "summary": "Donnarumma cometeu mais uma falha na vitória do Manchester City sobre o Newcastle",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17678851/manchester-city-treinador-fala-dar-tempo-donnarumma-apos-novo-erro-nao-podemos-continuar-sofrendo-gols-bobos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T01:02:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "01e0066145208dc3",
    "title": "Manchester City supera falha de Donnarumma e vence Newcastle fora de casa",
