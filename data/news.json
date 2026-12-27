@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T17:52:14.893214Z",
+ "generated_at": "2026-12-27T17:57:16.485942Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2bb085e5ef96430b",
+   "title": "Marroquim comenta mudança de perfil nas novas contratações do CRB: \"Tem que se reinventar\"",
+   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B A remontagem do elenco do CRB para 2027 divide a opinião dos torcedores regatianos Com a saída de destaques da temporada 2026, o clube foi ao mercado e apostou em reforços com menor expressão…",
+   "image": "https://s2-ge.glbimg.com/Y7nikQ_yuSpd2rhxNHwSGHkWFbQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/A/oGVFUKQP61Yd97pxX2wQ/55728793511-2d7bd82e3c-k.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/27/marroquim-comenta-mudanca-de-perfil-nas-novas-contratacoes-do-crb-tem-que-se-reinventar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:52:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "crb"
+   ],
+   "club_labels": {
+    "crb": "CRB"
+   }
+  },
   {
    "id": "1e02ad41ac0d7678",
    "title": "Athletico acerta empréstimo do meia Alejandro García ao Ceará",
@@ -2891,29 +2911,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://s2-ge.glbimg.com/6WsPe8lEuygsIb7QhJyUIy3UQoM=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/H/K8fCBsR16bEu2IFRo2cQ/55603948688-ee2ada5f7d-k.jpg"
-  },
-  {
-   "id": "c678cd1982e4dbff",
-   "title": "Treze lidera ranking de maiores públicos pagantes na Paraíba em 2026; confira os números",
-   "summary": "Treze perde todos os pênaltis e é eliminado na Série D O ranking com os 10 maiores públicos pagantes do futebol paraibano em 2026 conta com três times, sendo que dois dominaram a lista: Botafogo-PB e Treze. Porém, foi o Galo quem terminou o ano na liderança…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/26/treze-lidera-ranking-de-maiores-publicos-pagantes-na-paraiba-em-2026-confira-os-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T15:18:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/ZXKQX9I4Jaa9TO5l_0LCP_EBi5A=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/C/4fAB19Sd2b7Xw7Qxd9SA/treze-x-sao-jose.jpeg"
   },
   {
    "id": "be503741cec34aaf",
