@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-27T17:07:17.747927Z",
+ "generated_at": "2026-12-27T17:12:13.349118Z",
  "timezone": "America/Sao_Paulo",
- "count": 147,
+ "count": 148,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "512794722fd7898c",
+   "title": "Grêmio faz proposta de renovação para Dodi; saiba mais",
+   "summary": "Dodi fala em zona mista sobre renovação com o Grêmio: \"Meu desejo é ficar\" O Grêmio apresentou proposta de renovação para Dodi. A oferta sinalizou uma redução salarial, com vínculo de três anos. + Alô, torcida tricolor! O ge Grêmio está no WhatsApp! Central…",
+   "image": "https://s2-ge.glbimg.com/b4QYDpj-bowmZ13zoVGbTlavZBw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/J/0AzTXJR3ePAnapWbTKrg/55576001863-2c80820f18-k.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/27/gremio-faz-proposta-de-renovacao-para-dodi-saiba-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:08:51Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "11ecd1acfe3bbdee",
    "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
@@ -106,7 +128,7 @@
   {
    "id": "c3175b64e21ae851",
    "title": "São Paulo avança pela contratação de Adson, do Vasco",
-   "summary": "Redação AM do gol Histórico de Adson em plena La Bombonera O Vasco está por detalhes de finalizar o empréstimo de Adson para o São Paulo. O atacante de 26 anos será cedido ao clube paulista até o final de 2027. + Lucas lidera lista de jogadores que mais…",
+   "summary": "Veja gols e lances de Adson, provável reforço do São Paulo O Vasco está por detalhes de finalizar o empréstimo de Adson para o São Paulo. O atacante de 26 anos será cedido ao clube paulista até o final de 2027. + Lucas lidera lista de jogadores que mais…",
    "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sao-paulo-avanca-pela-contratacao-de-adson-do-vasco.ghtml",
    "source": "GE (Globo Esporte)",
