@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-27T21:32:17.498460Z",
+ "generated_at": "2026-12-27T21:37:13.033608Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6b1fa3bc34c8971c",
+   "title": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
+   "summary": "Hugo Souza fala sobre Yuri Alberto e André e salários atrasados no Corinthians Um dos líderes do elenco do Corinthians, Hugo Souza revelou neste domingo que a nova diretoria organizou reuniões com os atletas para tratar do planejamento para a próxima…",
+   "image": "https://s2-ge.glbimg.com/JdEgcXb4VZpFdm2cr8rsJwjHWQA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/j/82aeFSRti6WMOSXEGfqA/hn8yao0xsaaj2zt.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T21:33:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "031de6d4be45bc67",
    "title": "Santa Cruz anuncia contratação de zagueiro Ricardo Silva, ex-América-MG",
@@ -129,7 +147,7 @@
   {
    "id": "59f66065d04b5e1d",
    "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
-   "summary": "Zenit pode processar o Corinthians por acordo com Yuri Alberto? Breno Bidon disse respeitar as decisões de Yuri Alberto e André, que estão de saída do Corinthians. O meio-campista relatou que teve uma conversa com o centroavante nos últimos dias, mas explicou…",
+   "summary": "Breno Bidon diz que respeita decisão de Yuri Alberto de deixar o Corinthians Breno Bidon disse respeitar as decisões de Yuri Alberto e André, que estão de saída do Corinthians. O meio-campista relatou que teve uma conversa com o centroavante nos últimos dias…",
    "image": "https://s2-ge.glbimg.com/0yGHw3qsQXp999GZjbLWrKBbxlc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/Q/5TglCrQN21L25lDo1WaA/244316.jpg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2877,26 +2895,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "4918b83d6bf0d8e7",
-   "title": "ASA anuncia atacante com atuação na base do São Paulo e que estava no XV de Piracicaba",
-   "summary": "O ASA aproveitou o sábado para anunciar mais um reforço. Através da redes sociais, o clube arapiraquense divulgou o acerto com o atacante David Ribeiro, de 28 anos, que já atuou na base do São Paulo e estava no XV de Piracicaba. Natural de São Vicente (SP)…",
-   "image": "https://s2-ge.glbimg.com/81RHwk0hytlpqVxoRWxBuvPdgEk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Z/SXfdZbRz63L9W5OFhHAw/img-4864.jpg.jpeg",
-   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/26/asa-anuncia-atacante-com-atuacao-na-base-do-sao-paulo-e-que-estava-no-xv-de-piracicaba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:21:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
