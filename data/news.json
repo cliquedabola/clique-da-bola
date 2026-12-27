@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-27T22:47:13.270850Z",
+ "generated_at": "2026-12-27T22:52:15.687639Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e7e8bc6a2aaf80ad",
+   "title": "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro",
+   "summary": "Central do Mercado: São Paulo e Santos tentam contratações para 2027 O Santos intensificou as conversas com o Cruzeiro para manter Gabigol na Baixada Santista. O clube alvinegro quer um novo empréstimo, mas desta vez apresentou uma proposta para pagar 100% do…",
+   "image": "https://s2-ge.glbimg.com/Nm5JdNU0AnvMTZo8wtOZXmgCPgM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/s/p98IuHTumCKlGOLAaE1A/hykgkaiwoaa5nhg.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/santos-insiste-em-novo-emprestimo-de-gabigol-e-negocia-com-o-cruzeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:46:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "santos",
+    "cruzeiro",
+    "central"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro",
+    "central": "Central"
+   }
+  },
   {
    "id": "e022cd1211844768",
    "title": "IAPE vence Olímpia/Araioses nos pênaltis e conquista título inédito da Supercopa dos Campeões",
@@ -2893,26 +2919,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "51892c1897085a83",
-   "title": "Com Jeffinho, Botafogo se apresenta e inicia preparação para o Carioca",
-   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Parte do elenco do Botafogo se apresentou neste sábado para a preparação para o Carioca. O grupo é formado pela maioria dos jovens do sub-20. As atividades serão feitas por Rodrigo Bellão. Jovens do…",
-   "image": "https://s2-ge.glbimg.com/cQGLbTxTDuOljUMrx7Pyl0pbtyo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/r/dTENKMSZOzXFhCwoX28A/instagram-dhbjbkcebtq-1798315291434.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/com-jeffinho-botafogo-se-apresenta-e-inicia-preparacao-para-o-carioca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:05:07Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
