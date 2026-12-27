@@ -1,9 +1,24 @@
 {
- "generated_at": "2026-12-27T12:07:13.629271Z",
+ "generated_at": "2026-12-27T12:12:15.297690Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cc24fbdec2275624",
+   "title": "Acre no ge: veja os principais destaques do esporte acreano na última semana",
+   "summary": "O ge apresenta os principais destaques do esporte acreano durante a semana, entre domingo (20) e este sábado (26). + 🔍 Adicione o ge nas suas fontes favoritas do Google Domingo (20/12) Real Sociedade bate Assermurb e é campeão invicto do Acreano de Futsal…",
+   "link": "https://ge.globo.com/ac/noticia/2026/12/27/acre-no-ge-veja-os-principais-destaques-do-esporte-acreano-na-ultima-semana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T12:08:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "4b28012f265208a9",
    "title": "Retrospectiva 2026: Noroeste mantém vaga na elite paulista, mas fecha ano sem calendário para 2027",
@@ -205,7 +220,7 @@
   },
   {
    "id": "7eace83ace2be1ea",
-   "title": "PSG prepara oferta de R$ 583 milhões por joia turca da Juventus",
+   "title": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
    "summary": "Cartola | Yildiz guarda dois gols, faz 18.20 e é o maior pontuador de domingo na rodada #2 O Paris Saint-Germain está disposto a investir alto para contratar Kenan Yildiz, da Juventus. Segundo informações do jornal \"La Gazzetta dello Sport\", o PSG prepara uma…",
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2670,21 +2685,6 @@
    "club_labels": {
     "guarani": "Guarani"
    }
-  },
-  {
-   "id": "bd3043bbaa8b8ae7",
-   "title": "Faltando menos de 10 dias para Copa do BR, Mirandão chega a 80% das obras; Resendão aguarda nova medição",
-   "summary": "Estádio Mirandão teve o gramado elevado em mais de um metro visando acabar com pontos cegos Divulgação/SEJU As obras de reforma do Estádio Mirandão, em Araguaína, entraram na reta final e atingiram 80% de conclusão, restando menos de 10 dias para a estreia do…",
-   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/26/faltando-menos-de-10-dias-para-copa-do-br-mirandao-chega-a-80percent-das-obras-resendao-aguarda-nova-medicao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:00:00Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
