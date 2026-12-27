@@ -1,9 +1,70 @@
 {
- "generated_at": "2026-12-27T14:02:17.622225Z",
+ "generated_at": "2026-12-27T14:07:15.165988Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "906cab22fdaff432",
+   "title": "Ingresso para jogo do Vasco no Kleber Andrade custa R$ 190 e vendas abrem nesta segunda",
+   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A torcida do Vasco já pode se preparar para voltar ao Kleber Andrade. Os ingressos para o confronto com o Americano, marcado para o dia 31 de janeiro de 2027, às 16h, em Cariacica…",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/27/ingresso-para-jogo-do-vasco-no-kleber-andrade-custa-r-190-e-vendas-abrem-nesta-segunda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T14:00:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "vasco"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "15ee79eb810a3ac4",
+   "title": "Técnico mais jovem no século a ter dois acessos no Brasileiro conta bastidores da carreira",
+   "summary": "Inter de Limeira anuncia nova fornecedora de material esportivo A Inter de Limeira viveu uma transformação ao longo de 2026. Depois de terminar a Série A2 do Campeonato Paulista na 12ª colocação e ficar próxima do rebaixamento à terceira divisão estadual, o…",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/12/27/tecnico-mais-jovem-no-seculo-a-ter-dois-acessos-no-brasileiro-conta-bastidores-da-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T14:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "inter-de-limeira"
+   ],
+   "club_labels": {
+    "inter-de-limeira": "Inter de Limeira"
+   }
+  },
+  {
+   "id": "1729cb4d522bd2cb",
+   "title": "Volante Zé Breno é o novo reforço do Avaí",
+   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Zé Breno é o novo reforço do Avaí para a temporada de 2027. Ele chega por empréstimo junto ao Vitória e vai disputar o Campeonato Catarinense, Copa do Brasil e Série C do Brasileiro. +Avaí 2027: contratações…",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/27/volante-ze-breno-e-o-novo-reforco-do-avai.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T13:59:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "criciuma",
+    "avai"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "criciuma": "Criciúma",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "56c00969e8a17cd3",
    "title": "Criciúma aceita proposta, e Gui Lobo deve ser anunciado na Chapecoense em breve",
@@ -320,7 +381,7 @@
   {
    "id": "7eace83ace2be1ea",
    "title": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
-   "summary": "O Paris Saint-Germain está disposto a investir alto para contratar Kenan Yildiz, da Juventus. Segundo informações do jornal \"La Gazzetta dello Sport\", o PSG prepara uma oferta de 80 milhões de euros (R$ 483 milhões), mas deve esbarrar nos interesses da equipe…",
+   "summary": "O Paris Saint-Germain está disposto a investir alto para contratar Kenan Yildiz, da Juventus. Segundo informações do jornal \"La Gazzetta dello Sport\", o PSG prepara uma oferta de 80 milhões de euros (R$ 483 milhões) pela joia turca, mas deve esbarrar nos…",
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2634,61 +2695,6 @@
    "club_labels": {
     "nacional-de-patos": "Nacional de Patos"
    }
-  },
-  {
-   "id": "116ad90d996cd086",
-   "title": "Retrospectiva 2026: ano promissor do Campinense termina com crises e decepção na Copa Paraíba",
-   "summary": "Sousa vence o Campinense e vai em busca do tricampeonato A temporada de 2026 começou como um sonho para o Campinense. A Raposa voltou ao mata-mata do Campeonato Paraibano, disputou a semifinal estadual e garantiu uma vaga na Série D do Campeonato Brasileiro…",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/26/retrospectiva-2026-ano-promissor-do-campinense-termina-com-crises-e-decepcao-na-copa-paraiba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:00:08Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d",
-    "estaduais"
-   ],
-   "clubs": [
-    "campinense",
-    "sousa"
-   ],
-   "club_labels": {
-    "campinense": "Campinense",
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "01839eda1719317c",
-   "title": "Carlos Vinícius é o mais votado pela torcida para assumir a camisa 10 do Vasco",
-   "summary": "Gols e lances de Carlos Vinícius no Brasileirão 2026 Quem deve ser o novo camisa 10 do Vasco? O ge fez essa pergunta aos internautas em uma enquete, e a torcida elegeu o centroavante Carlos Vinícius para vestir o número em 2027. O jogador assinou um…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/carlos-vinicius-e-o-mais-votado-pela-torcida-para-assumir-a-camisa-10-do-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "02ac57fa1ee6f110",
-   "title": "Goleiro de Portugal lamenta saída de Cristiano Ronaldo: \"Impensável dizer que ficamos melhores\"",
-   "summary": "Cristiano Ronaldo anuncia saída da seleção de Portugal O goleiro Diogo Costa, uma das referências do atual elenco da seleção portuguesa, foi sincero ao comentar a saída de Cristiano Ronaldo da equipe depois da crise entre o jogador e o técnico Jorge Jesus. Em…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-da-selecao-portuguesa-lamenta-saida-de-cristiano-ronaldo-impensavel-dizer-que-ficamos-melhores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T12:40:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
