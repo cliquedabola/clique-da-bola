@@ -1,9 +1,87 @@
 {
- "generated_at": "2026-12-27T15:57:13.790715Z",
+ "generated_at": "2026-12-27T16:02:15.348554Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "727f9e4800de817b",
+   "title": "Luminense anuncia contratação do meia Willyam Bolinha para o Campeonato Maranhense de 2027",
+   "summary": "O Luminense anunciou a contratação do meia Willam Bolinha, de 26 anos, para a disputa do Campeonato Maranhense de 2027. Conhecido no futebol amador, o jogador chega ao Leão de Paço após conquistar recentemente o título do Interbairros. Willyam Bolinha no…",
+   "link": "https://ge.globo.com/ma/futebol/times/luminense/noticia/2026/12/27/luminense-anuncia-contratacao-do-meia-willyam-bolinha-para-o-campeonato-maranhense-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:00:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "luminense"
+   ],
+   "club_labels": {
+    "luminense": "Luminense"
+   }
+  },
+  {
+   "id": "2e24bc6d478b4136",
+   "title": "Rio Branco-AC libera goleiro lesionado e empresta lateral-direito para rival do Acreano",
+   "summary": "O goleiro Eduardo Capellari e o lateral-direito João Felipe estão fora do Rio Branco-AC para a sequência da pré-temporada. Após menos de duas semanas de treinos no CT José de Melo, na capital acreana, os dois atletas foram liberados por motivos distintos.…",
+   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/27/rio-branco-ac-libera-goleiro-lesionado-e-empresta-lateral-direito-para-rival-do-acreano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "rio-branco-ac"
+   ],
+   "club_labels": {
+    "rio-branco-ac": "Rio Branco-AC"
+   }
+  },
+  {
+   "id": "72bf65f240a2c6fe",
+   "title": "De artilheiro a falhas bizarras: veja quem foi destaque positivo e negativo do Botafogo em 2026",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O rebaixamento do Botafogo para a Série B do Brasileirão marcou uma temporada de contrastes. O desempenho coletivo foi abaixo das expectativas e poucos jogadores conseguiram se destacar. Além disso…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/de-artilheiro-a-falhas-bizarras-veja-quem-foi-destaque-positivo-e-negativo-do-botafogo-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:00:00Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "4dd9d246eb9c6a97",
+   "title": "Serra Branca anuncia a contratação do atacante Emanuel Esquerdinha",
+   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca anunciou a contratação do atacante Emanuel Esquerdinha para a temporada 2027. Aos 21 anos, o jogador chega ao Carcará como reforço para o setor ofensivo na próxima temporada. + CLIQUE…",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/27/serra-branca-anuncia-a-contratacao-do-atacante-emanuel-esquerdinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T15:56:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "serra-branca"
+   ],
+   "club_labels": {
+    "serra-branca": "Serra Branca"
+   }
+  },
   {
    "id": "dd3e141a5c5246fc",
    "title": "Moto Club e Luminense empatam sem gols em jogo-treino de pré-temporada",
@@ -2614,84 +2692,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "5fb27ece829b7f3e",
-   "title": "Atlético-MG aposta em dupla bilionária para o Mineiro",
-   "summary": "Riquelme e Gabriel Veneno, com multas que somam mais de R$ 900 milhões, lideram base do Galo na estreia do Estadual em janeiro",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-aposta-em-dupla-bilionaria-para-o-mineiro/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:16:05Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "97df5d8b6e98eea2",
-   "title": "Dieguinho, promessa do Corinthians, vira alvo de clubes da Série A",
-   "summary": "Jovem atacante de 19 anos busca mais minutos em campo e pode deixar o Timão por empréstimo ou venda, apesar de ter contrato até 2029",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/dieguinho-promessa-do-corinthians-vira-alvo-de-clubes-da-serie-a/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:10:00Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "2fd0fcf658c3598f",
-   "title": "Athletico tenta a contratação do goleiro Gabriel Batista, do Botafogo",
-   "summary": "Defesas de Gabriel Batista no Brasileirão 2026 Em busca de goleiro no mercado, o Athletico tenta a contratação de Gabriel Batista, do Botafogo. Uma primeira investida do Furacão foi recusada, mas a diretoria rubro-negra ainda não abriu mão da negociação.…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/26/athletico-tenta-a-contratacao-do-goleiro-gabriel-batista-do-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:04:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "0f243123eab3a1f9",
-   "title": "Público do Botafogo-SP em Ribeirão Preto cai 20,2% em 2026",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP registrou queda na presença de torcedores em seu estádio entre as temporadas de 2025 e 2026. No total, 54.446 pagantes compareceram às 23 partidas do clube como mandante em 2026, contra 68.224 em 25 jogos…",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/26/publico-do-botafogo-sp-em-ribeirao-preto-cai-202percent-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
    }
   },
   {
