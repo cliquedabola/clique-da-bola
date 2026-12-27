@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T16:17:15.308616Z",
+ "generated_at": "2026-12-27T16:22:15.335833Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5e0bb516343a8de8",
+   "title": "Avaí contrata zagueiro colombiano para 2027",
+   "summary": "O zagueiro colombiano Juan Ocampo é o novo reforço do Avaí para 2027. O Leão da Ilha anunciou oficialmente o atleta para disputar a Série C do Brasileiro, Campeonato Catarinense e Copa do Brasil. +Avaí 2027: contratações, renovações e quem sai do clube Juan…",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/27/avai-contrata-zagueiro-colombiano-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:16:07Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "avai"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "80ee385da1108a0d",
    "title": "Diretora da Ferroviária projeta reapresentação em 11 de janeiro e vê mercado \"super agressivo\"",
@@ -2662,27 +2683,6 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "f2c0a21f0235b5fe",
-   "title": "Fora dos planos, Ademir não fica no Bahia em 2027 e tem Botafogo como provável destino",
-   "summary": "Aos 11 min do 2º tempo - gol de dentro da área de Ademir do Bahia contra o Atlético-MG Ademir não vai fazer parte do elenco do Bahia em 2026 e tem o Botafogo como o destino mais provável. O atacante de 31 anos chegou a bater metas contratuais que ativaram a…",
-   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/26/fora-dos-planos-ademir-nao-fica-no-bahia-em-2027-e-tem-botafogo-como-provavel-destino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:25:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
    }
   },
   {
