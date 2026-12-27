@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-27T05:02:15.331247Z",
+ "generated_at": "2026-12-27T05:07:15.062961Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "34f1b62658996786",
+   "title": "Supercopa: preços ficarão entre finais das copas do Brasil e Sul-Americana; faça o reconhecimento facial",
+   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
+   "link": "https://www.metropoles.com/esportes/supercopa-ingressos-ficarao-entre-final-da-copa-do-brasil-e-sul-americana",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-27T05:00:34Z",
+   "module": "sul-americana",
+   "categories": [
+    "supercopa",
+    "sul-americana",
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "2aaa64cfc16074fa",
    "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
@@ -2681,26 +2704,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "goias": "Goiás"
-   }
-  },
-  {
-   "id": "b7c3fbf088d26b1a",
-   "title": "Botafogo anuncia Pezzolano como técnico para Série B",
-   "summary": "Pezzolano assinou contrato com o Glorioso até dezembro de 2027 com renovação automática em caso de acesso",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17670866/botafogo-anuncia-contratacao-pezzolano-serie-b",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
