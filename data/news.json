@@ -1,9 +1,297 @@
 {
- "generated_at": "2026-12-27T07:02:15.090808Z",
+ "generated_at": "2026-12-27T07:07:16.204980Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e6a1421f8c0b7049",
+   "title": "Técnico do City cogita barrar Donnarumma: \"Não podemos continuar levando gols bobos\"",
+   "summary": "Newcastle 1 x 2 Manchester City | Melhores momentos | 17ª rodada | Campeonato Inglês Após Jeremy Doku fazer o gol que garantiu a vitória do Manchester City sobre o Newcastle por 2 a 1, neste sábado, a transmissão da partida mostrou o técnico Enzo Maresca…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/27/tecnico-do-city-cogita-barrar-donnarumma-nao-podemos-continuar-levando-gols-bobos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "0a6da26b7c1e2b43",
+   "title": "Time forte x dívida: Santos precisa reduzir folha salarial, mas esbarra em projeto para Libertadores",
+   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 A intenção do Santos para 2027 era reduzir a folha salarial de R$ 30 milhões para R$ 22 milhões por mês. No entanto, a meta é vista como inatingível neste momento, em…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/27/time-forte-x-divida-santos-precisa-reduzir-folha-salarial-mas-esbarra-em-projeto-para-libertadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores",
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "2bace1fe4e347e6f",
+   "title": "Esporte de Patos x Nacional de Patos: veja detalhes do amistoso neste domingo",
+   "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 Neste domingo (27), às 17h, no Estádio José Cavalcanti, será realizado o primeiro teste da pré-temporada de 2027 para Esporte de Patos e Nacional de Patos. Os times da Morada do Sol medem forças…",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/27/esporte-de-patos-x-nacional-de-patos-veja-detalhes-do-amistoso-neste-domingo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nacional-de-patos"
+   ],
+   "club_labels": {
+    "nacional-de-patos": "Nacional de Patos"
+   }
+  },
+  {
+   "id": "03c44d515b744780",
+   "title": "GYM: saída de Yuri Alberto encerra ciclo do trio que fez sucesso no Corinthians; veja números",
+   "summary": "Após acordo com o Corinthians, Yuri Alberto mira a Europa O Corinthians está em contagem regressiva para o fim de uma era. Depois de acertar a saída de Yuri Alberto em acordo extrajudicial, o clube se prepara para o encerramento do trio GYM, que se destacou…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/gym-saida-de-yuri-alberto-encerra-ciclo-do-trio-que-fez-sucesso-no-corinthians-veja-numeros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "dd33e98c82e9b988",
+   "title": "Náutico terá invencibilidade de quase 100 anos a defender na estreia do Pernambucano",
+   "summary": "Campeão olímpico, lateral Zeca busca o quarto acesso da carreira com o Náutico O Náutico estreia na temporada 2027 no dia 3 de janeiro, e de cara terá uma longa escrita a defender. E que já dura quase um século. + ✅Clique aqui para seguir o novo canal ge…",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/27/nautico-tera-invencibilidade-de-quase-100-anos-a-defender-na-estreia-do-pernambucano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "361c0e52ff24ea1e",
+   "title": "Vasco encaminha a saída de dez atletas e segue reformulação para enxugar elenco",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco já encaminhou a saída de dez jogadores do elenco. Com a nova SAF comandada pela Almirante Participações, empresa de Marcos Lamacchia, o clube trabalha com uma…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/vasco-encaminha-a-saida-de-dez-atletas-e-segue-reformulacao-para-enxugar-elenco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "1ae9be59994f8361",
+   "title": "22ª edição do Jogo das Estrelas: veja horário, participantes e onde assistir",
+   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas A 22ª edição do Jogo das Estrelas será realizada neste domingo, às 18h (de Brasília), no Pacaembu, em São Paulo. O tradicional evento beneficente organizado por Zico contará com Léo Ortiz…",
+   "link": "https://ge.globo.com/futebol/noticia/2026/12/27/22a-edicao-do-jogo-das-estrelas-veja-horario-participantes-e-onde-assistir.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "752f3ba732ad7318",
+   "title": "Raio-X do mercado: saiba como estão as contratações dos 20 times a um mês do início da Série A",
+   "summary": "Cadê as contratações? Cahê Mota explica a escassez de anúncios dos clubes Falta um mês para a bola rolar pelo início da Série A do Campeonato Brasileiro de 2027. Com o calendário mais apertado, os clubes trabalham para fortalecer seus elencos já de olho na…",
+   "link": "https://ge.globo.com/ce/futebol/brasileirao-serie-a/noticia/2026/12/27/raio-x-do-mercado-saiba-como-estao-as-contratacoes-dos-20-times-a-um-mes-do-inicio-da-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a",
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "683bf0f01462397b",
+   "title": "Entenda os motivos para Palmeiras contratar Lucas Barbosa e usar \"cláusula Real Madrid\" com Belé",
+   "summary": "Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras O Palmeiras deve confirmar na próxima semana seu primeiro reforço para 2027: Lucas Barbosa. Já há um acerto com o atacante de 25 anos para um contrato de cinco temporadas, enquanto…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/entenda-os-motivos-para-palmeiras-contratar-lucas-barbosa-e-usar-clausula-real-madrid-com-bele.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "accfd0c9e2e7b808",
+   "title": "Lucas lidera lista de jogadores que mais desfalcaram o São Paulo por lesão no ano",
+   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo teve um ano melhor do que em 2025, mas ainda sofreu com lesões na temporada de 2026. Foram 30 jogadores que desfalcaram o time em algum momento do ano por lesão, com Lucas na…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/lucas-lidera-lista-de-jogadores-que-mais-desfalcaram-o-sao-paulo-por-lesao-no-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "3a15eb3402654573",
+   "title": "Lateral supera reforços de R$ 80 milhões e vive temporada artilheira no Atlético-MG",
+   "summary": "Galo se reapresenta na segunda-feira com novo diretor Livre no mercado, sem jogar há um tempo e com uma condição complicada em sua saída da Arábia. Renan Lodi levantou algumas dúvidas em sua chegada ao Atlético-MG. O lateral superou todas as situações…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/lateral-supera-reforcos-de-r-80-milhoes-e-vive-temporada-artilheira-no-atletico-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "e6b35080708b9d01",
+   "title": "Pedro e Samuel Lino lideram ranking de quem mais jogou pelo Flamengo em 2026; veja lista",
+   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Dois dos destaques do Flamengo em 2026, Pedro e Samuel Lino terminaram a temporada como os jogadores com mais partidas pela equipe. Com relação ao tempo em campo, são os jogadores da defesa que…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/pedro-e-samuel-lino-lideram-ranking-de-quem-mais-jogou-pelo-flamengo-em-2026-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "9879318cc8423600",
+   "title": "Com Gabigol e outros emprestados de volta, Cruzeiro terá destinos a definir para 2027",
+   "summary": "Gabigol ou Kaio Jorge: quem seria titular em um eventual retorno ao Cruzeiro? Os trabalhos em campo recomeçam neste domingo na Toca da Raposa. Mas fora dos gramados, o Cruzeiro estuda o futuro de alguns nomes que retornam ao time após período de empréstimo.…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/27/com-gabigol-e-outros-emprestados-de-volta-cruzeiro-tera-futuros-a-definir-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "021160ee2ebd0976",
+   "title": "Felipe Ximenes aborda desafios da gestão no futebol enquanto define permanência no Sport",
+   "summary": "Presidente eleito do Sport deu entrevista ao ge e falou sobre novo treinador Em meio à mudança de gestão do Sport, Felipe Ximenes vive na prática alguns dos desafios que aborda em seu novo livro, O Futebol na Superfície, lançado no último mês. Na obra, o…",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/27/felipe-ximenes-aborda-desafios-da-gestao-no-futebol-enquanto-define-permanencia-no-sport.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "4f40e00a075ef45e",
+   "title": "E as contratações? Fluminense pode virar 2026 sem reforços e viver cenário inédito nos últimos 10 anos",
+   "summary": "Veja bastidores do título da Copa Xerém conquistado pelo Fluminense sob comando de Fred O mercado de transferências é rápido e pode mudar a qualquer instante. No entanto, esse não é um cenário que se aplica às movimentações do Fluminense até aqui. Como dito…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/e-as-contratacoes-fluminense-pode-virar-2026-sem-reforcos-e-viver-cenario-inedito-nos-ultimos-10-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "07a879a4ae06cae6",
+   "title": "No Santa Cruz, lateral inicia readaptação ao futebol brasileiro após 15 anos no exterior",
+   "summary": "Com 30 saídas confirmadas, Santa Cruz muda time inteiro para 2027 Depois de 15 anos atuando no futebol internacional, Guilherme Sitya começa a escrever um novo capítulo da carreira no Brasil. Anunciado como reforço do Santa Cruz para 2027, o lateral-esquerdo…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/27/no-santa-cruz-lateral-inicia-readaptacao-ao-futebol-brasileiro-apos-15-anos-no-exterior.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
   {
    "id": "74957f6b3610476d",
    "title": "Grêmio Prudente anuncia a contratação do zagueiro Guilherme Cerqueira",
@@ -2405,316 +2693,6 @@
     "sport": "Sport",
     "vilavelhense": "Vilavelhense",
     "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "dbaf69a4cc3a7dba",
-   "title": "Santos aposta na Libertadores para recuperar os mais de 7 mil inscritos perdidos no programa Sócio Rei",
-   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 De julho a dezembro deste ano, o Santos perdeu mais de sete mil associados no Sócio Rei. O clube passou de 51,9 mil para 44,6 mil sócios-torcedores. Agora, a diretoria aposta…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/26/santos-aposta-na-libertadores-para-recuperar-os-mais-de-7-mil-inscritos-perdidos-no-programa-socio-rei.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "05fe2fafc696b61c",
-   "title": "Retrospectiva 2026: demissão de Filipe Luís, quedas em mata-matas e título brasileiro marcam o ano do Flamengo",
-   "summary": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 Depois de um 2025 mágico, o Flamengo viveu um ano de muitos altos e baixos em 2026. Com frustrações no futebol, troca de comando, desgastes internos por diferentes motivos e eliminações…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/retrospectiva-2026-demissao-de-filipe-luis-quedas-em-mata-matas-e-titulo-brasileiro-marcam-o-ano-do-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "altos"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "altos": "Altos"
-   }
-  },
-  {
-   "id": "c4c3db004e451f3c",
-   "title": "Santa Cruz paga parte de atrasados a funcionários e estima zerar dívidas até a próxima semana",
-   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz pagou, na última sexta-feira, uma parcela dos salários que estão atrasados dos funcionários do setor administrativo do clube. Os vencimentos do mês de…",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/26/santa-cruz-paga-parte-de-atrasados-a-funcionarios-e-estima-zerar-dividas-ate-a-proxima-semana.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "nautico",
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico",
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "f789d3b189569220",
-   "title": "Sport evita definir número de reforços para 2027 e detalha perfil buscado no mercado",
-   "summary": "Entrevista de apresentação do executivo Guilherme Sousa, do coordenador técnico Alexandre Faganello, do Sport O Sport ainda não definiu quantos reforços contratará para a temporada 2027. O executivo de futebol Guilherme Sousa não precisou o número. Durante…",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/26/sport-evita-definir-numero-de-reforcos-para-2027-e-detalha-perfil-buscado-no-mercado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "sousa"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "0ca677fe2e8c85c4",
-   "title": "Com elenco completo, Náutico retoma a pré-temporada após recesso do Natal",
-   "summary": "\"Morador\" do CT do Náutico, Pivetti prepara clube para 2027 Após uma pausa de dois dias para as festas de Natal, o elenco do Náutico se reapresenta neste sábado para dar prosseguimento aos trabalhos da pré-temporada. E já com o grupo completo de jogadores. +…",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/26/com-elenco-completo-nautico-retoma-a-pre-temporada-apos-recesso-do-natal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "ec3f77c0d3789d2c",
-   "title": "Como funciona a transição da base ao profissional que causou polêmica no São Paulo",
-   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 Não é à toa que o presidente eleito Marcelo Portugal Gouvêa priorizou a contratação de um diretor executivo famoso por otimizar processos internos. Em 2026, a transição…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/como-funciona-a-transicao-da-base-ao-profissional-que-causou-polemica-no-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "2edfd59d33fc19b6",
-   "title": "Com investimento de R$ 200 milhões, ataque tem piores médias de gols do Atlético-MG no século",
-   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude A falta de eficiência do ataque do Atlético-MG é uma questão desde a temporada passada. Em 2026, o problema seguiu o mesmo e ainda piorou. Os números ruins dos dois anos resultaram nas piores marcas do…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/26/com-investimento-de-r-200-milhoes-ataque-tem-piores-medias-de-gols-do-atletico-mg-no-seculo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "atletico-mg",
-    "juventude"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "atletico-mg": "Atlético-MG",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "c10d7a58b696bc2e",
-   "title": "Provável saída de Samuel Xavier abre espaço para Júlio Fidelis no Fluminense",
-   "summary": "Veja a entrevista de Marcão na íntegra após Bragantino x Fluminense A provável saída de Samuel Xavier, que já pediu para deixar o Fluminense e negocia com alguns clubes do Brasil, abrirá caminho para Júlio Fidelis se tornar peça relevante para o elenco…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/provavel-saida-de-samuel-xavier-abre-espaco-para-julio-fidelis-no-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "bragantino"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "e337a150576c31d1",
-   "title": "De Gerson a Viña: veja como foi o desempenho dos reforços do Cruzeiro em 2026",
-   "summary": "Cruzeiro projeta redução de investimento e deve apostar em jovens O Cruzeiro finalizou o ano com 12 reforços contratados para a temporada. Cinco nomes foram por empréstimo, duas compras entraram na lista das mais caras da história do clube. Outros dois…",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/26/de-gerson-a-vina-veja-como-foi-o-desempenho-dos-reforcos-do-cruzeiro-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "efefd5a2d00df1be",
-   "title": "Reunião com Pezzolano definirá planejamento do Botafogo no mercado; entenda",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes A janela de transferências começará de vez para o Botafogo neste sábado, dia 26. Uma reunião com Paulo Pezzolano, novo treinador, e Rodrigo Caetano, a ser anunciado como…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/26/reuniao-com-pezzolano-definira-planejamento-do-botafogo-no-mercado-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "841b761247132aa4",
-   "title": "Benedetti fecha ano em alta, e Palmeiras não planeja contratar zagueiros no início de 2027",
-   "summary": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco! Benedetti aproveitou as oportunidades que recebeu na reta final de 2026 e terminou a temporada bem avaliado no Palmeiras. O clube considera que o zagueiro de 20 anos mostrou evolução e, por isso…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/benedetti-fecha-ano-em-alta-e-palmeiras-nao-planeja-contratar-zagueiros-no-inicio-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "53181e44dcf138db",
-   "title": "Supercopa Rei: veja passo a passo de como fazer o reconhecimento facial. Vendas começam dia 28/12",
-   "summary": "A Supercopa Rei entre Flamengo e Palmeiras exige reconhecimento facial de todos os torcedores que forem ao jogo",
-   "link": "https://www.metropoles.com/esportes/supercopa-rei-veja-passo-a-passo-de-como-fazer-o-reconhecimento-facial",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T05:00:10Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "a63c8c51b6598b09",
-   "title": "David completa um mês preso; veja como está o caso do atacante do Vasco",
-   "summary": "Polícia investiga se David Corrêa, o DVD do Vasco, pagou R$ 30 mil a motorista de aplicativo para levar vítima a emboscada A prisão de David completa um mês neste sábado. O atacante do Vasco foi preso preventivamente no CT Moacyr Barbosa, antes de um treino…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/david-completa-um-mes-preso-veja-como-esta-o-caso-do-atacante-do-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T04:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "22648aec524e082c",
-   "title": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles",
-   "summary": "Initial plugin text O retorno não poderia ter sido em melhor estilo. De volta a Los Angeles pela primeira vez desde que deixou os Lakers no fim da temporada passada, LeBron James foi um dos destaques da vitória do Philadelphia 76ers sobre o time da casa por…",
-   "link": "https://ge.globo.com/basquete/nba/noticia/2026/12/25/lebron-james-comanda-vitoria-dos-sixers-no-reencontro-com-os-lakers-em-los-angeles.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T01:16:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "252760d08100ee88",
-   "title": "Ex-Grêmio quadruplica número de gols e se isola como brasileiro mais artilheiro da atual Premier League: 'Um sonho'",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17666828/alysson-ex-gremio-isola-como-brasileiro-mais-artilheiro-atual-premier-league-um-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T00:36:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "40873ca35ef4f1b9",
-   "title": "Grêmio encaminha Jajá e tem situação travada por Melk",
-   "summary": "Grêmio tem negociações para fechar com destaques de Remo e Ceará",
-   "link": "https://www.espn.com.br/futebol/gremio/artigo/_/id/17674489/gremio-encaminha-jaja-e-tem-situacao-travada-com-melk-do-ceara",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "ceara"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará"
    }
   },
   {
