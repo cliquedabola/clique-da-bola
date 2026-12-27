@@ -214,6 +214,7 @@ function renderMatches(data) {
     `${data.note || ""} Última coleta: ${fmtDate(data.generated_at)} (Brasília). Fonte: ${data.source || "TheSportsDB"}.`;
 }
 
+const QUIZ_URL = "https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY";
 function renderMenu() {
   const list = $("#menu-list");
   list.innerHTML = MODULES.map(([id, label]) => {
@@ -225,7 +226,10 @@ function renderMenu() {
       <span>${label}</span>
       ${countHTML}
       <span class="menu-arrow" aria-hidden="true">›</span></button></li>`;
-  }).join("");
+  }).join("") + `<li><a class="menu-item" style="text-decoration:none;box-sizing:border-box" href="${QUIZ_URL}"
+      target="_blank" rel="noopener noreferrer">
+      <span>QUIZ</span>
+      <span class="menu-arrow" aria-hidden="true">›</span></a></li>`;
 }
 function selectModule(id) {
   state.module = id;
