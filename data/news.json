@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-27T20:57:14.457952Z",
+ "generated_at": "2026-12-27T21:02:16.985456Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "562c5f12af61f9be",
+   "title": "Bruno Henrique não renova e se despede do Inter: \"Não da maneira que gostaria\"",
+   "summary": "Central do Mercado: zagueiro do Lyncon, do Vasco, deve ser o novo reforço do Inter O volante Bruno Henrique se despediu do Inter neste domingo. O volante de 37 anos tinha vínculo até dezembro deste ano e não renovou contrato para 2027. 🔍 Adicione o ge nas…",
+   "image": "https://s2-ge.glbimg.com/l1uEJFQ0uLq_jiBosdTwbpAe-Bg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/V/rU2t0rTrAp5LzV6heV0g/bh-grenal.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/bruno-henrique-nao-renova-e-se-despede-do-inter-nao-da-maneira-que-gostaria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T20:56:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional",
+    "vasco",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "vasco": "Vasco",
+    "central": "Central"
+   }
+  },
   {
    "id": "061db2dd171ddcc4",
    "title": "Deyverson reforça torcida pelo Vasco e revela propostas do futebol brasileiro",
@@ -2892,23 +2914,6 @@
    },
    "og_tried_at": "2026-12-27T16:57:15.400834Z",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/palmeiras_titulo_getty-e1795906526342.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-27T20:22:24.875192Z"
   },
   {
    "id": "be503741cec34aaf",
