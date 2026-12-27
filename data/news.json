@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T16:52:31.243836Z",
+ "generated_at": "2026-12-27T16:57:15.400834Z",
  "timezone": "America/Sao_Paulo",
- "count": 147,
+ "count": 148,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -60,6 +60,29 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "81864bfb0c0cec60",
+   "title": "Campinense anuncia o goleiro Marcelo Barbosa, ex-Flamengo-PI, para o Campeonato Paraibano",
+   "summary": "Campinense contrata novo lateral-direito O Campinense contratou mais um goleiro para a disputa do Campeonato Paraibano 2027. Neste sábado (26), a Raposa anunciou a contratação de Marcelo Barbosa, de 31 anos, que estava no Flamengo-PI e chega para reforçar a…",
+   "image": "https://s2-ge.glbimg.com/QIeo9nQJectpVXVTEpuYDYFU3JM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/Q/BKuKCbRyOqN1DneoORNA/whatsapp-image-2026-12-26-at-17.41.35-1200x800.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/27/campinense-anuncia-o-goleiro-marcelo-barbosa-ex-flamengo-pi-para-o-campeonato-paraibano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:52:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "campinense",
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "campinense": "Campinense",
+    "flamengo-pi": "Flamengo-PI"
    }
   },
   {
@@ -2242,7 +2265,9 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/palmeiras_titulo_getty-e1795906526342.jpg?w=1200&h=630&crop=1"
   },
   {
    "id": "245ea5a60ff34349",
@@ -2263,7 +2288,9 @@
    "club_labels": {
     "rio-branco-ac": "Rio Branco-AC",
     "santa-cruz-ac": "Santa Cruz-AC"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/ogQeLybf0tyeDXf3_ViSezFkW_Q=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/4/GoMSYgT463c5YushyIig/1001079355.jpg"
   },
   {
    "id": "074c93591b72f536",
@@ -2282,7 +2309,9 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/20bZooBf1tbU862vFzVlnH2DdJQ=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/t/Sn9rHfSImmwnCO6Ryoxw/playergallery780947-2026-12-20-26851928160796.3.jpg-1024x683.jpg"
   },
   {
    "id": "4d35412517bae9d2",
@@ -2299,7 +2328,9 @@
    ],
    "club_labels": {
     "goias": "Goiás"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": ""
   },
   {
    "id": "98e3d20ab28c07ca",
@@ -2332,7 +2363,9 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/qkF4HIcpWTb-kWfrNK2Dfoe_FnU=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/X/KyuR2vREWcNLZ1Bqir7Q/55715179812-45579f9b8e-k.jpg"
   },
   {
    "id": "2f6f46171204bfcb",
@@ -2355,7 +2388,9 @@
     "atletico-mg": "Atlético-MG",
     "chapecoense": "Chapecoense",
     "crb": "CRB"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/vJ5mLT9XOdLTGnlIGFxRaLBMdtw=/2047x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/7/8BKZQ6TtWAsDdQvssBOg/55727822152-31c2b6b246-k.jpg"
   },
   {
    "id": "ff65288786f906c3",
@@ -2372,7 +2407,9 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/James-Maddison-tottenham-e1798306898199.webp?w=1200&h=630&crop=1"
   },
   {
    "id": "2c9960948c31ee1f",
@@ -2393,7 +2430,9 @@
    "club_labels": {
     "criciuma": "Criciúma",
     "avai": "Avaí"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/3K-NjXLiHHmjqi62tqguHxr-aII=/3120x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/2/2vYdQrTO6fW7bnVxeHMg/2700-20517.jpg"
   },
   {
    "id": "a75771f39620480f",
@@ -2410,7 +2449,9 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/Z0C6OkBSWqLwYIhwwZZQwbR05Fw=/6000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/Q/N8NNQLStSWjBWdXi0JcQ/agif26091217431739.jpg"
   },
   {
    "id": "d3fe504521d3c69b",
@@ -2427,7 +2468,9 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": ""
   },
   {
    "id": "f60dc6cfa1ce16c8",
@@ -2446,7 +2489,9 @@
    ],
    "club_labels": {
     "amazonas": "Amazonas"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/K_cFNub-9TW3kM_26Pxmh_qCYV0=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/K/h3u52CQ0KnQpU754MnjQ/gemini-generated-image-16c99eaf804659bb.jpeg"
   },
   {
    "id": "e3c4ee6890f7c07a",
@@ -2467,7 +2512,9 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "bragantino": "Bragantino"
-   }
+   },
+   "og_tried_at": "2026-12-27T16:57:15.400834Z",
+   "image": "https://s2-ge.glbimg.com/8SG5wTGfgnF0wUYvdwyZOQH-7rc=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/w/A4Y2m3SgiXwmDiecm8Zg/02122026-cg-palmeiras-2-44.avif"
   },
   {
    "id": "a81d635e4e49a741",
