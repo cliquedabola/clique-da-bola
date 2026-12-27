@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-27T16:07:14.369320Z",
+ "generated_at": "2026-12-27T16:12:17.972142Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "80ee385da1108a0d",
+   "title": "Diretora da Ferroviária projeta reapresentação em 11 de janeiro e vê mercado \"super agressivo\"",
+   "summary": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara Após o vice-campeonato paulista diante do Palmeiras na semana passada, a diretora executiva do futebol feminino da Ferroviária, Nuty Silveira, detalhou o planejamento do clube para…",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/27/diretora-da-ferroviaria-projeta-reapresentacao-em-11-de-janeiro-e-ve-mercado-super-agressivo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:05:12Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "palmeiras",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "ec33f260cf1bcf01",
    "title": "Ancelotti em home office, bem longe do Brasil",
@@ -2664,30 +2685,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "c7810b6de0d77447",
-   "title": "Ex-Ceará e Paraná Clube, goleiro Luís Carlos acerta com o Flamengo-PI para o Piauiense 2027",
-   "summary": "Goleiro Luís Carlos volta a meta do Ceará O Flamengo-PI acertou a contratação do goleiro Luís Carlos para o Campeonato Piauiense 2027. Neste ano, o jogador de 39 anos disputou o Campeonato Paranaense pelo Andraus. O defensor chega ao Fla-PI para suprir a…",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/26/ex-ceara-e-parana-clube-goleiro-luis-carlos-acerta-com-o-flamengo-pi-para-o-piauiense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:18:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "ceara",
-    "flamengo-pi",
-    "parana-clube"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "flamengo-pi": "Flamengo-PI",
-    "parana-clube": "Parana Clube"
    }
   },
   {
