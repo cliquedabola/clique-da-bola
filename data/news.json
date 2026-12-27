@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T14:32:13.997860Z",
+ "generated_at": "2026-12-27T14:37:13.522044Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ff8b9b820caa0fa8",
+   "title": "Atlético de Santa Rita anuncia Wesley Gonçalves como técnico para o Paraibano 2027",
+   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! O Atlético de Santa Rita anunciou, neste domingo, a contratação de Wesley Gonçalves como novo treinador da equipe para a disputa da 1ª divisão do Campeonato Paraibano de 2027. O profissional, de 42 anos, é…",
+   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/27/atletico-de-santa-rita-anuncia-wesley-goncalves-como-tecnico-para-o-paraibano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T14:33:42Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-santa-rita"
+   ],
+   "club_labels": {
+    "atletico-santa-rita": "Atletico Santa Rita"
+   }
+  },
   {
    "id": "f501763542fcba1a",
    "title": "São Paulo oficializa proposta por atacante ex-Corinthians; veja bastidores",
@@ -2672,28 +2692,6 @@
    ],
    "club_labels": {
     "independencia": "Independencia"
-   }
-  },
-  {
-   "id": "b3f4af47371725f5",
-   "title": "Concórdia anuncia a contratação de meia-atacante para o estadual",
-   "summary": "Central do Mercado: as transferências no futebol catarinense O Concórdia anunciou a contratação do meia-atacante João Paulo, de 20 anos, neste sábado. O jogador chega para reforçar o elenco no Campeonato Catarinense 2027. Ele possui passagens pelo Aragoiânia…",
-   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/26/concordia-anuncia-a-contratacao-de-meia-atacante-para-o-estadual.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T13:21:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "concordia",
-    "central"
-   ],
-   "club_labels": {
-    "concordia": "Concordia",
-    "central": "Central"
    }
   },
   {
