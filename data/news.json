@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-27T22:12:14.438441Z",
+ "generated_at": "2026-12-27T22:17:12.947965Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "69324693a42b2014",
+   "title": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
+   "summary": "Central do Mercado: São Paulo e Santos tentam contratações para 2027 O lateral-esquerdo Iago é esperado pelo Bahia na reapresentação do elenco no dia 3 de janeiro. O jogador estava emprestado ao São Paulo até o fim da temporada e não deve seguir no Morumbis…",
+   "image": "https://s2-ge.glbimg.com/JoM5JshfRRe1Sr2b8dRM9ti3lWg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/B/8ncMdGTyqkMfHKvIm20g/hpefv8pxmaeupck.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/bahia-aguarda-iago-em-reapresentacao-e-jogador-nao-deve-ficar-no-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:09:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "santos",
+    "bahia",
+    "central"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "bahia": "Bahia",
+    "central": "Central"
+   }
+  },
   {
    "id": "1088456d0d6b9550",
    "title": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
@@ -2897,28 +2923,6 @@
    ],
    "club_labels": {
     "csa": "CSA"
-   }
-  },
-  {
-   "id": "44d6770f8b233821",
-   "title": "Berto comenta possibilidade de atuar na lateral no Ceará: “temporada incrível no Nottingham Forest”",
-   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Em tarde de treino aberto, o Ceará aproveitou a ocasião para apresentar oficialmente os jogadores Berto e Lucas Marques à imprensa. Na ocasião, o atacante português comentou sua…",
-   "image": "https://s2-ge.glbimg.com/lY7nwe0MFmen00YL5auC5qH_6uQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/p/g1fhxxSYmOn7Pffpt3Tg/img-2030.jpg.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/26/berto-comenta-possibilidade-de-atuar-na-lateral-no-ceara-temporada-incrivel-no-nottingham-forest.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:35:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "ceara",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará",
-    "central": "Central"
    }
   },
   {
