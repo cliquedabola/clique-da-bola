@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-27T19:32:19.529800Z",
+ "generated_at": "2026-12-27T19:37:16.825407Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1ddc7cf5c854d98c",
+   "title": "Bahia anuncia espanhol do Grupo City como novo diretor de futebol",
+   "summary": "Central do Mercado: Grêmio quer reforçar o meio-campo e libera zagueiro para o Bahia O espanhol Andreu Freixes é o novo diretor de futebol do Bahia. Ele foi anunciado por meio de um comunicado oficial na tarde deste domingo. O profissional já era funcionário…",
+   "image": "https://s2-ge.glbimg.com/_ZvKxEZqlmXMVMrdb8eFksTSCOg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/O/UvkVvzTyOAWybgRE0tDA/hakwh8gwsaa1uy3.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/27/bahia-anuncia-espanhol-do-grupo-city-como-novo-diretor-de-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T19:36:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "bahia",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "bahia": "Bahia",
+    "central": "Central"
+   }
+  },
   {
    "id": "353f64ba325e7d6d",
    "title": "Torneio de beach tennis reúne atletas com mais de 50 anos em Itanhaém",
@@ -366,7 +388,7 @@
   },
   {
    "id": "c33a2fc5c55d2dca",
-   "title": "Goiás sonda goleiro Santos, do Athletico-PR",
+   "title": "Goiás negocia a contratação do goleiro Santos, do Athletico-PR",
    "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás abriu conversas para contratar o goleiro Santos, que pertence ao Fortaleza e jogou as últimas duas temporadas emprestado ao Athletico-PR. Segundo apuração do ge, o experiente jogador é…",
    "image": "https://s2-ge.glbimg.com/-EfD_twZbdtS6y1w2We_Ych7_9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/b/aGJ2PlQVau0jAITzJ7oA/agif2608301238089.jpg",
    "link": "https://ge.globo.com/go/futebol/noticia/2026/12/27/goias-sonda-goleiro-santos-do-athletico-pr.ghtml",
@@ -2884,29 +2906,6 @@
    },
    "og_tried_at": "2026-12-27T16:57:15.400834Z",
    "image": "https://s2-ge.glbimg.com/K_cFNub-9TW3kM_26Pxmh_qCYV0=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/K/h3u52CQ0KnQpU754MnjQ/gemini-generated-image-16c99eaf804659bb.jpeg"
-  },
-  {
-   "id": "e3c4ee6890f7c07a",
-   "title": "Belé acerta com o Bragantino, e Palmeiras fica perto de anunciar Lucas Barbosa",
-   "summary": "Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras Erick Belé acertou durante o feriado de Natal os termos de seu contrato com o Red Bull Bragantino, e a negociação que levará Lucas Barbosa para o Palmeiras agora está perto de ser…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/bele-se-acerta-com-bragantino-e-negociacao-do-palmeiras-por-lucas-barbosa-fica-perto-de-anuncio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T16:46:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "bragantino"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/8SG5wTGfgnF0wUYvdwyZOQH-7rc=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/w/A4Y2m3SgiXwmDiecm8Zg/02122026-cg-palmeiras-2-44.avif"
   },
   {
    "id": "be503741cec34aaf",
