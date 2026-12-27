@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-27T05:37:15.789368Z",
+ "generated_at": "2026-12-27T05:42:14.968582Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "74957f6b3610476d",
+   "title": "Grêmio Prudente anuncia a contratação do zagueiro Guilherme Cerqueira",
+   "summary": "Grêmio Prudente apresenta reforços para 2027 O Grêmio Prudente anunciou neste sábado a contratação do zagueiro Guilherme Cerqueira. O defensor de 1,90 metro de altura foi revelado pelo Ituano e tem 24 anos. O jogador acumula passagens por União Suzano…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/27/gremio-prudente-anuncia-a-contratacao-do-zagueiro-guilherme-cerqueira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T05:39:21Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "ituano",
+    "gremio-prudente"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ituano": "Ituano",
+    "gremio-prudente": "Gremio Prudente"
+   }
+  },
   {
    "id": "34f1b62658996786",
    "title": "Supercopa: preços ficarão entre finais das copas do Brasil e Sul-Americana; faça o reconhecimento facial",
@@ -2691,25 +2714,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "30c652400f1c1955",
-   "title": "Após Neymar e Cebolinha, Santos renova com Arthur",
-   "summary": "Arthur Melo assinou contrato com o Santos até dezembro de 2028",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17672468/santos-anuncia-permanencia-arthur-melo-apos-neymar-e-everton-cebolinha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-25T23:13:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
