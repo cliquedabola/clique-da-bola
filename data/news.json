@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-27T17:47:14.618888Z",
+ "generated_at": "2026-12-27T17:52:14.893214Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1e02ad41ac0d7678",
+   "title": "Athletico acerta empréstimo do meia Alejandro García ao Ceará",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico acertou o empréstimo do meio-campista Alejandro García ao Ceará. O colombiano será cedido ao clube cearense até o final da próxima temporada. Ceará realiza treino aberto e…",
+   "image": "https://s2-ge.glbimg.com/NATMalgOG1_P275LDDmvnFXQI1U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/k/xF59CrTo2ph8L6jmA4RQ/alejandrociaxcap-1600-scaled.jpg",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/27/athletico-acerta-emprestimo-do-meia-alejandro-garcia-ao-ceara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:49:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "athletico-pr",
+    "ceara"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "2e4a8b38d2eab0f7",
+   "title": "Hercílio Luz fará jogo-treino com o Juventude na quarta-feira",
+   "summary": "Hercílio Luz corre para deixar o estádio pronto para estreia no Estadual 2027 O Hercílio Luz retomou a preparação neste sábado, após o recesso de Natal, e, na próxima quarta-feira, tem um jogo-treino marcado contra o Juventude. A atividade integra o…",
+   "image": "https://s2-ge.glbimg.com/HREkrHhuZwJfPdaFyq5prbI0DKw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/A/MgYEBzQfOEYExK2feFqw/whatsapp-image-2026-07-09-at-15.54.11.jpeg",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/27/hercilio-luz-fara-jogo-treino-com-o-juventude-na-quarta-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:45:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "juventude",
+    "hercilio-luz"
+   ],
+   "club_labels": {
+    "juventude": "Juventude",
+    "hercilio-luz": "Hercílio Luz"
+   }
+  },
   {
    "id": "e7962fd767959cca",
    "title": "Campeonato Paraibano 2027: conheça os técnicos dos 10 clubes que vão disputar a competição",
@@ -2872,40 +2914,6 @@
    },
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://s2-ge.glbimg.com/ZXKQX9I4Jaa9TO5l_0LCP_EBi5A=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/C/4fAB19Sd2b7Xw7Qxd9SA/treze-x-sao-jose.jpeg"
-  },
-  {
-   "id": "dee2677054545a31",
-   "title": "Enquete ge: 80% dos internautas dizem que o IAPE vence Araioses/Olímpia e levanta taça da Copa dos Campeões",
-   "summary": "O IAPE é o favorito dos internautas para conquistar a Super Copa dos Campeões FMF 2026. Em enquete realizada pelo ge, o time recebeu 80% dos votos, enquanto o Araioses/Olímpia ficou com 20% da preferência dos participantes. O resultado aponta uma vantagem do…",
-   "link": "https://ge.globo.com/ma/noticia/2026/12/26/enquete-ge-80percent-dos-internautas-dizem-que-o-iape-vence-araiosesolimpia-e-levanta-taca-da-copa-dos-campeoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T15:17:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
-   },
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://s2-ge.glbimg.com/SXbCkvzobaxjICA6CiBf8lpfnfk=/1440x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/K/B/TSIhqkRx6nStRAoVhunQ/snapinsta.to-564913024-18115616494541015-8815762720825189936-n.jpg"
-  },
-  {
-   "id": "8c2da010e0a122db",
-   "title": "Lula critica formação de jogadores e elege Neymar como último craque do Brasil",
-   "summary": "Presidente falou sobre o cenário atual do futebol brasileiro e mundial durante live com o deputado André Janones e fez comparação com décadas anteriores",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/lula-critica-formacao-de-jogadores-e-elege-neymar-como-ultimo-craque-do-brasil/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T15:12:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-27T17:02:18.260622Z",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/lula-live-janones-neymar-craque-e1798296805544.png?w=966&h=543&crop=1"
   },
   {
    "id": "be503741cec34aaf",
