@@ -1,9 +1,113 @@
 {
- "generated_at": "2026-12-27T20:17:16.774280Z",
+ "generated_at": "2026-12-27T20:22:24.875192Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2bd1e175544f9d31",
+   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
+   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T20:17:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "72fe772d5104a29c",
+   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
+   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T20:17:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T20:17:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T20:17:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "dfa6ce7dbc3696d0",
+   "title": "João Pedro brilha com hat-trick, lidera vitória do Chelsea, mas sai lesionado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T20:14:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "400f56ac0724e95b",
    "title": "Ex-Gama-DF, zagueiro de 36 anos reforça Humaitá na próxima temporada",
@@ -463,24 +567,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "dfa6ce7dbc3696d0",
-   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T17:35:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
   },
   {
    "id": "0d4769be1631177d",
@@ -1195,92 +1281,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T12:41:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "72fe772d5104a29c",
-   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
-   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T12:41:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T12:41:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T12:41:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
    }
   },
   {
@@ -2854,48 +2854,40 @@
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/palmeiras_titulo_getty-e1795906526342.jpg?w=1200&h=630&crop=1"
   },
   {
-   "id": "245ea5a60ff34349",
-   "title": "Retrô - Rio Branco-AC: clube é vice do Acreano, mas celebra volta ao cenário nacional em 2027",
-   "summary": "Santa Cruz-AC vence Rio Branco-AC e fatura título inédito do Campeonato Acreano O Rio Branco-AC encerrou a temporada de 2026 com um misto de frustração pelo título estadual perdido, mas com a certeza de dever cumprido em seu principal objetivo. Apesar do…",
-   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/26/retro-rio-branco-ac-clube-e-vice-do-acreano-mas-celebra-volta-ao-cenario-nacional-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T18:22:43Z",
-   "module": "estaduais",
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
    "categories": [
-    "estaduais"
+    "selecao"
    ],
-   "clubs": [
-    "rio-branco-ac",
-    "santa-cruz-ac"
-   ],
-   "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC",
-    "santa-cruz-ac": "Santa Cruz-AC"
-   },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/ogQeLybf0tyeDXf3_ViSezFkW_Q=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/4/GoMSYgT463c5YushyIig/1001079355.jpg"
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-27T20:22:24.875192Z"
   },
   {
-   "id": "074c93591b72f536",
-   "title": "Destaque da Inter de Milão B, alagoano comenta fase de goleador e destaca versatilidade",
-   "summary": "Alagoano Charlys marca mais gols pela Inter de Milão B O alagoano Charlys, destaque da Inter de Milão B e autor de dois gols no último jogo, na vitória contra o Casarano, por 4 a 0, pela Série C do Campeonato Italaino, comemora a fase de goleador. Alagoano…",
-   "link": "https://ge.globo.com/al/noticia/2026/12/26/destaque-da-inter-de-milao-b-alagoano-comenta-fase-de-goleador-e-destaca-versatilidade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T18:21:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "vitoria"
+    "corinthians"
    ],
    "club_labels": {
-    "vitoria": "Vitória"
+    "corinthians": "Corinthians"
    },
-   "og_tried_at": "2026-12-27T16:57:15.400834Z",
-   "image": "https://s2-ge.glbimg.com/20bZooBf1tbU862vFzVlnH2DdJQ=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/t/Sn9rHfSImmwnCO6Ryoxw/playergallery780947-2026-12-20-26851928160796.3.jpg-1024x683.jpg"
+   "og_tried_at": "2026-12-27T20:22:24.875192Z"
   },
   {
    "id": "be503741cec34aaf",
