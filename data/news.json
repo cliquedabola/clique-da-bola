@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-27T22:37:15.620638Z",
+ "generated_at": "2026-12-27T22:42:14.505793Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e022cd1211844768",
+   "title": "IAPE vence Olímpia/Araioses nos pênaltis e conquista título inédito da Supercopa dos Campeões",
+   "summary": "O IAPE é o primeiro campeão da Supercopa dos Campeões. O Canário da Ilha conquistou o título ao vencer o Olímpia/Araioses por 3 a 1 nos pênaltis, após empate por 2 a 2 no tempo normal. A decisão, que reuniu os campeões das Séries A e B do Campeonato…",
+   "image": "https://s2-ge.glbimg.com/fo3bU-HNxFwsgWtT3_mA3U5Xpa0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/u/3zIGU0QPuSOBcKRaLk8w/whatsapp-image-2026-12-27-at-19.35.43.jpeg",
+   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/27/iape-vence-olimpiaaraioses-nos-penaltis-e-conquista-titulo-inedito-da-supercopa-dos-campeoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:39:17Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "iape"
+   ],
+   "club_labels": {
+    "iape": "Iape"
+   }
+  },
   {
    "id": "2177fb4db73d0923",
    "title": "Bernard lamenta temporada ruim e faz pedido: \"Que 2027 seja o ano do Galo\"",
@@ -2893,26 +2913,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "801faf8136aa67d0",
-   "title": "Palmeiras negocia contratação de atacante senegalês de 17 anos e tem concorrência do Barcelona",
-   "summary": "Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras está em negociações pelo atacante senegalês Ibrahima Dione, de 17 anos de idade. A ideia do clube é recebê-lo por um período de testes na base no início de 2027…",
-   "image": "https://s2-ge.glbimg.com/9oqoslaOoTE5oo3mWCy802c4dX4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/g/isAxm6Ql2segFibJi8MQ/saveclip.app-922163844-1085936071067353-768158651027800651-n.png",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/palmeiras-negocia-contratacao-de-atacante-senegales-de-17-anos-e-tem-concorrencia-do-barcelona.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:04:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
