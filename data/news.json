@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-27T11:22:16.132754Z",
+ "generated_at": "2026-12-27T11:27:14.282219Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos e resumos curtos dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7eace83ace2be1ea",
+   "title": "PSG prepara oferta de R$ 483 milhões por joia turca da Juventus",
+   "summary": "Cartola | Yildiz guarda dois gols, faz 18.20 e é o maior pontuador de domingo na rodada #2 La Gazzetta dello Sport, + ✅Clique aqui para seguir o canal ge Futebol Internacional no WhatsApp \"O Luis Enrique é o grande nome deste projeto do PSG\", diz Grafite",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/27/psg-prepara-oferta-de-r-483-milhoes-por-joia-turca-da-juventus.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T11:19:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "6630fea0f5021b45",
    "title": "Edmundo, Bolasie, Loco Abreu e mais: as históricas transferências inesperadas do futebol catarinense",
@@ -2665,25 +2684,6 @@
    ],
    "club_labels": {
     "ituano": "Ituano"
-   }
-  },
-  {
-   "id": "d625b08b5ffaa2ee",
-   "title": "Retrospectiva 2026: Nacional brilha, conquista acesso e salva ano do futebol amazonense",
-   "summary": "Kassio Junio analisa o acesso histórico do Nacional-AM à Série C A temporada 2026 do futebol amazonense ficará marcada pelo protagonismo do Nacional-AM. Depois de 11 anos, o Leão voltou a conquistar o Campeonato Amazonense, chegou à final da Copa Norte pela…",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/26/retrospectiva-2026-nacional-brilha-conquista-acesso-e-salva-ano-do-futebol-amazonense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T10:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
    }
   },
   {
