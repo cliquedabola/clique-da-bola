@@ -26,7 +26,7 @@ a{color:var(--accent)}
   color:#fff;padding:1.1rem 0 .9rem}
 .topbar .wrap{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:.8rem;color:#fff;text-decoration:none;min-width:0;max-width:100%}
-.brand svg{width:52px;height:52px;flex:none}
+.brand img{width:52px;height:52px;flex:none}
 .brand h1{margin:0;font-size:clamp(1.5rem,4vw,2.2rem);letter-spacing:.5px;text-transform:uppercase;line-height:1}
 .brand h1 span{color:var(--gold)}
 .brand p{margin:.25rem 0 0;color:#cfe8d6;font-size:.9rem}
@@ -180,7 +180,7 @@ img,svg,video{max-width:100%}
 .card,.hero,.jogue-card,.match,.table-box{min-width:0;overflow-wrap:break-word}
 @media(max-width:560px){
   .wrap{padding:0 .8rem}
-  .brand svg{width:42px;height:42px}
+  .brand img{width:42px;height:42px}
   .brand h1{font-size:1.35rem}
   .brand p{font-size:.82rem}
   .search{width:100%}
@@ -197,7 +197,7 @@ img,svg,video{max-width:100%}
 
 /* redesign compacto 2026-12-26: cabecalho enxuto, tipografia proporcional */
 .topbar{padding:.65rem 0}
-.brand svg{width:42px;height:42px}
+.brand img{width:42px;height:42px}
 .brand h1{font-size:clamp(1.25rem,3vw,1.7rem)}
 .brand p{font-size:.82rem;margin-top:.1rem}
 .btn{width:2.4rem;height:2.4rem;padding:0;border-radius:50%;font-size:1.05rem;line-height:1}
@@ -218,7 +218,7 @@ main{padding:.9rem 0 2rem}
 @media(max-width:640px){
   .topbar{padding:.5rem 0}
   .brand{gap:.55rem}
-  .brand svg{width:34px;height:34px}
+  .brand img{width:34px;height:34px}
   .brand h1{font-size:1.12rem}
   .brand p{display:none}
   .btn{width:2.15rem;height:2.15rem;font-size:.95rem}
@@ -256,4 +256,10 @@ main{padding:.9rem 0 2rem}
 @media(max-width:640px){
   .hero-body{padding:1rem}
   .card-thumb img{width:92px;height:69px}
+}
+
+/* logo oficial (mesma do Instagram) e destaque menor no desktop */
+.brand img{border-radius:14px;object-fit:cover}
+@media(min-width:641px){
+  .hero-img img{max-height:300px}
 }
