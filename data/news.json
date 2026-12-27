@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-27T17:42:15.950984Z",
+ "generated_at": "2026-12-27T17:47:14.618888Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e7962fd767959cca",
+   "title": "Campeonato Paraibano 2027: conheça os técnicos dos 10 clubes que vão disputar a competição",
+   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 Os 10 clubes que vão disputar o Campeonato Paraibano 2027 já definiram seus treinadores para a próxima temporada. A lista conta com a presença de nomes experientes, técnicos jovens e estreantes…",
+   "image": "https://s2-ge.glbimg.com/AFFaor6fCHklWHPCtqOqufgTBLI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/R/cTi3UqQBmVuJ5lr6r56w/design-sem-nome-3-.png",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/27/campeonato-paraibano-2027-conheca-os-tecnicos-dos-10-clubes-que-vao-disputar-a-competicao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:44:29Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "0d4769be1631177d",
    "title": "Palmeiras abre 2027 com maratona e disputará três títulos em dois meses",
@@ -2890,25 +2906,6 @@
    "club_labels": {},
    "og_tried_at": "2026-12-27T17:02:18.260622Z",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/lula-live-janones-neymar-craque-e1798296805544.png?w=966&h=543&crop=1"
-  },
-  {
-   "id": "fa5d166d86e9cd34",
-   "title": "Emocionado, Tadeu se despede do Goiás: 'O verde vai comigo'",
-   "summary": "Tadeu deve deixar o Goiás e vestir a camisa do Internacional O goleiro Tadeu se despediu oficialmente do Goiás neste sábado (26). Em vídeo publicado nas redes sociais pelo clube, o jogador de 34 anos não segurou as lágrimas ao relembrar a trajetória de oito…",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/26/emocionado-tadeu-se-despede-do-goias-o-verde-vai-comigo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:47:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "goias"
-   ],
-   "club_labels": {
-    "goias": "Goiás"
-   },
-   "og_tried_at": "2026-12-27T17:07:17.747927Z",
-   "image": "https://s2-ge.glbimg.com/By1HoFvKnrGPcOgERQTkRXeXluc=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/62/42/15354262"
   },
   {
    "id": "be503741cec34aaf",
