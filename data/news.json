@@ -1,9 +1,55 @@
 {
- "generated_at": "2026-12-27T17:22:16.227198Z",
+ "generated_at": "2026-12-27T17:27:14.659229Z",
  "timezone": "America/Sao_Paulo",
- "count": 148,
+ "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4c79e9fac6c8f170",
+   "title": "Concórdia anuncia dupla de zagueiros para a temporada 2027",
+   "summary": "Duas novidades chegando no Concórdia O Concórdia anunciou neste sábado dois zagueiros para a temporada 2027: Joedson e Zé Pedro. Joedson, ou Dequinha, como também é conhecido no futebol, estava no Shillong Lajong, da Índia. O zagueiro de 28 anos também tem…",
+   "image": "https://s2-ge.glbimg.com/f87gNxOvdGg6BiDkXt7OLVSh3TU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/x/fwxkuSR5evoDMpFS3MxQ/colagem-1798392154017.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/27/concordia-anuncia-dupla-de-zagueiros-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:24:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "concordia"
+   ],
+   "club_labels": {
+    "concordia": "Concordia"
+   }
+  },
+  {
+   "id": "c33a2fc5c55d2dca",
+   "title": "Goiás sonda goleiro Santos, do Athletico-PR",
+   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás abriu conversas para contratar o goleiro Santos, que pertence ao Fortaleza e jogou as últimas duas temporadas emprestado ao Athletico-PR. Segundo apuração do ge, o experiente jogador é…",
+   "image": "https://s2-ge.glbimg.com/-EfD_twZbdtS6y1w2We_Ych7_9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/b/aGJ2PlQVau0jAITzJ7oA/agif2608301238089.jpg",
+   "link": "https://ge.globo.com/go/futebol/noticia/2026/12/27/goias-sonda-goleiro-santos-do-athletico-pr.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T17:23:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "internacional",
+    "fortaleza",
+    "athletico-pr",
+    "goias"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "internacional": "Internacional",
+    "fortaleza": "Fortaleza",
+    "athletico-pr": "Athletico-PR",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "512794722fd7898c",
    "title": "Grêmio faz proposta de renovação para Dodi; saiba mais",
