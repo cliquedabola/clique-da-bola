@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-27T22:17:12.947965Z",
+ "generated_at": "2026-12-27T22:22:17.749115Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c786d92ae9dab8ff",
+   "title": "Náutico anuncia contratação do zagueiro Anderson Jesus, ex-Vila Nova",
+   "summary": "Sei tudo sobre meu rival: torcedores do Náutico respondem quiz sobre Sport e Santa Cruz O Náutico oficializou neste domingo a contratação do zagueiro Anderson Jesus, que conseguiu o acesso à Série A na atual temporada com o Vila Nova. O vínculo do jogador, de…",
+   "image": "https://s2-ge.glbimg.com/PyNe5mM37VNnne-5Uq1eVhfhF3E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/y/ask18DTSKsq0NjIJHMFA/andersonjejs.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/27/nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T22:12:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "vila-nova",
+    "nautico"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "vila-nova": "Vila Nova",
+    "nautico": "Náutico"
+   }
+  },
   {
    "id": "69324693a42b2014",
    "title": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
@@ -56,7 +80,7 @@
   },
   {
    "id": "720f8470abe18187",
-   "title": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca longevidade do técnico",
+   "title": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca sequência de trabalho do técnico",
    "summary": "Botafogo-SP inicia preparação para 2027 Reforço do Botafogo-SP para 2027, o meio-campista Gustavo Barreto listou as características do técnico Cláudio Tencati ao comentar a nova parceria em Ribeirão Preto. O jogador atuou sob o comando do treinador no…",
    "image": "https://s2-ge.glbimg.com/nB9VhdZ6BUKLTqfX2KfR0SOIqxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/f/p3c5NHQwWO1g3UIcoKsQ/55703155575-dc9ca258f1-k.jpg",
    "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/27/reforco-do-botafogo-sp-elogia-tencatismo-e-destaca-longevidade-do-tecnico.ghtml",
@@ -2906,24 +2930,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "b4c8d47150d0fba5",
-   "title": "Falcon desiste, e CSA informa novo adversário para último amistoso da pré-temporada",
-   "summary": "Juliano Fabro marca o primeiro gol do CSA em jogo-treino contra o Sporting O CSA precisou mudar o adversário do último teste da pré-temporada 2027. Neste sábado, o clube azulino informou que o Falcon desistiu do amistoso marcada para o dia 30 deste mês, às…",
-   "image": "https://s2-ge.glbimg.com/mIXX6nPSfu8oXmsSbSOO7YvZBZg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/n/uYqrUdTaCV9BkkoJtNBg/whatsapp-image-2026-12-23-at-12.50.44.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/26/falcon-desiste-e-csa-informa-novo-adversario-para-ultimo-amistoso-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T19:45:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
   },
   {
    "id": "968361bcd57a13b0",
