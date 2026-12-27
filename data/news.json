@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-27T16:37:13.709253Z",
+ "generated_at": "2026-12-27T16:42:27.093871Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dfa6ce7dbc3696d0",
+   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:56:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:42:27.377547Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "11ecd1acfe3bbdee",
+   "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764573_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17680070/sao-paulo-chega-acordo-vasco-acerta-contratacao-adson-ex-corinthians",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-27T16:42:27.377072Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians",
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "3eb69a3b82ba868e",
    "title": "João Pedro faz hat-trick no retorno à titularidade, e Chelsea vence o Coventry",
@@ -12,7 +70,7 @@
    "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-27T16:32:07Z",
+   "published_at": "2026-12-27T16:38:39Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -20,6 +78,28 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "c3175b64e21ae851",
+   "title": "São Paulo avança pela contratação de Adson, do Vasco",
+   "summary": "Redação AM do gol Histórico de Adson em plena La Bombonera O Vasco está por detalhes de finalizar o empréstimo de Adson para o São Paulo. O atacante de 26 anos será cedido ao clube paulista até o final de 2027. + Lucas lidera lista de jogadores que mais…",
+   "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sao-paulo-avanca-pela-contratacao-de-adson-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-27T16:34:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
    }
   },
   {
@@ -60,61 +140,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T16:27:23.943201Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "11ecd1acfe3bbdee",
-   "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17680070/sao-paulo-chega-acordo-vasco-acerta-contratacao-adson-ex-corinthians",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T16:27:23.942742Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "dfa6ce7dbc3696d0",
-   "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T16:27:23.941209Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
    }
   },
   {
@@ -605,6 +630,7 @@
    "id": "2bd1e175544f9d31",
    "title": "Botafogo acerta contratação do volante Jair, do Vasco",
    "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -626,6 +652,7 @@
    "id": "72fe772d5104a29c",
    "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
    "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -645,6 +672,7 @@
    "id": "258984fdb3f0bfae",
    "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
    "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -666,6 +694,7 @@
    "id": "7c99e936dc7b1a3f",
    "title": "Botafogo encaminha contratação de Ademir, do Bahia",
    "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -1977,6 +2006,7 @@
    "id": "d657a19dfee587d8",
    "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
    "summary": "Vencedor será divulgado no próximo dia 31",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -1994,6 +2024,7 @@
    "id": "8e1968f7e17da8af",
    "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
    "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -2304,6 +2335,7 @@
    "id": "98e3d20ab28c07ca",
    "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
    "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
    "source": "ESPN Brasil",
    "source_id": "espn",
@@ -2748,39 +2780,21 @@
    }
   },
   {
-   "id": "21e671ba33576c2f",
-   "title": "Kaio Jorge, do Cruzeiro, é oferecido ao Manchester United; veja análise",
-   "summary": "Fabrizio Romano, especialista em transferências, revela que o atacante foi oferecido, mas seu perfil de centroavante pode não se encaixar no que o clube inglês busca",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/kaio-jorge-do-cruzeiro-e-oferecido-ao-manchester-united-veja-analise/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T14:43:17Z",
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "cruzeiro"
+    "corinthians"
    ],
    "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "df8ca15f01543b1c",
-   "title": "São Paulo inicia conversas com Lucas por renovação, mas definição fica para janeiro",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 A reunião natalina entre São Paulo e Lucas, na sexta-feira, realizada online, ainda não definiu o futuro do jogador para 2027. Durante o encontro, ficou decidido que as partes voltarão a…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T14:43:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
+    "corinthians": "Corinthians"
    }
   },
   {
