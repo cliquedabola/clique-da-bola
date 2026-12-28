@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T15:22:17.547165Z",
+ "generated_at": "2026-12-28T15:27:22.520273Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8492d2e69aa5ae42",
+   "title": "Sport fica próximo de acerto com zagueiro João Paulo, que também recebeu proposta do Santa Cruz",
+   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O Sport está próximo de acertar a contratação do zagueiro João Paulo, de 29 anos, que defendeu a Chapecoense nas últimas duas temporadas. O jogador também esteve na mira do Santa Cruz, chegou a receber…",
+   "image": "https://s2-ge.glbimg.com/Dh37uuI0X5_ixoGJ7hC5RxbS0eg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/t/2YTB0qRWWnIBw2kvyUbg/whatsapp-image-2025-10-31-at-13.12.26.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-fica-proximo-de-acerto-com-zagueiro-joao-paulo-que-tambem-recebeu-proposta-do-santa-cruz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:18:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "chapecoense": "Chapecoense"
+   }
+  },
   {
    "id": "d80dbc0958c198a5",
    "title": "Treze perde Tatá para temporada 2027 e avalia reposição no meio-campo",
@@ -2866,22 +2888,6 @@
    "club_labels": {
     "vitoria": "Vitória"
    }
-  },
-  {
-   "id": "e7962fd767959cca",
-   "title": "Campeonato Paraibano 2027: conheça os técnicos dos 10 clubes que vão disputar a competição",
-   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 Os 10 clubes que vão disputar o Campeonato Paraibano 2027 já definiram seus treinadores para a próxima temporada. A lista conta com a presença de nomes experientes, técnicos jovens e estreantes…",
-   "image": "https://s2-ge.glbimg.com/AFFaor6fCHklWHPCtqOqufgTBLI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/R/cTi3UqQBmVuJ5lr6r56w/design-sem-nome-3-.png",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/27/campeonato-paraibano-2027-conheca-os-tecnicos-dos-10-clubes-que-vao-disputar-a-competicao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T17:44:29Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "ec33f260cf1bcf01",
