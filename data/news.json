@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:52:25.095382Z",
+ "generated_at": "2026-12-28T15:57:15.058790Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -24,6 +24,74 @@
    "club_labels": {
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "058f7056241098f0",
+   "title": "Criciúma anuncia retorno de Paulo Vitor por empréstimo junto ao Atlético-MG",
+   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Paulo Vitor está de volta ao Criciúma por empréstimo junto ao Atlético-MG. Com 22 anos, ele esteve no time catarinense em 2024, quando sofreu uma grave lesão no joelho na estreia. Agora chega para disputa do…",
+   "image": "https://s2-ge.glbimg.com/YU_o6U_24jwyZ6sT2ARA3h4OftU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/L/ipgeebTtAd5hvGiyytWg/whatsapp-image-2026-12-28-at-12.18.21.jpeg",
+   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-anuncia-retorno-de-paulo-vitor-por-emprestimo-junto-ao-atletico-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:55:31Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "criciuma",
+    "avai"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "criciuma": "Criciúma",
+    "avai": "Avaí"
+   }
+  },
+  {
+   "id": "784d74cf3fd06314",
+   "title": "Luizinho Lopes tem esboço para o CRB em 2027 com últimos anúncios; veja",
+   "summary": "CRB anuncia contratação do meia Robert, ex-Chapecoense Com a divulgação dos acertos com o zagueiro Abner, o meio-campista Robert e o atacante Diego Gonçalves, o técnico do CRB, Luizinho Lopes, já consegue pensar em um time-base com o elenco que iniciou os…",
+   "image": "https://s2-ge.glbimg.com/DLGjdjEaOLNZPPzlepNbpPwL0oQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/7/n9BllZSd6SLgJR3vinww/55729271129-5523254776-o-1-.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/28/luizinho-lopes-tem-esboco-para-o-crb-em-2027-com-ultimos-anuncios-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:55:22Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "crb"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "crb": "CRB"
+   }
+  },
+  {
+   "id": "8e2064b36055c288",
+   "title": "Ceará anuncia contratação do colombiano Alejandro García até 2027",
+   "summary": "Torcida do Ceará apoia elenco em treino aberto neste sábado (26) O Ceará anunciou a contratação do meio-campista colombiano Alejandro García, que defendeu as cores do Athletico-PR em 2026. O jogador chega com contrato até o fim de 2027 e é o 11º reforço…",
+   "image": "https://s2-ge.glbimg.com/NATMalgOG1_P275LDDmvnFXQI1U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/k/xF59CrTo2ph8L6jmA4RQ/alejandrociaxcap-1600-scaled.jpg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/28/ceara-anuncia-contratacao-do-colombiano-alejandro-garcia-ate-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:53:40Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "athletico-pr",
+    "ceara"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "ceara": "Ceará"
    }
   },
   {
@@ -240,6 +308,34 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "27058061a5cb572e",
+   "title": "Juventude acerta contratação de lateral-direito Willean Lepo, do Vitória",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude encaminhou acerto com o lateral-direito Willean Lepo, do Vitória. O atleta de 29 anos disputou a Série B pelo Criciúma e assinará por empréstimo por uma temporada. Ele já está em Caxias do…",
+   "image": "https://s2-ge.glbimg.com/0o2Zp-WBq2EFsCJENGHyXx8EHUo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/u/xXiwnqQ1emc0l1Rm99Lg/willean-lepo-criciuma-x-avai-serie-b.jpg",
+   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/28/juventude-acerta-contratacao-de-lateral-direito-willean-lepo-do-vitoria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:52:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "vitoria",
+    "juventude",
+    "criciuma",
+    "caxias"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "vitoria": "Vitória",
+    "juventude": "Juventude",
+    "criciuma": "Criciúma",
+    "caxias": "Caxias"
    }
   },
   {
@@ -2811,78 +2907,6 @@
    ],
    "club_labels": {
     "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "60a59e9a639668b0",
-   "title": "Afastado por problemas pessoais, zagueiro do Atlético-MG comenta futuro",
-   "summary": "Amigo oculto do GE: Ana Patrícia tira o Galo Doido, mascote do Atlético, que tira Maurício O zagueiro Lyanco comentou o futuro no Atlético-MG. Na reta final da temporada 2026, o defensor de 29 anos ficou afastado dos gramados por problemas pessoais. Lyanco…",
-   "image": "https://s2-ge.glbimg.com/glLjLw5xvV2sbGBQ5fbr8x2Mc5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/H/AAfAz1TdKWIJnA2FJQFw/55680758379-e5d1461f60-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/afastado-por-problemas-pessoais-zagueiro-do-atletico-mg-comenta-futuro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:45:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "682d6b3ac37824a9",
-   "title": "Luciano Lessa analisa pré-temporada do CSA e projeta evolução do elenco",
-   "summary": "Luciano Lessa avalia pré-temporada do CSA O CSA disputa no próximo dia 30 o último amistoso previsto da pré-temporada, em São Luís do Quitunde, contra o América de Propriá-SE. Falcon desiste, e CSA informa novo adversário para último amistoso da pré-temporada…",
-   "image": "https://s2-ge.glbimg.com/ekHDJGSV7N8VfnBIxov9_nbKLrs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/U/MENEKzT8KCiVlyWXALRg/captura-de-tela-2026-12-27-162246.png",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/27/luciano-lessa-analisa-pre-temporada-do-csa-e-projeta-evolucao-do-elenco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:42:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "8ad35525d791d131",
-   "title": "Cristian revela conversas para trabalhar na base do Corinthians: \"Este convite não posso falar não\"",
-   "summary": "Cristian revela conversas com Ricardinho para trabalhar na base do Corinthians Ex-jogador do Corinthians, Cristian revelou ter conversas para assumir um cargo na base do clube. Segundo ele, houve um contato com Ricardinho, novo executivo de futebol do clube…",
-   "image": "https://s2-ge.glbimg.com/8ze6ut7_Nfp5F83ZDjWISfa423c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/g/qteXn7T8qvopupjOyTCA/image00017.jpeg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/cristian-revela-conversas-para-trabalhar-na-base-do-corinthians-este-convite-nao-posso-falar-nao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:40:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "20b9e39c7fed84db",
-   "title": "Zico explica polêmica com show da Xuxa no Maracanã e volta a criticar consórcio: \"Insensibilidade\"",
-   "summary": "Zico, sobre polêmica com a Xuxa: \"Foi brincadeira. Não fiquei chateado com ela\" Ídolo do Flamengo, Zico voltou a falar sobre a situação do veto do Maracanã ao Jogo das Estrelas, que está sendo realizado neste domingo, no Pacaembu. O ex-camisa 10 explicou a…",
-   "image": "https://s2-ge.glbimg.com/GXjBsjhrkXil0wb_Gb7ZgxYYheo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/6/nOV9dHRmGkUNthold6nA/rib7742.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/zico-explica-polemica-com-show-da-xuxa-no-maracana-e-volta-a-criticar-consorcio-insensibilidade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:40:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
