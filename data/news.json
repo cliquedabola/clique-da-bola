@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-28T21:12:18.354109Z",
+ "generated_at": "2026-12-28T21:17:16.342626Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e802122a01fa03b9",
+   "title": "Sport x Decisão - Campeonato Pernambucano 2026/2027 - globoesporte.com",
+   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Sport x Decisão: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/02-01-2027/sport-decisao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:13:04Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-28T21:17:16.342626Z"
+  },
+  {
+   "id": "01167b9d52f0894a",
+   "title": "Vasco faz alterações na comissão técnica de Pedro Emanuel; entenda o que muda",
+   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco anunciou mudanças na comissão técnica de Pedro Emanuel para a temporada de 2027. O clube contará com um novo auxiliar técnico e também com uma nova dupla de preparador de goleiros. Pedro…",
+   "image": "https://s2-ge.glbimg.com/fs1-n0kepe2I-h4hKmtI3swhoXk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/8/w/p4YjPKTGCjFLad4LsTkA/1.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-faz-alteracoes-na-comissao-tecnica-de-pedro-emanuel-entenda-o-que-muda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:12:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "fc46cf582f9176fd",
    "title": "Ricardinho, novo executivo de futebol, se reúne com staff do Corinthians",
@@ -2884,54 +2923,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro",
     "concordia": "Concordia"
-   }
-  },
-  {
-   "id": "99ddd0270fc555e8",
-   "title": "\"É tarde demais\": com provocação, Bahia anuncia a contratação de Wagner Leonardo",
-   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 Com direito a provocação nas redes sociais, o Bahia anunciou, nesta segunda-feira, a contratação do zagueiro Wagner Leonardo. O jogador de 27 anos rescindiu contrato com o Grêmio para…",
-   "image": "https://s2-ge.glbimg.com/790vjVj9f_mw8XwyziBQOQZ42Z0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/V/PnPX06SEe2YqI2XxsPEw/whatsapp-image-2026-12-28-at-10.32.51-1-.jpeg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/28/bahia-anuncia-a-contratacao-de-wagner-leonardo-ex-gremio-e-vitoria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:48:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "fe73fe322cae9d73",
-   "title": "Wagner Leonardo se despede do Grêmio: \"Minha eterna gratidão\"",
-   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Wagner Leonardo se despediu do Grêmio na manhã desta segunda-feira. O zagueiro, que está de saída para o Bahia, falou sobre o orgulho pela passagem de duas temporadas pela Arena e a…",
-   "image": "https://s2-ge.glbimg.com/0LNBCupIZk5eZbL5g6d_XTv70hA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/o/B0f3ANTPqWtPVvyzTXWw/54481316750-9d81cd2aa4-o.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/wagner-leonardo-se-despede-do-gremio-minha-eterna-gratidao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:39:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "ceara",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "ceara": "Ceará",
-    "central": "Central"
    }
   },
   {
