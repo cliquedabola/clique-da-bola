@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:22:14.851556Z",
+ "generated_at": "2026-12-28T22:27:27.344485Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -21,6 +21,30 @@
    "club_labels": {
     "ponte-preta": "Ponte Preta"
    }
+  },
+  {
+   "id": "e6111eacf3285baa",
+   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T22:14:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-28T22:27:27.344485Z"
   },
   {
    "id": "16af1343000f1bb7",
@@ -88,6 +112,25 @@
     "csa": "CSA"
    },
    "og_tried_at": "2026-12-28T22:07:15.756272Z"
+  },
+  {
+   "id": "4c89dcd2a2372df6",
+   "title": "Atlético-MG explica ausências de Dudu e Scarpa, que desabafa após não se reapresentar com elenco: 'Fiquei surpreso'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765039_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/atletico-mg/artigo/_/id/17683413/atletico-mg-explica-ausencias-dudu-gustavo-scarpa-desabafa-apos-nao-se-reapresentar-com-elenco-fiquei-surpreso",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T21:37:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   },
+   "og_tried_at": "2026-12-28T22:27:27.344485Z"
   },
   {
    "id": "29cf65f8c6211309",
@@ -288,6 +331,44 @@
    "club_labels": {
     "vasco": "Vasco"
    }
+  },
+  {
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T21:10:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T22:27:27.344485Z"
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T21:10:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T22:27:27.344485Z"
   },
   {
    "id": "fc46cf582f9176fd",
@@ -2818,86 +2899,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "central": "Central"
-   }
-  },
-  {
-   "id": "bee96e651df84b5b",
-   "title": "Ídolos do Corinthians analisam saída de Yuri Alberto e dizem por que fariam diferente: \"Amor pela instituição\"",
-   "summary": "Marcelinho Carioca avalia saída de Yuri Alberto do Corinthians \"Eu ficaria no Coringão\" Ídolos do Corinthians comentaram a difícil situação financeira do clube, que levou às saídas de Yuri Alberto e André. Os ex-jogadores disseram que o centroavante está no…",
-   "image": "https://s2-ge.glbimg.com/C49jJBZobm_PiPsadmBvq-nO6-A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/t/LRECfdRs2jfvNUFd8BcA/rib8567.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/idolos-do-corinthians-analisam-saida-de-yuri-alberto-e-dizem-por-que-fariam-diferente-amor-pela-instituicao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "38461b7bb5f590c4",
-   "title": "Lescano carioca: do nascimento da filha à proximidade com Vasco, férias de meia viralizam",
-   "summary": "Lescano, do Vasco, distribui cestas básicas em comunidade Lescano só é jogador do Vasco há três meses, mas a impressão é que o Rio de Janeiro já é sua casa. O meio-campista passa as férias na Cidade Maravilhosa, participou de ações, comemorou o feriado ao…",
-   "image": "https://s2-ge.glbimg.com/HP9VAZfMTWWkvqslBVbiAH6zm3s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/L/mZIv4YSd66mUkDVmYsyg/saveclip.app-977330095-18665154778008605-360958890255359331-n.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/lescano-carioca-do-nascimento-da-filha-a-proximidade-com-vasco-ferias-de-meia-viralizam.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "bdde1186f95816e9",
-   "title": "Copinha: Ferroviária prevê “experiência formativa” ao jogar longe de Araraquara",
-   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 + Confia O gerente das categorias de base da Ferroviária, Murilo Morbi, afirmou que o fato de o time jogar a Copinha de 2027 longe de Araraquara (SP) faz parte de uma…",
-   "image": "https://s2-ge.glbimg.com/kqHkJEdnpKAYC2M-kesPux3d00A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/X/zoWDYNTBAPmoTnBe3rkA/55664261433-96ff7d5e01-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/28/copinha-ferroviaria-preve-experiencia-formativa-ao-jogar-longe-de-araraquara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:59:44Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "b8cae9b071d3dc67",
-   "title": "Bandeirante-SP anuncia mais quatro nomes para a Série A3",
-   "summary": "Bandeirante-SP reativa projeto do futebol feminino para formação de atletas O Bandeirante-SP anunciou mais quatro jogadores para o elenco que vai disputar a Série A3 do Campeonato Paulista em 2027. As novas caras da vez reforçam todos os setores do campo. Na…",
-   "image": "https://s2-ge.glbimg.com/calA1vda6AucCMhdrSeDdRxsApM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/a/BeoGhkQ8KEx9VlTIlttg/whatsapp-image-2026-12-28-at-10.53.17.jpeg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/bandeirante-sp/noticia/2026/12/28/bandeirante-sp-anuncia-mais-quatro-nomes-para-a-serie-a3.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:57:17Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "bandeirante-sp"
-   ],
-   "club_labels": {
-    "bandeirante-sp": "Bandeirante-SP"
    }
   },
   {
