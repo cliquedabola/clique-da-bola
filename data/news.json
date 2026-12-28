@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-28T16:17:17.340340Z",
+ "generated_at": "2026-12-28T16:22:15.325102Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "03802353f12f9f76",
+   "title": "Técnico aprova empate do Atlético-AC em amistoso e confirma acerto com zagueiro ex-Vila Nova",
+   "summary": "O técnico Pedro Balú ficou satisfeito com o empate do Atlético-AC com o Galvez por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson abriu o placar para o Galo Carijó e o meia-atacante…",
+   "image": "https://s2-ge.glbimg.com/PZBuyWU2TbV3Q4FoUeDUpxBV2TY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/K/7SpfvAQPaPHnOTp7xNNw/fut-549-de-1664-.jpg.jpeg",
+   "link": "https://ge.globo.com/ac/futebol/times/atletico-ac/noticia/2026/12/28/tecnico-aprova-empate-do-atletico-ac-em-amistoso-e-confirma-acerto-com-zagueiro-ex-vila-nova.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:15:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vila-nova",
+    "atletico-ac",
+    "galvez"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova",
+    "atletico-ac": "Atletico-AC",
+    "galvez": "Galvez"
+   }
+  },
   {
    "id": "7ca010da6718b138",
    "title": "Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027",
@@ -2893,28 +2917,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "562c5f12af61f9be",
-   "title": "Bruno Henrique não renova e se despede do Inter: \"Não da maneira que gostaria\"",
-   "summary": "Central do Mercado: zagueiro do Lyncon, do Vasco, deve ser o novo reforço do Inter O volante Bruno Henrique se despediu do Inter neste domingo. O volante de 37 anos tinha vínculo até dezembro deste ano e não renovou contrato para 2027. 🔍 Adicione o ge nas…",
-   "image": "https://s2-ge.glbimg.com/l1uEJFQ0uLq_jiBosdTwbpAe-Bg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/V/rU2t0rTrAp5LzV6heV0g/bh-grenal.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/bruno-henrique-nao-renova-e-se-despede-do-inter-nao-da-maneira-que-gostaria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T20:56:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional",
-    "vasco",
-    "central"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "vasco": "Vasco",
-    "central": "Central"
    }
   },
   {
