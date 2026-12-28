@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T14:52:16.701527Z",
+ "generated_at": "2026-12-28T14:57:31.458304Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0a7f32a1c120537d",
+   "title": "Ceará prevê receita de R$ 94,3 milhões e déficit de R$ 3,8 milhões no orçamento de 2027",
+   "summary": "Torcida do Ceará apoia elenco em treino aberto neste sábado (26) Em um documento assinado pelo presidente da diretoria executiva do Ceará, João Paulo Silva, o clube prevê para 2027 uma receita de R$ 94,3 milhões e um déficit de R$ 3,8 milhões, tendo a venda…",
+   "image": "https://s2-ge.glbimg.com/NIs1BEBB3JkceFRL5sEVIBlnPeI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/2/RtTxOPSeSfsHl4m5fLUw/2f4a7605.webp",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/28/ceara-preve-receita-de-r-943-milhoes-e-deficit-de-r-38-milhoes-no-orcamento-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:52:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
   {
    "id": "c4e821322e6761a6",
    "title": "River-PI detalha programação de fim de ano e confirma mudança de local de amistoso com o Atlético-PI",
@@ -2780,26 +2798,6 @@
    }
   },
   {
-   "id": "2418cd866fe8366c",
-   "title": "Athletico-PR: Luan Cândido assina com o Furacão para 2027 sem custos",
-   "summary": "Defensor chega ao Athletico-PR para a próxima temporada após uma transferência sem custos; atleta defendeu o Vitória em 2026",
-   "image": "https://images.metroimg.com/2026/12/luan-candido.jpg",
-   "link": "https://www.metropoles.com/esportes/athletico-pr-luan-candido-assina-com-o-furacao-para-2027-sem-custos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-27T17:26:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "athletico-pr",
-    "vitoria"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "ec33f260cf1bcf01",
    "title": "Ancelotti em home office, bem longe do Brasil",
    "summary": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
@@ -2887,8 +2885,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T14:47:27.216830Z"
+   }
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2940,8 +2937,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T14:47:27.216830Z"
+   "club_labels": {}
   },
   {
    "id": "2ad70c2934637814",
@@ -2959,8 +2955,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T14:47:27.216830Z"
+   }
   },
   {
    "id": "be503741cec34aaf",
