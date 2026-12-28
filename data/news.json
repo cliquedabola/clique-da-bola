@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:47:26.977406Z",
+ "generated_at": "2026-12-28T17:52:17.710688Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -273,6 +273,45 @@
    }
   },
   {
+   "id": "4dc747063fb6f034",
+   "title": "Tiquinho Soares não terá contrato renovado e encerra passagem o Botafogo",
+   "summary": "O Botafogo decidiu encerrar a segunda passagem de Tiquinho Soares pelo Botafogo ao não renovar o contrato do jogador para a Série B de 2027. + ✅Clique aqui para seguir o canal ge Botafogo no WhatsApp 🗞️ Leia mais notícias do Botafogo 🎧 Ouça o podcast ge…",
+   "image": "https://s2-ge.glbimg.com/hOHEN0GkpZ2kd7Gu_dJOj7CkKXM=/5568x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/v/uTl2CuT2CqtKbRNAHBXg/rib4308.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tiquinho-soares-nao-tera-contrato-renovado-e-encerra-passagem-o-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:47:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-28T17:52:17.710688Z"
+  },
+  {
+   "id": "b9c134f095bc688b",
+   "title": "Inter tem dívida com churrascaria por comemoração de título do futebol feminino; veja valor",
+   "summary": "Após falhas, Inter busca evolução defensiva para 2027 A lista de dívidas do Inter ganhou um capítulo inusitado. A nova direção precisa resolver mais um débito deixado pela gestão que se despede do clube neste fim de ano. Desta vez, a pendência é com a…",
+   "image": "https://s2-ge.glbimg.com/oe9tyHWtzVBXEatam9cM5CAoGZE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/Y/RKh03VRYuIxUBYFpEjhg/d5-a1121-60c46235db.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-tem-divida-com-churrascaria-por-comemoracao-de-titulo-do-futebol-feminino-veja-valor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:45:04Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
    "id": "a64549a724160667",
    "title": "Massaro exalta jovens da base do Sergipe após empate em amistoso de pré-temporada",
    "summary": "O Sergipe entrou em campo no último domingo (28) para enfrentar a seleção do município de Barra dos Coqueiros em amistoso de pré-temporada. O jogo terminou empatado em 1 a 1, com o técnico Paulo Massaro utilizando atletas que não vinham atuando em outros…",
@@ -322,6 +361,24 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "adf1a572bf82901e",
+   "title": "River Plate lidera ranking mundial de média de público em 2026, e Flamengo aparece no top-10; veja lista",
+   "summary": "Transfermarkt revela as maiores torcidas de 2026, com o clube argentino na ponta do ranking",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Lider-da-Premier-League-Arsenal-cede-empate-ao-Crystal-Palace-Manchester-United-consolida-lugar-fora-do-Z3-e1798406548174.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-lidera-ranking-mundial-de-media-de-publico-em-2026-e-flamengo-aparece-no-top-10-veja-lista/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T17:34:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -2848,68 +2905,6 @@
     "ferroviaria": "Ferroviária",
     "estrela-do-norte": "Estrela do Norte",
     "desportiva-ferroviaria": "Desportiva Ferroviaria"
-   }
-  },
-  {
-   "id": "d2d1969add25e0d8",
-   "title": "Inter encaminha acerto com zagueiro ex-Palmeiras que estava em Israel",
-   "summary": "Central do Mercado: confira as novidades do Inter para 2027 O Inter está perto de assinar contrato com o zagueiro Pedrão. O atleta de 29 anos estava no Maccabi Haifa, de Israel, e passa por exames antes de assinar contrato. O vínculo será de um ano. 🔍…",
-   "image": "https://s2-ge.glbimg.com/O8Rs1Pit_O9CcrTZl6cPfNHIeJ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/I/n7UVqBSxGRrUleOasGBw/saveclip.app-649074496-17911234935340764-7653096006532454005-n.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-encaminha-acerto-com-zagueiro-ex-palmeiras-que-estava-em-israel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T00:04:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "internacional",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "internacional": "Internacional",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "18ee53a41134f25a",
-   "title": "▶️ Altos 2 x 0 Lago Verde: veja os gols, lances e entrevistas do amistoso de pré-temporada",
-   "summary": "",
-   "image": "https://s2-ge.glbimg.com/NZPJuUcGRmajJBpsPWW1fKi6TKk=/s01.video.glbimg.com/deo/vi/02/63/15366302",
-   "link": "https://ge.globo.com/pi/futebol/times/altos/playlist/-altos-2-x-0-lago-verde-veja-os-gols-lances-e-entrevistas-do-amistoso-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T00:01:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "altos",
-    "lago-verde"
-   ],
-   "club_labels": {
-    "altos": "Altos",
-    "lago-verde": "Lago Verde"
-   }
-  },
-  {
-   "id": "85e34dc8736ba62b",
-   "title": "Brostel destaca comprometimento do Estrela e promete equipe competitiva contra a Desportiva",
-   "summary": "Fábio Brostel, do Estrela do Norte, fala sobre torneio amistoso da pré-temporada 2027 O Estrela do Norte terá mais um teste importante na pré-temporada para o Campeonato Capixaba 2027. Nesta quarta-feira, às 18h30, o Alvinegro enfrenta a Desportiva…",
-   "image": "https://s2-ge.glbimg.com/W_Fcs8djEqXymkdPby9rryhMtZQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/M/pM1GeiSyO0EezKeTEq3Q/imagem-gerada-1-8-.png",
-   "link": "https://ge.globo.com/es/futebol/times/estrela-do-norte/noticia/2026/12/27/brostel-destaca-comprometimento-do-estrela-e-promete-equipe-competitiva-contra-a-desportiva.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T23:58:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "estrela-do-norte"
-   ],
-   "club_labels": {
-    "estrela-do-norte": "Estrela do Norte"
    }
   },
   {
