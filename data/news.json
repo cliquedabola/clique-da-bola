@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T20:02:16.610388Z",
+ "generated_at": "2026-12-28T20:07:13.813296Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2c80db90c5608f74",
+   "title": "Papa e comissão técnica vão ao Ninho e dão novos passos para planejamento da temporada do Flamengo",
+   "summary": "Bastidores do primeiro dia de Joaquín Papa no Ninho do Urubu O técnico Joaquín Papa iniciou, nesta segunda-feira, o trabalho presencial no Flamengo. Após antecipar a sua viagem e desembarcar no Rio de Janeiro no último domingo, ele foi até o Ninho do Urubu…",
+   "image": "https://s2-ge.glbimg.com/d7ZcPKphRisAlXJu4X5affTfFXA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/n/GBBvJcTIKuTEfozDUvig/778505-chegada-do-joaquin-papa-e-sua-comissao-28-12-2026-23.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/papa-e-comissao-tecnica-vao-ao-ninho-e-dao-novos-passos-para-planejamento-da-temporada-do-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:01:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "c58ff6f501f34eb1",
    "title": "“Quarentões”: técnicos do Campeonato Paraibano 2027 têm média de idade de 45 anos",
@@ -2924,30 +2942,6 @@
    ],
    "club_labels": {
     "londrina": "Londrina"
-   }
-  },
-  {
-   "id": "8691ca41ad2832e9",
-   "title": "Grêmio reduz custos de reforços para cortar folha de pagamento e cumprir regras da Anresf",
-   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Depois de iniciar 2026 com cerca de R$ 100 milhões em contratações, o Grêmio tirou a mão do bolso no começo de 2027. Com dificuldades financeiras, o clube mantém a busca por atletas…",
-   "image": "https://s2-ge.glbimg.com/ztHBLj-xatrSJo58IOpJ_6kwYJY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/z/fRZPDTQxqNKPOAWhXEDg/agif26102821465633.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/gremio-reduz-custos-de-reforcos-para-cortar-folha-de-pagamento-e-cumprir-regras-da-anresf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T08:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "ceara",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará",
-    "central": "Central"
    }
   },
   {
