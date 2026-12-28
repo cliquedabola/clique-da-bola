@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:42:14.206452Z",
+ "generated_at": "2026-12-28T08:47:32.125386Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2834,24 +2834,6 @@
    }
   },
   {
-   "id": "accfd0c9e2e7b808",
-   "title": "Lucas lidera lista de jogadores que mais desfalcaram o São Paulo por lesão no ano",
-   "summary": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 O São Paulo teve um ano melhor do que em 2025, mas ainda sofreu com lesões na temporada de 2026. Foram 30 jogadores que desfalcaram o time em algum momento do ano por lesão, com Lucas na…",
-   "image": "https://s2-ge.glbimg.com/M82rwFC0MJkdVWCO2X39FpmB9dc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/1/nNnKtDSl6yOUdAKX2z4g/rib1592.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/lucas-lidera-lista-de-jogadores-que-mais-desfalcaram-o-sao-paulo-por-lesao-no-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "2aaa64cfc16074fa",
    "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
    "summary": "Flamengo e Palmeiras ampliaram ainda mais a distância que os separa dos demais clubes brasileiros em 2026. Os dois concentraram as principais conquistas ao longo da temporada e aumentaram a vantagem para 410 e 274 pontos, respectivamente, sobre o terceiro…",
@@ -2962,6 +2944,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T08:47:32.125386Z"
   },
   {
    "id": "be503741cec34aaf",
