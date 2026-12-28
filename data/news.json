@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T09:02:17.677764Z",
+ "generated_at": "2026-12-28T09:07:15.752219Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "35872837b6684ff6",
+   "title": "Quiz: teste seus conhecimentos sobre o 2026 do Uberlândia",
+   "summary": "Esporte: Uberlândia empata com ASA e fica com o título da Série D A temporada 2026 ficará marcada para sempre na memória do torcedor do Uberlândia. O título da Série D do Campeonato Brasileiro e o acesso à terceira divisão nacional foram os pontos altos do…",
+   "image": "https://s2-ge.glbimg.com/igqi8Xiu-QK0ApO-GElQQqyNhXw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/i/9faiWgRCCajJMrSMRyzg/13-set-2026-brasileiro-serie-d-uberlandia-x-asa-de-arapiraca-60-29e3e5ada4.jpg",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/times/uberlandia/noticia/2026/12/28/quiz-teste-seus-conhecimentos-sobre-o-2026-do-uberlandia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T09:00:00Z",
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "uberlandia",
+    "altos"
+   ],
+   "club_labels": {
+    "uberlandia": "Uberlandia",
+    "altos": "Altos"
+   }
+  },
   {
    "id": "b1d70055235638a3",
    "title": "Ex-Arsenal diz que Vini Jr. usou clube para melhorar contrato com o Real Madrid",
@@ -2944,25 +2966,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T08:47:32.125386Z"
   },
   {
    "id": "be503741cec34aaf",
