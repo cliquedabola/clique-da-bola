@@ -1,9 +1,74 @@
 {
- "generated_at": "2026-12-28T13:22:17.626799Z",
+ "generated_at": "2026-12-28T13:27:16.955978Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bd8a9cff35baae26",
+   "title": "Bahia anuncia a contratação de Wagner Leonardo, ex-capitão do Vitória",
+   "summary": "Vindo do Grêmio, o zagueiro Wagner Leonardo assinou vínculo com o Esquadrão até dezembro de 2028",
+   "image": "https://images.metroimg.com/2026/12/wagner-leonardo-bahia.jpg",
+   "link": "https://www.metropoles.com/esportes/bahia-anuncia-a-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T13:23:41Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "484066da611fa106",
+   "title": "Joia de R$ 436 milhões, ex de cantora famosa e mais: os reforços de times que disputam o Paulistão",
+   "summary": "Gol do Corinthians! Olha o Romarinho! Atacante encobre o goleiro e empata o jogo O Campeonato Paulista de 2027 terá muitos atrativos para os torcedores ansiosos pelo início da nova temporada de futebol no Brasil. O estadual tem início marcado para 9 de…",
+   "image": "https://s2-ge.glbimg.com/heBnbgzbKUn-TxmiG3-un7fLD-0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/B/f/8OAxhbQBm7i93s7AXB9A/22a.jpg",
+   "link": "https://ge.globo.com/sp/futebol/noticia/2026/12/28/joia-de-r-436-milhoes-ex-de-cantora-famosa-e-mais-os-reforcos-de-times-que-disputam-o-paulistao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:20:21Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "0f307e740e47ae4b",
+   "title": "Em último teste na pré-temporada, Central empata no amistoso contra o Murici-AL",
+   "summary": "Central recebeu o Murici-AL no Lacerdão em jogo amistoso na preparação para o Campeonato Pernambucano e a partida acabou em 0 a 0. O empate que não agradou a torcida que compareceu no estádio na tarde desse último domingo. +Maguary perde novamente em…",
+   "image": "https://s2-ge.glbimg.com/L18LvT5oicjFVEMNBSWtaAaV56g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/9/2VOizORBGTT76OPG1KRw/img-5921.jpeg",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/28/em-ultimo-teste-na-pre-temporada-central-empata-no-amistoso-contra-o-murici-al.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:17:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "central",
+    "maguary"
+   ],
+   "club_labels": {
+    "central": "Central",
+    "maguary": "Maguary"
+   }
+  },
   {
    "id": "5cb064b4e00e794e",
    "title": "Jeffinho se reapresenta ao Botafogo, mas não deve continuar no clube em 2027",
@@ -2872,48 +2937,6 @@
    }
   },
   {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T13:12:24.591658Z"
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T13:12:24.591658Z"
-  },
-  {
    "id": "c1c6c5800edccb73",
    "title": "Flaco López e Gómez, do Palmeiras, disputam prêmio Rei da América com Messi",
    "summary": "O atacante Flaco López e o zagueiro Gustavo Gómez , do Palmeiras , são finalistas do prêmio Rei da América 2026, que elege o melhor jogador do continente. Eles concorrem com os argentinos Lionel Messi , do Inter Miami, e Leandro Paredes, do Boca Juniors. Leia…",
@@ -2948,23 +2971,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T13:12:24.591658Z"
   },
   {
    "id": "be503741cec34aaf",
