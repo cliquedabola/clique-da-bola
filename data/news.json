@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-28T14:22:17.455264Z",
+ "generated_at": "2026-12-28T14:27:13.696904Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "18b2f3667ba72f40",
+   "title": "Criciúma encaminha permanência do volante Ronald para 2027",
+   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Ronald seguirá no Criciúma para a temporada de 2027. Ele pertence ao Vitória e as equipes encaminharam um novo empréstimo, que servirá também como pagamento de uma parte do valor da dívida do clube baiano…",
+   "image": "https://s2-ge.glbimg.com/_6JW-Jcmy_I1O44Ic27na_gGa3I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/3/PmqxlyQCCtYxMxo8aCfQ/whatsapp-image-2026-07-06-at-11.09.50.jpeg",
+   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-encaminha-permanencia-do-volante-ronald-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:19:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "criciuma",
+    "avai"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "criciuma": "Criciúma",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "99b2109477c51e83",
    "title": "Renatão passa por melhorias e fica sem data de liberação para pré-temporada do Campinense",
@@ -2854,28 +2878,6 @@
    "club_labels": {
     "sport": "Sport",
     "avai": "Avaí"
-   }
-  },
-  {
-   "id": "80ee385da1108a0d",
-   "title": "Diretora da Ferroviária projeta reapresentação em 11 de janeiro e vê mercado \"super agressivo\"",
-   "summary": "Ferroviária perde de virada para o Palmeiras e fica sem título em Araraquara Após o vice-campeonato paulista diante do Palmeiras na semana passada, a diretora executiva do futebol feminino da Ferroviária, Nuty Silveira, detalhou o planejamento do clube para…",
-   "image": "https://s2-ge.glbimg.com/jcppupLZWSQrwAjkmiTZQT1S5zs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/L/XwPxwxSwuCOBtPGpbmPQ/55726075098-6e98479dec-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/27/diretora-da-ferroviaria-projeta-reapresentacao-em-11-de-janeiro-e-ve-mercado-super-agressivo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T16:05:12Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "palmeiras",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "ferroviaria": "Ferroviária"
    }
   },
   {
