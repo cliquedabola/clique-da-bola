@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T11:01:27.204958Z",
+ "generated_at": "2026-12-28T11:07:15.853545Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "526d5493f452eee5",
+   "title": "Retrospectiva 2026: Botafogo-PB encerra jejum de títulos, mas deixa acesso escapar outra vez",
+   "summary": "É campeão! Botafogo-PB conquista o Campeonato Paraibano 2026 2026 começou promissor para o Botafogo-PB. Sem conquistar um título desde 2019, o Belo pôs fim ao jejum ao faturar o Campeonato Paraibano. No entanto, na sequência da temporada, viu mais uma vez, o…",
+   "image": "https://s2-ge.glbimg.com/cTVSkj2ZaNRdZWQJH7YFjKok9E0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/Q/UU5GWkSwO3CXrO5eOHag/nene-em-acao-pelo-botafogo-pb-1200x800.webp",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/28/retrospectiva-2026-botafogo-pb-quebra-jejum-de-titulos-mas-deixa-acesso-escapar-outra-vez.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T11:00:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
   {
    "id": "a761f418f52d6f9f",
    "title": "Saiba o que falta para a aprovação dos laudos do estádio Felipão, casa do Altos em 2027",
@@ -2912,29 +2932,6 @@
     "palmeiras"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T10:27:29.977260Z"
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    },
    "og_tried_at": "2026-12-28T10:27:29.977260Z"
