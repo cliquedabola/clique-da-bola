@@ -1,9 +1,36 @@
 {
- "generated_at": "2026-12-28T20:32:20.261730Z",
+ "generated_at": "2026-12-28T20:37:15.278801Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2355b8051a92fc5e",
+   "title": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
+   "summary": "Longe de cumprir expectativa, Lucca encerra passagem pelo Guarani O América-MG anunciou a contratação do atacante Lucca para a temporada 2027. O jogador de 36 anos chega ao Coelho para a disputa do Campeonato Mineiro e da Série C do Campeonato Brasileiro. +…",
+   "image": "https://s2-ge.glbimg.com/HBUTE2VjGl3PgLnIfLihuHo1T2s=/s.glbimg.com/es/ge/f/original/2018/03/27/lucca_corinthians.jpg",
+   "link": "https://ge.globo.com/futebol/times/america-mg/noticia/2026/12/28/campeao-brasileiro-por-corinthians-e-cruzeiro-acerta-com-o-america-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:32:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "corinthians",
+    "cruzeiro",
+    "america-mg",
+    "guarani"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "cruzeiro": "Cruzeiro",
+    "america-mg": "América-MG",
+    "guarani": "Guarani"
+   }
+  },
   {
    "id": "14ddc1649c64e653",
    "title": "Corinthians aguarda retorno de três emprestados para definir futuro; veja planos do clube",
@@ -2900,24 +2927,6 @@
    ],
    "club_labels": {
     "nacional-de-patos": "Nacional de Patos"
-   }
-  },
-  {
-   "id": "2c25b9050a560cdb",
-   "title": "Hugo lamenta saídas de André e Yuri Alberto do Corinthians: \"Direito deles\"",
-   "summary": "Yuri Alberto e André têm saída do Corinthians encaminhada em meio ao caos financeiro que o clube vive",
-   "image": "https://images.metroimg.com/2026/12/yuri-alberto-andre-corinthians.jpg",
-   "link": "https://www.metropoles.com/esportes/hugo-lamenta-saidas-de-andre-e-yuri-alberto-do-corinthians-direito-deles",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T11:06:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
