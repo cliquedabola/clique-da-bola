@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-28T18:17:16.118719Z",
+ "generated_at": "2026-12-28T18:22:17.415620Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bd7ab334f194a8c9",
+   "title": "Saiba quem é Sayago e entenda por que o Flamengo decidiu renovar empréstimo",
+   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Além de se movimentar no elenco profissional, como o feito com as contratações de Joaquín Papa e Eduardo Barroca, o Flamengo também tem novidades na sua base. E uma chamou a atenção: a…",
+   "image": "https://s2-ge.glbimg.com/b1mu-tN35zPgErc0tMaG91RhizE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/C/yrDGucT3SzfZd10zUXnw/1771014238.webp",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/saiba-quem-e-sayago-e-entenda-por-que-o-flamengo-decidiu-renovar-emprestimo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:16:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "4615bbc8e6e1d1e8",
+   "title": "Marcinho Guerreiro admite elenco reduzido no Altos e aponta necessidade de contratações",
+   "summary": "Altos vence Lago Verde por 2 a 0 em último amistoso na pré-temporada para 2027 O técnico Marcinho Guerreiro confirmou que o Altos segue no mercado buscando reforços para a disputa do Campeonato Piauiense de 2027. Após a vitória por 2 a 0 sobre o Lago Verde…",
+   "image": "https://s2-ge.glbimg.com/vTQ-yDQ00lvw4PPPIVjY-XbOeTY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/o/iUJcPEQJ2BWO39cyl72g/screenshot-1.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/28/marcinho-guerreiro-admite-elenco-reduzido-no-altos-e-aponta-necessidade-de-contratacoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:12:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "altos",
+    "lago-verde"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "altos": "Altos",
+    "lago-verde": "Lago Verde"
+   }
+  },
   {
    "id": "7c99e936dc7b1a3f",
    "title": "Botafogo encaminha contratação de Ademir, do Bahia",
@@ -1938,8 +1982,8 @@
   },
   {
    "id": "0f307e740e47ae4b",
-   "title": "Em último teste na pré-temporada, Central empata no amistoso contra o Murici-AL",
-   "summary": "Central recebeu o Murici-AL no Lacerdão em jogo amistoso na preparação para o Campeonato Pernambucano e a partida acabou em 0 a 0. O empate que não agradou a torcida que compareceu no estádio na tarde desse último domingo. +Maguary perde novamente em…",
+   "title": "Em último teste na pré-temporada, Central empata no amistoso contra o Murici",
+   "summary": "O Central recebeu o Murici de Alagoas no Lacerdão em jogo amistoso na preparação para o Campeonato Pernambucano e a partida acabou em 0 a 0. O empate que não agradou a torcida que compareceu no estádio na tarde desse último domingo. +Maguary perde novamente…",
    "image": "https://s2-ge.glbimg.com/L18LvT5oicjFVEMNBSWtaAaV56g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/9/2VOizORBGTT76OPG1KRw/img-5921.jpeg",
    "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/28/em-ultimo-teste-na-pre-temporada-central-empata-no-amistoso-contra-o-murici-al.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2876,44 +2920,6 @@
    ],
    "club_labels": {
     "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "6475fac3f0a6483f",
-   "title": "Rio Branco-ES anuncia empresa capixaba fabricante de tintas como nova patrocinadora",
-   "summary": "Entrevista coletiva completa com Reinaldo, técnico do Rio Branco-ES O Rio Branco-ES anunciou o Grupo Argalit como novo patrocinador oficial do clube para a temporada 2027. Uma das maiores fabricantes de tintas do Brasil, a empresa passa a integrar o grupo de…",
-   "image": "https://s2-ge.glbimg.com/GT8MzCl1So6v7pnc32kjLNCW0Fs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/t/DhATi3RPAbIqM0Pvczgg/whatsapp-image-2026-12-11-at-11.41.03.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/28/rio-branco-es-anuncia-empresa-capixaba-fabricante-de-tintas-como-nova-patrocinadora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T06:03:51Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "9058413d3e330117",
-   "title": "Reapresentação do Vasco: veja as novidades e os desafios do clube para o início de 2027",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O ano de 2027 começa nesta segunda-feira para o Vasco. O elenco se reapresenta para o início da pré-temporada no CT Moacyr Barbosa. Caras novas O clube ainda não terá à…",
-   "image": "https://s2-ge.glbimg.com/3iAq1CziRwaXLestbrG0_1OW6xk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/A/AftA7kQ9Cz5Ow1c14kmw/6.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/reapresentacao-do-vasco-veja-as-novidades-e-os-desafios-do-clube-para-o-inicio-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T06:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
