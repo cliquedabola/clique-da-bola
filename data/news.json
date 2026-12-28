@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-28T19:02:18.615162Z",
+ "generated_at": "2026-12-28T19:07:16.872736Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "67591e1fd1d3ecde",
+   "title": "Fluminense-PI inicia atividades para semana decisiva antes de viagem para Copinha 2027",
+   "summary": "Técnico do Fluminense-PI analisa sorteio dos grupos da Copinha O Fluminense-PI iniciou nesta segunda-feira a última semana de treinamentos em Teresina antes da viagem para a Copa São Paulo de Futebol Júnior de 2027. Após o recesso de Natal, a equipe sub-20…",
+   "image": "https://s2-ge.glbimg.com/fyoweg1jsvvcrKoIM_5KGrE-4Jg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/2/jU51VtS7Kif8gBdmfD2g/whatsapp-image-2026-12-28-at-14.46.19.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/times/fluminense-pi/noticia/2026/12/28/fluminense-pi-inicia-atividades-para-semana-decisiva-antes-de-viagem-para-copinha-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:03:50Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "fluminense-pi"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "fluminense-pi": "Fluminense-PI"
+   }
+  },
+  {
+   "id": "f93b3d99be4007c0",
+   "title": "Técnico afirma que Montoro e Medina, do Botafogo, estão no radar do River Plate",
+   "summary": "O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem a contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, no radar para a próxima temporada. Montoro e Medina, do Botafogo Vitor Silva/Botafogo + ✅Clique aqui para…",
+   "image": "https://s2-ge.glbimg.com/1DxPpXhasb-QAqD_MkFgjK62HQo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/y/GZRzBZTeO79RvDWOR7tQ/montoro-medina.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tecnico-afirma-que-montoro-e-medina-do-botafogo-estao-no-radar-do-river-plate.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:02:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "7e1b222056fee336",
+   "title": "Ituano vende meia Stefanello a clube finlandês",
+   "summary": "Guilherme Xavier recusa sondagens e renova com o Ituano até o fim de 2027 O meia Lucas Stefanello está de saída do Ituano. O jogador de 21 anos foi negociado com o Ilves Tampere, da Finlândia, e não integrará o elenco rubro-negro em 2027. Formado na base do…",
+   "image": "https://s2-ge.glbimg.com/RhP_XeIYCT8Y0skpy4iLB0THtpQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/S/aqNInbTWqhTINJKjIKxg/639693512-1314839200453258-354541694489419458-n.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/28/ituano-vende-meia-stefanello-a-clube-finlandes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:00:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ituano"
+   ],
+   "club_labels": {
+    "ituano": "Ituano"
+   }
+  },
   {
    "id": "27a4ab2f061da542",
    "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -24,13 +84,12 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "america-sp": "America-SP"
-   },
-   "og_tried_at": "2026-12-28T19:02:18.615162Z"
+   }
   },
   {
    "id": "c61d87939cba3dff",
-   "title": "Gustavo Scarpa explica por que não se apresentou ao Atlético-MG e desabafa",
-   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentando ao Atlético-MG para a pré-temporada. O jogador disse que foi pego de surpresa com um comunicado do clube dois dias antes da data que…",
+   "title": "Gustavo Scarpa desabafa e explica por que não se apresentou ao Atlético-MG",
+   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentando ao Atlético-MG para a pré-temporada. Em uma publicação nas redes sociais, o jogador disse que foi pego de surpresa com um comunicado do…",
    "image": "https://s2-ge.glbimg.com/Lds2ze4OC4xD7GM0OjZ7IDbR80g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/6/OKUvDUQkuCBXvBfjdf4A/55396148290-981c5517bb-k.jpg",
    "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2881,46 +2940,6 @@
    }
   },
   {
-   "id": "fc83c2c20723b9de",
-   "title": "Palmeiras monitora estrangeiros em busca de reforços e descarta problema com novo limite em 2027",
-   "summary": "Palmeiras quer até três contratações para 2027; veja detalhes Enquanto trabalha em mudanças no elenco de 2027, o Palmeiras deixou clara a busca por contratações dentro do Brasil, como fez com o atacante Lucas Barbosa, do Bragantino, mas também monitora…",
-   "image": "https://s2-ge.glbimg.com/Md-24wp-xUH366QaJt7NzprBD30=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/7/J483ztSASnBfGlTQuITg/whatsapp-image-2026-11-28-at-22.51.35-3-.jpeg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/palmeiras-monitora-estrangeiros-em-busca-de-reforcos-e-descarta-problema-com-novo-limite-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "bragantino"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "e80b44f961eb0d44",
-   "title": "Por que Neymar e Arthur assinaram contratos com prazos diferentes no Santos",
-   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 Neymar manteve o padrão dos últimos anos e assinou sua renovação com o Santos por apenas mais 12 meses. Esse tem sido o prazo máximo dos contratos do jogador, que chegou ao…",
-   "image": "https://s2-ge.glbimg.com/UZu7nvH4u7n7KkQBX60LUywJUGs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/d/li0py7SD2L25v9IOOv2g/55610249186-d516929148-k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/28/por-que-neymar-e-arthur-assinaram-contratos-com-prazos-diferentes-no-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "ec33f260cf1bcf01",
    "title": "Ancelotti em home office, bem longe do Brasil",
    "summary": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
@@ -3004,26 +3023,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be503741cec34aaf",
-   "title": "Botafogo anuncia Paulo Pezzolano como técnico na campanha da Série B",
-   "summary": "O uruguaio Paulo Pezzolano, de 43 anos, é o novo técnico do time masculino do Botafogo para a campanha da Série B do Campeonato Brasileiro de 2027. O anúncio foi feito pelo clube nesta quarta-feira (23). O contrato do treinador irá até dezembro de 2027…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713271&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/botafogo-anuncia-paulo-pezzolano-como-tecnico-na-campanha-da-serie-b",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-23T19:07:00Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   }
  ]
