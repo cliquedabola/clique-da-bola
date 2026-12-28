@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T06:17:13.546241Z",
+ "generated_at": "2026-12-28T06:22:14.820091Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "22beb2838ac4d754",
+   "title": "Loja capixaba de óculos de grau, sol e lentes é a nova patrocinadora do Rio Branco-ES",
+   "summary": "Entrevista coletiva completa com Reinaldo, técnico do Rio Branco-ES O Rio Branco-ES anunciou a Sonótica como nova patrocinadora para a temporada 2027. A empresa capixaba passa a integrar o quadro de parceiros oficiais do clube e terá sua marca estampada no…",
+   "image": "https://s2-ge.glbimg.com/Hoe6JNJFUrsGhrSR8CqMsBnMGzU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/B/rxjh1mTey6Vxv4LHhR8Q/whatsapp-image-2026-12-22-at-12.49.42.jpeg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/28/loja-capixaba-de-oculos-de-grau-sol-e-lentes-e-a-nova-patrocinadora-do-rio-branco-es.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T06:15:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
   {
    "id": "6475fac3f0a6483f",
    "title": "Rio Branco-ES anuncia empresa capixaba fabricante de tintas como nova patrocinadora",
@@ -2908,28 +2928,6 @@
     "palmeiras"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
   },
