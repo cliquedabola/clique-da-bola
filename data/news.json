@@ -1,9 +1,77 @@
 {
- "generated_at": "2026-12-28T23:07:16.925345Z",
+ "generated_at": "2026-12-28T23:12:24.226030Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e6111eacf3285baa",
+   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T23:12:24.510811Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "da5f4c5ad6aac3a5",
+   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
+   "summary": "Centroavante retornou para a sua segunda passagem pelo Glorioso",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T23:12:24.510292Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-28T23:12:24.226030Z"
+  },
+  {
+   "id": "f00db5576477104c",
+   "title": "Sport Sinop acerta com ex-Bragantino e mais três jogadores para o Mato-grossense e a Copa do Brasil",
+   "summary": "Campeonato Mato-grossense está prevista para começar no dia 09 de janeiro O Sport Sinop acertou a contratação de mais quatro jogadores para a temporada 2027. Entre os reforços está o volante Cauã Andrade, de 24 anos, que passou pelas categorias de base do…",
+   "image": "https://s2-ge.glbimg.com/seZQ5UkzKW0qRwBksNllhobdzig=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/B/EihTAWQ5qKskScPNwWcA/saveclip.app-981862230-18125796998589402-3668373658974058084-n.jpg",
+   "link": "https://ge.globo.com/mt/futebol/times/sport-sinop/noticia/2026/12/28/sport-sinop-acerta-com-ex-bragantino-e-mais-tres-jogadores-para-o-mato-grossense-e-a-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T23:07:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "copa-do-brasil",
+    "estaduais"
+   ],
+   "clubs": [
+    "bragantino",
+    "sport",
+    "sport-sinop"
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino",
+    "sport": "Sport",
+    "sport-sinop": "Sport Sinop"
+   }
+  },
   {
    "id": "16d9fdfc7e307d67",
    "title": "Cristiano Bassoli avalia empate do Moto Club com o Luminense e destaca necessidade de ajustes para o Estadual",
@@ -214,30 +282,6 @@
    }
   },
   {
-   "id": "e6111eacf3285baa",
-   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T22:14:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-28T22:27:27.344485Z"
-  },
-  {
    "id": "16af1343000f1bb7",
    "title": "Com Bertinato e mais quatro, Palmeiras inicia a pré-temporada na Academia de Futebol",
    "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras iniciou a preparação para a temporada de 2027 na tarde desta segunda-feira, com a reapresentação de cinco jogadores na Academia de Futebol. O goleiro Bruno…",
@@ -321,8 +365,7 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   },
-   "og_tried_at": "2026-12-28T22:27:27.344485Z"
+   }
   },
   {
    "id": "29cf65f8c6211309",
@@ -538,8 +581,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T22:27:27.344485Z"
+   }
   },
   {
    "id": "bfe914df50760f30",
@@ -557,8 +599,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T22:27:27.344485Z"
+   }
   },
   {
    "id": "fc46cf582f9176fd",
@@ -2872,65 +2913,25 @@
    }
   },
   {
-   "id": "c4e821322e6761a6",
-   "title": "River-PI detalha programação de fim de ano e confirma mudança de local de amistoso com o Atlético-PI",
-   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí O River-PI divulgou a programação de fim de ano e confirmou a mudança de local do jogo-treino contra o Atlético-PI. O confronto, inicialmente previsto para o estádio Jacozão…",
-   "image": "https://s2-ge.glbimg.com/ibUQjtmNsZVSoHIBJqVHIX4vTUk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/L/W3mmlAR0eRQxC0Hv7zMw/118a6972.jpg.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/28/river-pi-detalha-programacao-de-fim-de-ano-e-confirma-mudanca-de-local-de-amistoso-com-o-atletico-pi.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:45:31Z",
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vitoria",
-    "river-pi",
-    "atletico-pi"
+    "flamengo",
+    "cruzeiro"
    ],
    "club_labels": {
-    "vitoria": "Vitória",
-    "river-pi": "River-PI",
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "661343a6fa3666a0",
-   "title": "Responsável por revelar Endrick aconselha atacante a esperar até junho para decidir futuro",
-   "summary": "Futuro de Endrick é pauta dentro da CBF Endrick externou ao Real Madrid sua vontade de deixar o clube nesta janela de transferências. Porém, a possibilidade ainda não deve ser tratada com pressa pelo brasileiro segundo João Paulo Sampaio, diretor das…",
-   "image": "https://s2-ge.glbimg.com/PRw-FzOzd9XI4bgJG_7nNjNpgsk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/2/h3ekhWTtuoFmjAIP8hcw/rib9490.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/responsavel-por-revelar-endrick-aconselha-atacante-a-esperar-ate-junho-para-decidir-futuro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:44:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "b49edbe49eb3375b",
-   "title": "Rival do ASA na C, time goiano fecha com ex-lateral do CRB e ex-goleiro do CSA",
-   "summary": "Aos 15 min do 2º tempo - defesa difícil de Wellerson do CSA contra o Joinville O Anápolis foi buscar, para a próxima temporada, dois jogadores que defenderam CRB e CSA neste ano. Para o gol, o time goiano acertou com Wellerson, que não conseguiu se firmar no…",
-   "image": "https://s2-ge.glbimg.com/eeoFzAi2ZwcJZ1Tb_savQuZLb1I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/U/AS9pIYTOyjojnzS7FK8w/whatsapp-image-2026-02-18-at-19.57.09.jpeg",
-   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/28/rival-do-asa-na-c-time-goiano-fecha-com-ex-lateral-do-crb-e-ex-goleiro-do-csa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:43:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "crb",
-    "csa",
-    "anapolis"
-   ],
-   "club_labels": {
-    "crb": "CRB",
-    "csa": "CSA",
-    "anapolis": "Anápolis"
-   }
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-28T23:12:24.226030Z"
   },
   {
    "id": "a6d24a28f019ed14",
