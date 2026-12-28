@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-28T20:27:16.038451Z",
+ "generated_at": "2026-12-28T20:32:20.261730Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "14ddc1649c64e653",
+   "title": "Corinthians aguarda retorno de três emprestados para definir futuro; veja planos do clube",
+   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli O zagueiro Félix Torres, o lateral-esquerdo Diego Palacios e o volante Ryan devem se reapresentar no CT Joaquim Grava no dia 2 de janeiro com o restante do elenco do…",
+   "image": "https://s2-ge.glbimg.com/OQ31jJNbq-HFdtpYDFjjxQ1PCGg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/N/8BkEJlT3aMuSvb4LzQ1w/hecqqimaiaagnea.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/corinthians-aguarda-retorno-de-tres-emprestados-para-definir-futuro-veja-planos-do-clube.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:28:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "1e3a4604e15007d7",
+   "title": "Diretor do Novorizontino cobra o Santos por não pagar pela compra de dois jogadores",
+   "summary": "Trocas entre Mirassol e Novorizontino geram polêmica, mas são comuns na região Entre a busca por reforços e a resolução de pendências financeiras com outros clubes, a Furia Novorizontino segue o planejamento para a estreia na Série A do Campeonato Brasileiro.…",
+   "image": "https://s2-ge.glbimg.com/89CaQW8FJGCezsyyJS-s0dSbD9k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/A/J0g4BiQFepbvcVknHyXw/55712623616-4eff8aa146-k.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/28/diretor-do-novorizontino-cobra-o-santos-por-dividas-antigas-pela-compra-de-dois-jogadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:26:22Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "santos",
+    "novorizontino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "novorizontino": "Novorizontino",
+    "mirassol": "Mirassol"
+   }
+  },
   {
    "id": "b5653f87cc9aab62",
    "title": "Vila Nova oficializa contratação do lateral-esquerdo Rafael Santos",
@@ -2875,44 +2918,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "526d5493f452eee5",
-   "title": "Retrospectiva 2026: Botafogo-PB encerra jejum de títulos, mas deixa acesso escapar outra vez",
-   "summary": "É campeão! Botafogo-PB conquista o Campeonato Paraibano 2026 2026 começou promissor para o Botafogo-PB. Sem conquistar um título desde 2019, o Belo pôs fim ao jejum ao faturar o Campeonato Paraibano. No entanto, na sequência da temporada, viu mais uma vez, o…",
-   "image": "https://s2-ge.glbimg.com/cTVSkj2ZaNRdZWQJH7YFjKok9E0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/Q/UU5GWkSwO3CXrO5eOHag/nene-em-acao-pelo-botafogo-pb-1200x800.webp",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/28/retrospectiva-2026-botafogo-pb-quebra-jejum-de-titulos-mas-deixa-acesso-escapar-outra-vez.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T11:00:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB"
-   }
-  },
-  {
-   "id": "a761f418f52d6f9f",
-   "title": "Saiba o que falta para a aprovação dos laudos do estádio Felipão, casa do Altos em 2027",
-   "summary": "Assista à entrevista com Marcinho Guerreiro, técnico do Altos O estádio Felipão, em Altos, passa por ajustes solicitados pelo Corpo de Bombeiros e pela Vigilância Sanitária para obter a aprovação dos laudos técnicos e ser liberado a receber partidas oficiais…",
-   "image": "https://s2-ge.glbimg.com/9Mqi5-Dip5zlg15ePLwT4GS6Y68=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/8/cuB6WhSRiWjtjgVSBWBg/screenshot-3.png",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/saiba-o-que-falta-para-a-aprovacao-dos-laudos-do-estadio-felipao-casa-do-altos-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T10:31:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "altos"
-   ],
-   "club_labels": {
-    "altos": "Altos"
    }
   },
   {
