@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-28T19:47:16.329744Z",
+ "generated_at": "2026-12-28T19:52:16.445615Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "71a5dd344acf0bd1",
+   "title": "Juventude anuncia contratação do volante Edenilson",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude anunciou nesta segunda-feira a contratação do volante Edenilson. O jogador de 37 anos estava livre no mercado ao encerrar o vínculo com o Botafogo e assinou com a equipe alviverde até o fim…",
+   "image": "https://s2-ge.glbimg.com/0etKfU2Cf-mzugu8QFpn609XSVY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/m/2pyAp8Qims0y3VcN2NuQ/edenilson.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/28/juventude-anuncia-contratacao-do-volante-edenilson.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:45:45Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "botafogo",
+    "juventude"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "botafogo": "Botafogo",
+    "juventude": "Juventude"
+   }
+  },
   {
    "id": "b859ee6ff31bf3df",
    "title": "Fortaleza não descarta venda de mando de campo na Série A de 2027; entenda",
@@ -2924,28 +2948,6 @@
    ],
    "club_labels": {
     "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "fb84186c4223e7e2",
-   "title": "Botafogo mira Crystopher, destaque do CRB, e aposta na boa relação com o Boavista para viabilizar contratação",
-   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O Botafogo intensificou o interesse no meia Crystopher, que jogou a Série B de 2026 pelo CRB. Ele pertence ao Boavista do Rio de Janeiro, que tem uma boa relação com o clube alvinegro por causa de…",
-   "image": "https://s2-ge.glbimg.com/fhCij1ZA3cUXjPl2vtiRmppyQ9A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/r/yesPQ1Tk2E1IUEjwRU4g/55585827563-0c04c77c0a-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-mira-crystopher-destaque-do-crb-e-aposta-na-boa-relacao-com-o-boavista-para-viabilizar-contratacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "crb"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "crb": "CRB"
    }
   },
   {
