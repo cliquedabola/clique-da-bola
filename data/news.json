@@ -1,9 +1,85 @@
 {
- "generated_at": "2026-12-28T11:57:17.375164Z",
+ "generated_at": "2026-12-28T12:02:15.283719Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6b62beb7c5d28a85",
+   "title": "Seedorf conta bastidores da reação do Corinthians e diz que luta contra o racismo motivou volta",
+   "summary": "Corinthians se recupera no Brasileirão com filosofia de Seedorf O técnico Clarence Seedorf contou detalhes do que encontrou ao chegar no Corinthians e revelou bastidores de seu trabalho para livrar a equipe do rebaixamento no Campeonato Brasileiro. Em…",
+   "image": "https://s2-ge.glbimg.com/XdcKzgG4h3mNDcYRkZ_lBdD3kH4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/l/1QDaMYRqC61PAnxn9rCA/rib4195.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/seedorf-conta-bastidores-da-reacao-do-corinthians-e-diz-que-luta-contra-o-racismo-motivou-volta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T12:00:49Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "f971dd95e5faa9ef",
+   "title": "Retrospectiva 2026: Araguaína começa mal e fecha ano sem calendário para 2027",
+   "summary": "Araguaína e Primavera-SP pela Copa do Brasil 2026 Matheus Lima/ Primavera SAF O ano de 2026 começou cercado de grande expectativa para o Araguaína, que defendia o título estadual de 2025, conquistado de forma tardia em 30 de dezembro daquele ano. No entanto…",
+   "image": "https://s2-ge.glbimg.com/lRDD94-60y7QbvRW7gMbwmlstRI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/f/6525yZQkuvbMCl8yaUog/whatsapp-image-2026-02-18-at-19.35.27.jpeg",
+   "link": "https://ge.globo.com/to/futebol/times/araguaina/noticia/2026/12/28/retrospectiva-2026-araguaina-comeca-mal-e-fecha-ano-sem-calendario-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T12:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "araguaina"
+   ],
+   "club_labels": {
+    "araguaina": "Araguaina"
+   }
+  },
+  {
+   "id": "1578b482961dab5b",
+   "title": "Inter revela procura de clubes por Alan Patrick e reconhece salário acima do orçamento",
+   "summary": "Central do Mercado: confira as novidades do Inter para 2027 O futuro de Alan Patrick no Inter segue indefinido. O salário do camisa 10 está acima da realidade financeira do clube para 2027 e precisa ser readequado. Em entrevista à Rádio Gaúcha, o executivo de…",
+   "image": "https://s2-ge.glbimg.com/QZzmUqqepe2u0OOTCLGRTIPLVHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/l/ZLh7P1Q42oGP4RzcNsgQ/agif2612022319374.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-revela-procura-de-clubes-por-alan-patrick-e-reconhece-salario-acima-do-orcamento.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T12:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "6288e8a445860294",
+   "title": "Corinthians encaminha venda do meio-campista André ao Napoli; saiba valores",
+   "summary": "Jogador de 20 anos chegou a acionar o clube na Justiça e fez acordo para ser negociado por um valor menor do que o pedido pelo Timão meses atrás",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1249649646-e1696962848617.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-encaminha-venda-do-meio-campista-andre-ao-napoli-saiba-valores/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T11:36:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "28fa3d7f35014966",
    "title": "Esporte de Patos e Nacional ficam no empate em amistoso quente no José Cavalcanti",
@@ -2859,48 +2935,6 @@
    }
   },
   {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T11:27:32.075272Z"
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T11:27:32.075272Z"
-  },
-  {
    "id": "c1c6c5800edccb73",
    "title": "Flaco López e Gómez, do Palmeiras, disputam prêmio Rei da América com Messi",
    "summary": "O atacante Flaco López e o zagueiro Gustavo Gómez , do Palmeiras , são finalistas do prêmio Rei da América 2026, que elege o melhor jogador do continente. Eles concorrem com os argentinos Lionel Messi , do Inter Miami, e Leandro Paredes, do Boca Juniors. Leia…",
@@ -2935,42 +2969,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T11:27:32.075272Z"
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T11:27:32.075272Z"
   },
   {
    "id": "be503741cec34aaf",
