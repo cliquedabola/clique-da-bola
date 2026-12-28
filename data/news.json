@@ -1,9 +1,73 @@
 {
- "generated_at": "2026-12-28T20:22:15.668509Z",
+ "generated_at": "2026-12-28T20:27:16.038451Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b5653f87cc9aab62",
+   "title": "Vila Nova oficializa contratação do lateral-esquerdo Rafael Santos",
+   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Vila Nova oficializou nesta segunda-feira a contratação do lateral-esquerdo Rafael Santos, de 28 anos. O jogador assinou com o Tigrão em definitivo por uma temporada. Rafael estava no…",
+   "image": "https://s2-ge.glbimg.com/30LN6e_QNDFT1hYag7C0AQIBPRw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/l/mwNew9TpaqTKGk7GferQ/rafael-santos.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/28/vila-nova-oficializa-contratacao-do-lateral-esquerdo-rafael-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:23:22Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "vila-nova",
+    "central"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "vila-nova": "Vila Nova",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "23e94995d1d3e99f",
+   "title": "Retrospectiva 2026: no primeiro ano da SAF, Confiança amarga decepções e sofre com queda à Série D",
+   "summary": "Confira as notícias do esporte sergipano desta segunda-feira (28) O torcedor do Confiança iniciou o ano de 2026 cheio de esperanças. Vislumbrando um futuro promissor com a transformação do seu futebol em Sociedade Anônima do Futebol (SAF), o azulino tinha…",
+   "image": "https://s2-ge.glbimg.com/zdGDX5sa5AMFx6llGyfCrJ1KYUM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/D/XkcTHHQj6wRe4GLONZ2A/55481611766-32e073833d-k.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2026/12/28/retrospectiva-2026-no-primeiro-ano-da-saf-confianca-amarga-decepcoes-e-sofre-com-queda-a-serie-d.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:21:26Z",
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "confianca"
+   ],
+   "club_labels": {
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "141baa3b05aec613",
+   "title": "Santa Cruz oficializa contratação do atacante Hélio Borges para 2027",
+   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz oficializou a contratação do atacante Hélio Borges, de 26 anos, para a temporada 2027. O jogador chega ao Arruda para reforçar o setor ofensivo da equipe comandada pelo técnico Zé Ricardo.…",
+   "image": "https://s2-ge.glbimg.com/_QF8BJ9VJ43WOPKwVK2DjEaTOsI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/5/M/JlHJfyRvib6kUj4yaAzQ/heliobor.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/28/santa-cruz-oficializa-contratacao-do-atacante-helio-borges-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:18:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
   {
    "id": "f9fc0e13ea628c93",
    "title": "Sul-Mato-Grossense 2027: Operário-MS x Naviraiense é antecipado e muda jogo de abertura",
@@ -2871,65 +2935,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "a9fb75470c2da5fa",
-   "title": "Comercial estima custo mensal de R$ 350 mil para disputa da Série A4 do Paulista",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O Comercial prevê gasto mensal de cerca de R$ 350 mil para manter elenco, comissão técnica e a logística necessária na disputa da Série A4 do Campeonato Paulista de 2027. A informação é de Caian…",
-   "image": "https://s2-ge.glbimg.com/0Q1m-OxF3m4L1geQWkavjUKX7eI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/1/k/BEzzRARlWuLgt71ikLzg/joia1.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/28/comercial-estima-custo-mensal-de-r-350-mil-para-disputa-da-serie-a4-do-paulista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T10:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "3e97d966dad440bf",
-   "title": "Retrospectiva Manaus 2026: Trocas de técnicos, eliminações e pior campanha na Série D marcam o ano do Gavião",
-   "summary": "Retrospectiva do futebol amazonense em 2026 O Manaus entrou em 2026 com a missão de recuperar o protagonismo que o consolidou como uma das principais forças do futebol amazonense. Maior campeão estadual da década, com seis títulos do Barezão, o Gavião também…",
-   "image": "https://s2-ge.glbimg.com/1vnPWU2kELQd9gmuNip7oOTYeNw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/Q/tAUy1VSAuM9J2jJ0Suow/718014518-1657383102730722-200516216325594984-n.jpg",
-   "link": "https://ge.globo.com/am/futebol/times/manaus/noticia/2026/12/28/retrospectiva-manaus-2026-trocas-de-tecnicos-eliminacoes-e-pior-campanha-na-serie-d-marcam-o-ano-do-gaviao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T10:00:00Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d",
-    "estaduais"
-   ],
-   "clubs": [
-    "manaus"
-   ],
-   "club_labels": {
-    "manaus": "Manaus"
-   }
-  },
-  {
-   "id": "37e47dfd27d010dc",
-   "title": "Técnico do Linhares FC, Yupi Silva concilia futebol com o cargo de vereador",
-   "summary": "Linhares FC 1 x 0 Rive | Gol | Semifinais | Campeonato Capixaba Série B 2026 De manhã, Yupi Silva está no campo, à frente dos treinamentos do Linhares FC. À tarde, a rotina muda de cenário: o treinador passa a atender as demandas do mandato de vereador e…",
-   "image": "https://s2-ge.glbimg.com/8jE_5_gqfQupke06zYLPkh343us=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/E/p0LljcTGSNN5rbRBTA9w/yupisilva-1784065302-3941347398629760691-7101979311-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/linhares/noticia/2026/12/28/tecnico-do-linhares-fc-yupi-silva-concilia-futebol-e-com-o-cargo-de-vereador.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T10:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "linhares"
-   ],
-   "club_labels": {
-    "linhares": "Linhares"
    }
   },
   {
