@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T20:12:16.894424Z",
+ "generated_at": "2026-12-28T20:17:14.116169Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "046fdd9e5c140e32",
+   "title": "Raphael Borges destaca organização e projeta futebol de alto nível no Paysandu",
+   "summary": "De volta ao Paysandu, Alex Silva é apresentado pelo clube Cativado pela organização que encontrou no Paysandu, o zagueiro Raphael Borges explicou os motivos que o levaram a acertar com o clube para a temporada de 2027. O jogador foi apresentado oficialmente…",
+   "image": "https://s2-ge.glbimg.com/OBKURZplqzzgbfLxAWIOjM5B_zo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/5/5WvANxQS6m6Kaz760RVg/55718271210-b3bc759f0c-k-1-.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/28/raphael-borges-destaca-organizacao-e-projeta-futebol-de-alto-nivel-no-paysandu.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:07:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
   {
    "id": "673c93f00fa8e377",
    "title": "Lamar Lima admite erros do Nacional de Patos, mas projeta evolução contra o Atlético-PB",
@@ -2917,24 +2935,6 @@
    ],
    "club_labels": {
     "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "9f18526bce36e097",
-   "title": "Força, estilo moderno e problemas físicos: conheça Terán, zagueiro acertado com o Vitória",
-   "summary": "Sócios do Vitória aprovam mudanças no estatuto; confira Próximo de ser anunciado como reforço do Vitória para a próxima temporada, o zagueiro Carlos Terán chega ao clube baiano com a boa impressão deixada pelos minutos em campo, mas o desafio de se afastar os…",
-   "image": "https://s2-ge.glbimg.com/1scfu6GUl5n8a23esTfT-r1qE3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/8/QTSNCaRbeuFdMiPOz0yA/agif26042619591662.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/28/forca-estilo-moderno-e-problemas-fisicos-conheca-teran-zagueiro-acertado-com-o-vitoria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T09:48:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
     "vitoria": "Vitória"
    }
   },
