@@ -1,9 +1,55 @@
 {
- "generated_at": "2026-12-28T00:07:14.894290Z",
+ "generated_at": "2026-12-28T00:12:14.858127Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d3a5d4621bdbcb52",
+   "title": "Estrela do Norte confirma jogo contra a Desportiva pelo Troféu Camilo Cola",
+   "summary": "Fábio Brostel, do Estrela do Norte, fala sobre torneio amistoso da pré-temporada 2027 O Estrela do Norte confirmou a realização de mais uma edição do Troféu Camilo Cola. O adversário será a Desportiva Ferroviária, em confronto marcado para quarta-feira, dia…",
+   "image": "https://s2-ge.glbimg.com/eTbHw5dWmUykicEXVs1mYfEbDEQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Q/n/7zphp5ReuQwEYSs7Zn5Q/enfcoficial-1703707805-3267260336675000162-1428938357-1-.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/estrela-do-norte/noticia/2026/12/27/estrela-do-norte-confirma-jogo-contra-a-desportiva-pelo-trofeu-camilo-cola.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T00:06:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "estrela-do-norte",
+    "desportiva-ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "estrela-do-norte": "Estrela do Norte",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria"
+   }
+  },
+  {
+   "id": "d2d1969add25e0d8",
+   "title": "Inter encaminha acerto com zagueiro ex-Palmeiras que estava em Israel",
+   "summary": "Central do Mercado: confira as novidades do Inter para 2027 O Inter está perto de assinar contrato com o zagueiro Pedrão. O atleta de 29 anos estava no Maccabi Haifa, de Israel, e passa por exames antes de assinar contrato. 🔍 Adicione o ge nas suas fontes…",
+   "image": "https://s2-ge.glbimg.com/O8Rs1Pit_O9CcrTZl6cPfNHIeJ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/I/n7UVqBSxGRrUleOasGBw/saveclip.app-649074496-17911234935340764-7653096006532454005-n.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/27/inter-encaminha-acerto-com-zagueiro-ex-palmeiras-que-estava-em-israel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T00:04:37Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "internacional",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "internacional": "Internacional",
+    "central": "Central"
+   }
+  },
   {
    "id": "18ee53a41134f25a",
    "title": "▶️ Altos 2 x 0 Lago Verde: veja os gols, lances e entrevistas do amistoso de pré-temporada",
@@ -2882,46 +2928,6 @@
    },
    "og_tried_at": "2026-12-27T16:52:31.243836Z",
    "image": ""
-  },
-  {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "c1c6c5800edccb73",
