@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T02:22:14.242516Z",
+ "generated_at": "2026-12-28T02:27:14.494551Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "805e00687391e392",
+   "title": "Desportiva Ferroviária confirma Cleiton Marcelino como técnico para a temporada 2027",
+   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária confirmou Cleiton Marcelino como técnico da equipe profissional para a temporada 2027. Embora já estivesse trabalhando no dia a dia do clube há pelo menos um mês, o nome do treinador ainda não…",
+   "image": "https://s2-ge.glbimg.com/sFZRNdG72MfXfX3MpTwLQv2x5uI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2021/d/l/30ABPzQEKQ2DAGJNqrNw/img-20210206-wa0099.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/27/desportiva-ferroviaria-confirma-cleiton-marcelino-como-tecnico-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T02:19:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "desportiva-ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria"
+   }
+  },
   {
    "id": "73a5f96bd5a89a4b",
    "title": "Yuri no Palmeiras? Hugo Souza 'se revolta'",
@@ -2942,25 +2962,6 @@
    ],
    "clubs": [],
    "club_labels": {},
-   "og_tried_at": "2026-12-28T01:47:28.164046Z"
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
    "og_tried_at": "2026-12-28T01:47:28.164046Z"
   },
   {
