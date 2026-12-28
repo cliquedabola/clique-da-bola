@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T16:37:21.988372Z",
+ "generated_at": "2026-12-28T16:42:16.457637Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0ed455a69f3fb934",
+   "title": "Ex-Corinthians, Romero acerta com Cerro e voltará a jogar com irmão gêmeo",
+   "summary": "Ángel Romero estava no Boca Juniors, da Argentina. Atacante voltará a atuar com o irmão gêmeo Óscar Romero",
+   "image": "https://images.metroimg.com/2026/12/angel-romero-oscar-romero.jpg",
+   "link": "https://www.metropoles.com/esportes/ex-corinthians-romero-acerta-com-cerro-e-voltara-a-jogar-com-irmao-gemeo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T16:35:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "09859ff534dcdebf",
    "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
@@ -2904,22 +2924,6 @@
     "nautico": "Náutico",
     "santa-cruz": "Santa Cruz"
    }
-  },
-  {
-   "id": "a5f4e64936616870",
-   "title": "Piauiense Valéria se despede do Internacional após título da Copa do Brasil Feminina 2026",
-   "summary": "Piauiense Valéria se despede do Internacional após título da Copa do Brasil Feminina 2026 A atacante Valéria Cantuário, de 28 anos, anunciou sua saída do Internacional. A piauiense encerrou sua passagem pelo clube gaúcho após conquistar o título da Copa do…",
-   "image": "https://s2-ge.glbimg.com/Z9b5lW_K0G-s9iUEv30x0qPXjdU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/u/jaWM4sRlCiSfdTQTXjcA/55632802366-bcbf964939-k.jpg",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/27/piauiense-valeria-se-despede-do-internacional-apos-titulo-da-copa-do-brasil-feminina-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:04:32Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "ec33f260cf1bcf01",
