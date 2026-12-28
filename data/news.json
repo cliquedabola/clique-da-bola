@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T12:52:15.357571Z",
+ "generated_at": "2026-12-28T12:57:14.067805Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "10a34809c54f89ae",
+   "title": "Concórdia anuncia dupla de laterais para a temporada 2027",
+   "summary": "Concórdia anuncia goleiro ex-Cruzeiro e Seleção de base para a disputa do Catarinense O Concórdia segue ativo no mercado e anunciando mais contratações. Nesta segunda-feira, o clube publicou nas redes sociais os anúncios dos laterais Gabriel Augusto e Gabriel…",
+   "image": "https://s2-ge.glbimg.com/8ogE7QryHYXAqgOlBQStqz_iX4M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/5/ATJqQORm2DkW48BlAiWA/colagem-1798461927873.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/28/concordia-anuncia-dupla-de-laterais-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T12:51:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "concordia"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "concordia": "Concordia"
+   }
+  },
   {
    "id": "99ddd0270fc555e8",
    "title": "\"É tarde demais\": com provocação, Bahia anuncia a contratação de Wagner Leonardo",
@@ -2913,29 +2935,6 @@
     "palmeiras"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T12:32:32.551051Z"
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    },
    "og_tried_at": "2026-12-28T12:32:32.551051Z"
