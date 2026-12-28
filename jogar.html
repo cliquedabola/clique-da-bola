@@ -277,7 +277,7 @@ function renderTeamList(filter){
   var f = norm(filter || "");
   var items = bank.teams.filter(function(t){ return !f || norm(t.name).indexOf(f) !== -1; }).slice(0, 47);
   list.innerHTML = items.map(function(t){
-    var badge = t.dnaReady ? '<span class="badge">DNA pronto</span>' : '<span class="badge soon">Em breve</span>';
+    var badge = t.dnaReady ? '' : '<span class="badge soon">Em breve</span>';
     var sel = selectedTeam && selectedTeam.name === t.name ? ' class="sel"' : "";
     return '<button type="button" role="option" data-team="' + esc(t.name) + '"' + sel + '><span>' + esc(t.name) + '</span>' + badge + '</button>';
   }).join("") || '<button type="button" disabled>Nenhum time encontrado</button>';
