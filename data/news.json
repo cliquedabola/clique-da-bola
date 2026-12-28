@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T17:07:17.026747Z",
+ "generated_at": "2026-12-28T17:12:17.016678Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "369ee30f8f54c867",
+   "title": "Supercopa Rei: veja como comprar ingressos para Palmeiras x Flamengo",
+   "summary": "Sergio prevê Palmeiras e Flamengo na disputa por mais títulos em 2027: \"Modelos\" Os ingressos para a decisão da Supercopa Rei já estão à venda. Palmeiras e Flamengo se enfrentam no dia 24 de janeiro, às 16h (de Brasília), no Mané Garrincha, em Brasília. A…",
+   "image": "https://s2-ge.glbimg.com/0mppPy6r-T7_eI9d9OrqSg2KKjk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/v/Vqw3PHSguRT9PvOIbuxA/whatsapp-image-2026-12-04-at-18.07.41.jpeg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/supercopa-rei-veja-como-comprar-ingressos-para-palmeiras-x-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:09:34Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "93bba187e429e950",
    "title": "Guilherme Nascimento deixa o sub-17 do Corinthians para integrar a comissão de Seedorf",
@@ -2885,28 +2907,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "ad5b95f1bb596a64",
-   "title": "Atlético-PI acerta com atacante colombiana Maria Torres, ex-Santa Fé e Millonarios, para 2027",
-   "summary": "Aos 23 min do 2º tempo - assistência de María Torres do Santa Fe Feminino contra o Palmeiras O Atlético-PI acertou a contratação da atacante colombiana Maria Torres para a próxima temporada. Aos 20 anos, a jogadora acumula passagens por Millonarios…",
-   "image": "https://s2-ge.glbimg.com/7foE9g60GbVoRUQPEQ-HUE2JZ9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/s/gtPLuGTkAqYdwtT0BC9Q/snapinsta-ai-ddzrnxujlba-1-.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/27/atletico-pi-acerta-com-atacante-colombiana-maria-torres-ex-santa-fe-e-millonarios-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:27:53Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "palmeiras",
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "atletico-pi": "Atlético-PI"
    }
   },
   {
