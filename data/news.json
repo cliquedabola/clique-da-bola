@@ -1,9 +1,192 @@
 {
- "generated_at": "2026-12-28T13:07:15.973864Z",
+ "generated_at": "2026-12-28T13:12:24.591658Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.769541Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+  },
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.769066Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.768570Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "72fe772d5104a29c",
+   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
+   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.768069Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "2bd1e175544f9d31",
+   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
+   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.767570Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.767109Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "09859ff534dcdebf",
+   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:12:24.765477Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+  },
+  {
+   "id": "ce126f3f6a6b0cb6",
+   "title": "Xabi Alonso elogia João Pedro após hat-trick: \"Um dos melhores do mundo\"",
+   "summary": "Em jogo contra o Coventry City, João Pedro chamou a atenção ao anotar os três gols do Chelsea na vitória por 3 x 1, pela Premier League",
+   "image": "https://images.metroimg.com/2026/12/joao-pedro-chelsea.jpg",
+   "link": "https://www.metropoles.com/esportes/xabi-alonso-elogia-joao-pedro-apos-hat-trick-um-dos-melhores-do-mundo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T13:10:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
+   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:06:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+  },
   {
    "id": "ce1a1241c18693a2",
    "title": "Entrevistão com o herói: o 'segredo' de Kennedy para defender três pênaltis na decisão da Supercopa dos Campeões",
@@ -1577,92 +1760,6 @@
    }
   },
   {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T20:17:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "72fe772d5104a29c",
-   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
-   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T20:17:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T20:17:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T20:17:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "dfa6ce7dbc3696d0",
    "title": "João Pedro brilha com hat-trick, lidera vitória do Chelsea, mas sai lesionado",
    "summary": "",
@@ -2289,22 +2386,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T17:01:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "81864bfb0c0cec60",
    "title": "Campinense anuncia o goleiro Marcelo Barbosa, ex-Flamengo-PI, para o Campeonato Paraibano",
    "summary": "Campinense contrata novo lateral-direito O Campinense contratou mais um goleiro para a disputa do Campeonato Paraibano 2027. Neste sábado (26), a Raposa anunciou a contratação de Marcelo Barbosa, de 31 anos, que estava no Flamengo-PI e chega para reforçar a…",
@@ -2756,171 +2837,6 @@
    }
   },
   {
-   "id": "56c00969e8a17cd3",
-   "title": "Negociação entre Criciúma e Chapecoense evolui e Gui Lobo deve ser anunciado em breve",
-   "summary": "Nicolas pode trocar o Criciúma pelo Avaí Criciúma e Chapecoense chegaram a um acordo pela negociação do volante Gui Lobo e o atleta deve ser anunciado em breve pelo time do Oeste. As partes vinham negociando há algumas semanas e o jogador vai em definitivo…",
-   "image": "https://s2-ge.glbimg.com/CKQQHYQ2xrSRMlrZNoZIKVdxIy0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/0/3/tuFaRhS4a90jIb1KD5eA/2688-20249.jpg",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/27/criciuma-aceita-proposta-e-gui-lobo-deve-ser-anunciado-na-chapecoense-em-breve.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T13:56:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "criciuma",
-    "chapecoense",
-    "avai"
-   ],
-   "club_labels": {
-    "criciuma": "Criciúma",
-    "chapecoense": "Chapecoense",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "a8c5e04fa68a53e8",
-   "title": "Com Célio Ivan no comando técnico, Plácido de Castro inicia pré-temporada neste domingo",
-   "summary": "O Plácido de Castro dá o pontapé inicial em sua preparação para o Campeonato Acreano neste domingo. Sob o comando do técnico Célio Ivan, 18 atletas (16 profissionais e dois da base) iniciam os treinamentos no Estádio Ferreirão, no interior do estado, focados…",
-   "image": "https://s2-ge.glbimg.com/DuHjPOEhi4R4fEd9nE8pELowBiU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/5/I/of4KFbRqmpD8KABYAntw/design-sem-nome-2-.png",
-   "link": "https://ge.globo.com/ac/futebol/times/placido-de-castro/noticia/2026/12/27/com-celio-ivan-no-comando-tecnico-placido-de-castro-inicia-pre-temporada-neste-domingo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T13:46:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "placido-de-castro"
-   ],
-   "club_labels": {
-    "placido-de-castro": "Placido de Castro"
-   }
-  },
-  {
-   "id": "4ddf5e8ae2c89c9c",
-   "title": "Maracanã começa a instalação de novo gramado para 2027; veja foto",
-   "summary": "O Maracanã vai começar 2027 de grama nova. O consórcio gerido por Flamengo e Fluminense, que administram o estádio, iniciou neste domingo a troca do gramado para o formato Celebration Hybrid. O primeiro jogo previsto para o próximo ano será o clássico entre…",
-   "image": "https://s2-ge.glbimg.com/5LppIr2dEYQEVLbnGtVv5OmWU80=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/l/hoUABKTVO4wVrVLdNeWw/whatsapp-image-2026-12-27-at-10.07.50.jpeg",
-   "link": "https://ge.globo.com/rj/futebol/campeonato-carioca/noticia/2026/12/27/maracana-comeca-a-instalacao-de-novo-gramado-para-2027-veja-foto.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T13:10:15Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "7cb56b0fcf8a6b1c",
-   "title": "Como o Botafogo pretende enxugar em mais de R$ 10 milhões a folha salarial para 2027",
-   "summary": "Gatito abre as portas para volta ao Botafogo na Série B: \"Estarei à disposição\" O rebaixamento para Série B fará o Botafogo vai reduzir a folha salarial pela metade. O planejamento de 2027 é cortar pelo menos 10 milhões de gastos em relação a dezembro deste…",
-   "image": "https://s2-ge.glbimg.com/-zLqyzIvl6Ao8P24dL9fH1_TgMI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/A/NdkfL7R6aKAqlkg2ectA/55283763329-2d121de738-o.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/como-o-botafogo-pretende-enxugar-em-mais-de-r-10-milhoes-a-folha-salarial-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T13:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "17297a4163b8c268",
-   "title": "Vitória faz proposta por atacante argentino e fica próximo de acerto pelo jogador; veja valor",
-   "summary": "Central do Mercado: Samuel Xavier está perto de assinar com o Vitória O Vitória está perto de acertar a contratação de Nicolás Retamar, atacante argentino de 27 anos que defendeu o Platense-ARG na última temporada, mas pertence ao Ferro Carril Oeste-ARG. O…",
-   "image": "https://s2-ge.glbimg.com/ykrP6dIKzzOyZSQIIS7j_zydBBI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/N/5mzRWgTYmwhLw2CeaJ2w/reproducao-redes-sociais-instagram-nicoretamarr-widelg.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/27/vitoria-faz-proposta-por-atacante-argentino-e-fica-proximo-de-acerto-pelo-jogador-veja-valor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T12:13:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "central"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "4b28012f265208a9",
-   "title": "Retrospectiva 2026: Noroeste mantém vaga na elite paulista, mas fecha ano sem calendário para 2027",
-   "summary": "Noroeste anuncia lateral-direito Weverton como segundo reforço oficial para 2027 A temporada de 2026 do Noroeste pode ser resumida em uma palavra: empate. O Alvirrubro terminou exatamente metade dos seus 30 jogos no ano com igualdade no placar, lutou…",
-   "image": "https://s2-ge.glbimg.com/wNSjtBdGCqZDRFw5pH2IyBhLuwQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/3/qYgJJGTtuIeejW0OB6Hg/ge1-7-.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/27/retrospectiva-2026-noroeste-mantem-vaga-na-elite-paulista-mas-fecha-ano-sem-calendario-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T12:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "f21964a07b461b09",
-   "title": "Como é o acordo que fez atacante retirar ação contra o Guarani na Justiça",
-   "summary": "Proposta é aprovada e Roberto Graziano terá 90% da SAF do Guarani Um acordo envolvendo Guarani, Kewen e Tombense, novo clube do atacante, causou a retirada da ação do jogador na Justiça contra o Bugre. + ✅Clique aqui para seguir o novo canal ge Guarani no…",
-   "image": "https://s2-ge.glbimg.com/sNPefdbCdX6unELbP6LKrGWcBdU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/J/veztefQpmC3MQPRDDAHA/kewen-2.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/27/como-e-o-acordo-que-fez-atacante-retirar-acao-contra-o-guarani-na-justica.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T12:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "guarani",
-    "tombense"
-   ],
-   "club_labels": {
-    "guarani": "Guarani",
-    "tombense": "Tombense"
-   }
-  },
-  {
-   "id": "0c965b592cff6ae6",
-   "title": "Retrospectiva 2026: Tocantinópolis vence o Estadual, mas amarga quedas precoces nas competições nacionais",
-   "summary": "Tocantinópolis é campeão Tocantinense 2026 FTF/Divulgação O ano de 2026 do Tocantinópolis foi marcado por sentimentos distintos dentro de campo. Se por um lado o clube celebrou a conquista de seu heptacampeonato estadual de forma invicta, por outro, amargou…",
-   "image": "https://s2-ge.glbimg.com/RFrZPfrlM_KTOvzyWneJEC7Rd6o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/H/7xfGS5TdiZAZ2abFpgmQ/55212049556-15c3bf59b6-k.jpg",
-   "link": "https://ge.globo.com/to/futebol/times/tocantinopolis/noticia/2026/12/27/retrospectiva-2026-tocantinopolis-vence-o-estadual-mas-amarga-quedas-precoces-nas-competicoes-nacionais.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T12:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "tocantinopolis"
-   ],
-   "club_labels": {
-    "tocantinopolis": "Tocantinopolis"
-   }
-  },
-  {
    "id": "2aaa64cfc16074fa",
    "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
    "summary": "Flamengo e Palmeiras ampliaram ainda mais a distância que os separa dos demais clubes brasileiros em 2026. Os dois concentraram as principais conquistas ao longo da temporada e aumentaram a vantagem para 410 e 274 pontos, respectivamente, sobre o terceiro…",
@@ -2939,6 +2855,48 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+  },
+  {
+   "id": "8e1968f7e17da8af",
+   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
+   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2975,6 +2933,42 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T13:12:24.591658Z"
   },
   {
    "id": "be503741cec34aaf",
