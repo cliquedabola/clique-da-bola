@@ -1,13 +1,53 @@
 {
- "generated_at": "2026-12-28T13:57:15.745520Z",
+ "generated_at": "2026-12-28T14:02:15.622713Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "b8cae9b071d3dc67",
+   "title": "Bandeirante-SP anuncia mais quatro nomes para a Série A3",
+   "summary": "Bandeirante-SP reativa projeto do futebol feminino para formação de atletas O Bandeirante-SP anunciou mais quatro jogadores para o elenco que vai disputar a Série A3 do Campeonato Paulista em 2027. As novas caras da vez reforçam todos os setores do campo. Na…",
+   "image": "https://s2-ge.glbimg.com/calA1vda6AucCMhdrSeDdRxsApM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/a/BeoGhkQ8KEx9VlTIlttg/whatsapp-image-2026-12-28-at-10.53.17.jpeg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/bandeirante-sp/noticia/2026/12/28/bandeirante-sp-anuncia-mais-quatro-nomes-para-a-serie-a3.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:57:17Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "bandeirante-sp"
+   ],
+   "club_labels": {
+    "bandeirante-sp": "Bandeirante-SP"
+   }
+  },
+  {
+   "id": "611e17c758e1c114",
+   "title": "Vasco x Americano: veja preços e locais de venda de ingressos para jogo no Kleber Andrade",
+   "summary": "Estádio Kleber Andrade, em Cariacica Os ingressos para o confronto entre Vasco e Americano, marcado para o dia 31 de janeiro de 2027, às 16h (de Brasília), no Estádio Kleber Andrade, em Cariacica, já estão à venda. A comercialização on-line começou nesta…",
+   "image": "https://s2-ge.glbimg.com/AZNtw8io2paz8eZf0_VzUW9itmI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/B/7/yAD8NiTRCAEHOOJh2WzA/40625730371-deb6c00f2d-h.jpg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/28/vasco-x-americano-veja-precos-e-locais-de-venda-de-ingressos-para-jogo-no-kleber-andrade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:55:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
    "id": "f1be0d727b8e5543",
    "title": "Botafogo encaminha a contratação de Gastón Benedetti, lateral do Estudiantes",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes Em atualização O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam apenas detalhes e a assinatura para anunciar o reforço.…",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam apenas detalhes e a assinatura para anunciar o reforço. O jogador…",
    "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-encaminha-a-contratacao-de-gaston-benedetti-lateral-do-estudiantes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2869,50 +2909,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "ff8b9b820caa0fa8",
-   "title": "Atlético de Santa Rita anuncia Wescley Gonçalves como técnico para o Paraibano 2027",
-   "summary": "Campeonato Paraibano de 2027 é na Rede Paraíba! O Atlético de Santa Rita anunciou, neste domingo, a contratação de Wescley Gonçalves como novo treinador da equipe para a disputa da 1ª divisão do Campeonato Paraibano de 2027. O profissional, de 42 anos, é…",
-   "image": "https://s2-ge.glbimg.com/S5SkzK0Z8-kR44bBasaUZIdJM88=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/A/VP8uABQ2OmS7ZqSXE7Tw/whatsapp-image-2026-12-27-at-11.29.44.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/27/atletico-de-santa-rita-anuncia-wesley-goncalves-como-tecnico-para-o-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:33:42Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-santa-rita"
-   ],
-   "club_labels": {
-    "atletico-santa-rita": "Atletico Santa Rita"
-   }
-  },
-  {
-   "id": "f501763542fcba1a",
-   "title": "São Paulo oficializa proposta por atacante ex-Corinthians; veja bastidores",
-   "summary": "",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17679863/sao-paulo-oficializa-proposta-por-atacante-ex-corinthians-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T14:32:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0525%2Fr858872_1296x729_16%2D9.jpg"
   },
   {
    "id": "2aaa64cfc16074fa",

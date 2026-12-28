@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 142,
+ "count": 143,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -163,6 +163,14 @@
     "esquadrao de aco"
    ],
    "source": "cadastro"
+  },
+  "bandeirante-sp": {
+   "name": "Bandeirante-SP",
+   "aliases": [
+    "bandeirante sp"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-28"
   },
   "barra-sc": {
    "name": "Barra-SC",
