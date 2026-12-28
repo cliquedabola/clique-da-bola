@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-28T14:57:31.458304Z",
+ "generated_at": "2026-12-28T15:02:18.397551Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4a37342671a4e152",
+   "title": "Ex-Santos, Victor Ferraz se inspira em Dorival, Cuca e Sampaoli para seguir carreira de treinador",
+   "summary": "GE recebe Victor Ferraz, técnico do Botafogo-PB Depois de anunciar sua aposentadoria dos gramados em abril deste ano, Victor Ferraz vive um novo momento no futebol. Atualmente técnico do Botafogo-PB, o ex-lateral-direito do Santos lançou um documentário que…",
+   "image": "https://s2-ge.glbimg.com/HByxvXUe8Uk5__CFFwSoOk_uNgM=/s.glbimg.com/es/ge/f/original/2019/07/21/48338577356_79b247bb69_o.jpg",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/28/ex-santos-victor-ferraz-se-inspira-em-dorival-cuca-e-sampaoli-para-seguir-carreira-de-treinador.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:00:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
+  {
+   "id": "a6c049275d33e9cf",
+   "title": "Coritiba mira a contratação de promessa da base do Fluminense; saiba detalhes",
+   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba tem interesse na contratação do zagueiro João Loiola, de 21 anos, que pertence ao Fluminense e está emprestado ao New York City, dos Estados Unidos. A ideia do Coxa é reforçar a equipe que vai disputar o…",
+   "image": "https://s2-ge.glbimg.com/9LjYMqiIy_VUJyUFdhw8-mBFM0o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/E/QR3lXOTQijW5Pf8Miz4Q/54251800595-fe9e3f1760-o.jpg",
+   "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/28/coritiba-mira-a-contratacao-de-promessa-da-base-do-fluminense-saiba-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:57:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "coritiba"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "0a7f32a1c120537d",
    "title": "Ceará prevê receita de R$ 94,3 milhões e déficit de R$ 3,8 milhões no orçamento de 2027",
@@ -1459,8 +1503,8 @@
   },
   {
    "id": "6fa1b145ffbe40a3",
-   "title": "Janela da Série A tem o menor volume de contratações da história; veja a lista de reforços",
-   "summary": "Central do Mercado: veja as atualizações sobre o mercado da bola O mercado da Série A está tímido para 2027. Desde que a CBF implementou as janelas de transferências, em 2022, nunca houve um fim de ano com tão poucas contratações. Até agora, os 20 clubes da…",
+   "title": "Janela da Série A tem segundo menor volume de contratações da história; veja a lista",
+   "summary": "Central do Mercado: veja as atualizações sobre o mercado da bola O mercado da Série A está tímido para 2027. Desde que a CBF implementou as janelas de transferências, em 2022, este é o segundo fim de ano com menos contratações. Até o último domingo, os 20…",
    "image": "https://s2-ge.glbimg.com/Bz5r7cWiMiX6blEmfRRWr-CvoNQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/m/TcNmaoSXSCDmIdxsd3HA/carrossel-janela-timida.jpg",
    "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/28/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-veja-a-lista-de-reforcos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2921,40 +2965,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
