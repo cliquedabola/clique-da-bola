@@ -270,3 +270,10 @@ main{padding:.9rem 0 2rem}
   .hero:has(.hero-img) .hero-img img{height:100%;max-height:300px;aspect-ratio:auto}
   .hero:has(.hero-img) .hero-body{display:flex;flex-direction:column;justify-content:center}
 }
+
+/* chamada do Quiz da Bola no cabecalho (2026-12-28) */
+.top-actions{display:flex;align-items:center;gap:.5rem;flex:none}
+.quiz-cta{display:inline-flex;align-items:center;gap:.35rem;background:var(--gold,#f5c518);color:#063d20;font-weight:800;text-decoration:none;border-radius:999px;padding:.5rem .9rem;font-size:.92rem;line-height:1;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.quiz-cta:hover,.quiz-cta:focus-visible{filter:brightness(1.07)}
+@media(max-width:640px){.quiz-cta{padding:.45rem .7rem;font-size:.85rem}}
+@media(max-width:400px){.quiz-cta-extra{display:none}}
