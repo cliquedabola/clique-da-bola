@@ -1,9 +1,108 @@
 {
- "generated_at": "2026-12-28T20:47:14.707761Z",
+ "generated_at": "2026-12-28T20:52:14.260875Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4a031668a3e1e148",
+   "title": "Técnico do River revela que jogadores do Botafogo estão na mira do clube",
+   "summary": "Leonardo Ponzio concedeu entrevista a um jornal argentino e afirmou que os Milionários estão de olho em dois atletas do Fogão",
+   "image": "https://images.metroimg.com/2026/08/gettyimages-2273609098.jpg",
+   "link": "https://www.metropoles.com/esportes/tecnico-do-river-revela-que-jogadores-do-botafogo-estao-na-mira-do-clube",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T20:48:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "b4e9ea812dff9512",
+   "title": "Pouso Alegre abre venda de ingressos para estreia Mineiro contra o América-MG no Manduzão; veja preços",
+   "summary": "Pouso Alegre abre venda de ingressos para estreia Mineiro contra o América-MG no Manduzão; veja preços Roma de Barros/Pouso Alegre SAF O Pouso Alegre vai estrear no Campeonato Mineiro 2027 diante do América-MG, no dia 6 de janeiro, uma quarta-feira, às 19h…",
+   "image": "https://s2-ge.glbimg.com/8Ll28m80zKrMp5Anplgi60IXV-g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/P/Rm7jM2Te6B4WpDtUfXBQ/pousao.png",
+   "link": "https://ge.globo.com/mg/sul-de-minas/futebol/noticia/2026/12/28/pouso-alegre-abre-venda-de-ingressos-para-estreia-mineiro-contra-o-america-mg-no-manduzao-veja-precos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:47:13Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "america-mg"
+   ],
+   "club_labels": {
+    "america-mg": "América-MG"
+   }
+  },
+  {
+   "id": "ed7e7b42729e2121",
+   "title": "Atlético-MG atualiza situações de Dudu e Scarpa após reapresentação",
+   "summary": "Os dois jogadores não se apresentaram junto dos demais atletas nesta segunda-feira (28/12), na Cidade do Galo",
+   "image": "https://images.metroimg.com/2025/09/15163944/atletico-scarpa.jpg",
+   "link": "https://www.metropoles.com/esportes/atletico-mg-atualiza-situacoes-de-dudu-e-scarpa-apos-reapresentacao",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T20:45:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "f3df1bad1a6cda80",
+   "title": "Focado no Parazão, David Braga elogia pré-temporada do Remo e aprova métodos de Eduardo Baptista",
+   "summary": "Remo apresenta de forma oficial o técnico Eduardo Baptista Faltando pouco mais de 10 dias para a estreia no Campeonato Paraense, o Remo acelera o ritmo dos trabalhos físicos e táticos. O Leão escolheu fazer parte da pré-temporada em Castanhal, no nordeste do…",
+   "image": "https://s2-ge.glbimg.com/rh-aaFXtrXpNmWtEOgqMTs-W__c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/g/Gj19tZQaOnx2zq9taVPQ/agif26100721245382.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/28/focado-no-parazao-david-braga-elogia-pre-temporada-do-remo-e-aprova-metodos-de-eduardo-baptista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:44:40Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "remo",
+    "castanhal"
+   ],
+   "club_labels": {
+    "remo": "Remo",
+    "castanhal": "Castanhal"
+   }
+  },
+  {
+   "id": "afbd5f49845300d1",
+   "title": "Santos deve emprestar zagueiro Luisão para a Ferroviária",
+   "summary": "Coutinho deve permanecer no Santos em 2027, explica setorista do Peixe O zagueiro Luisão se apresentaria ao Santos em janeiro, mas não deve jogar pelo clube em 2027. O técnico Cuca cogitou observá-lo durante a pré-temporada, mas o clube decidiu se adiantar e…",
+   "image": "https://s2-ge.glbimg.com/7ygQleGTmchzuEqMo5z9gMVoMu4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/S/8OPIBhTaKMnrZOAeMQUw/agif25012709445025.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/28/santos-deve-emprestar-zagueiro-luisao-para-a-ferroviaria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:42:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "91b3de1e41d7b8cd",
    "title": "Wescley Gonçalves planeja montagem de elenco assertiva para o Atlético Santa Rita",
@@ -2833,109 +2932,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "aee6aaa0c21cdb14",
-   "title": "Maguary perde novamente em preparação para o Campeonato Pernambucano",
-   "summary": "O Maguary foi a Recife para o último teste na preparação para o Campeonato Pernambucano que começa no dia 2 de janeiro para o Azulão. A equipe de Bonito enfrentou em jogo-treino o sub-20 do Sport e acabou sendo derrotado por 1 a 0 na Ilha do Retiro. +Decisão…",
-   "image": "https://s2-ge.glbimg.com/_BHob4UMszqLp4CoHL5DiILJeWw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/p/vhNrbHS7uWoFi7lyAznQ/whatsapp-image-2026-12-27-at-20.43.00.jpeg",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/maguary/noticia/2026/12/28/maguary-perde-novamente-em-preparacao-para-o-campeonato-pernambucano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:25:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sport",
-    "maguary"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "maguary": "Maguary"
-   }
-  },
-  {
-   "id": "a06d6a4e3c457ba7",
-   "title": "Retrô - Humaitá: vexame na Série D e ausência nos estaduais de base marcam temporada",
-   "summary": "Mais uma vez, o Humaitá encerrou o ano sem alcançar um dos principais objetivos da temporada: o calendário cheio para o ano seguinte. O motivo? a campanha aquém no Campeonato Acreano Série A inviabilizou as vagas na Copa Norte e na Copa do Brasil de 2027, e…",
-   "image": "https://s2-ge.glbimg.com/gz6Tx3D2P5Us_DNV4RbvJFTzhIo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/O/st9fbuTi29QFzD4il19Q/whatsapp-image-2026-02-04-at-19.09.21.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/28/retro-humaita-vexame-na-serie-d-e-ausencia-nos-estaduais-de-base-marcam-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:05:23Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "humaita"
-   ],
-   "club_labels": {
-    "humaita": "Humaitá"
-   }
-  },
-  {
-   "id": "a75a78a582cb7863",
-   "title": "São Paulo encaminha contratação de Adson, atacante do Vasco",
-   "summary": "Jogador será cedido ao clube paulista por empréstimo e terá 70% do salário pago pelo Cruzmaltino",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/03/28006272400_a3f4e63ffc_b-e1774465604687.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-encaminha-contratacao-de-adson-atacante-do-vasco/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T12:04:52Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "6b62beb7c5d28a85",
-   "title": "Seedorf conta bastidores da reação do Corinthians e diz que luta contra o racismo motivou volta",
-   "summary": "Corinthians se recupera no Brasileirão com filosofia de Seedorf O técnico Clarence Seedorf contou detalhes do que encontrou ao chegar no Corinthians e revelou bastidores de seu trabalho para livrar a equipe do rebaixamento no Campeonato Brasileiro. Em…",
-   "image": "https://s2-ge.glbimg.com/XdcKzgG4h3mNDcYRkZ_lBdD3kH4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/l/1QDaMYRqC61PAnxn9rCA/rib4195.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/seedorf-conta-bastidores-da-reacao-do-corinthians-e-diz-que-luta-contra-o-racismo-motivou-volta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:00:49Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "f971dd95e5faa9ef",
-   "title": "Retrospectiva 2026: Araguaína começa mal e fecha ano sem calendário para 2027",
-   "summary": "Araguaína e Primavera-SP pela Copa do Brasil 2026 Matheus Lima/ Primavera SAF O ano de 2026 começou cercado de grande expectativa para o Araguaína, que defendia o título estadual de 2025, conquistado de forma tardia em 30 de dezembro daquele ano. No entanto…",
-   "image": "https://s2-ge.glbimg.com/lRDD94-60y7QbvRW7gMbwmlstRI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/f/6525yZQkuvbMCl8yaUog/whatsapp-image-2026-02-18-at-19.35.27.jpeg",
-   "link": "https://ge.globo.com/to/futebol/times/araguaina/noticia/2026/12/28/retrospectiva-2026-araguaina-comeca-mal-e-fecha-ano-sem-calendario-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "araguaina"
-   ],
-   "club_labels": {
-    "araguaina": "Araguaina"
    }
   },
   {
