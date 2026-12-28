@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:43:05.826920Z",
+ "generated_at": "2026-12-28T22:47:13.499368Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -236,7 +236,7 @@
   {
    "id": "376588e8614c1ed8",
    "title": "CSA divulga elenco com 20 jogadores para a disputa da Copa São Paulo",
-   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados pelo técnico Carlos Ricelli para a disputa da principal competição de base do futebol…",
+   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados pelo técnico Carlos Ricelli (ex-Zumbi e CRB sub-17) para a disputa da principal…",
    "image": "https://s2-ge.glbimg.com/rU5cKXnWlVC5MQoJNnA7JJSFwoM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/O/0VvDntSGGjcZPhvG6klA/whatsapp-image-2026-11-11-at-17.15.40.jpeg",
    "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/28/csa-divulga-elenco-com-20-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -248,10 +248,12 @@
    ],
    "clubs": [
     "sao-paulo",
+    "crb",
     "csa"
    ],
    "club_labels": {
     "sao-paulo": "São Paulo",
+    "crb": "CRB",
     "csa": "CSA"
    }
   },
@@ -295,7 +297,7 @@
   {
    "id": "15c9ebf70eeb273d",
    "title": "Inter confirma saída de preparador físico uma semana depois da contratação",
-   "summary": "Central do Mercado: Inter retoma pré-temporada Uma semana depois da contratação do preparador físico Fábio Mahseredjian, o Inter anunciou a saída do profissional. O fato foi confirmado nesta segunda-feira pelo vice-presidente de futebol da próxima gestão…",
+   "summary": "Vice-presidente do Inter confirma saída de preparador físico Uma semana depois da contratação do preparador físico Fábio Mahseredjian, o Inter anunciou a saída do profissional. O fato foi confirmado nesta segunda-feira pelo vice-presidente de futebol da…",
    "image": "https://s2-ge.glbimg.com/WkY9uszwRXzeuu-xic1pWKZ48cQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/b/x/N18ug2SgWlU42ptBqF9Q/orlando-city-x-flamengo-exploria-stadium-27-01-2024-marcelocortes-nws4993a-.jpg",
    "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-confirma-saida-de-preparador-fisico-uma-semana-depois-da-contratacao.ghtml",
    "source": "GE (Globo Esporte)",
@@ -306,12 +308,10 @@
     "mercado"
    ],
    "clubs": [
-    "internacional",
-    "central"
+    "internacional"
    ],
    "club_labels": {
-    "internacional": "Internacional",
-    "central": "Central"
+    "internacional": "Internacional"
    }
   },
   {
