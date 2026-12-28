@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T06:07:13.107566Z",
+ "generated_at": "2026-12-28T06:12:16.428955Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6475fac3f0a6483f",
+   "title": "Rio Branco-ES anuncia empresa capixaba fabricante de tintas como nova patrocinadora",
+   "summary": "Entrevista coletiva completa com Reinaldo, técnico do Rio Branco-ES O Rio Branco-ES anunciou o Grupo Argalit como novo patrocinador oficial do clube para a temporada 2027. Uma das maiores fabricantes de tintas do Brasil, a empresa passa a integrar o grupo de…",
+   "image": "https://s2-ge.glbimg.com/GT8MzCl1So6v7pnc32kjLNCW0Fs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/t/DhATi3RPAbIqM0Pvczgg/whatsapp-image-2026-12-11-at-11.41.03.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/28/rio-branco-es-anuncia-empresa-capixaba-fabricante-de-tintas-como-nova-patrocinadora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T06:03:51Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
   {
    "id": "9058413d3e330117",
    "title": "Reapresentação do Vasco: veja as novidades e os desafios do clube para o início de 2027",
@@ -2948,22 +2968,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
