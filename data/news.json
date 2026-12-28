@@ -1,9 +1,58 @@
 {
- "generated_at": "2026-12-28T19:22:17.055695Z",
+ "generated_at": "2026-12-28T19:27:16.403295Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3efa840789ea1c21",
+   "title": "Palmeiras renova com o goleiro Bruno Bertinato até o meio de 2027",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras confirmou nesta segunda-feira a renovação de contrato do goleiro Bruno Bertinato. Aos 28 anos, o jogador estendeu seu vínculo por mais seis meses, até junho…",
+   "image": "https://s2-ge.glbimg.com/Pm-zp4iUIMYqk_ne79dzL5FQKy8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/l/SeyBgrROG64bs8zGZfSg/saveclip.app-935784288-2220829012645540-2325008381559099271-n.png",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/palmeiras-renova-com-o-goleiro-bruno-bertinato-ate-o-meio-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:21:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "1912551a6c384bf6",
+   "title": "Cruzeiro x Treze - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Cruzeiro x Treze: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/05-01-2027/cruzeiro-treze-junior.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:20:39Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "cruzeiro",
+    "treze"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "cruzeiro": "Cruzeiro",
+    "treze": "Treze"
+   },
+   "og_tried_at": "2026-12-28T19:27:16.403295Z"
+  },
   {
    "id": "8f8006429c6b7971",
    "title": "Vasco promove reforma interna no CT Moacyr Barbosa e faz corredor de ídolos e conquistas",
@@ -24,7 +73,7 @@
   },
   {
    "id": "648c3eb0fb80bd37",
-   "title": "Gustavo Scarpa revela que foi excluído de reapresentação no Atlético-MG",
+   "title": "Atlético-MG: Gustavo Scarpa diz que recebeu mensagem para não se apresentar",
    "summary": "Pelo Instagram, Scarpa explicou que recebeu uma mensagem informando para não se reapresentar com o elenco do Atlético-MG",
    "image": "https://images.metroimg.com/2025/08/25112213/gustavo-scarpa-4.jpg",
    "link": "https://www.metropoles.com/esportes/gustavo-scarpa-revela-que-foi-excluido-de-reapresentacao-no-atletico-mg",
@@ -109,14 +158,16 @@
   {
    "id": "f93b3d99be4007c0",
    "title": "Técnico afirma que Montoro e Medina, do Botafogo, estão no radar do River Plate",
-   "summary": "O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem interesse na contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, para a próxima temporada. Montoro e Medina, do Botafogo Vitor Silva/Botafogo Em entrevista ao…",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem interesse na contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, para a…",
    "image": "https://s2-ge.glbimg.com/1DxPpXhasb-QAqD_MkFgjK62HQo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/y/GZRzBZTeO79RvDWOR7tQ/montoro-medina.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tecnico-afirma-que-montoro-e-medina-do-botafogo-estao-no-radar-do-river-plate.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-28T19:02:01Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "botafogo"
    ],
@@ -2894,46 +2945,6 @@
    ],
    "club_labels": {
     "sport": "Sport"
-   }
-  },
-  {
-   "id": "b0175a1d1f298dc9",
-   "title": "Como está o elenco do São Paulo? Veja quem deve se reapresentar no dia 2 de janeiro",
-   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 O ano de 2026 se aproxima do fim e o São Paulo segue reformulando como pode o elenco para a próxima temporada. Com dois reforços acertados e diversas saídas, o técnico…",
-   "image": "https://s2-ge.glbimg.com/YTYL-YiIPVewNv7CNO2VOP7gLz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/l/6tldvDRWyPAAksqCgHMg/ge1-7-.png",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/28/como-esta-o-elenco-do-sao-paulo-veja-quem-deve-se-reapresentar-no-dia-2-de-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "novorizontino"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "novorizontino": "Novorizontino"
-   }
-  },
-  {
-   "id": "d6573285b84ad21e",
-   "title": "Xabi Alonso elogia versatilidade de João Pedro após hat-trick: \"É um dos melhores do mundo\"",
-   "summary": "Coventry City 1 x 3 Chelsea | Melhores momentos | 17ª rodada | Campeonato Inglês 2026/27 Depois de dois meses afastado dos gramados devido a uma lesão na coxa, o atacante João Pedro retornou ao time titular do Chelsea com fome de gol. O brasileiro marcou os…",
-   "image": "https://s2-ge.glbimg.com/gPdzptrxJ79hCXibQnNY9JSbGPk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/a/G0ZDjpQgG680A144rBVQ/2026-12-27t151958z-1311647050-up1emcr16l92z-rtrmadp-3-soccer-england-cov-che.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/28/xabi-alonso-elogia-versatilidade-de-joao-pedro-apos-hat-trick-e-um-dos-melhores-do-mundo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
    }
   },
   {
