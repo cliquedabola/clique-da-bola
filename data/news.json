@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:57:13.456186Z",
+ "generated_at": "2026-12-28T02:59:21.907979Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17681648/zico-diz-chateado-maracana-esclarece-brincadeira-xuxa-ela-historia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T02:52:23.754514Z",
+   "published_at": "2026-12-28T02:59:22.126831Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -20,8 +20,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-28T02:52:23.589742Z"
+   }
   },
   {
    "id": "805e00687391e392",
@@ -2959,8 +2958,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T02:52:23.589742Z"
+   }
   },
   {
    "id": "be503741cec34aaf",
