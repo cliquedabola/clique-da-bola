@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T16:22:15.325102Z",
+ "generated_at": "2026-12-28T16:27:14.268680Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7fc73c50ddb713a2",
+   "title": "São Paulo e Lucas Moura permanecem sem acordo sobre renovação de contrato",
+   "summary": "Reunião realizada no Natal não avançou; tendência é que decisão sobre o futuro do meia-atacante aconteça apenas em janeiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/joaquin-papa-tecnico-e1797017580716.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-e-lucas-moura-permanecem-sem-acordo-sobre-renovacao-de-contrato/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T16:16:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "03802353f12f9f76",
    "title": "Técnico aprova empate do Atlético-AC em amistoso e confirma acerto com zagueiro ex-Vila Nova",
@@ -2899,24 +2919,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "3eb69a3b82ba868e",
-   "title": "João Pedro faz hat-trick no retorno à titularidade, e Chelsea vence o Coventry",
-   "summary": "Brasileiro, que ficou dois meses parado por lesão, brilha e garante vitória. Porém, deixa o campo com dores",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:02:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
    }
   },
   {
