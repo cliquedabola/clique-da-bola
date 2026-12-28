@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:27:15.832568Z",
+ "generated_at": "2026-12-28T06:32:28.321038Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2856,64 +2856,6 @@
    "image": ""
   },
   {
-   "id": "b53e7c84d9563731",
-   "title": "Na mira de rivais da Série B, Remo é o clube que mais cresceu em valor de mercado no Brasil nesta década",
-   "summary": "Anresf analisa pedido de oito clubes contra o Remo No centro de uma polêmica com rivais da Série B de 2027, que questionam sua forma de atuar nas negociações, o Remo ganhou um forte argumento técnico nesta semana. Um estudo divulgado pela empresa Sports Value…",
-   "image": "https://s2-ge.glbimg.com/4KZT7oZz-54fd-B8QY2UhaBAZ_o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/U/O/9nA2NqRAeLG5jCAHBzSQ/whatsapp-image-2025-10-14-at-19.01.19.jpeg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/26/na-mira-de-rivais-da-serie-b-remo-e-o-clube-que-mais-cresceu-em-valor-de-mercado-no-brasil-nesta-decada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T22:00:17Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "remo"
-   ],
-   "club_labels": {
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "a44e17dcff3babd2",
-   "title": "Amazonense do Al Wasl projeta duelo com CR7 e brinca: \"Que não marque contra a gente\"",
-   "summary": "Retrospectiva do futebol amazonense em 2026 Um amazonense diante de um dos maiores nomes da história do futebol. O lateral Rodrigo Oliveira, natural de Humaitá, no interior do Amazonas, vive a expectativa de enfrentar Cristiano Ronaldo. No domingo (27), o…",
-   "image": "https://s2-ge.glbimg.com/n-RDXHCmZ0SD-ZejVVBvGIhas6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/M/quS9CsQdq1vRct63NqDA/whatsapp-image-2026-12-26-at-11.09.22.jpeg",
-   "link": "https://ge.globo.com/am/noticia/2026/12/26/amazonense-do-al-wasl-projeta-duelo-com-cr7-e-brinca-que-nao-marque-contra-a-gente.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T21:49:11Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "935e6ea968705189",
-   "title": "Vasco fecha venda de Nuno Moreira para clube mexicano",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Nuno Moreira não é mais jogador do Vasco. O clube carioca fechou, na tarde deste sábado, a venda do português para o Santos Laguna, do México. Ainda faltam assinatura e…",
-   "image": "https://s2-ge.glbimg.com/xdmHjHUiZ5oO972IU5W-tAyWZx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/M/K5QTgFQhWgLb37mh72AQ/dur-3275.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/vasco-fecha-venda-de-nuno-moreira-para-clube-mexicano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T21:28:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "vasco"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "d657a19dfee587d8",
    "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
    "summary": "Vencedor será divulgado no próximo dia 31",
@@ -2930,6 +2872,29 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "8e1968f7e17da8af",
+   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
+   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T06:32:28.321038Z"
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2966,6 +2931,42 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T06:32:28.321038Z"
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T06:32:28.321038Z"
   },
   {
    "id": "be503741cec34aaf",
