@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T11:07:15.853545Z",
+ "generated_at": "2026-12-28T11:12:14.480536Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2c25b9050a560cdb",
+   "title": "Hugo lamenta saídas de André e Yuri Alberto do Corinthians: \"Direito deles\"",
+   "summary": "Yuri Alberto e André têm saída do Corinthians encaminhada em meio ao caos financeiro que o clube vive",
+   "image": "https://images.metroimg.com/2026/12/yuri-alberto-andre-corinthians.jpg",
+   "link": "https://www.metropoles.com/esportes/hugo-lamenta-saidas-de-andre-e-yuri-alberto-do-corinthians-direito-deles",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T11:06:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "526d5493f452eee5",
    "title": "Retrospectiva 2026: Botafogo-PB encerra jejum de títulos, mas deixa acesso escapar outra vez",
@@ -2916,25 +2934,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T10:27:29.977260Z"
   },
   {
    "id": "c1c6c5800edccb73",
