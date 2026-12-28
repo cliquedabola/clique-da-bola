@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T00:22:16.610990Z",
+ "generated_at": "2026-12-28T00:27:15.238796Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1b20babd1707e419",
+   "title": "Guto Ferreira compara Remo ao Vila Nova e dispara: “Fomos respeitados”",
+   "summary": "Durante entrevista ao CNN Esportes S/A deste domingo (27), técnico que conquistou o acesso com o Vila Nova explicou os motivos de sua saída do Remo",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-compara-remo-ao-vila-nova-e-dispara-fomos-respeitados/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T00:15:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vila-nova"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "d3a5d4621bdbcb52",
    "title": "Estrela do Norte confirma jogo contra a Desportiva pelo Troféu Camilo Cola",
@@ -2907,27 +2925,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "ad0c4a7c8d307989",
-   "title": "Flamengo renova empréstimo de argentino revelação por mais uma temporada",
-   "summary": "Juan Sayago foi emprestado pelo River Plate, da Argentina, em fevereiro deste ano e ficará no Flamengo por mais um ano",
-   "link": "https://www.metropoles.com/esportes/flamengo-renova-emprestimo-de-argentino-revelacao-por-mais-uma-temporada",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T20:27:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": ""
   },
   {
    "id": "c1c6c5800edccb73",
