@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-28T12:02:15.283719Z",
+ "generated_at": "2026-12-28T12:07:15.986722Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a06d6a4e3c457ba7",
+   "title": "Retrô - Humaitá: vexame na Série D e ausência nos estaduais de base marcam temporada",
+   "summary": "Mais uma vez, o Humaitá encerrou o ano sem alcançar um dos principais objetivos da temporada: o calendário cheio para o ano seguinte. O motivo? a campanha aquém no Campeonato Acreano Série A inviabilizou as vagas na Copa Norte e na Copa do Brasil de 2027, e…",
+   "image": "https://s2-ge.glbimg.com/gz6Tx3D2P5Us_DNV4RbvJFTzhIo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/O/st9fbuTi29QFzD4il19Q/whatsapp-image-2026-02-04-at-19.09.21.jpeg",
+   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/28/retro-humaita-vexame-na-serie-d-e-ausencia-nos-estaduais-de-base-marcam-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T12:05:23Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "humaita"
+   ],
+   "club_labels": {
+    "humaita": "Humaitá"
+   }
+  },
   {
    "id": "6b62beb7c5d28a85",
    "title": "Seedorf conta bastidores da reação do Corinthians e diz que luta contra o racismo motivou volta",
@@ -2892,26 +2913,6 @@
    "club_labels": {
     "santos": "Santos",
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "839ae7e29e5b3471",
-   "title": "Retrospectiva 2026: recuperação e frustração deixam sensação de \"poderia mais\" no Manauara",
-   "summary": "Manauara inicia planejamento para 2027 O Manauara encerra 2026 com uma temporada de altos e baixos. Entre a recuperação no Campeonato Amazonense, a campanha histórica na Copa do Brasil e a boa trajetória na primeira fase da Série D, o Robô viveu momentos de…",
-   "image": "https://s2-ge.glbimg.com/g6PR-3cgv1V7aEqiDF2M_8PBHNY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/R/7nvFyhQzC1RLJPAEl3dQ/whatsapp-image-2026-04-19-at-17.54.48.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/manauara/noticia/2026/12/27/retrospectiva-2026-recuperacao-e-frustracao-deixam-sensacao-de-poderia-mais-no-manauara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T10:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "manauara",
-    "altos"
-   ],
-   "club_labels": {
-    "manauara": "Manauara",
-    "altos": "Altos"
    }
   },
   {
