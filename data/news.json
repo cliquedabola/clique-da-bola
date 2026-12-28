@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T18:52:16.724620Z",
+ "generated_at": "2026-12-28T18:57:13.833206Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c61d87939cba3dff",
+   "title": "Gustavo Scarpa explica por que não se apresentou ao Atlético-MG e conta bastidores",
+   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa Fora dos planos do Atlético-MG, o atacante Dudu e o meia Gustavo Scarpa não se reapresentaram para pré-temporada no clube. Parte principal do elenco iniciou os trabalhos na Cidade do…",
+   "image": "https://s2-ge.glbimg.com/Lds2ze4OC4xD7GM0OjZ7IDbR80g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/6/OKUvDUQkuCBXvBfjdf4A/55396148290-981c5517bb-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:52:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "e79d5503c43406f6",
    "title": "Ciel, ex-Fluminense, é reforço do Maracanã para a disputa do Campeonato Cearense",
@@ -2900,26 +2918,6 @@
    "club_labels": {
     "fluminense": "Fluminense",
     "altos": "Altos"
-   }
-  },
-  {
-   "id": "b9b961d7c8ad4d96",
-   "title": "Desportiva anuncia empresa de soluções financeiras como patrocinadora máster",
-   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária confirmou a Soliduz Soluções Financeiras como sua nova patrocinadora máster. A empresa de Joinville, em Santa Catarina, será a primeira parceira a ocupar essa posição na nova fase do clube como…",
-   "image": "https://s2-ge.glbimg.com/oL9iK04_25Q_qQlMUCer28ChfbI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/Y/qKDNvrSZOjTx3EcLTBJA/saveclip.app-aqpkm5adl5ssvl-nrwe5-do4s32hxnvyg2extapkbiv3xhgz0ph2yqu6uo5fr0hxid7chwrrjggnjtq4jiopvrsogp4eeejpo-edg-c.mp4-snapshot-00.51-2026.12.28-03.41.00-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/28/desportiva-anuncia-empresa-de-solucoes-financeiras-como-patrocinadora-master.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T06:47:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "desportiva-ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria"
    }
   },
   {
