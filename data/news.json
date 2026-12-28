@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T21:26:49.944473Z",
+ "generated_at": "2026-12-28T21:32:15.010196Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "29cf65f8c6211309",
+   "title": "Fluminense assina contrato com novo patrocinador para o uniforme",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense acertou, nos últimos dias, com um novo patrocinador. Será o Grupo Gazin, que volta a patrocinar o time carioca após quatro anos e estampará a parte superior das costas da camisa, além de…",
+   "image": "https://s2-ge.glbimg.com/8K_ohaId9zpb45Ss2ViL8tJh9T8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/f/9vBJ6WTKeJBek0BhADLA/50-11-.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-assina-contrato-com-novo-patrocinador-para-o-uniforme.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:29:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "15c9ebf70eeb273d",
+   "title": "Inter confirma saída de preparador físico uma semana depois da contratação",
+   "summary": "Central do Mercado: Inter retoma pré-temporada Uma semana depois da contratação do preparador físico Fábio Mahseredjian, o Inter anunciou a saída do profissional. O fato foi confirmado nesta segunda-feira pelo vice-presidente de futebol da próxima gestão…",
+   "image": "https://s2-ge.glbimg.com/WkY9uszwRXzeuu-xic1pWKZ48cQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/b/x/N18ug2SgWlU42ptBqF9Q/orlando-city-x-flamengo-exploria-stadium-27-01-2024-marcelocortes-nws4993a-.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-confirma-saida-de-preparador-fisico-uma-semana-depois-da-contratacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:25:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "central": "Central"
+   }
+  },
   {
    "id": "6af60daf5ad50a88",
    "title": "Gabigol no Santos: entenda os moldes de acordo com o Cruzeiro",
@@ -2881,50 +2921,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "5996f98d07dcb08c",
-   "title": "Sport inicia venda de ingressos para estreia em 2027 com gratuidades e benefícios",
-   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport iniciou, nesta segunda-feira, a venda de ingressos para a primeira partida da temporada 2027. O Leão estreia no Campeonato Pernambucano no próximo sábado, às 16h30, contra o Decisão, na Ilha do…",
-   "image": "https://s2-ge.glbimg.com/W5mnzZIp9dNUWaaBghNP3FRDEuw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/z/TvkBFZQayNpDFSRDqHNA/55593522157-b359d1bb43-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-inicia-venda-de-ingressos-para-estreia-em-2027-com-gratuidades-e-beneficios-para-torcedores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:34:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "bd8a9cff35baae26",
-   "title": "Bahia anuncia a contratação de Wagner Leonardo, ex-capitão do Vitória",
-   "summary": "Vindo do Grêmio, o zagueiro Wagner Leonardo assinou vínculo com o Esquadrão até dezembro de 2028",
-   "image": "https://images.metroimg.com/2026/12/wagner-leonardo-bahia.jpg",
-   "link": "https://www.metropoles.com/esportes/bahia-anuncia-a-contratacao-de-wagner-leonardo-ex-capitao-do-vitoria",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T13:23:41Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
    }
   },
   {
