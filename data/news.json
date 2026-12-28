@@ -1,9 +1,95 @@
 {
- "generated_at": "2026-12-28T21:17:16.342626Z",
+ "generated_at": "2026-12-28T21:22:18.075744Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "56a4bf90f91b3bd4",
+   "title": "Retrospectiva 2026: “novo” Botafogo-SP flerta com perigo, mas termina ano em paz",
+   "summary": "Botafogo-SP inicia preparação para 2027 Entre esperança, sustos e alívio, o 2026 para o torcedor do Botafogo-SP termina mais positivo do que negativo. Com o departamento de futebol todo reformulado após quase cair para a Série C em 2025, o clube iniciou e…",
+   "image": "https://s2-ge.glbimg.com/MN6qahA8VJNY-2b80Mb02zcPf1M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/8/HnlDEXS0yjMnQprdKAYQ/55635394074-70aadb3177-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/28/retrospectiva-2026-novo-botafogo-sp-flerta-com-perigo-mas-termina-ano-em-paz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:17:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP"
+   }
+  },
+  {
+   "id": "22f07906b5575bc4",
+   "title": "Náutico x Central - Campeonato Pernambucano 2026/2027 - globoesporte.com",
+   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Náutico x Central: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/03-01-2027/nautico-central.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:15:59Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nautico",
+    "central"
+   ],
+   "club_labels": {
+    "nautico": "Náutico",
+    "central": "Central"
+   },
+   "og_tried_at": "2026-12-28T21:22:18.075744Z"
+  },
+  {
+   "id": "3fec6724d45f5b5b",
+   "title": "Fluminense-PI: veja entrevistas do técnico e de jogadores antes da disputa da Copinha 2027",
+   "summary": "",
+   "image": "https://s2-ge.glbimg.com/Pyt615GYQyQhIsniZA6j18zj58I=/s01.video.glbimg.com/deo/vi/71/83/15368371",
+   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/playlist/fluminense-pi-veja-entrevistas-do-tecnico-e-de-jogadores-antes-da-disputa-da-copinha-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:15:25Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "fluminense",
+    "fluminense-pi"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "fluminense-pi": "Fluminense-PI"
+   }
+  },
+  {
+   "id": "563d197f6c34cfd2",
+   "title": "Petrolina x Santa Cruz - Campeonato Pernambucano 2026/2027 - globoesporte.com",
+   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Petrolina x Santa Cruz: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/03-01-2027/petrolina-santa-cruz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:14:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "petrolina"
+   ],
+   "club_labels": {
+    "petrolina": "Petrolina"
+   },
+   "og_tried_at": "2026-12-28T21:22:18.075744Z"
+  },
   {
    "id": "e802122a01fa03b9",
    "title": "Sport x Decisão - Campeonato Pernambucano 2026/2027 - globoesporte.com",
@@ -22,8 +108,7 @@
    ],
    "club_labels": {
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-28T21:17:16.342626Z"
+   }
   },
   {
    "id": "01167b9d52f0894a",
@@ -2845,84 +2930,6 @@
    "club_labels": {
     "central": "Central",
     "maguary": "Maguary"
-   }
-  },
-  {
-   "id": "5cb064b4e00e794e",
-   "title": "Jeffinho se reapresenta ao Botafogo, mas não deve continuar no clube em 2027",
-   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Jeffinho foi o destaque da reapresentação do Botafogo, no sábado, mas não deve continuar no clube em 2027. O atacante estava no grupo composto por jovens, mas é cotado para deixar a equipe na virada…",
-   "image": "https://s2-ge.glbimg.com/txkf0kzrtxk7nSuFvqzRv-TpzKg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/D/m/IyPKQpQtapGBtPrStQgQ/dur-1551-1-.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/jeffinho-se-reapresenta-ao-botafogo-mas-nao-deve-continuar-no-clube-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:12:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "ce126f3f6a6b0cb6",
-   "title": "Xabi Alonso elogia João Pedro após hat-trick: \"Um dos melhores do mundo\"",
-   "summary": "Em jogo contra o Coventry City, João Pedro chamou a atenção ao anotar os três gols do Chelsea na vitória por 3 x 1, pela Premier League",
-   "image": "https://images.metroimg.com/2026/12/joao-pedro-chelsea.jpg",
-   "link": "https://www.metropoles.com/esportes/xabi-alonso-elogia-joao-pedro-apos-hat-trick-um-dos-melhores-do-mundo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T13:10:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "ce1a1241c18693a2",
-   "title": "Entrevistão com o herói: o 'segredo' de Kennedy para defender três pênaltis na decisão da Supercopa dos Campeões",
-   "summary": "Goleiro Kennedy pega três pênaltis e garante título da Supercopa ao IAPE Três cobranças, três defesas e mais um título na conta. O goleiro Kennedy foi o grande personagem da conquista do IAPE na Supercopa dos Campeões, neste domingo. Aos 20 anos, o jogador…",
-   "image": "https://s2-ge.glbimg.com/MKsuRPbQozVsHUN52zW5YXRAWR4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/p/2PT8WbSBiom0pJjpGAXQ/img-3741-1-.jpg",
-   "link": "https://ge.globo.com/ma/futebol/times/iape/noticia/2026/12/28/entrevistao-com-o-heroi-o-segredo-de-kennedy-para-defender-tres-penaltis-na-decisao-da-supercopa-dos-campeoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:00:36Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
-   }
-  },
-  {
-   "id": "10a34809c54f89ae",
-   "title": "Concórdia anuncia dupla de laterais para a temporada 2027",
-   "summary": "Concórdia anuncia goleiro ex-Cruzeiro e Seleção de base para a disputa do Catarinense O Concórdia segue ativo no mercado e anunciando mais contratações. Nesta segunda-feira, o clube publicou nas redes sociais os anúncios dos laterais Gabriel Augusto e Gabriel…",
-   "image": "https://s2-ge.glbimg.com/8ogE7QryHYXAqgOlBQStqz_iX4M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/5/ATJqQORm2DkW48BlAiWA/colagem-1798461927873.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/concordia/noticia/2026/12/28/concordia-anuncia-dupla-de-laterais-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:51:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "concordia"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "concordia": "Concordia"
    }
   },
   {
