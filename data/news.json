@@ -1,9 +1,315 @@
 {
- "generated_at": "2026-12-28T15:32:16.636877Z",
+ "generated_at": "2026-12-28T15:37:30.975264Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2d689df458a386e6",
+   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.194423Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.192587Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.192109Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "72fe772d5104a29c",
+   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
+   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.191592Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "2bd1e175544f9d31",
+   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
+   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.191109Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "630c277ffd386e9e",
+   "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0310%2Fr1462160_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.190648Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "33bb2c46128dc310",
+   "title": "'Novo Vasco' se reapresenta com 'pacotão' de saída definido para 2027",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1002%2Fr1554640_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.190234Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "6b412c4009fbba8e",
+   "title": "Reviravolta? Corinthians resiste e quer segurar Gui Negão",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0828%2Fr1537739_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682749/corinthians-resiste-quer-segurar-gui-negao-agentes-marcam-reuniao-tentam-destravar-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.189794Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.189388Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.188958Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "09859ff534dcdebf",
+   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.188458Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "d041efce1c4bc14a",
+   "title": "Santos tem princípio de acordo com Cruzeiro por novo empréstimo de Gabigol; veja os detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0906%2Fr1712452_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17682578/santos-tem-principio-de-acordo-com-cruzeiro-por-novo-emprestimo-de-gabigol-veja-os-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T15:37:31.186737Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-28T15:37:30.975264Z"
+  },
+  {
+   "id": "a3125c40d23216b3",
+   "title": "River Plate tem maior média de público pelo 4º ano seguido; Flamengo é 10º",
+   "summary": "Monumental recebeu mais de 85 mil torcedores por partida. Estádio será ampliado até 2029",
+   "image": "https://images.metroimg.com/2024/10/04220643/Estadio-River-Plate.jpg",
+   "link": "https://www.metropoles.com/esportes/river-plate-tem-maior-media-de-publico-pelo-4o-ano-seguido-flamengo-e-10o",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T15:32:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "5cb4bf13d4fa31b6",
+   "title": "Fluminense-PI define semana de trabalho e roteiro de viagem para a Copinha; veja programação",
+   "summary": "Técnico do Fluminense-PI analisa sorteio dos grupos da Copinha O Fluminense-PI divulgou a programação de atividades da equipe sub-20 para a última semana de preparação antes da Copa São Paulo de Futebol Júnior de 2027. O Vaqueiro terá três dias de…",
+   "image": "https://s2-ge.glbimg.com/m3wo5K1-vy2EMv4w27-65iuDN4Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/r/zBnEqnSryF2Tw5rAI6pg/whatsapp-image-2026-12-05-at-19.12.38.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/times/fluminense-pi/noticia/2026/12/28/fluminense-pi-define-semana-de-trabalho-e-roteiro-de-viagem-para-a-copinha-veja-programacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:31:15Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "fluminense-pi"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "fluminense-pi": "Fluminense-PI"
+   }
+  },
+  {
+   "id": "2de8dd8a4e1d662b",
+   "title": "Vasco x Madureira em Manaus tem venda de ingressos liberada; valores vão de R$ 150 a R$ 1,2 mil",
+   "summary": "Vasco x Madureira - Melhores Momentos do 1º Tempo O Vasco estreia na temporada 2027 em Manaus, diante do Madureira, no próximo dia 13 de janeiro, às 21h30 (de Brasília), pela primeira rodada do Campeonato Carioca. Os torcedores já podem adquirir os ingressos…",
+   "image": "https://s2-ge.glbimg.com/PjihuZCTcPQm-8RUnkJB5nU9ulQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/u/3/FjPVRbQfmw55XNnQZ4yw/agif25012322132125.jpg",
+   "link": "https://ge.globo.com/am/noticia/2026/12/28/vasco-x-madureira-em-manaus-tem-venda-de-ingressos-liberada-valores-vao-de-r-150-a-r-12-mil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:30:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "d76b9c5f8bf37577",
    "title": "Grêmio anuncia João Klauss; veja lances do atacante no LA Galaxy, da MLS",
@@ -20,6 +326,46 @@
    ],
    "club_labels": {
     "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "a26d98aa448504a7",
+   "title": "Retrospectiva 2026: futebol do Alto Tietê tem rebaixamento na A3 e acesso frustrado na Bezinha",
+   "summary": "2026 vai terminar e não deixará boas lembranças para as equipes de futebol do Alto Tietê. A região acumulou frustrações em uma temporada marcada por rebaixamento e por uma chance de acesso na Bezinha que escapou no detalhe. IAC caiu para o América-SP na…",
+   "image": "https://s2-ge.glbimg.com/BG6HUCOCONxGtAI8J40HW8secBQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/K/s9AZUeQMS79MXfjjGMHw/55440191440-327f877af4-k.jpg",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/noticia/2026/12/28/retrospectiva-2026-futebol-do-alto-tiete-tem-rebaixamento-na-a3-e-acesso-frustrado-na-bezinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:29:46Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "america-sp"
+   ],
+   "club_labels": {
+    "america-sp": "America-SP"
+   }
+  },
+  {
+   "id": "68e18981d62fc05a",
+   "title": "Aposentadoria precoce e técnico campeão: conheça espanhol que comanda Athletico no Paranaense",
+   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico será comandado pelo técnico espanhol Daniel Llácer no Campeonato Paranaense 2027. O treinador é responsável por dirigir a categoria sub-20 e ficará à frente da equipe de…",
+   "image": "https://s2-ge.glbimg.com/cHkAoDatDM40E-5s00GG4fwrij0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/l/BTB7JMTBuuyi36JPDRkQ/20261216152126-0c87ad-scaled.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/28/aposentadoria-precoce-e-tecnico-campeao-conheca-espanhol-que-comanda-athletico-no-paranaense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:29:25Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -489,92 +835,6 @@
    }
   },
   {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:57:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "72fe772d5104a29c",
-   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
-   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:57:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:57:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:57:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "b8cae9b071d3dc67",
    "title": "Bandeirante-SP anuncia mais quatro nomes para a Série A3",
    "summary": "Bandeirante-SP reativa projeto do futebol feminino para formação de atletas O Bandeirante-SP anunciou mais quatro jogadores para o elenco que vai disputar a Série A3 do Campeonato Paulista em 2027. As novas caras da vez reforçam todos os setores do campo. Na…",
@@ -677,42 +937,6 @@
     "serra-branca": "Serra Branca",
     "sousa": "Sousa"
    }
-  },
-  {
-   "id": "09859ff534dcdebf",
-   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:40:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:40:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "9fae969348136061",
@@ -1881,6 +2105,24 @@
    }
   },
   {
+   "id": "dfa6ce7dbc3696d0",
+   "title": "João Pedro faz hat-trick em vitória do Chelsea",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T00:58:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
    "id": "73a5f96bd5a89a4b",
    "title": "Yuri no Palmeiras? Hugo Souza 'se revolta'",
    "summary": "Hugo Souza ironizou o convite de Carlos Miguel para Yuri Alberto trocar o Corinthians pelo Palmeiras",
@@ -2466,24 +2708,6 @@
    }
   },
   {
-   "id": "dfa6ce7dbc3696d0",
-   "title": "João Pedro brilha com hat-trick, lidera vitória do Chelsea, mas sai lesionado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T20:14:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "400f56ac0724e95b",
    "title": "Ex-Gama-DF, zagueiro de 36 anos é novo reforço do Humaitá para a próxima temporada",
    "summary": "Rede Amazônica e FFAC fecham acordo de 5 anos para transmissão do Campeonato Acreano O experiente zagueiro Rafael Lima, 36 anos, ex-Gama-DF, é a nova contratação do Humaitá para a próxima temporada. O acerto com o jogador foi oficializado nesse sábado (26).…",
@@ -2673,220 +2897,6 @@
     "gremio": "Grêmio",
     "bahia": "Bahia",
     "central": "Central"
-   }
-  },
-  {
-   "id": "353f64ba325e7d6d",
-   "title": "Torneio de beach tennis reúne atletas com mais de 50 anos em Itanhaém",
-   "summary": "Itanhaém, SP, recebe torneio de beach tênis +50 A cidade de Itanhaém, no litoral de São Paulo, recebeu a etapa final do Dinos Litoral de Beach Tennis, competição voltada a competidores com mais de 50 anos. O evento encerrou a temporada de 2026, com disputas…",
-   "image": "https://s2-ge.glbimg.com/NSPfrs_faV-xu1pQdVaacXPgAOo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/g/BLJNIARUSPcf7YjlEeHw/foto-tradicional-2-.png",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/noticia/2026/12/27/torneio-de-beach-tennis-reune-atletas-com-mais-de-50-anos-em-itanhaem.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:27:57Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "c3f3253d6e5c7412",
-   "title": "Flamengo-PI anuncia e integra goleiro Luís Carlos ao elenco para o Piauiense 2027",
-   "summary": "Flamengo-PI goleia por 5 a 0 em primeiro jogo-treino sob avaliação de Tonet O Flamengo-PI anunciou oficialmente a contratação do goleiro Luís Carlos para a disputa do Campeonato Piauiense de 2027. Na reapresentação do elenco, neste domingo, após a pausa para…",
-   "image": "https://s2-ge.glbimg.com/l3F-zgVYYN7wSElCWTnaNE7Vfl4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/w/VHDSobSpa0qqlvuNWMYA/whatsapp-image-2026-12-27-at-14.36.14.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/27/flamengo-pi-anuncia-e-integra-goleiro-luis-carlos-ao-elenco-para-o-piauiense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:27:14Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo-pi"
-   ],
-   "club_labels": {
-    "flamengo-pi": "Flamengo-PI"
-   }
-  },
-  {
-   "id": "afd6a67355ce43db",
-   "title": "Nacional-AM mantém apenas três dos 10 jogadores que mais atuaram em 2026 para a temporada 2027; veja",
-   "summary": "Nacional busca receita local para 2027 O Nacional-AM decidiu mudar bastante a composição do elenco para 2027, ano em que marcará seu retorno à Série C do Campeonato Brasileiro após 20 anos. Diferentemente do planejamento adotado para a temporada passada, o…",
-   "image": "https://s2-ge.glbimg.com/7FDIMPNLWBZ4LObYazGRBagENUI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/B/eBynDVTNGm0NF4kBO9QA/whatsapp-image-2026-12-18-at-11.46.11.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/27/nacional-am-mantem-apenas-tres-dos-10-jogadores-que-mais-atuaram-em-2026-para-a-temporada-2027-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:21:16Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "0771a60e3448b73c",
-   "title": "Atlético-AC e Galvez empatam em amistoso de pré-temporada no Florestinha",
-   "summary": "Atlético-AC e Galvez empataram por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada. O atacante Adeilson abriu o placar para o Galo Carijó e o meia-atacante Marcelinho Jr. deixou tudo igual. Atlético-AC x Galvez -…",
-   "image": "https://s2-ge.glbimg.com/l5CnZQoqj57HJzg1Y2icTWI-WVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/Q/VavgbPTkStUuA883X2pg/fut-835-de-1664-.jpg.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/27/atletico-ac-e-galvez-empataram-em-amistoso-de-pre-temporada-no-florestinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:03:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-ac",
-    "galvez"
-   ],
-   "club_labels": {
-    "atletico-ac": "Atletico-AC",
-    "galvez": "Galvez"
-   }
-  },
-  {
-   "id": "73f4ee16861c33cc",
-   "title": "Times do TO enfrentam equipes de MT pela 1ª vez na Copa do Brasil; veja retrospecto em outros torneios",
-   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 Os confrontos de União e Gurupi pela primeira fase da Copa do Brasil de 2027 reservam uma curiosidade inédita para o futebol do Tocantins. Em 71 partidas disputadas ao longo da história do torneio…",
-   "image": "https://s2-ge.glbimg.com/18gDD5XFVFJ9_4hwRDD2mEjxbzA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/v/a/Ap4fH5RiAj72tGSgFknw/whatsapp-image-2024-06-08-at-18.13.16.jpeg",
-   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2026/12/27/times-do-to-enfrentam-equipes-de-mt-pela-1a-vez-na-copa-do-brasil-veja-retrospecto-em-outros-torneios.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T18:59:38Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "29d4c49146bc046a",
-   "title": "São Paulo acerta com Rafael Guanaes como novo treinador a partir de 2027",
-   "summary": "Rafael Guanaes vai assumir o cargo a partir de 1º de janeiro de 2027, após a saída de Dorival Júnior",
-   "image": "https://images.metroimg.com/2026/12/rafael-guanaes-scaled.jpg",
-   "link": "https://www.metropoles.com/esportes/sao-paulo-acerta-com-rafael-guanaes-como-novo-treinador-a-partir-de-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-27T18:53:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "8fde502e7c5f2e26",
-   "title": "De volta ao Paysandu, Alex Silva cita amadurecimento e avisa sobre estreia: \"Pronto desde que nasci\"",
-   "summary": "Após três dias de folga, Paysandu se reapresenta neste sábado (26) na Curuzu Após a pausa para os atletas aproveitarem o Natal em família, o Paysandu retornou os treinamentos visando o inicio do Campeonato Paraense. Em nova passagem pelo clube bicolor, o…",
-   "image": "https://s2-ge.glbimg.com/Z7JYQLbbD82UhDZGa_0S53GtG58=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/6/TemSIfT6iaNIghRr0OVQ/55699895345-f1bd849124-k.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/27/de-volta-ao-paysandu-alex-silva-cita-amadurecimento-e-avisa-sobre-estreia-pronto-desde-que-nasci.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T18:40:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "paysandu"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu"
-   }
-  },
-  {
-   "id": "184a390f45ef2bc5",
-   "title": "Atleta brasileira presa na Rússia volta ao Brasil depois de acordo que extraditou cidadão russo",
-   "summary": "Prisão de Lelê Villar: familiares e amigos se mobilizaram no Espírito Santo A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27). A atleta, presa na Rússia desde julho de 2025, chegou a Brasília acompanhada…",
-   "image": "https://s2-ge.glbimg.com/lwUNcOF1Y0OJPvfkuRKViCr473A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/M/2hmanASlGwPsH2ZAWb1Q/sh17148.jpg",
-   "link": "https://ge.globo.com/eventos/futebol-de-areia/noticia/2026/12/27/atleta-brasileira-presa-na-russia-volta-ao-brasil-depois-de-acordo-que-extraditou-cidadao-russo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T18:35:42Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "94ba7a3a63b739f4",
-   "title": "Torcida do Fluminense escolhe permanência de Martinelli como melhor \"presente de Natal\" para 2027",
-   "summary": "Fluminense prioriza permanência de Martinelli em meio a interesse do Palmeiras Se fosse possível escolher um presente de Natal, a torcida do Fluminense já tem seu preferido: a permanência de Martinelli. O volante tricolor é um dos principais ativos do clube e…",
-   "image": "https://s2-ge.glbimg.com/NdR0FZ1d390kCO9UCzwRqP0_Siw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/G/r/DrY5B9QcACpEH9FzAAXA/54970083239-ff2f2cf2d6-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/torcida-do-fluminense-escolhe-permanencia-de-martinelli-como-melhor-presente-de-natal-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T17:56:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "fluminense"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "2bb085e5ef96430b",
-   "title": "Marroquim comenta mudança de perfil nas novas contratações do CRB: \"Tem que se reinventar\"",
-   "summary": "Em reformulação, CRB perde mais da metade dos titulares da Série B A remontagem do elenco do CRB para 2027 divide a opinião dos torcedores regatianos Com a saída de destaques da temporada 2026, o clube foi ao mercado e apostou em reforços com menor expressão…",
-   "image": "https://s2-ge.glbimg.com/Y7nikQ_yuSpd2rhxNHwSGHkWFbQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/A/oGVFUKQP61Yd97pxX2wQ/55728793511-2d7bd82e3c-k.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/27/marroquim-comenta-mudanca-de-perfil-nas-novas-contratacoes-do-crb-tem-que-se-reinventar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T17:52:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "1e02ad41ac0d7678",
-   "title": "Athletico acerta empréstimo do meia Alejandro García ao Ceará",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico acertou o empréstimo do meio-campista Alejandro García ao Ceará. O colombiano será cedido ao clube cearense até o final da próxima temporada. Ceará realiza treino aberto e…",
-   "image": "https://s2-ge.glbimg.com/NATMalgOG1_P275LDDmvnFXQI1U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/k/xF59CrTo2ph8L6jmA4RQ/alejandrociaxcap-1600-scaled.jpg",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/27/athletico-acerta-emprestimo-do-meia-alejandro-garcia-ao-ceara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T17:49:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr",
-    "ceara"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "ceara": "Ceará"
    }
   },
   {

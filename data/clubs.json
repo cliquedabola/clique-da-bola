@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 144,
+ "count": 145,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -519,6 +519,14 @@
     "flu"
    ],
    "source": "cadastro"
+  },
+  "fluminense-pi": {
+   "name": "Fluminense-PI",
+   "aliases": [
+    "fluminense pi"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-28"
   },
   "fortaleza": {
    "name": "Fortaleza",
