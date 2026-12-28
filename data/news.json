@@ -1,9 +1,56 @@
 {
- "generated_at": "2026-12-28T22:37:15.049033Z",
+ "generated_at": "2026-12-28T22:43:05.826920Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9cfafe0038c7b246",
+   "title": "De volta à Série A, Juventude anuncia contratação de Edenílson, ex-Botafogo",
+   "summary": "O clube do interior do Rio Grande do Sul subiu para a elite do Brasileirão após terminar na vice-liderança da Série B em 2026",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-31-1.jpg",
+   "link": "https://www.metropoles.com/esportes/de-volta-a-serie-a-juventude-anuncia-contratacao-de-edenilson-ex-botafogo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T22:34:44Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "botafogo",
+    "juventude"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "5d0ea3c6f1d73e34",
+   "title": "Atlético-GO fecha com o zagueiro Gustavo Marins, revelado pelo Grêmio",
+   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Atlético-GO fechou nesta segunda-feira a contratação do zagueiro Gustavo Marins. O jogador tem 24 anos e foi revelado nas categorias de base do Grêmio. Nos últimos anos, porém, Gustavo…",
+   "image": "https://s2-ge.glbimg.com/_VE8BbQk4Dl1MuBpxv8qSaiCtdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/o/eBGCKIQzArauM5aagCGg/gm.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/28/atletico-go-fecha-com-o-zagueiro-gustavo-marins-revelado-pelo-gremio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:33:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "atletico-go",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "atletico-go": "Atlético-GO",
+    "central": "Central"
+   }
+  },
   {
    "id": "8e67f297d776fe76",
    "title": "Cleiton Marcelino espera construir história vencedora na era SAF da Desportiva Ferroviária",
@@ -28,7 +75,7 @@
    "id": "6ca54e8f4257ef45",
    "title": "Mini Ronaldinho Gaúcho? Garoto chama atenção pela semelhança e viraliza após seletiva do América-RN",
    "summary": "Semelhança com Ronaldinho Gaúcho faz garoto viralizar após avaliação no América-RN A semelhança física com um dos maiores nomes da história do futebol mundial chamou a atenção nas redes sociais. O garoto Enzo Kaleb, de 11 anos, participou recentemente de uma…",
-   "image": "https://s2-ge.glbimg.com/10u93CuRpuAmnwLva-mgYcuhjh0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/L/qn3rA6TbKxKrkbGXS6CQ/colagem-1798496124381.jpg",
+   "image": "https://s2-ge.glbimg.com/HlvWM8Tomnb74Rd5Vb9WZ3Aut7A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/k/ExMK6ST4u7hA9ihcvL1w/kaleb.jpg",
    "link": "https://ge.globo.com/rn/blogs/augustox/post/2026/12/28/mini-ronaldinho-gaucho-garoto-chama-atencao-pela-semelhanca-e-viraliza-apos-seletiva-do-america-rn.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -189,7 +236,7 @@
   {
    "id": "376588e8614c1ed8",
    "title": "CSA divulga elenco com 20 jogadores para a disputa da Copa São Paulo",
-   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados para a disputa da principal competição de base do futebol brasileiro, que começa em…",
+   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados pelo técnico Carlos Ricelli para a disputa da principal competição de base do futebol…",
    "image": "https://s2-ge.glbimg.com/rU5cKXnWlVC5MQoJNnA7JJSFwoM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/O/0VvDntSGGjcZPhvG6klA/whatsapp-image-2026-11-11-at-17.15.40.jpeg",
    "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/28/csa-divulga-elenco-com-20-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2876,48 +2923,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "76d5fc4a23f9234f",
-   "title": "Fora dos planos, Dudu e Scarpa não se reapresentam no Atlético-MG",
-   "summary": "Galo iniciou os trabalhos visando a próxima temporada nesta segunda-feira (28)",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/atletico-mg-vence-cruzeiro-copa-do-brasil-4-e1788318371972.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/fora-dos-planos-dudu-e-scarpa-nao-se-reapresentam-no-atletico-mg/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T14:26:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "18b2f3667ba72f40",
-   "title": "Criciúma encaminha permanência do volante Ronald para 2027",
-   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Ronald seguirá no Criciúma para a temporada de 2027. Ele pertence ao Vitória e as equipes encaminharam um novo empréstimo, que servirá também como pagamento de uma parte do valor da dívida do clube baiano…",
-   "image": "https://s2-ge.glbimg.com/_6JW-Jcmy_I1O44Ic27na_gGa3I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/3/PmqxlyQCCtYxMxo8aCfQ/whatsapp-image-2026-07-06-at-11.09.50.jpeg",
-   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-encaminha-permanencia-do-volante-ronald-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:19:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "criciuma",
-    "avai"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "criciuma": "Criciúma",
-    "avai": "Avaí"
    }
   },
   {
