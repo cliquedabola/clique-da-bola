@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-28T14:02:15.622713Z",
+ "generated_at": "2026-12-28T14:07:15.190453Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bee96e651df84b5b",
+   "title": "Ídolos do Corinthians analisam saída de Yuri Alberto e dizem por que fariam diferente: \"Amor pela instituição\"",
+   "summary": "Marcelinho Carioca avalia saída de Yuri Alberto do Corinthians \"Eu ficaria no Coringão\" Ídolos do Corinthians comentaram a difícil situação financeira do clube, que levou às saídas de Yuri Alberto e André. Os ex-jogadores disseram que o centroavante está no…",
+   "image": "https://s2-ge.glbimg.com/C49jJBZobm_PiPsadmBvq-nO6-A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/t/LRECfdRs2jfvNUFd8BcA/rib8567.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/idolos-do-corinthians-analisam-saida-de-yuri-alberto-e-dizem-por-que-fariam-diferente-amor-pela-instituicao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "38461b7bb5f590c4",
+   "title": "Lescano carioca: do nascimento da filha à proximidade com Vasco, férias de meia viralizam",
+   "summary": "Lescano, do Vasco, distribui cestas básicas em comunidade Lescano só é jogador do Vasco há três meses, mas a impressão é que o Rio de Janeiro já é sua casa. O meio-campista passa as férias na Cidade Maravilhosa, participou de ações, comemorou o feriado ao…",
+   "image": "https://s2-ge.glbimg.com/HP9VAZfMTWWkvqslBVbiAH6zm3s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/L/mZIv4YSd66mUkDVmYsyg/saveclip.app-977330095-18665154778008605-360958890255359331-n.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/lescano-carioca-do-nascimento-da-filha-a-proximidade-com-vasco-ferias-de-meia-viralizam.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "bdde1186f95816e9",
+   "title": "Copinha: Ferroviária prevê “experiência formativa” ao jogar longe de Araraquara",
+   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 + Confia O gerente das categorias de base da Ferroviária, Murilo Morbi, afirmou que o fato de o time jogar a Copinha de 2027 longe de Araraquara (SP) faz parte de uma…",
+   "image": "https://s2-ge.glbimg.com/kqHkJEdnpKAYC2M-kesPux3d00A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/X/zoWDYNTBAPmoTnBe3rkA/55664261433-96ff7d5e01-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/28/copinha-ferroviaria-preve-experiencia-formativa-ao-jogar-longe-de-araraquara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:59:44Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "b8cae9b071d3dc67",
    "title": "Bandeirante-SP anuncia mais quatro nomes para a Série A3",
@@ -46,8 +106,8 @@
   },
   {
    "id": "f1be0d727b8e5543",
-   "title": "Botafogo encaminha a contratação de Gastón Benedetti, lateral do Estudiantes",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam apenas detalhes e a assinatura para anunciar o reforço. O jogador…",
+   "title": "Botafogo encaminha a contratação de Benedetti, lateral do Estudiantes",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam detalhes para a assinatura e o anúncio do reforço. O jogador chegará…",
    "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-encaminha-a-contratacao-de-gaston-benedetti-lateral-do-estudiantes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2832,68 +2892,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "4dd9d246eb9c6a97",
-   "title": "Serra Branca anuncia a contratação do atacante Emanuel Esquerdinha",
-   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca anunciou a contratação do atacante Emanuel Esquerdinha para a temporada 2027. Aos 21 anos, o jogador chega ao Carcará como reforço para o setor ofensivo na próxima temporada. + CLIQUE…",
-   "image": "https://s2-ge.glbimg.com/t4C-Vpp3ZWwnEAuLvjA3TGYQKcw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/B/Z/W9BihxSjedFqNrd6BYCg/emanuel-04.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/27/serra-branca-anuncia-a-contratacao-do-atacante-emanuel-esquerdinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T15:56:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "serra-branca"
-   ],
-   "club_labels": {
-    "serra-branca": "Serra Branca"
-   }
-  },
-  {
-   "id": "208bf8385932f13d",
-   "title": "Sylvinho revela negociação para retornar ao Corinthians em 2026: “Tive conversa”",
-   "summary": "Treinador comandou o Corinthians em 43 partidas e está sem equipe desde que deixou a seleção da Albânia, que não conseguiu a classificação para a Copa do Mundo de 2026",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/AAG20261129009-e1796159079357.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/sylvinho-revela-negociacao-para-retornar-ao-corinthians-em-2026-tive-conversa/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-27T15:56:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dd3e141a5c5246fc",
-   "title": "Moto Club e Luminense empatam sem gols em jogo-treino de pré-temporada",
-   "summary": "Reforço do Moto Club, Bernardo fala ao Bom Dia Mirante sobre a temporada O Moto Club realizou seu segundo jogo-treino da pré-temporada e empatou em 0 a 0 com o Luminense. O confronto foi disputado no CT Pereira dos Santos, em São José de Ribamar, e contou com…",
-   "image": "https://s2-ge.glbimg.com/oqSbcA-bVKyhJy8gw84aNPYMWDg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/9/sxSlWBS8C9FatyAbCIHA/em-amistoso-realizado-no-ct-pereira-dos-santos-o-papao-empatou-em-0-a-0-com-a-equipe-do-luminen.png",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/27/moto-club-e-luminense-empatam-sem-gols-em-jogo-treino-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T15:45:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "moto-club",
-    "luminense"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "moto-club": "Moto Club",
-    "luminense": "Luminense"
    }
   },
   {
