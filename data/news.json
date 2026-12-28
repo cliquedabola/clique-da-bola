@@ -1,13 +1,36 @@
 {
- "generated_at": "2026-12-28T18:57:13.833206Z",
+ "generated_at": "2026-12-28T19:02:18.615162Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:55:07Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "america-sp"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "america-sp": "America-SP"
+   },
+   "og_tried_at": "2026-12-28T19:02:18.615162Z"
+  },
+  {
    "id": "c61d87939cba3dff",
-   "title": "Gustavo Scarpa explica por que não se apresentou ao Atlético-MG e conta bastidores",
-   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa Fora dos planos do Atlético-MG, o atacante Dudu e o meia Gustavo Scarpa não se reapresentaram para pré-temporada no clube. Parte principal do elenco iniciou os trabalhos na Cidade do…",
+   "title": "Gustavo Scarpa explica por que não se apresentou ao Atlético-MG e desabafa",
+   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentando ao Atlético-MG para a pré-temporada. O jogador disse que foi pego de surpresa com um comunicado do clube dois dias antes da data que…",
    "image": "https://s2-ge.glbimg.com/Lds2ze4OC4xD7GM0OjZ7IDbR80g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/6/OKUvDUQkuCBXvBfjdf4A/55396148290-981c5517bb-k.jpg",
    "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2895,29 +2918,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "dcdb2b0943d9f3ce",
-   "title": "Retrospectiva 2026: Fluminense bate na trave no Carioca e na Libertadores e fecha mais um ano sem títulos",
-   "summary": "Riquelmy destaca sonho de atuar pelo profissional do Fluminense c O Fluminense viveu uma temporada marcada por altos e baixos. Entre frustrações esportivas, mais um ano sem títulos, a mudança no comando técnico e a esperança para a próxima temporada, o que…",
-   "image": "https://s2-ge.glbimg.com/yhARAk33AbTBtXZRmwMMxGPKvAo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/q/PMAHC3RM6M232TsRDH5w/60.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/retrospectiva-2026-fluminense-bate-na-trave-no-carioca-e-na-libertadores-e-fecha-mais-um-ano-sem-titulos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:00Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores",
-    "estaduais"
-   ],
-   "clubs": [
-    "fluminense",
-    "altos"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "altos": "Altos"
    }
   },
   {
