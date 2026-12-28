@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-28T17:17:15.982435Z",
+ "generated_at": "2026-12-28T17:22:16.850065Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "150249d0f42c8b91",
+   "title": "Tanabi anuncia dupla de zagueiros para a Série A4",
+   "summary": "O Tanabi anunciou mais dois zagueiros para a Série A4 do Campeonato Paulista de 2027. Alisson Verissimo e Léo Lima são as novidades na defesa no time principal do Índio. Alisson, de 21 anos, atuou nas bases do Água Santa e José Bonifácio antes de chegar ao…",
+   "image": "https://s2-ge.glbimg.com/4BpplelE2zAxXp5Hx-nZYSkSsCI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/X/QPI8gyQUywkHwh3nMMAA/snapinsta-1798477570759-1-1-.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/tanabi/noticia/2026/12/28/tanabi-anuncia-dupla-de-zagueiros-para-a-serie-a4.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:18:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "tanabi"
+   ],
+   "club_labels": {
+    "tanabi": "Tanabi"
+   }
+  },
+  {
+   "id": "ca41c1ff30a0de6b",
+   "title": "Botafogo está próximo de acertar a contratação de Gastón Benedetti",
+   "summary": "O Glorioso encaminhou a contratação de Gastón Benedetti, lateral-esquerdo do Estudiantes, para reforçar o elenco na temporada 2027",
+   "image": "https://images.metroimg.com/2026/12/gaston-benedetti-botafogo.jpg",
+   "link": "https://www.metropoles.com/esportes/botafogo-esta-proximo-de-acertar-a-contratacao-de-gaston-benedetti",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T17:17:08Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "369ee30f8f54c867",
    "title": "Supercopa Rei: veja como comprar ingressos para Palmeiras x Flamengo",
@@ -2869,44 +2907,6 @@
     "santos": "Santos",
     "cruzeiro": "Cruzeiro",
     "central": "Central"
-   }
-  },
-  {
-   "id": "e022cd1211844768",
-   "title": "IAPE vence Olímpia/Araioses nos pênaltis e conquista título inédito da Supercopa dos Campeões",
-   "summary": "O IAPE é o primeiro campeão da Supercopa dos Campeões. O Canário da Ilha conquistou o título ao vencer o Olímpia/Araioses por 3 a 1 nos pênaltis, após empate por 2 a 2 no tempo normal. A decisão, que reuniu os campeões das Séries A e B do Campeonato…",
-   "image": "https://s2-ge.glbimg.com/fo3bU-HNxFwsgWtT3_mA3U5Xpa0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/u/3zIGU0QPuSOBcKRaLk8w/whatsapp-image-2026-12-27-at-19.35.43.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/27/iape-vence-olimpiaaraioses-nos-penaltis-e-conquista-titulo-inedito-da-supercopa-dos-campeoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:39:17Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "iape"
-   ],
-   "club_labels": {
-    "iape": "Iape"
-   }
-  },
-  {
-   "id": "2177fb4db73d0923",
-   "title": "Bernard lamenta temporada ruim e faz pedido: \"Que 2027 seja o ano do Galo\"",
-   "summary": "Cria do Atlético-MG, Bernard enalteceu desempenho individual, com 11 gols marcados, mas lamentou fracassos nas copas",
-   "image": "https://images.metroimg.com/2026/08/bernard-atletico-mg.jpg",
-   "link": "https://www.metropoles.com/esportes/bernard-lamenta-temporada-ruim-e-faz-desejo-que-2027-seja-o-ano-do-galo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-27T22:29:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
