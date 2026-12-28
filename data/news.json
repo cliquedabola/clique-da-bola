@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-28T20:17:14.116169Z",
+ "generated_at": "2026-12-28T20:22:15.668509Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f9fc0e13ea628c93",
+   "title": "Sul-Mato-Grossense 2027: Operário-MS x Naviraiense é antecipado e muda jogo de abertura",
+   "summary": "Globo Esporte MS - edição de sábado, 19/12/2026 - Bloco 1 O jogo entre Operário-MS e Naviraiense será o de abertura do Campeonato Sul-Mato-Grossense 2027. A partida é válida pela segunda rodada da competição e foi remarcada para o dia 10 de janeiro (domingo)…",
+   "image": "https://s2-ge.glbimg.com/YgdkLQBGI1xEEJ3bPOVwB8yp0o0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/I/DHhiwCSXWjBBRKvQKpVA/moreninhas-2.jpg",
+   "link": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2026/12/28/sul-mato-grossense-2027-operario-ms-x-naviraiense-e-antecipado-e-muda-jogo-de-abertura.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:16:47Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "046fdd9e5c140e32",
    "title": "Raphael Borges destaca organização e projeta futebol de alto nível no Paysandu",
@@ -2914,28 +2930,6 @@
    ],
    "club_labels": {
     "linhares": "Linhares"
-   }
-  },
-  {
-   "id": "1b9dd4960ce3cf24",
-   "title": "Elenco, investimento, base e mais: veja desafios do novo diretor de futebol do Bahia",
-   "summary": "Bahia encaminha contratação de Wagner Leonardo, ex-Vitória: \"Vai escutar muito\" Andreu Freixes foi anunciado no último domingo como o novo diretor de futebol do Bahia. O espanhol já trabalhava no Grupo City e conhece bem as metodologias do conglemerado…",
-   "image": "https://s2-ge.glbimg.com/EcJQPPPV0YqHkImUOLcHwlyQROI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/l/flu85yT8As343i2AvpdQ/gemini-generated-image-2122dd3b116fc142-696x522.jpeg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/28/elenco-investimento-base-e-mais-veja-desafios-do-novo-diretor-de-futebol-do-bahia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T09:51:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
    }
   },
   {
