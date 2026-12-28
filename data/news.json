@@ -1,9 +1,74 @@
 {
- "generated_at": "2026-12-28T20:42:14.851223Z",
+ "generated_at": "2026-12-28T20:47:14.707761Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "91b3de1e41d7b8cd",
+   "title": "Wescley Gonçalves planeja montagem de elenco assertiva para o Atlético Santa Rita",
+   "summary": "Cruzeiro-PB vence o Atlético Santa Rita e conquista a 2ª divisão do Paraibano Anunciado no último domingo (27), o técnico Wescley Gonçalves já trabalha no planejamento do Atlético Santa Rita para a disputa do Campeonato Paraibano 2027. Com início marcado para…",
+   "image": "https://s2-ge.glbimg.com/78ymNq0LB4g__W9Kx1BQZoSxKK4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/K/e80wUxRTqbzkBGYMWn7Q/whatsapp-image-2026-12-27-at-11.05.00.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/28/wescley-goncalves-planeja-montagem-de-elenco-assertiva-para-o-atletico-santa-rita.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:39:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "atletico-santa-rita",
+    "cruzeiro-pb"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "atletico-santa-rita": "Atletico Santa Rita",
+    "cruzeiro-pb": "Cruzeiro-PB"
+   }
+  },
+  {
+   "id": "1079b84dc6eccdf6",
+   "title": "Flamengo-PI anuncia o lateral-direito Matheus Miranda, ex-Salgueiro, para o Piauiense",
+   "summary": "Flamengo-PI goleia por 5 a 0 em primeiro jogo-treino sob avaliação de Tonet O Flamengo-PI anunciou a contratação do lateral-direito Matheus Miranda, de 22 anos, para a disputa do Campeonato Piauiense de 2027. O defensor chega ao Leão do Pirajá após acumular…",
+   "image": "https://s2-ge.glbimg.com/3oJMroiZPfHMYJpTJbwWiYaSwWc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/M/bUnu2gTPC3amEmA14PPA/novo-projeto.jpg",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/flamengo-pi-anuncia-o-lateral-direito-matheus-miranda-ex-salgueiro-para-o-piauiense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:38:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI"
+   }
+  },
+  {
+   "id": "7f6763c24b538c36",
+   "title": "Zagueiro é a oitava contratação anunciada pelo Guarani para 2027",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani abriu a semana com o anúncio de mais uma contratação para 2027. Trata-se do zagueiro Gustavo Fagundes, de 25 anos e que defendeu o Itabaiana nas duas últimas…",
+   "image": "https://s2-ge.glbimg.com/9N1BMqtQFLGck1v_QwnVXUXTxaI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/B/2SNPuxTUSnuPqDEnKSBQ/whatsapp-image-2026-12-28-at-17.28.12-1-.jpeg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/28/zagueiro-e-a-oitava-contratacao-anunciada-pelo-guarani-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:37:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani",
+    "itabaiana"
+   ],
+   "club_labels": {
+    "guarani": "Guarani",
+    "itabaiana": "Itabaiana"
+   }
+  },
   {
    "id": "2355b8051a92fc5e",
    "title": "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG",
@@ -2871,62 +2936,6 @@
    ],
    "club_labels": {
     "araguaina": "Araguaina"
-   }
-  },
-  {
-   "id": "1578b482961dab5b",
-   "title": "Inter revela procura de clubes por Alan Patrick e reconhece salário acima do orçamento",
-   "summary": "Central do Mercado: confira as novidades do Inter para 2027 O futuro de Alan Patrick no Inter segue indefinido. O salário do camisa 10 está acima da realidade financeira do clube para 2027 e precisa ser readequado. Em entrevista à Rádio Gaúcha, o executivo de…",
-   "image": "https://s2-ge.glbimg.com/QZzmUqqepe2u0OOTCLGRTIPLVHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/l/ZLh7P1Q42oGP4RzcNsgQ/agif2612022319374.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-revela-procura-de-clubes-por-alan-patrick-e-reconhece-salario-acima-do-orcamento.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T12:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional",
-    "central"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "6288e8a445860294",
-   "title": "Corinthians encaminha venda do meio-campista André ao Napoli; saiba valores",
-   "summary": "Jogador de 20 anos chegou a acionar o clube na Justiça e fez acordo para ser negociado por um valor menor do que o pedido pelo Timão meses atrás",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1249649646-e1696962848617.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-encaminha-venda-do-meio-campista-andre-ao-napoli-saiba-valores/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T11:36:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "28fa3d7f35014966",
-   "title": "Esporte de Patos e Nacional ficam no empate em amistoso quente no José Cavalcanti",
-   "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 De olho no Campeonato Paraibano 2027, Nacional de Patos e Esporte de Patos disputaram um amistoso nesse domingo (27), no Estádio José Cavalcanti. A partida, que foi marcada por confusão ainda na…",
-   "image": "https://s2-ge.glbimg.com/dDBqr27BhDO_1vX1mofWMUuHQtY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/C/1sV5aYSXW2QvZo7A5uJw/nacional-e-esporte-de-patos-ficaram-no-0-a-0-em-amistoso.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/28/esporte-de-patos-e-nacional-ficam-no-empate-em-amistoso-quente-no-jose-cavalcanti.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T11:15:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nacional-de-patos"
-   ],
-   "club_labels": {
-    "nacional-de-patos": "Nacional de Patos"
    }
   },
   {
