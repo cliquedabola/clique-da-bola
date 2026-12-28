@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T20:52:14.260875Z",
+ "generated_at": "2026-12-28T20:57:12.838881Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "503598a9cfca8457",
+   "title": "De volta! Amazonas regulariza goleiro espanhol de 2,07m para 2027",
+   "summary": "Lana é a solução do Amazonas para o Barezão O Amazonas segue investindo em jogadores estrangeiros para reforçar o elenco na temporada 2027. A novidade da vez é o goleiro Abdourahamane Mendy Ndiaye, de 24 anos, que chega ao clube após passagem pelo futebol…",
+   "image": "https://s2-ge.glbimg.com/rNbf_JZXCOOw0Ifj0QgdBId5JRQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/5/0YQwsxRiqV1BAZuxRTPA/gemini-generated-image-6a8d994b1f5b24b8.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/28/de-volta-amazonas-regulariza-goleiro-espanhol-de-207m-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T20:53:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "amazonas"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
+  },
   {
    "id": "4a031668a3e1e148",
    "title": "Técnico do River revela que jogadores do Botafogo estão na mira do clube",
@@ -2914,24 +2932,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "06a8b3acf761ec47",
-   "title": "Léo Ortiz, do Flamengo, revela contato com Joaquín Papa: \"Vem para agregar\"",
-   "summary": "Joaquín Papa comandará o Flamengo na temporada de 2027. Treinador uruguaio realizou primeiros contatos com o elenco rubro-negro",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-24.png",
-   "link": "https://www.metropoles.com/esportes/leo-ortiz-do-flamengo-revela-contato-com-joaquin-papa-vem-para-agregar",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T12:26:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
