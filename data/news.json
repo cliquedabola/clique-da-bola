@@ -1,9 +1,85 @@
 {
- "generated_at": "2026-12-28T22:27:27.344485Z",
+ "generated_at": "2026-12-28T22:32:25.086772Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6ca54e8f4257ef45",
+   "title": "Mini Ronaldinho Gaúcho? Garoto chama atenção pela semelhança e viraliza após seletiva do América-RN",
+   "summary": "Semelhança com Ronaldinho Gaúcho faz garoto viralizar após avaliação no América-RN A semelhança física com um dos maiores nomes da história do futebol mundial chamou a atenção nas redes sociais. O garoto Enzo Kaleb, de 11 anos, participou recentemente de uma…",
+   "image": "https://s2-ge.glbimg.com/10u93CuRpuAmnwLva-mgYcuhjh0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/L/qn3rA6TbKxKrkbGXS6CQ/colagem-1798496124381.jpg",
+   "link": "https://ge.globo.com/rn/blogs/augustox/post/2026/12/28/mini-ronaldinho-gaucho-garoto-chama-atencao-pela-semelhanca-e-viraliza-apos-seletiva-do-america-rn.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:27:24Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "america-rn"
+   ],
+   "club_labels": {
+    "america-rn": "América-RN"
+   }
+  },
+  {
+   "id": "d84c428ec1b136f0",
+   "title": "Naviraiense anuncia comissão técnica para temporada de 2027; veja os nomes",
+   "summary": "Dourados e Naviraiense disputam título da Copa MS, domingo O Naviraiense anunciou a comissão técnica para a temporada de 2027. O clube terá pela frente a primeira fase da Copa do Brasil, na próxima semana contra o São Joseense, e o Campeonato…",
+   "image": "https://s2-ge.glbimg.com/cEttRYkJnNh_MPPIk1M2XOoCCe8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/L/PQpMdrTFWDkHjQePFRQg/naviraiense.png",
+   "link": "https://ge.globo.com/ms/futebol/times/naviraiense/noticia/2026/12/28/naviraiense-anuncia-comissao-tecnica-para-temporada-de-2027-veja-os-nomes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:26:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "naviraiense"
+   ],
+   "club_labels": {
+    "naviraiense": "Naviraiense"
+   }
+  },
+  {
+   "id": "6fa9610702b74885",
+   "title": "Eduardo Baptista busca feito inédito entre técnicos do Remo neste século",
+   "summary": "Remo apresenta de forma oficial o técnico Eduardo Baptista Anunciado no dia 9 de dezembro, o técnico Eduardo Baptista iniciou presencialmente os trabalhos no Remo no último domingo, em Castanhal. De volta ao Leão Azul após uma passagem meteórica em 2021, ele…",
+   "image": "https://s2-ge.glbimg.com/C47RHPMbJK1z8yNIBvDftivIdXE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/g83uJ2QSS9pKCCHCNB8A/55729737400-ed52e9c9ab-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/28/eduardo-baptista-busca-feito-inedito-entre-tecnicos-do-remo-neste-seculo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:26:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo",
+    "castanhal"
+   ],
+   "club_labels": {
+    "remo": "Remo",
+    "castanhal": "Castanhal"
+   }
+  },
+  {
+   "id": "6895bfcb60696512",
+   "title": "Gabriel Amaral é o favorito para assumir o comando do sub-17 do Corinthians",
+   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli Gabriel Amaral é o favorito para substituir Guilherme Nascimento no comando do sub-17 do Corinthians em 2027. + Siga o canal ge Corinthians no WhatsApp Gabriel foi auxiliar…",
+   "image": "https://s2-ge.glbimg.com/gBz1ooI1n9pMmlZ0yG2QxtWw9K8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/F/GHmgUzSMaphifB4h6Vew/whatsapp-image-2026-12-28-at-19.10.16.jpeg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/gabriel-amaral-e-o-favorito-para-assumir-o-comando-do-sub-17-do-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:24:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "e85949a8f3028a89",
    "title": "Elenco da Ponte fica sem treinar em protesto por falta de pagamentos",
@@ -94,7 +170,7 @@
    "id": "376588e8614c1ed8",
    "title": "CSA divulga elenco com 20 jogadores para a disputa da Copa São Paulo",
    "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados para a disputa da principal competição de base do futebol brasileiro, que começa em…",
-   "image": "",
+   "image": "https://s2-ge.glbimg.com/rU5cKXnWlVC5MQoJNnA7JJSFwoM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/O/0VvDntSGGjcZPhvG6klA/whatsapp-image-2026-11-11-at-17.15.40.jpeg",
    "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/28/csa-divulga-elenco-com-20-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -110,8 +186,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "csa": "CSA"
-   },
-   "og_tried_at": "2026-12-28T22:07:15.756272Z"
+   }
   },
   {
    "id": "4c89dcd2a2372df6",
@@ -136,7 +211,7 @@
    "id": "29cf65f8c6211309",
    "title": "Fluminense assina contrato com novo patrocinador para o uniforme",
    "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense acertou, nos últimos dias, com um novo patrocinador. Será o Grupo Gazin, que volta a patrocinar o time carioca após quatro anos e estampará a parte superior das costas da camisa, além de…",
-   "image": "https://s2-ge.glbimg.com/8K_ohaId9zpb45Ss2ViL8tJh9T8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/f/9vBJ6WTKeJBek0BhADLA/50-11-.jpg",
+   "image": "https://s2-ge.glbimg.com/v9HefjVU12EsRYcKnXAF20r4SEk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/Q/l6rydiSfayHYAiwvO1ug/whatsapp-image-2026-12-28-at-19.22.02.jpeg",
    "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-assina-contrato-com-novo-patrocinador-para-o-uniforme.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -731,8 +806,12 @@
    "categories": [
     "estaduais"
    ],
-   "clubs": [],
-   "club_labels": {}
+   "clubs": [
+    "naviraiense"
+   ],
+   "club_labels": {
+    "naviraiense": "Naviraiense"
+   }
   },
   {
    "id": "046fdd9e5c140e32",
@@ -2837,88 +2916,6 @@
    ],
    "club_labels": {
     "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "5ee04119a680f8f2",
-   "title": "Rio Branco é campeão do Torneio Feminino 5x5 em alusão ao aniversário de 36 anos da Feab",
-   "summary": "O Rio Branco venceu o Winx por 25 a 18, nesse sábado (26), na quadra do bairro Cidade Nova, em Rio Branco (AC), e conquistou o título do Torneio Feminino 5x5 em comemoração ao aniversário de 36 anos de fundação da Federação Acreana de Basquete (Feab). Rio…",
-   "image": "https://s2-ge.glbimg.com/R6S4w4-ZUbsmlI72SXGZP_DiVHk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/V/TDibtlTTSVOsl9D3Au4Q/saveclip.app-958842219-18082926338743162-7735472090554121230-n.jpg",
-   "link": "https://ge.globo.com/ac/noticia/2026/12/28/rio-branco-e-campeao-do-torneio-feminino-5x5-em-alusao-aniversario-de-36-anos-da-feab.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:11:19Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:11:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "ce8b640100b0a517",
-   "title": "Grêmio anuncia contratação de João Klauss; veja detalhes",
-   "summary": "Central do Mercado: Grêmio anuncia a contratação de João Klauss O Grêmio oficializou a contratação de João Klauss na manhã desta segunda-feira. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e assina contrato com o Tricolor até o…",
-   "image": "https://s2-ge.glbimg.com/Zlx6LE6FVAtoOGNTwUX0Ns20bQg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/X/Cu8YItQzurz6iiGRx1EQ/068bj000011fppdqas-banner-joao-klauss.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/gremio-anuncia-contratacao-de-joao-klauss-veja-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:09:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
