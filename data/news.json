@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:52:17.710688Z",
+ "generated_at": "2026-12-28T17:57:15.895472Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -42,6 +42,34 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "e38be793746177bd",
+   "title": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo",
+   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás anunciou nesta quarta-feira a contratação do volante Patrick de Paula, ex-Palmeiras e Botafogo. O jogador de 27 anos estava por último no Sport e chega ao Verdão em definitivo. Ele…",
+   "image": "https://s2-ge.glbimg.com/pOU2wJOxjivBKKvPfpMg1wXzU_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/n/xLI6xUQcGor5M0nnU8mQ/21412.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/goias-contrata-patrick-de-paula-ex-palmeiras-e-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:53:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "internacional",
+    "botafogo",
+    "sport",
+    "goias"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "internacional": "Internacional",
+    "botafogo": "Botafogo",
+    "sport": "Sport",
+    "goias": "Goiás"
    }
   },
   {
@@ -274,9 +302,9 @@
   },
   {
    "id": "4dc747063fb6f034",
-   "title": "Tiquinho Soares não terá contrato renovado e encerra passagem o Botafogo",
-   "summary": "O Botafogo decidiu encerrar a segunda passagem de Tiquinho Soares pelo Botafogo ao não renovar o contrato do jogador para a Série B de 2027. + ✅Clique aqui para seguir o canal ge Botafogo no WhatsApp 🗞️ Leia mais notícias do Botafogo 🎧 Ouça o podcast ge…",
-   "image": "https://s2-ge.glbimg.com/hOHEN0GkpZ2kd7Gu_dJOj7CkKXM=/5568x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/v/uTl2CuT2CqtKbRNAHBXg/rib4308.jpg",
+   "title": "Tiquinho Soares não terá contrato renovado e encerra passagem pelo Botafogo",
+   "summary": "Tiquinho Soares não continuará no Botafogo em 2027. Em meio a um processo de reformulação do elenco, o clube informou ao atacante que não irá renovar seu contrato para a próxima temporada, encerrando assim a segunda passagem do jogador pela equipe alvinegra.…",
+   "image": "https://s2-ge.glbimg.com/sx9pPa2eTYnwZFsYeBb-DrKA7zY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/v/uTl2CuT2CqtKbRNAHBXg/rib4308.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tiquinho-soares-nao-tera-contrato-renovado-e-encerra-passagem-o-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -288,8 +316,7 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-28T17:52:17.710688Z"
+   }
   },
   {
    "id": "b9c134f095bc688b",
@@ -2883,28 +2910,6 @@
    ],
    "club_labels": {
     "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "d3a5d4621bdbcb52",
-   "title": "Estrela do Norte confirma jogo contra a Desportiva pelo Troféu Camilo Cola",
-   "summary": "Fábio Brostel, do Estrela do Norte, fala sobre torneio amistoso da pré-temporada 2027 O Estrela do Norte confirmou a realização de mais uma edição do Troféu Camilo Cola. O adversário será a Desportiva Ferroviária, em confronto marcado para quarta-feira, dia…",
-   "image": "https://s2-ge.glbimg.com/eTbHw5dWmUykicEXVs1mYfEbDEQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Q/n/7zphp5ReuQwEYSs7Zn5Q/enfcoficial-1703707805-3267260336675000162-1428938357-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/estrela-do-norte/noticia/2026/12/27/estrela-do-norte-confirma-jogo-contra-a-desportiva-pelo-trofeu-camilo-cola.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T00:06:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "estrela-do-norte",
-    "desportiva-ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "estrela-do-norte": "Estrela do Norte",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria"
    }
   },
   {
