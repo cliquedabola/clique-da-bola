@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T18:22:17.415620Z",
+ "generated_at": "2026-12-28T18:27:13.842713Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e79d5503c43406f6",
+   "title": "Ciel, ex-Fluminense, é reforço do Maracanã para a disputa do Campeonato Cearense",
+   "summary": "Ciel está de casa nova. O goleador foi anunciado como o presente de Natal para a torcida do Maracanã, equipe que disputará a Primeira Divisão do Campeonato Cearense e a Série D do Campeonato Brasileiro. O artilheiro somou 14 gols e duas assistências em 32…",
+   "image": "https://s2-ge.glbimg.com/OEftXB7wnapHiT8UF7DmvI0gkEw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/W/YBExXDQFikhOoBUpyfyg/whatsapp-image-2026-05-11-at-20.27.24.jpeg",
+   "link": "https://ge.globo.com/blogs/meio-de-campo/post/2026/12/28/ciel-ex-fluminense-e-reforco-do-maracana-para-a-disputa-do-campeonato-cearense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:19:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado",
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "bd7ab334f194a8c9",
    "title": "Saiba quem é Sayago e entenda por que o Flamengo decidiu renovar empréstimo",
@@ -276,8 +298,8 @@
   },
   {
    "id": "fdb04066d6c5b629",
-   "title": "Vasco se reapresenta sem Marino e outros 15 jogadores que estão em barca para 2027",
-   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco se reapresentou nesta segunda-feira, no CT Moacyr Barbosa, para o início dos preparativos para a temporada de 2027. O clube carioca não contou com Marino Hinestroza na reapresentação, que está…",
+   "title": "Vasco se reapresenta sem 15 jogadores que estão de saída e aguarda volta de Marino",
+   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco se reapresentou, nesta segunda-feira, no CT Moacyr Barbosa, para o início dos preparativos para a temporada de 2027. Marino Hinestroza, por enfrentar problemas particulares na Colômbia, foi…",
    "image": "https://s2-ge.glbimg.com/YG9YuLrABpS4DveRCCHvq00G4_M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/L/TA68orRPqfrQ3eOyn0EA/2026-10-24t234253z-312108092-up1emao1tvg5n-rtrmadp-3-soccer-brazil-vas-cor.jpg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-se-reapresenta-sem-marino-e-outros-15-jogadores-que-estao-em-barca-para-2027.ghtml",
    "source": "GE (Globo Esporte)",
@@ -461,7 +483,7 @@
   {
    "id": "e38be793746177bd",
    "title": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo",
-   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás anunciou nesta quarta-feira a contratação do volante Patrick de Paula, ex-Palmeiras e Botafogo. O jogador de 27 anos estava por último no Sport e chega ao Verdão em definitivo. Ele…",
+   "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás anunciou nesta segunda-feira a contratação do volante Patrick de Paula, ex-Palmeiras e Botafogo. O jogador de 27 anos estava por último no Sport e chega ao Verdão em definitivo. Ele…",
    "image": "https://s2-ge.glbimg.com/pOU2wJOxjivBKKvPfpMg1wXzU_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/n/xLI6xUQcGor5M0nnU8mQ/21412.jpg",
    "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/goias-contrata-patrick-de-paula-ex-palmeiras-e-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -734,7 +756,7 @@
   {
    "id": "b59d06db10b077a2",
    "title": "Cruzeiro recua sobre venda e alinha novo empréstimo de Gabigol ao Santos",
-   "summary": "\"Permanência de Gabigol no Cruzeiro é praticamente descartada\" - Guilherme Macedo A permanência de Gabriel Barbosa no Santos está mais próxima. Isso porque o Cruzeiro sinalizou de forma positiva para um novo empréstimo do atacante até dezembro de 2027. O…",
+   "summary": "Detalhes da situação de Gabigol. Fica no Santos ou volta pro Cruzeiro? A permanência de Gabriel Barbosa no Santos está mais próxima. Isso porque o Cruzeiro sinalizou de forma positiva para um novo empréstimo do atacante até dezembro de 2027. O vínculo na…",
    "image": "https://s2-ge.glbimg.com/SHESP7ZOwmoktd-xvo9-GRScwOg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/R/fU9JAASvWZaNgloFaTlQ/rib9278.jpg",
    "link": "https://ge.globo.com/mg/futebol/noticia/2026/12/28/cruzeiro-recua-sobre-venda-e-alinha-novo-emprestimo-de-gabigol-ao-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2900,26 +2922,6 @@
    "club_labels": {
     "ferroviaria": "Ferroviária",
     "desportiva-ferroviaria": "Desportiva Ferroviaria"
-   }
-  },
-  {
-   "id": "22beb2838ac4d754",
-   "title": "Loja capixaba de óculos de grau, sol e lentes é a nova patrocinadora do Rio Branco-ES",
-   "summary": "Entrevista coletiva completa com Reinaldo, técnico do Rio Branco-ES O Rio Branco-ES anunciou a Sonótica como nova patrocinadora para a temporada 2027. A empresa capixaba passa a integrar o quadro de parceiros oficiais do clube e terá sua marca estampada no…",
-   "image": "https://s2-ge.glbimg.com/Hoe6JNJFUrsGhrSR8CqMsBnMGzU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/B/rxjh1mTey6Vxv4LHhR8Q/whatsapp-image-2026-12-22-at-12.49.42.jpeg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/28/loja-capixaba-de-oculos-de-grau-sol-e-lentes-e-a-nova-patrocinadora-do-rio-branco-es.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T06:15:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "rio-branco-es": "Rio Branco-ES"
    }
   },
   {
