@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T19:52:16.445615Z",
+ "generated_at": "2026-12-28T19:57:13.911865Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0102f145fbe4600d",
+   "title": "Goleiro Carlos Miguel enaltece conquistas da Copa do Brasil e Libertadores",
+   "summary": "Arqueiro do Palmeiras comentou sobre os títulos do clube na temporada de 2026 depois de vencer o torneio nacional",
+   "image": "https://images.metroimg.com/2026/12/gettyimages-2308070210.jpg",
+   "link": "https://www.metropoles.com/esportes/goleiro-carlos-miguel-enaltece-conquistas-da-copa-do-brasil-e-libertadores",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T19:51:02Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "71a5dd344acf0bd1",
    "title": "Juventude anuncia contratação do volante Edenilson",
@@ -2930,24 +2950,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "eb46f24731f2e844",
-   "title": "“Problema está nos rótulos”, analisa Guto Ferreira sobre técnicos estrangeiros no Brasil",
-   "summary": "Durante entrevista ao CNN Esportes S/A do último domingo (27), técnico do Vila Nova afirmou que \"não está se avaliando o trabalho\", mas sim a nacionalidade",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/problema-esta-nos-rotulos-analisa-guto-ferreira-sobre-tecnicos-estrangeiros-no-brasil/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T07:00:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vila-nova"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova"
    }
   },
   {
