@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-28T00:57:18.148871Z",
+ "generated_at": "2026-12-28T01:02:13.728635Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "38d2fd5dd09313c8",
+   "title": "Guto Ferreira detalha planejamento do Vila para Série A com espinha dorsal do acesso e contratações pontuais",
+   "summary": "Técnico encerrou jejum de 41 anos do time goiano sem disputar a Série A do Brasileirão e revelou ao CNN Esportes S/A deste domingo (27) os planos para a próxima temporada",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-detalha-planejamento-do-vila-para-serie-a-com-espinha-dorsal-do-acesso-e-contratacoes-pontuais/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T00:45:42Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "vila-nova"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "1b20babd1707e419",
    "title": "Guto Ferreira compara Remo ao Vila Nova e dispara: “Fomos respeitados”",
@@ -2909,22 +2930,6 @@
    "club_labels": {
     "vitoria": "Vitória"
    }
-  },
-  {
-   "id": "2e8f065cf6c21f7b",
-   "title": "Em preparação para a Copa do Brasil, Oratório já anunciou 22 jogadores para a temporada",
-   "summary": "Emblema do Oratório Reprodução O Oratório segue a preparação para a Copa do Brasil e já anunciou 22 jogadores para a temporada, entre contratações e renovações de atletas que já estavam no elenco. Confira os nomes anunciados: Sanderson, Jorge Vinícius…",
-   "image": "https://s2-ge.glbimg.com/b-MeXjQYTkqtE5H6wA_N3GmcjYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/q/ZjCPsqSrGW9wBo4CBNDQ/copia-de-aleixo-g1-9-.png",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/26/em-preparacao-para-a-copa-do-brasil-oratorio-ja-anunciou-22-jogadores-para-a-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:29:34Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "c1c6c5800edccb73",
