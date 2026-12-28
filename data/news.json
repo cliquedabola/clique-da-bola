@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-28T23:27:14.769775Z",
+ "generated_at": "2026-12-28T23:32:16.331015Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "26fffe5d4f4290d0",
+   "title": "Perto do Grêmio, Melk obtém liminar para rescindir contrato com o Ceará",
+   "summary": "Alex analisa situação de Melk no Ceará: \"Se seguir junto ótimo\" O meia-atacante Melk, de 20 anos, conseguiu nesta segunda-feira uma liminar na Câmara Nacional de Resolução de Disputas (CNRD) da CBF para rescindir o contrato com o Ceará. O jogador tem…",
+   "image": "https://s2-ge.glbimg.com/NG_Xfc4eZ4F4mOcQLIN3LDMbX3A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/Q6qxuqRmaZ3vpMVWCJPA/img-8370.jpg-1-.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/28/perto-do-gremio-melk-obtem-liminar-para-rescindir-contrato-com-o-ceara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T23:30:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "ceara"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "8361117ea9888a62",
+   "title": "Palmeiras: cinco jogadores do elenco profissional se reapresentam nesta 2ª",
+   "summary": "Após conquistar quatro títulos ao longo de 2026, o clube agora quer repetir o sucesso na temporada 2027",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-32-1.jpg",
+   "link": "https://www.metropoles.com/esportes/palmeiras-cinco-jogadores-do-elenco-profissional-se-reapresentam-nesta-2a",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T23:28:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "ac540a6e46a12d8f",
    "title": "Botafogo acerta contratação do lateral Benedetti; veja valores e tempo de contrato",
@@ -2891,50 +2929,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "4a37342671a4e152",
-   "title": "Ex-Santos, Victor Ferraz se inspira em Dorival, Cuca e Sampaoli para seguir carreira de treinador",
-   "summary": "GE recebe Victor Ferraz, técnico do Botafogo-PB Depois de anunciar sua aposentadoria dos gramados em abril deste ano, Victor Ferraz vive um novo momento no futebol. Atualmente técnico do Botafogo-PB, o ex-lateral-direito do Santos lançou um documentário que…",
-   "image": "https://s2-ge.glbimg.com/HByxvXUe8Uk5__CFFwSoOk_uNgM=/s.glbimg.com/es/ge/f/original/2019/07/21/48338577356_79b247bb69_o.jpg",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/28/ex-santos-victor-ferraz-se-inspira-em-dorival-cuca-e-sampaoli-para-seguir-carreira-de-treinador.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:00:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "botafogo",
-    "botafogo-pb"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB"
-   }
-  },
-  {
-   "id": "a6c049275d33e9cf",
-   "title": "Coritiba mira a contratação de promessa da base do Fluminense; saiba detalhes",
-   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba tem interesse na contratação do zagueiro João Loiola, de 21 anos, que pertence ao Fluminense e estava emprestado ao New York City, dos Estados Unidos, até novembro deste ano. A ideia do Coxa é reforçar a…",
-   "image": "https://s2-ge.glbimg.com/9LjYMqiIy_VUJyUFdhw8-mBFM0o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/E/QR3lXOTQijW5Pf8Miz4Q/54251800595-fe9e3f1760-o.jpg",
-   "link": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/28/coritiba-mira-a-contratacao-de-promessa-da-base-do-fluminense-saiba-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:57:10Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "coritiba"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "coritiba": "Coritiba"
    }
   },
   {
