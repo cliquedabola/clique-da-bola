@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T19:37:13.818643Z",
+ "generated_at": "2026-12-28T19:42:16.026317Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b859ee6ff31bf3df",
+   "title": "Fortaleza não descarta venda de mando de campo na Série A de 2027; entenda",
+   "summary": "Fortaleza não descarta venda de mando de campo na Série A 2027, Bruno Acioli explica O questionamento o va o v o o De olho em dificuldades que terá com a Arena Castelão por conta da Copa do Mundo feminina e de shows programados para 2027, o Fortaleza não…",
+   "image": "https://s2-ge.glbimg.com/OVgNClan7U_VodumDuhtJB0-Pfg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/9/utX9ERSOABGv8gJMglMg/whatsapp-image-2026-03-01-at-14.54.58.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:39:59Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
   {
    "id": "43f9aef6995e02d6",
    "title": "Fora dos planos do Atlético-MG, Dudu e Scarpa não se reapresentam para pré-temporada",
@@ -790,7 +810,7 @@
    "id": "e38be793746177bd",
    "title": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo",
    "summary": "Emocionado, goleiro Tadeu se despede do Goiás para jogar no Inter O Goiás anunciou nesta segunda-feira a contratação do volante Patrick de Paula, ex-Palmeiras e Botafogo. O jogador de 27 anos estava por último no Sport e chega ao Verdão em definitivo. Ele…",
-   "image": "https://s2-ge.glbimg.com/pOU2wJOxjivBKKvPfpMg1wXzU_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/n/xLI6xUQcGor5M0nnU8mQ/21412.jpg",
+   "image": "https://s2-ge.glbimg.com/iskRsjzpRMsbmel4GTv4NdPgHAw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/f/rNoFsNT4SiqVLTyy09pA/pp.jpg",
    "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/goias-contrata-patrick-de-paula-ex-palmeiras-e-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2926,26 +2946,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "0eab15818a5a6b91",
-   "title": "Escolha o melhor jogador e a maior decepção do Náutico em 2026",
-   "summary": "Sei tudo sobre meu rival: torcedores do Náutico respondem quiz sobre Sport e Santa Cruz Com o fim da temporada, é hora de fazer o balanço do ano. E no Náutico, 2026 não deixará muitas saudades. + ✅Clique aqui para seguir o novo canal ge Náutico no WhatsApp +…",
-   "image": "https://s2-ge.glbimg.com/JAoqdbQ5pf_amy4cdE9aT5jwxIU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/Q/2T1IAsRkAHk7BkA0Ar0g/colagem-1798129622510.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/escolha-o-melhor-jogador-e-a-maior-decepcao-do-nautico-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "nautico"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico"
    }
   },
   {
