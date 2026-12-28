@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-28T16:02:16.704245Z",
+ "generated_at": "2026-12-28T16:07:15.212984Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6097732540d4843c",
+   "title": "Palmeiras renova com Natascha, craque do Paulistão Feminino",
+   "summary": "Kate Tapia se despede do Palmeiras: \"Saio de cabeça erguida\" O Palmeiras começou esta segunda-feira dando um presente aos torcedores. A goleira Natascha, titular da equipe feminina, renovou seu contrato com o Verdão para a temporada de 2027. Natascha foi um…",
+   "image": "https://s2-ge.glbimg.com/XR-cZb81h-E4uG4Dwnchur10O1U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/D/IvGDadTGmpqvB5O0eOkw/0t6a0140-1229x1536.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/palmeiras-renova-com-natascha-craque-do-paulistao-feminino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:00:43Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "103687a7f342e78f",
+   "title": "Londrina acerta a contratação do goleiro Vagner, ex-Operário-PR",
+   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina acertou a contratação do goleiro Vagner, que defendeu o Operário-PR nas últimas duas temporadas. O experiente jogador de 40 anos assina com o Tubarão como reforço para 2027. Filho de Danilo…",
+   "image": "https://s2-ge.glbimg.com/fBdTNxt3YQu_HIdiMQKF0lcnAtQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/m/OkMXLKQcyyW0JxAWjAXQ/752150796-18610104205008279-4143129282456621498-n.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/28/londrina-acerta-a-contratacao-do-goleiro-vagner-ex-operario-pr.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:00:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "operario-pr",
+    "nautico",
+    "londrina"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "nautico": "Náutico",
+    "londrina": "Londrina"
+   }
+  },
   {
    "id": "d041efce1c4bc14a",
    "title": "Santos tem princípio de acordo com Cruzeiro por novo empréstimo de Gabigol; veja os detalhes",
@@ -2869,44 +2913,6 @@
    ],
    "club_labels": {
     "humaita": "Humaitá"
-   }
-  },
-  {
-   "id": "60eadae222fd1beb",
-   "title": "Em amistoso em preparação ao Paraense, Tuna Luso vence o Cametá",
-   "summary": "Assista aos destaques do esporte paraense no JL1 deste sábado, 26 de dezembro de 2026 A Tuna Luso deu um passo importante na sua pré-temporada. Em clássico regional disputado em amistoso preparatório na manhã deste domingo, dia 27, em Belém, a Águia Guerreira…",
-   "image": "https://s2-ge.glbimg.com/RE4Y9jGHXq8oDXR5rSP5SuS-h9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/O/PsINzrRcK41kZmGr2asw/whatsapp-image-2026-12-20-at-17.10.00.jpeg",
-   "link": "https://ge.globo.com/pa/futebol/times/tuna-luso/noticia/2026/12/27/em-amistoso-em-preparacao-ao-paraense-tuna-luso-vence-o-cameta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:56:58Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "tuna-luso"
-   ],
-   "club_labels": {
-    "tuna-luso": "Tuna Luso"
-   }
-  },
-  {
-   "id": "e4d094db3f7eb23f",
-   "title": "Papa antecipa voo e chega ao Rio de Janeiro para iniciar trabalho no Flamengo",
-   "summary": "Papa pode ser comparado a Filipe Luís quando assumiu o Flamengo? Seleção debate O técnico Joaquín Papa alterou o voo e antecipou a chegada ao Rio de Janeiro para este domingo. A decisão se deu para que o uruguaio inicie algumas reuniões no Flamengo já a…",
-   "image": "https://s2-ge.glbimg.com/y1-Nl_QUOj-R8iGsYWRRwLo-xqA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/H/UYa4u9SSGSC1VIl6eYQQ/papa-3.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/papa-antecipa-voo-e-chega-ao-rio-de-janeiro-para-iniciar-trabalho-no-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:55:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
