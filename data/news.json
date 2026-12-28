@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-28T23:17:16.646798Z",
+ "generated_at": "2026-12-28T23:22:16.060599Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "caacb99cca791974",
+   "title": "Fábio Alemão é apresentado no Goiás e destaca objetivo de colocar o clube de novo na Série A",
+   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O zagueiro Fábio Alemão, primeiro reforço contratado pelo Goiás para 2027, foi apresentado nesta segunda-feira e destacou o principal objetivo: colocar o clube novamente na Série A.…",
+   "image": "https://s2-ge.glbimg.com/6LECCoRpdhHhvVMGxyMO0HGvSJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/f/zWRMBTTrKFfA1HW2SsZg/03.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/fabio-alemao-e-apresentado-no-goias-e-destaca-objetivo-de-colocar-o-clube-de-novo-na-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T23:18:21Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "goias",
+    "central"
+   ],
+   "club_labels": {
+    "goias": "Goiás",
+    "central": "Central"
+   }
+  },
   {
    "id": "e6111eacf3285baa",
    "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
@@ -2911,27 +2934,6 @@
    "club_labels": {
     "ceara": "Ceará"
    }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-28T23:12:24.226030Z"
   },
   {
    "id": "a6d24a28f019ed14",
