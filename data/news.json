@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T13:52:16.077862Z",
+ "generated_at": "2026-12-28T13:57:15.745520Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f1be0d727b8e5543",
+   "title": "Botafogo encaminha a contratação de Gastón Benedetti, lateral do Estudiantes",
+   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes Em atualização O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam apenas detalhes e a assinatura para anunciar o reforço.…",
+   "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-encaminha-a-contratacao-de-gaston-benedetti-lateral-do-estudiantes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:50:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "2871df118049af54",
    "title": "Serra Branca reforça a lateral esquerda com Abraão, ex-Sousa, para a temporada 2027",
@@ -2893,30 +2913,6 @@
    },
    "og_tried_at": "2026-12-27T16:52:31.243836Z",
    "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0525%2Fr858872_1296x729_16%2D9.jpg"
-  },
-  {
-   "id": "8e85caf1c0d6f978",
-   "title": "Coritiba contrata ex-Botafogo e Bahia como auxiliar técnico permanente; veja detalhes",
-   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba contratou o auxiliar técnico Felipe Lucena para integrar a comissão permanente do clube para a temporada de 2027. O profissional, que fará sua segunda passagem no Coxa, iniciou os trabalhos neste sábado…",
-   "image": "https://s2-ge.glbimg.com/Uw3ut3hYSr4FvEOGRLB_JIWxN0A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/h/nRE5ywTPGtT6Dogy9usA/saveclip.app-755878753-18023845235892515-4409443351648447020-n.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/27/coritiba-contrata-ex-botafogo-e-bahia-como-auxiliar-tecnico-permanente-veja-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:12:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia",
-    "coritiba"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia",
-    "coritiba": "Coritiba"
-   }
   },
   {
    "id": "2aaa64cfc16074fa",
