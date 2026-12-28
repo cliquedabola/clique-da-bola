@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T09:52:17.283565Z",
+ "generated_at": "2026-12-28T09:57:13.102295Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1b9dd4960ce3cf24",
+   "title": "Elenco, investimento, base e mais: veja desafios do novo diretor de futebol do Bahia",
+   "summary": "Bahia encaminha contratação de Wagner Leonardo, ex-Vitória: \"Vai escutar muito\" Andreu Freixes foi anunciado no último domingo como o novo diretor de futebol do Bahia. O espanhol já trabalhava no Grupo City e conhece bem as metodologias do conglemerado…",
+   "image": "https://s2-ge.glbimg.com/EcJQPPPV0YqHkImUOLcHwlyQROI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/l/flu85yT8As343i2AvpdQ/gemini-generated-image-2122dd3b116fc142-696x522.jpeg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/28/elenco-investimento-base-e-mais-veja-desafios-do-novo-diretor-de-futebol-do-bahia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T09:51:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "9f18526bce36e097",
    "title": "Força, estilo moderno e problemas físicos: conheça Terán, zagueiro acertado com o Vitória",
@@ -2948,22 +2970,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "be503741cec34aaf",
