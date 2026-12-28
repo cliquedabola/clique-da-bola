@@ -1,9 +1,76 @@
 {
- "generated_at": "2026-12-28T22:02:15.206164Z",
+ "generated_at": "2026-12-28T22:07:15.756272Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "16af1343000f1bb7",
+   "title": "Com Bertinato e mais quatro, Palmeiras inicia a pré-temporada na Academia de Futebol",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras iniciou a preparação para a temporada de 2027 na tarde desta segunda-feira, dia 28 de dezembro, com a reapresentação de cinco jogadores na Academia de…",
+   "image": "https://s2-ge.glbimg.com/yMq3YqVeOThs9IjqNOoXBINHs88=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/E/TTTBxhR6ATPpBckuTd8w/ftm-0351.jpg-1536x864.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/com-bertinato-e-mais-quatro-palmeiras-inicia-a-pre-temporada-na-academia-de-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:05:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "6aaa921f860798d1",
+   "title": "Sampaio perde zagueiro Wesley Barbosa para o Anápolis e volta ao mercado em busca de reforços",
+   "summary": "Atacante nascido em Porto Franco se destaca na pré-temporada do Sampaio O zagueiro Wesley Barbosa não faz mais parte do elenco do Sampaio Corrêa para a temporada 2027. Contratado como uma das opções para o setor defensivo do Tricolor, o jogador aceitou uma…",
+   "image": "https://s2-ge.glbimg.com/F410F2CQMp-cHfoYMuR-K0SzoZI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/A/ukUoKTRLGxd8MTWXjpsg/captura-de-tela-2026-12-28-184559.png",
+   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/28/sampaio-perde-zagueiro-wesley-barbosa-para-o-anapolis-e-volta-ao-mercado-em-busca-de-reforcos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:03:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sampaio-correa",
+    "anapolis"
+   ],
+   "club_labels": {
+    "sampaio-correa": "Sampaio Corrêa",
+    "anapolis": "Anápolis"
+   }
+  },
+  {
+   "id": "376588e8614c1ed8",
+   "title": "CSA divulga elenco com 20 jogadores para a disputa da Copa São Paulo",
+   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão representar o clube na Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram selecionados para a disputa da principal competição de base do futebol brasileiro, que começa em…",
+   "image": "",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/28/csa-divulga-elenco-com-20-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:03:08Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "csa"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "csa": "CSA"
+   },
+   "og_tried_at": "2026-12-28T22:07:15.756272Z"
+  },
   {
    "id": "29cf65f8c6211309",
    "title": "Fluminense assina contrato com novo patrocinador para o uniforme",
@@ -2853,68 +2920,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "f1be0d727b8e5543",
-   "title": "Botafogo encaminha a contratação de Benedetti, lateral do Estudiantes",
-   "summary": "Estudiantes 1 (2) x (4) 0 Flamengo | Melhores momentos | Quartas de final | Libertadores O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam detalhes para a assinatura e o anúncio do reforço. O jogador chegará…",
-   "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-encaminha-a-contratacao-de-gaston-benedetti-lateral-do-estudiantes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:50:30Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "botafogo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2871df118049af54",
-   "title": "Serra Branca reforça a lateral esquerda com Abraão, ex-Sousa, para a temporada 2027",
-   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 O Serra Branca anunciou, nesse domingo (27), a contratação do primeiro reforço para a lateral esquerda visando às disputas na temporada de 2027. Trata-se de Abraão, atleta que defendeu as cores…",
-   "image": "https://s2-ge.glbimg.com/KpOJI8ZkfV8Bk0pVt9lhvNcfy3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/z/XeiCtoROKx78SJh7co4Q/saveclip.app-960727936-1885542856116825-6286931945072348977-n.png",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/28/serra-branca-reforca-a-lateral-esquerda-com-abraao-ex-sousa-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:42:02Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "serra-branca",
-    "sousa"
-   ],
-   "club_labels": {
-    "serra-branca": "Serra Branca",
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "9fae969348136061",
-   "title": "Fluminense usa treinos virtuais como preparação para 2027 antes de reapresentação",
-   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O ano ainda não virou, mas a temporada 2027 já começou para o elenco do Fluminense. Os jogadores realizam um período de treinos virtuais monitorados pela preparação física e a fisiologia do clube…",
-   "image": "https://s2-ge.glbimg.com/4IYZ9tVz6mRDLhIVbCHOw7YKWJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/V/d3zFWQS36SGJR6O1Hc5Q/snapgram.io-406138487717.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-usa-treinos-virtuais-como-preparacao-para-2027-antes-de-reapresentacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:39:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
