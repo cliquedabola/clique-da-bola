@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:57:15.058790Z",
+ "generated_at": "2026-12-28T16:02:16.704245Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -30,7 +30,7 @@
    "id": "058f7056241098f0",
    "title": "Criciúma anuncia retorno de Paulo Vitor por empréstimo junto ao Atlético-MG",
    "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Paulo Vitor está de volta ao Criciúma por empréstimo junto ao Atlético-MG. Com 22 anos, ele esteve no time catarinense em 2024, quando sofreu uma grave lesão no joelho na estreia. Agora chega para disputa do…",
-   "image": "https://s2-ge.glbimg.com/YU_o6U_24jwyZ6sT2ARA3h4OftU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/L/ipgeebTtAd5hvGiyytWg/whatsapp-image-2026-12-28-at-12.18.21.jpeg",
+   "image": "https://s2-ge.glbimg.com/_1rTQVhC8AnGaM6-S4j0SURwkJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/q/5OU1oLTOqOaGAxBrT1tw/whatsapp-image-2025-02-22-at-09.39.44.avif",
    "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-anuncia-retorno-de-paulo-vitor-por-emprestimo-junto-ao-atletico-mg.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -70,6 +70,26 @@
    "club_labels": {
     "chapecoense": "Chapecoense",
     "crb": "CRB"
+   }
+  },
+  {
+   "id": "01c068ea4c61f272",
+   "title": "Seedorf revela bastidores do Corinthians e fala sobre racismo no futebol",
+   "summary": "O treinador holandês, que voltou a comandar uma equipe após sete anos, livrou o Corinthians do rebaixamento no Brasileirão",
+   "image": "https://images.metroimg.com/2026/12/gettyimages-2307426428.jpg",
+   "link": "https://www.metropoles.com/esportes/seedorf-revela-bastidores-do-corinthians-e-fala-sobre-racismo-no-futebol",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T15:55:06Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    }
   },
   {
@@ -2887,26 +2907,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "c05ae2f910cb45ef",
-   "title": "Futura SAF do Comercial projeta clube com estrutura de Série C do Brasileiro",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O empresário Caian Oliveira, um dos sócios da Alliance Football, afirmou que o primeiro objetivo do projeto da SAF é transformar o Comercial em um clube com estrutura para alcançar a Série C do…",
-   "image": "https://s2-ge.glbimg.com/Ip8VEbGeIqvD_SfC5aqVXYQxk84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/w/vDMXAkTpAwFtcSjKrxcA/whatsapp-image-2026-07-21-at-13.08.10-1-.jpeg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/27/futura-saf-do-comercial-projeta-clube-com-estrutura-de-serie-c-do-brasileiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T19:46:20Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
    }
   },
   {
