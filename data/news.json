@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T08:22:14.622957Z",
+ "generated_at": "2026-12-28T08:27:15.707678Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b1d70055235638a3",
+   "title": "Ex-Arsenal diz que Vini Jr. usou clube para melhorar contrato com o Real Madrid",
+   "summary": "Vini Jr. manda má fase pra longe com chutaço em goleada do Real Os rumores sobre o futuro de Vinicius Júnior no Real Madrid provocaram uma reação de uma lenda do Arsenal. Alan Smith, ex-atacante do clube inglês, aconselhou a equipe londrina a não tentar…",
+   "image": "https://s2-ge.glbimg.com/dYqWt8NhZW3fw_kSqJ6F6d08PcM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/Q/RAgnF5RNygnGNt1Awl7g/2026-10-21t185104z-931691367-up1emal1gd3w8-rtrmadp-3-soccer-champions-rma-rbl.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/28/ex-arsenal-diz-que-vini-jr-usou-clube-para-melhorar-contrato-com-o-real-madrid.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T08:21:27Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "londrina"
+   ],
+   "club_labels": {
+    "londrina": "Londrina"
+   }
+  },
   {
    "id": "8691ca41ad2832e9",
    "title": "Grêmio reduz custos de reforços para cortar folha de pagamento e cumprir regras da Anresf",
@@ -2944,24 +2962,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
   },
   {
    "id": "be503741cec34aaf",
