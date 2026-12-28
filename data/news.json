@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:57:15.895472Z",
+ "generated_at": "2026-12-28T18:02:15.651937Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,6 +22,48 @@
    ],
    "club_labels": {
     "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "0d17136cc08ea46a",
+   "title": "Avaí oficializa a contratação de zagueiro ex-Náutico",
+   "summary": "Central do Mercado: as transferências do futebol catarinense O Avaí anunciou oficialmente a contratação do zagueiro Mateus Silva, que estava no Náutico nas últimas duas temporadas. Essa negociação já havia sido adiantada pelo ge há duas semanas. O Leão da…",
+   "image": "https://s2-ge.glbimg.com/l8nIRZeNU-M1HwxygvbQZCaPo0U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/p/q/HrPkg3T6u9o5C4Z2YJSg/54677142620-d33656cec8-o.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/28/avai-oficializa-a-contratacao-de-zagueiro-ex-nautico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:59:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "avai",
+    "nautico",
+    "central"
+   ],
+   "club_labels": {
+    "avai": "Avaí",
+    "nautico": "Náutico",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "1191475fa79234a0",
+   "title": "Administradora aponta pendências do Guarani na Recuperação Judicial",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani enfrenta pendências no cumprimento do plano de Recuperação Judicial. Em manifestação encaminhada à 7ª Vara Cível de Campinas, a administradora responsável por…",
+   "image": "https://s2-ge.glbimg.com/bMSVizIpmUvxqrlQPVregVPykZ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/r/gf22AaQ5qNvE0jydioig/54338629646-5641ac5f1d-4k.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/28/administradora-aponta-pendencias-do-guarani-na-recuperacao-judicial.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:57:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
    }
   },
   {
@@ -303,7 +345,7 @@
   {
    "id": "4dc747063fb6f034",
    "title": "Tiquinho Soares não terá contrato renovado e encerra passagem pelo Botafogo",
-   "summary": "Tiquinho Soares não continuará no Botafogo em 2027. Em meio a um processo de reformulação do elenco, o clube informou ao atacante que não irá renovar seu contrato para a próxima temporada, encerrando assim a segunda passagem do jogador pela equipe alvinegra.…",
+   "summary": "Tiquinho Soares não continuará no Botafogo em 2027. Em meio a um processo de reformulação do elenco, o clube informou ao atacante que não irá renovar seu contrato para a próxima temporada, encerrando assim sua segunda passagem pela equipe alvinegra. A…",
    "image": "https://s2-ge.glbimg.com/sx9pPa2eTYnwZFsYeBb-DrKA7zY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/v/uTl2CuT2CqtKbRNAHBXg/rib4308.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tiquinho-soares-nao-tera-contrato-renovado-e-encerra-passagem-o-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2871,45 +2913,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "38d2fd5dd09313c8",
-   "title": "Guto Ferreira detalha planejamento do Vila para Série A com espinha dorsal do acesso e contratações pontuais",
-   "summary": "Técnico encerrou jejum de 41 anos do time goiano sem disputar a Série A do Brasileirão e revelou ao CNN Esportes S/A deste domingo (27) os planos para a próxima temporada",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-detalha-planejamento-do-vila-para-serie-a-com-espinha-dorsal-do-acesso-e-contratacoes-pontuais/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T00:45:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "vila-nova"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "1b20babd1707e419",
-   "title": "Guto Ferreira compara Remo ao Vila Nova e dispara: “Fomos respeitados”",
-   "summary": "Durante entrevista ao CNN Esportes S/A deste domingo (27), técnico que conquistou o acesso com o Vila Nova explicou os motivos de sua saída do Remo",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/guto-ferreira-compara-remo-ao-vila-nova-e-dispara-fomos-respeitados/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T00:15:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vila-nova"
-   ],
-   "club_labels": {
-    "vila-nova": "Vila Nova"
    }
   },
   {
