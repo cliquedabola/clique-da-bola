@@ -1,9 +1,91 @@
 {
- "generated_at": "2026-12-28T16:57:16.422638Z",
+ "generated_at": "2026-12-28T17:02:34.425179Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5acfc2bfd5b29c35",
+   "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F1203%2Fr785168_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682930/ex-palmeiras-revela-quase-ida-europa-desabafa-admite-ficou-mexido-com-fama-povo-atira-muito-pedra",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T17:02:34.596821Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T17:02:34.425179Z"
+  },
+  {
+   "id": "9f8b5d420c4a36aa",
+   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T17:02:34.596349Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   },
+   "og_tried_at": "2026-12-28T17:02:34.425179Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T17:02:34.594056Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-28T17:02:34.425179Z"
+  },
+  {
+   "id": "d445ca48cd64218d",
+   "title": "A São Silvestre carioca",
+   "summary": "Ao longo de seus 101 anos, a São Silvestre já teve distâncias muito diferentes: de 6,5km aos atuais 15km, fixados em 1991. Foi disputada pouco antes da virada do Ano Novo e há tempos ocorre pela manhã. O que nunca muda é a data: 31 de dezembro. Leia mais…",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/28/17984681776b3272518fef3_1798468177_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/no-corre/2026/12/a-sao-silvestre-carioca.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-28T17:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T17:02:34.425179Z"
+  },
   {
    "id": "b59d06db10b077a2",
    "title": "Cruzeiro recua sobre venda e alinha novo empréstimo de Gabigol ao Santos",
@@ -17,6 +99,26 @@
    "categories": [
     "mercado"
    ],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "39bbe85ada220333",
+   "title": "Cruzeiro e Santos se aproximam de acordo por permanência de Gabigol na Vila Belmiro",
+   "summary": "Atacante de 30 anos fez grande temporada no empréstimo ao Peixe e deve continuar no clube em 2027",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/neymar_vestiario_santos-e1796254822337.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/cruzeiro-e-santos-se-aproximam-de-acordo-por-permanencia-de-gabigol-na-vila-belmiro/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T16:45:34Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "santos",
     "cruzeiro"
@@ -2813,112 +2915,6 @@
     "santos": "Santos",
     "bahia": "Bahia",
     "central": "Central"
-   }
-  },
-  {
-   "id": "1088456d0d6b9550",
-   "title": "Resumo da Central: São Paulo avança por atacante, barca vascaína e Santos recebe não por zagueiro",
-   "summary": "Central do Mercado: São Paulo e Santos tentam contratações para 2027 Passado o recesso do Natal, o Resumo da Central está de volta trazendo o apanhado do que movimentou o mercado da bola no futebol brasileiro nos últimos dias. E teve muita coisa! +Confira o…",
-   "image": "https://s2-ge.glbimg.com/neQ6yNYxMeiNiNpiCFnXcMi5O5A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/v/3gDWcFRWCOIhOkwCZaaA/afp-20261014-d37r7wd-v1-midres-fblsudamericanabocavasco.jpg",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/27/resumo-da-central-sao-paulo-avanca-por-atacante-barca-vascaina-e-santos-recebe-nao-por-zagueiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:03:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "santos",
-    "central"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "720f8470abe18187",
-   "title": "Reforço do Botafogo-SP elogia \"tencatismo\" e destaca sequência de trabalho do técnico",
-   "summary": "Botafogo-SP inicia preparação para 2027 Reforço do Botafogo-SP para 2027, o meio-campista Gustavo Barreto listou as características do técnico Cláudio Tencati ao comentar a nova parceria em Ribeirão Preto. O jogador atuou sob o comando do treinador no…",
-   "image": "https://s2-ge.glbimg.com/nB9VhdZ6BUKLTqfX2KfR0SOIqxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/f/p3c5NHQwWO1g3UIcoKsQ/55703155575-dc9ca258f1-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/27/reforco-do-botafogo-sp-elogia-tencatismo-e-destaca-longevidade-do-tecnico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:59:10Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "d70dfb35a220d2e7",
-   "title": "▶️ Veja os amistosos do Altos nesta pré-temporada para 2027",
-   "summary": "",
-   "image": "https://s2-ge.glbimg.com/HoLDXnfXxw_T9l0JLPrK1yd5pY4=/s01.video.glbimg.com/deo/vi/13/72/15347213",
-   "link": "https://ge.globo.com/pi/futebol/times/altos/playlist/-veja-os-amistosos-do-altos-nesta-pre-temporada-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:58:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "altos"
-   ],
-   "club_labels": {
-    "altos": "Altos"
-   }
-  },
-  {
-   "id": "8460c337f11ac07a",
-   "title": "Altos vence o Lago Verde-MA por 2 a 0 em terceiro amistoso da pré-temporada para 2027",
-   "summary": "Altos 2 x 0 Lago Verde l Gols l Amistoso O Altos conquistou sua primeira vitória na pré-temporada para 2027. Na tarde deste domingo, no estádio Felipão, em Altos, o Jacaré venceu o Lago Verde, do Maranhão, por 2 a 0, em seu terceiro amistoso preparatório. Os…",
-   "image": "https://s2-ge.glbimg.com/MS7XmbPygyZofSRNDORePEEnauQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/v/rdeqPkTniFQvFa2dF6aQ/whatsapp-image-2026-12-27-at-18.02.33-1-.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/27/altos-vence-o-lago-verde-ma-por-2-a-0-em-terceiro-amistoso-da-pre-temporada-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:55:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "altos",
-    "lago-verde",
-    "maranhao"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "altos": "Altos",
-    "lago-verde": "Lago Verde",
-    "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "6b1fa3bc34c8971c",
-   "title": "Hugo Souza diz que nova gestão se reuniu com líderes do Corinthians: \"Estão se empenhando\"",
-   "summary": "Hugo Souza fala sobre Yuri Alberto e André e salários atrasados no Corinthians Um dos líderes do elenco do Corinthians, Hugo Souza revelou neste domingo que a nova diretoria organizou reuniões com os atletas para tratar do planejamento para a próxima…",
-   "image": "https://s2-ge.glbimg.com/JdEgcXb4VZpFdm2cr8rsJwjHWQA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/j/82aeFSRti6WMOSXEGfqA/hn8yao0xsaaj2zt.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/hugo-souza-diz-que-nova-gestao-se-reuniu-com-lideres-do-corinthians-estao-se-empenhando.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T21:33:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
