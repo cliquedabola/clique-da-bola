@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T17:02:34.425179Z",
+ "generated_at": "2026-12-28T17:07:17.026747Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "93bba187e429e950",
+   "title": "Guilherme Nascimento deixa o sub-17 do Corinthians para integrar a comissão de Seedorf",
+   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli O técnico Guilherme Nascimento aceitou o convite para deixar o Sub-17 do Corinthians e integrar, a partir de janeiro de 2027, a comissão técnica fixa de Clarence Seedorf no…",
+   "image": "https://s2-ge.glbimg.com/-53Uzq4_SV52A6cl0tzo61AjELY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/0/SdONMxSCa25GWlQuAvwQ/4b2e7a91-2754-4770-967f-b365cc41de8e.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/guilherme-nascimento-deixa-o-sub-17-do-corinthians-para-integrar-comissao-de-seedorf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:02:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "5acfc2bfd5b29c35",
    "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
@@ -70,6 +88,49 @@
    "og_tried_at": "2026-12-28T17:02:34.425179Z"
   },
   {
+   "id": "b9796e2143d804df",
+   "title": "Supercopa: venda de ingressos para Flamengo x Palmeiras está aberta",
+   "summary": "Ingressos para a Supercopa do Brasil, em Brasília, já estão à venda. A decisão será entre Flamengo e Palmeiras, no dia 24 de janeiro",
+   "image": "https://images.metroimg.com/2026/12/palmeiras-flamengo.jpg",
+   "link": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-para-flamengo-x-palmeiras-esta-aberta",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T17:02:24Z",
+   "module": "mercado",
+   "categories": [
+    "supercopa",
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "684906044b004663",
+   "title": "Vitória anuncia saída do atacante Fabri e aumenta lista de despedidas",
+   "summary": "Michel Alves é apresentado como novo diretor do Vitória O Vitória anunciou, através das redes sociais, que não vai renovar o contrato de Fabri. Com contrato até o dia 31 de dezembro deste ano, o atacante integra uma lista de jogadores fora dos planos do clube…",
+   "image": "https://s2-ge.glbimg.com/1YvtjjBiq3woPFQ-FuTkUFwdHt8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/l/BhmNOPR0uBu5MvOXbssw/55658764020-b2b27cfafb-h.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/28/vitoria-anuncia-saida-do-atacante-fabri-e-aumenta-lista-de-despedidas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:00:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
    "id": "d445ca48cd64218d",
    "title": "A São Silvestre carioca",
    "summary": "Ao longo de seus 101 anos, a São Silvestre já teve distâncias muito diferentes: de 6,5km aos atuais 15km, fixados em 1991. Foi disputada pouco antes da virada do Ano Novo e há tempos ocorre pela manhã. O que nunca muda é a data: 31 de dezembro. Leia mais…",
@@ -83,8 +144,7 @@
     "estaduais"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T17:02:34.425179Z"
+   "club_labels": {}
   },
   {
    "id": "b59d06db10b077a2",
@@ -2847,74 +2907,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "78db56a85414f009",
-   "title": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
-   "summary": "Giay e Flaco López, amigos e artilheiros em 2026, a dupla carisma do Palmeiras Flaco López foi homenageado em San Lorenzo, cidade em que nasceu na Argentina. O atacante do Palmeiras participou da inauguração de um mural com imagens de diferentes etapas de sua…",
-   "image": "https://s2-ge.glbimg.com/E0TWu4QQsuIaXPDoLGmPmrF-SfY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/1/pmwaurT82kfm2pOjXajA/saveclip.app-985193436-17958987831341057-549101167952653952-n.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:24:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "c786d92ae9dab8ff",
-   "title": "Náutico anuncia contratação do zagueiro Anderson Jesus, ex-Vila Nova",
-   "summary": "Sei tudo sobre meu rival: torcedores do Náutico respondem quiz sobre Sport e Santa Cruz O Náutico oficializou neste domingo a contratação do zagueiro Anderson Jesus, que conseguiu o acesso à Série A na atual temporada com o Vila Nova. O vínculo do jogador, de…",
-   "image": "https://s2-ge.glbimg.com/PyNe5mM37VNnne-5Uq1eVhfhF3E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/y/ask18DTSKsq0NjIJHMFA/andersonjejs.jpeg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/27/nautico-anuncia-contratacao-do-zagueiro-anderson-jesus-ex-vila-nova.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:12:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "vila-nova",
-    "nautico"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "vila-nova": "Vila Nova",
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "69324693a42b2014",
-   "title": "Bahia aguarda Iago em reapresentação, e jogador não deve ficar no São Paulo",
-   "summary": "Central do Mercado: São Paulo e Santos tentam contratações para 2027 O lateral-esquerdo Iago é esperado pelo Bahia na reapresentação do elenco no dia 3 de janeiro. O jogador estava emprestado ao São Paulo até o fim da temporada e não deve seguir no Morumbis…",
-   "image": "https://s2-ge.glbimg.com/JoM5JshfRRe1Sr2b8dRM9ti3lWg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/B/8ncMdGTyqkMfHKvIm20g/hpefv8pxmaeupck.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/27/bahia-aguarda-iago-em-reapresentacao-e-jogador-nao-deve-ficar-no-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T22:09:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "santos",
-    "bahia",
-    "central"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos",
-    "bahia": "Bahia",
-    "central": "Central"
    }
   },
   {
