@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-28T13:37:15.922148Z",
+ "generated_at": "2026-12-28T13:42:14.854379Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "756cbfe94ec4002d",
+   "title": "Supercopa: ingressos de Flamengo x Palmeiras começam a ser vendidos às 14h",
+   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
+   "image": "https://images.metroimg.com/ad30ba9e-gettyimages-2249123718.jpg",
+   "link": "https://www.metropoles.com/esportes/supercopa-ingressos-de-flamengo-x-palmeiras-comecam-a-ser-vendidos-as-14h",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T13:37:26Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "5996f98d07dcb08c",
+   "title": "Sport inicia venda de ingressos para estreia em 2027 com gratuidades e benefícios",
+   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport iniciou, nesta segunda-feira, a venda de ingressos para a primeira partida da temporada 2027. O Leão estreia no Campeonato Pernambucano no próximo sábado, às 16h30, contra o Decisão, na Ilha do…",
+   "image": "https://s2-ge.glbimg.com/W5mnzZIp9dNUWaaBghNP3FRDEuw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/z/TvkBFZQayNpDFSRDqHNA/55593522157-b359d1bb43-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-inicia-venda-de-ingressos-para-estreia-em-2027-com-gratuidades-e-beneficios-para-torcedores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:34:45Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "c5091e1ee262369e",
    "title": "Fora dos planos do Atlético-MG, Dudu e Scarpa não se apresentam para pré-temporada",
@@ -335,7 +377,7 @@
    "id": "99ddd0270fc555e8",
    "title": "\"É tarde demais\": com provocação, Bahia anuncia a contratação de Wagner Leonardo",
    "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 Com direito a provocação nas redes sociais, o Bahia anunciou, nesta segunda-feira, a contratação do zagueiro Wagner Leonardo. O jogador de 27 anos rescindiu contrato com o Grêmio para…",
-   "image": "https://s2-ge.glbimg.com/aC02WoNoCWRS74o8UesgvaFZBEA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/2/D79bxnTYWDHVAZvntiwQ/whatsapp-image-2026-12-28-at-09.52.37.jpeg",
+   "image": "https://s2-ge.glbimg.com/790vjVj9f_mw8XwyziBQOQZ42Z0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/V/PnPX06SEe2YqI2XxsPEw/whatsapp-image-2026-12-28-at-10.32.51-1-.jpeg",
    "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/28/bahia-anuncia-a-contratacao-de-wagner-leonardo-ex-gremio-e-vitoria.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2870,46 +2912,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "906cab22fdaff432",
-   "title": "Ingresso para jogo do Vasco no Kleber Andrade custa R$ 190 e vendas abrem nesta segunda",
-   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 A torcida do Vasco já pode se preparar para voltar ao Kleber Andrade. Os ingressos para o confronto com o Americano, marcado para o dia 31 de janeiro de 2027, às 16h, em Cariacica…",
-   "image": "https://s2-ge.glbimg.com/0-nWWJLjrOducV3_0-UlYdgt7-M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/7/3/QwXKVWQY2AvJFOtoWLZw/whatsapp-image-2024-03-01-at-17.47.38.jpeg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/27/ingresso-para-jogo-do-vasco-no-kleber-andrade-custa-r-190-e-vendas-abrem-nesta-segunda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:00:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "vasco"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "15ee79eb810a3ac4",
-   "title": "Técnico mais jovem no século a ter dois acessos no Brasileiro conta bastidores da carreira",
-   "summary": "Inter de Limeira anuncia nova fornecedora de material esportivo A Inter de Limeira viveu uma transformação ao longo de 2026. Depois de terminar a Série A2 do Campeonato Paulista na 12ª colocação e ficar próxima do rebaixamento à terceira divisão estadual, o…",
-   "image": "https://s2-ge.glbimg.com/ZnoqziQpswCXJ0COW3WcAkWEUFU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/H/0noWHSR9yHpMLXGE5RZQ/treino-02-09-felipemiyakawa-interdelimeiraoficial-3805.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/12/27/tecnico-mais-jovem-no-seculo-a-ter-dois-acessos-no-brasileiro-conta-bastidores-da-carreira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "inter-de-limeira"
-   ],
-   "club_labels": {
-    "inter-de-limeira": "Inter de Limeira"
    }
   },
   {
