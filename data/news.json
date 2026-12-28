@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T14:07:15.190453Z",
+ "generated_at": "2026-12-28T14:12:16.051489Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ce8b640100b0a517",
+   "title": "Grêmio anuncia contratação de João Klauss; veja detalhes",
+   "summary": "Central do Mercado: Grêmio anuncia a contratação de João Klauss O Grêmio oficializou a contratação de João Klauss na manhã desta segunda-feira. O centroavante de 29 anos chega do Los Angeles Galaxy, dos Estados Unidos, e assinou contrato com o Tricolor até o…",
+   "image": "https://s2-ge.glbimg.com/Zlx6LE6FVAtoOGNTwUX0Ns20bQg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/X/Cu8YItQzurz6iiGRx1EQ/068bj000011fppdqas-banner-joao-klauss.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/gremio-anuncia-contratacao-de-joao-klauss-veja-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:09:08Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "bee96e651df84b5b",
    "title": "Ídolos do Corinthians analisam saída de Yuri Alberto e dizem por que fariam diferente: \"Amor pela instituição\"",
@@ -107,7 +129,7 @@
   {
    "id": "f1be0d727b8e5543",
    "title": "Botafogo encaminha a contratação de Benedetti, lateral do Estudiantes",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam detalhes para a assinatura e o anúncio do reforço. O jogador chegará…",
+   "summary": "Estudiantes 1 (2) x (4) 0 Flamengo | Melhores momentos | Quartas de final | Libertadores O Botafogo encaminhou a contratação do lateral Gastón Benedetti, do Estudiantes, da Argentina. Faltam detalhes para a assinatura e o anúncio do reforço. O jogador chegará…",
    "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-encaminha-a-contratacao-de-gaston-benedetti-lateral-do-estudiantes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -118,9 +140,11 @@
     "mercado"
    ],
    "clubs": [
+    "flamengo",
     "botafogo"
    ],
    "club_labels": {
+    "flamengo": "Flamengo",
     "botafogo": "Botafogo"
    }
   },
@@ -2871,27 +2895,6 @@
    ],
    "club_labels": {
     "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
-   "id": "72bf65f240a2c6fe",
-   "title": "De artilheiro a falhas bizarras: veja quem foi destaque positivo e negativo do Botafogo em 2026",
-   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O rebaixamento do Botafogo para a Série B do Brasileirão marcou uma temporada de contrastes. O desempenho coletivo foi abaixo das expectativas e poucos jogadores conseguiram se destacar. Além disso…",
-   "image": "https://s2-ge.glbimg.com/4N2SxhEABcNv-p77lIN4RMBNh6M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/m/RcJaQMRlKRKKAFtkQoBw/55215070112-c24782474b-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/de-artilheiro-a-falhas-bizarras-veja-quem-foi-destaque-positivo-e-negativo-do-botafogo-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T16:00:00Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
