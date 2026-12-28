@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T17:42:34.387042Z",
+ "generated_at": "2026-12-28T17:47:26.977406Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9f8b5d420c4a36aa",
+   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:00:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "5acfc2bfd5b29c35",
    "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
@@ -25,26 +45,6 @@
    }
   },
   {
-   "id": "9f8b5d420c4a36aa",
-   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.703677Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "7c99e936dc7b1a3f",
    "title": "Botafogo encaminha contratação de Ademir, do Bahia",
    "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
@@ -52,7 +52,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.701308Z",
+   "published_at": "2026-12-28T17:47:27.190154Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -74,7 +74,7 @@
    "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.700819Z",
+   "published_at": "2026-12-28T17:47:27.189349Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -96,7 +96,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.700299Z",
+   "published_at": "2026-12-28T17:47:27.188503Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -116,7 +116,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.699796Z",
+   "published_at": "2026-12-28T17:47:27.187714Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -138,7 +138,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.699347Z",
+   "published_at": "2026-12-28T17:47:27.186967Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -156,7 +156,7 @@
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.698932Z",
+   "published_at": "2026-12-28T17:47:27.186288Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -176,7 +176,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682749/corinthians-resiste-quer-segurar-gui-negao-agentes-marcam-reuniao-tentam-destravar-saida",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.698497Z",
+   "published_at": "2026-12-28T17:47:27.185594Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -194,7 +194,7 @@
    "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.698053Z",
+   "published_at": "2026-12-28T17:47:27.184916Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -216,7 +216,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.697622Z",
+   "published_at": "2026-12-28T17:47:27.184226Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -238,7 +238,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.697187Z",
+   "published_at": "2026-12-28T17:47:27.183547Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -248,8 +248,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-28T17:42:34.387042Z"
+   }
   },
   {
    "id": "d041efce1c4bc14a",
@@ -259,7 +258,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17682578/santos-tem-principio-de-acordo-com-cruzeiro-por-novo-emprestimo-de-gabigol-veja-os-detalhes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-28T17:42:34.694497Z",
+   "published_at": "2026-12-28T17:47:27.179779Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -272,6 +271,40 @@
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
    }
+  },
+  {
+   "id": "a64549a724160667",
+   "title": "Massaro exalta jovens da base do Sergipe após empate em amistoso de pré-temporada",
+   "summary": "O Sergipe entrou em campo no último domingo (28) para enfrentar a seleção do município de Barra dos Coqueiros em amistoso de pré-temporada. O jogo terminou empatado em 1 a 1, com o técnico Paulo Massaro utilizando atletas que não vinham atuando em outros…",
+   "image": "https://s2-ge.glbimg.com/B5iN026NJalpciCiJRonGbLGo7I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/J/AnvA21QA6tNodMoBLHbg/massaro-1-1-.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/28/massaro-exalta-jovens-da-base-do-sergipe-apos-empate-em-amistoso-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:40:34Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sergipe"
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe"
+   }
+  },
+  {
+   "id": "ab4ba004d2f82489",
+   "title": "Ronaldinho Gaúcho curte praia badalada de Florianópolis no final de semana",
+   "summary": "Ronaldinho Gaúcho curte Praia de Jurerê Internacional, em Florianópolis - Vídeo: Fernando Machado Ronaldinho Gaúcho foi visto por banhistas curtindo a Praia de Jurerê Internacional, em Florianópolis, neste domingo, dia com temperatura máxima de cerca de 30°C.…",
+   "image": "https://s2-ge.glbimg.com/YzmPF192Cn5YnZzYGa8KYVcPSKg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/z/tSRop7QaKvuEQJCZRHSA/whatsapp-video-2026-12-28-at-12.44.05-frame-at-0m1s.jpg",
+   "link": "https://ge.globo.com/sc/noticia/2026/12/28/ronaldinho-gaucho-curte-praia-badalada-de-florianopolis-no-final-de-semana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T17:39:34Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "2137a09ebf7a7ef1",
@@ -2880,26 +2913,6 @@
    }
   },
   {
-   "id": "7167461de3423f71",
-   "title": "Capitão do Mirassol, João Victor é vendido para o futebol japonês",
-   "summary": "João Victor fez o primeiro gol do Mirassol na história da Libertadores O Mirassol vendeu o zagueiro João Victor para o Shimizu S-Pulse, da J-League, a primeira divisão do Japão. O capitão deixa o Leão após 132 partidas entre 2024 e 2026. Ele marcou sete gols…",
-   "image": "https://s2-ge.glbimg.com/cl0MdjGu7T2vrlmaaDt09kHQ8V0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/X/dn33KCTB6nUGekAERQ7Q/afp-20260408-a77t4bj-v1-highres-fbllibertadoresmirassollanus.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/capitao-do-mirassol-joao-victor-e-vendido-para-o-futebol-japones.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T23:26:27Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
-   }
-  },
-  {
    "id": "ec33f260cf1bcf01",
    "title": "Ancelotti em home office, bem longe do Brasil",
    "summary": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
@@ -3003,24 +3016,6 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "19724e75ce389b2d",
-   "title": "Corinthians: um ano inútil e que poderia ser trágico",
-   "summary": "O ano do Corinthians termina péssimo, mas poderia terminar catastrófico, não fossem dois remendos contratuais com André e Yuri Alberto para salvar um prejuízo de quase R$ 200 milhões. Esportivamente, nada de relevante foi feito. O clube apenas escapou do…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/23/17980469036b2c04b7524c7_1798046903_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/marcelo-bechler/2026/12/corinthians-um-ano-inutil-e-que-poderia-ser-tragico.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-23T17:45:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   }
  ]
