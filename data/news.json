@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-28T01:42:15.114914Z",
+ "generated_at": "2026-12-28T01:47:28.164046Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "73a5f96bd5a89a4b",
+   "title": "Yuri no Palmeiras? Hugo Souza 'se revolta'",
+   "summary": "Hugo Souza ironizou o convite de Carlos Miguel para Yuri Alberto trocar o Corinthians pelo Palmeiras",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1020%2Fr1733265_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17681283/corinthians-hugo-souza-brinca-campanha-carlos-miguel-e-manda-recado-yuri-alberto-mato-se-for-para-palmeiras",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T00:58:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T01:47:28.164046Z"
+  },
   {
    "id": "38d2fd5dd09313c8",
    "title": "Guto Ferreira detalha planejamento do Vila para Série A com espinha dorsal do acesso e contratações pontuais",
@@ -2829,107 +2850,46 @@
    }
   },
   {
-   "id": "292cd23d3334e0c5",
-   "title": "Atlético-PI anuncia contratação da meia Natalia Hernández, ex-Deportivo Cali, para a temporada de 2027",
-   "summary": "Juliana Mojeszcyk é apresentada: nova técnica do Atlético-PI vai comandar o time feminino O Atlético-PI anunciou a contratação da meia Natalia Hernández, de 21 anos, para a temporada de 2027. A atleta foi anunciada para integrar a equipe que disputará o…",
-   "image": "https://s2-ge.glbimg.com/UwvLOTxgg3unafrKZ3wZPPdzeWw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/m/by8ikySWSih3oTbTm1gQ/saveclip.app-469552929-18376189909107520-3040943692572225405-n.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/26/atletico-pi-anuncia-contratacao-da-meia-natalia-hernandez-ex-deportivo-cali-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T21:05:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "0ba97f1ef7ab3c34",
-   "title": "Al-Ahli ativa cláusula de renovação com Matheus Gonçalves em cenário positivo para o Vasco; entenda",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco teve uma boa notícia na busca por Matheus Gonçalves. O Al-Ahli exerceu a cláusula de renovação automática do atacante: agora, o contrato do atacante, que…",
-   "image": "https://s2-ge.glbimg.com/MQBaA5oKbiVmj385IqlFrh0mveQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/Q/DsDBkvQm23HryIhc2PIg/242b4ee7-8b62-4611-bb7c-a9a891541f56alahli-20-matheus-goncalves-00015.png",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/al-ahli-ativa-clausula-de-renovacao-com-matheus-goncalves-em-cenario-positivo-para-o-vasco-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:58:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "e446f12098ab2484",
-   "title": "Botafogo encaminha contratação de Jair, do Vasco e multicampeão pelo Atlético-MG",
-   "summary": "Volante, que recusou renovar com o Vasco e sondagens da Série A, escolheu o Rio e assina por dois anos com o Glorioso",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T20:51:25Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/chapecoense-vasco-e1794699089369.jpeg?w=1024&h=576&crop=1"
-  },
-  {
-   "id": "0330959573c1e518",
-   "title": "Com ‘Max Verstappen’, time da PM-TO divulga relacionados para a Copinha 2027; veja lista",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O time da Polícia Militar do Tocantins, o Batalhão FC, vai encarar a Copinha pela segunda vez na história. A novidade na lista divulgada pela diretoria neste sábado (26) ficou por conta do atacante…",
-   "image": "https://s2-ge.glbimg.com/frnzarudn7d5AHP0fhybJPAX6Rs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/m/IKm8HcTyeuqvQIB9tBqw/copia-de-foto-e-montagem-vertical-32-.png",
-   "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2026/12/26/com-max-verstappen-na-lista-batalhao-divulga-relacionados-para-a-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:41:51Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "batalhao"
-   ],
-   "club_labels": {
-    "batalhao": "Batalhao"
-   }
-  },
-  {
-   "id": "4a5c77352e9fc807",
-   "title": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja",
-   "summary": "Goleiro tem duas falhas em gol bizarro no Boxing Day da Inglaterra; veja A vitória do Notts County sobre o Cambridge, por 2 a 0, neste sábado de Boxing Day na Inglaterra, teve um dos lances mais bizarros do ano. Aos 37 minutos, o goleiro Jake Eastwood chutou…",
-   "image": "https://s2-ge.glbimg.com/6EB-hVoFHq_IljTOknlfir8TJXc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/E/oGkZLnRPq1LpDxg34guA/captura-de-tela-2026-12-26-173622.png",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-tem-duas-falhas-em-gol-bizarro-no-boxing-day-da-inglaterra-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T20:37:21Z",
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vitoria"
+    "palmeiras"
    ],
    "club_labels": {
-    "vitoria": "Vitória"
-   }
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T01:47:28.164046Z"
+  },
+  {
+   "id": "8e1968f7e17da8af",
+   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
+   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T01:47:28.164046Z"
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2966,6 +2926,42 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T01:47:28.164046Z"
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T01:47:28.164046Z"
   },
   {
    "id": "be503741cec34aaf",
