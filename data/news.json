@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T13:42:14.854379Z",
+ "generated_at": "2026-12-28T13:47:13.215932Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2871df118049af54",
+   "title": "Serra Branca reforça a lateral esquerda com Abraão, ex-Sousa, para a temporada 2027",
+   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 O Serra Branca anunciou, nesse domingo (27), a contratação do primeiro reforço para a lateral esquerda visando às disputas na temporada de 2027. Trata-se de Abraão, atleta que defendeu as cores…",
+   "image": "https://s2-ge.glbimg.com/KpOJI8ZkfV8Bk0pVt9lhvNcfy3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/z/XeiCtoROKx78SJh7co4Q/saveclip.app-960727936-1885542856116825-6286931945072348977-n.png",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/28/serra-branca-reforca-a-lateral-esquerda-com-abraao-ex-sousa-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:42:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "serra-branca",
+    "sousa"
+   ],
+   "club_labels": {
+    "serra-branca": "Serra Branca",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "9fae969348136061",
+   "title": "Fluminense usa treinos virtuais como preparação para 2027 antes de reapresentação",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O ano ainda não virou, mas a temporada 2027 já começou para o elenco do Fluminense. Os jogadores realizam um período de treinos virtuais monitorados pela preparação física e a fisiologia do clube…",
+   "image": "https://s2-ge.glbimg.com/4IYZ9tVz6mRDLhIVbCHOw7YKWJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/V/d3zFWQS36SGJR6O1Hc5Q/snapgram.io-406138487717.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-usa-treinos-virtuais-como-preparacao-para-2027-antes-de-reapresentacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:39:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "756cbfe94ec4002d",
    "title": "Supercopa: ingressos de Flamengo x Palmeiras começam a ser vendidos às 14h",
@@ -2876,42 +2916,6 @@
     "botafogo": "Botafogo",
     "bahia": "Bahia",
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "ad21f96f51f901e4",
-   "title": "Sabe tudo do ano do Vasco? Faça o quiz sobre a temporada do clube e teste sua memória",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Sabe tudo sobre a temporada do Vasco? A equipe comandada por Pedro Emanuel terminou o ano com desempenho animador e se prepara para se reapresentar nesta segunda-feira para…",
-   "image": "https://s2-ge.glbimg.com/4TA4WZqPk7EewhYoS5ByGL4-lwE=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/20/96/15359620",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sabe-tudo-do-ano-do-vasco-faca-o-quiz-sobre-a-temporada-do-clube-e-teste-sua-memoria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:07:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "ded5e52f1b869d21",
-   "title": "Joia 2027: Riquelmy, o zagueiro que virou atacante e tem John Kennedy, do Fluminense, como ídolo",
-   "summary": "Riquelmy, joia do Fluminense, explica como saiu de zagueiro para atacante O mundo do futebol já ouviu inúmeras histórias do jogador alto, forte e físico, que muitas vezes era atacante e acabou passando de posição em posição até se tornar um grande zagueiro.…",
-   "image": "https://s2-ge.glbimg.com/S5at4tudsdYEsWriRUKKWwGuRMw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/k/k0jBEsTbuhfjh8IMlMQQ/image-3-.png",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/27/joia-2027-riquelmy-o-zagueiro-que-virou-atacante-e-tem-john-kennedy-do-fluminense-como-idolo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T14:06:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
