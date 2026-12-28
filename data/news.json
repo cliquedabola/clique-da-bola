@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T13:32:16.761680Z",
+ "generated_at": "2026-12-28T13:37:15.922148Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c5091e1ee262369e",
+   "title": "Fora dos planos do Atlético-MG, Dudu e Scarpa não se apresentam para pré-temporada",
+   "summary": "Atlético-MG acerta com Cadu Santoro, ex-Bahia, para ser diretor-executivo Fora dos planos do Atlético-MG, o atacante Dudu e o meia Gustavo Scarpa não se reapresentaram para pré-temporada no clube. Parte principal do elenco iniciou os trabalhos na Cidade do…",
+   "image": "https://s2-ge.glbimg.com/Qp3CQelxOoIUPmosU4rA0lqC8Pc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/Y/BH8ZSHSYKwPbzzXKWwUQ/55616338279-8e8e07bf59-o.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/fora-dos-planos-do-atletico-mg-dudu-e-scarpa-nao-se-apresentam-para-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:29:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg",
+    "bahia"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
+   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:28:52Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "bd8a9cff35baae26",
    "title": "Bahia anuncia a contratação de Wagner Leonardo, ex-capitão do Vitória",
@@ -247,26 +287,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:06:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2890,30 +2910,6 @@
    ],
    "club_labels": {
     "inter-de-limeira": "Inter de Limeira"
-   }
-  },
-  {
-   "id": "1729cb4d522bd2cb",
-   "title": "Volante Zé Breno é o novo reforço do Avaí",
-   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Zé Breno é o novo reforço do Avaí para a temporada de 2027. Ele chega por empréstimo junto ao Vitória e vai disputar o Campeonato Catarinense, Copa do Brasil e Série C do Brasileiro. +Avaí 2027: contratações…",
-   "image": "https://s2-ge.glbimg.com/slNGSLNIit2A2QklaiTZy5paNLs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/E/T2jQtEQdyQfSNplfSMfQ/victor-ferreira-36917.jpg.jpeg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/27/volante-ze-breno-e-o-novo-reforco-do-avai.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T13:59:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "criciuma",
-    "avai"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "criciuma": "Criciúma",
-    "avai": "Avaí"
    }
   },
   {
