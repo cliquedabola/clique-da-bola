@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-28T21:22:18.075744Z",
+ "generated_at": "2026-12-28T21:26:49.944473Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6af60daf5ad50a88",
+   "title": "Gabigol no Santos: entenda os moldes de acordo com o Cruzeiro",
+   "summary": "Santos topa pagar 100% do salário de Gabigol em novo empréstimo Cruzeiro e Santos alinharam um novo acordo para a permanência de Gabigol na Vila Belmiro até, pelo menos, dezembro de 2027. É que o novo contrato a ser redigido terá cláusula de obrigatoriedade…",
+   "image": "https://s2-ge.glbimg.com/nVRofZHLzlxq4QJc5mp5ezEqbfM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/k/Lf4U5gRDOQNl9FMJTRGQ/2026-10-03t003135z-168149794-up1ema301gm10-rtrmadp-3-soccer-brazil-sao-san.jpg",
+   "link": "https://ge.globo.com/mg/futebol/noticia/2026/12/28/gabigol-no-santos-entenda-os-moldes-de-acordo-com-o-cruzeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T21:21:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "1855ef2969130e5a",
+   "title": "Corinthians reformula comissão técnica e quadro de funcionários; veja mudanças",
+   "summary": "Armando Mendonça (presidente em exercício), Ricardinho (executivo de futebol) e Julio Cesar (gerente de futebol) conversaram com staff no CT Joaquim Grava",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/andre-corinthians-e1796834358326.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-reformula-comissao-tecnica-e-quadro-de-funcionarios-veja-mudancas/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T21:18:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "56a4bf90f91b3bd4",
    "title": "Retrospectiva 2026: “novo” Botafogo-SP flerta com perigo, mas termina ano em paz",
@@ -44,8 +82,7 @@
    "club_labels": {
     "nautico": "Náutico",
     "central": "Central"
-   },
-   "og_tried_at": "2026-12-28T21:22:18.075744Z"
+   }
   },
   {
    "id": "3fec6724d45f5b5b",
@@ -87,8 +124,7 @@
    ],
    "club_labels": {
     "petrolina": "Petrolina"
-   },
-   "og_tried_at": "2026-12-28T21:22:18.075744Z"
+   }
   },
   {
    "id": "e802122a01fa03b9",
@@ -2889,47 +2925,6 @@
     "gremio": "Grêmio",
     "bahia": "Bahia",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "484066da611fa106",
-   "title": "Joia de R$ 436 milhões, ex de cantora famosa e mais: os reforços de times que disputam o Paulistão",
-   "summary": "Gol do Corinthians! Olha o Romarinho! Atacante encobre o goleiro e empata o jogo O Campeonato Paulista de 2027 terá muitos atrativos para os torcedores ansiosos pelo início da nova temporada de futebol no Brasil. O estadual tem início marcado para 9 de…",
-   "image": "https://s2-ge.glbimg.com/heBnbgzbKUn-TxmiG3-un7fLD-0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/B/f/8OAxhbQBm7i93s7AXB9A/22a.jpg",
-   "link": "https://ge.globo.com/sp/futebol/noticia/2026/12/28/joia-de-r-436-milhoes-ex-de-cantora-famosa-e-mais-os-reforcos-de-times-que-disputam-o-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:20:21Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "0f307e740e47ae4b",
-   "title": "Em último teste na pré-temporada, Central empata no amistoso contra o Murici",
-   "summary": "O Central recebeu o Murici de Alagoas no Lacerdão em jogo amistoso na preparação para o Campeonato Pernambucano e a partida acabou em 0 a 0. O empate que não agradou a torcida que compareceu no estádio na tarde desse último domingo. +Maguary perde novamente…",
-   "image": "https://s2-ge.glbimg.com/L18LvT5oicjFVEMNBSWtaAaV56g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/9/2VOizORBGTT76OPG1KRw/img-5921.jpeg",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/central/noticia/2026/12/28/em-ultimo-teste-na-pre-temporada-central-empata-no-amistoso-contra-o-murici-al.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:17:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central",
-    "maguary"
-   ],
-   "club_labels": {
-    "central": "Central",
-    "maguary": "Maguary"
    }
   },
   {
