@@ -1,9 +1,293 @@
 {
- "generated_at": "2026-12-28T07:02:16.548432Z",
+ "generated_at": "2026-12-28T07:07:15.889072Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fb84186c4223e7e2",
+   "title": "Botafogo mira Crystopher, destaque do CRB, e aposta na boa relação com o Boavista para viabilizar contratação",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O Botafogo intensificou o interesse no meia Crystopher, que jogou a Série B de 2026 pelo CRB. Ele pertence ao Boavista do Rio de Janeiro, que tem uma boa relação com o clube alvinegro por causa de…",
+   "image": "https://s2-ge.glbimg.com/fhCij1ZA3cUXjPl2vtiRmppyQ9A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/r/yesPQ1Tk2E1IUEjwRU4g/55585827563-0c04c77c0a-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-mira-crystopher-destaque-do-crb-e-aposta-na-boa-relacao-com-o-boavista-para-viabilizar-contratacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "crb"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "crb": "CRB"
+   }
+  },
+  {
+   "id": "0eab15818a5a6b91",
+   "title": "Escolha o melhor jogador e a maior decepção do Náutico em 2026",
+   "summary": "Sei tudo sobre meu rival: torcedores do Náutico respondem quiz sobre Sport e Santa Cruz Com o fim da temporada, é hora de fazer o balanço do ano. E no Náutico, 2026 não deixará muitas saudades. + ✅Clique aqui para seguir o novo canal ge Náutico no WhatsApp +…",
+   "image": "https://s2-ge.glbimg.com/JAoqdbQ5pf_amy4cdE9aT5jwxIU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/Q/2T1IAsRkAHk7BkA0Ar0g/colagem-1798129622510.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/escolha-o-melhor-jogador-e-a-maior-decepcao-do-nautico-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport",
+    "nautico"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "f30f8720f3de230d",
+   "title": "Artur Jorge repete feito de Mano e mais três técnicos no Cruzeiro; saiba mais",
+   "summary": "Cruzeiro se reapresenta para a temporada 2027 Artur Jorge começou os preparativos para a temporada 2027, a segunda no comando do Cruzeiro. O técnico entra na lista de cinco comandantes que conseguiram terminar uma temporada e começar a seguinte pela Raposa…",
+   "image": "https://s2-ge.glbimg.com/iHC6EgV95A2KqQUZ4RCbcVu4SqQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/S/BFkhJWSLOwy3aqjr3AtQ/55687328215-4549cb3cdf-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/28/artur-jorge-repete-feito-de-mano-e-mais-tres-tecnicos-no-cruzeiro-saiba-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "95bce76b3db281a7",
+   "title": "Ex-Flamengo se firma no Atlético-MG e termina temporada com os melhores números da carreira",
+   "summary": "Galo se reapresenta na segunda-feira com novo diretor Ele chegou sem badalação e se colocou como uma das melhores contratações do Atlético-MG em 2026. Aos 22 anos, o meia Victor Hugo já passou por Flamengo e Santos, viveu experiência no exterior, mas foi no…",
+   "image": "https://s2-ge.glbimg.com/ywb4rP0lo7I92SgF_ffF5YMuAt8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/8/0Iqy7sQtmvtCJeqkpfRw/55680735596-9267778fca-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/ex-flamengo-se-firma-no-atletico-mg-e-termina-temporada-com-os-melhores-numeros-da-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "santos",
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "b23e1d93a294b113",
+   "title": "Escolha o melhor jogador e a maior decepção do Sport em 2026",
+   "summary": "Técnico Fábio Matias é apresentado e fala dos desafios do Sport para 2027 Com o fim da temporada, é hora de fazer o balanço do ano. No Sport, 2026 deixou o tetracampeonato pernambucano como feito positivo, mas em compensação, o clube foi eliminado na quarta…",
+   "image": "https://s2-ge.glbimg.com/6RXVLHufPYxQhd5yTOMUv87bl_o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/H/dApwAhRUeV8QnAfyduBA/colagem-1798124318566.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/escolha-o-melhor-jogador-e-a-maior-decepcao-do-sport-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "b0175a1d1f298dc9",
+   "title": "Como está o elenco do São Paulo? Veja quem deve se reapresentar no dia 2 de janeiro",
+   "summary": "Zagueiro Patrick, do Novorizontino, deve ser o primeiro reforço do São Paulo para 2027 O ano de 2026 se aproxima do fim e o São Paulo segue reformulando como pode o elenco para a próxima temporada. Com dois reforços acertados e diversas saídas, o técnico…",
+   "image": "https://s2-ge.glbimg.com/YTYL-YiIPVewNv7CNO2VOP7gLz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/l/6tldvDRWyPAAksqCgHMg/ge1-7-.png",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/28/como-esta-o-elenco-do-sao-paulo-veja-quem-deve-se-reapresentar-no-dia-2-de-janeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "d6573285b84ad21e",
+   "title": "Xabi Alonso elogia versatilidade de João Pedro após hat-trick: \"É um dos melhores do mundo\"",
+   "summary": "Coventry City 1 x 3 Chelsea | Melhores momentos | 17ª rodada | Campeonato Inglês 2026/27 Depois de dois meses afastado dos gramados devido a uma lesão na coxa, o atacante João Pedro retornou ao time titular do Chelsea com fome de gol. O brasileiro marcou os…",
+   "image": "https://s2-ge.glbimg.com/gPdzptrxJ79hCXibQnNY9JSbGPk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/a/G0ZDjpQgG680A144rBVQ/2026-12-27t151958z-1311647050-up1emcr16l92z-rtrmadp-3-soccer-england-cov-che.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2026/12/28/xabi-alonso-elogia-versatilidade-de-joao-pedro-apos-hat-trick-e-um-dos-melhores-do-mundo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "d10a103fbdd026d6",
+   "title": "Escolha o melhor jogador e a maior decepção do Santa Cruz em 2026",
+   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico Com o fim da temporada, é hora de fazer o balanço do ano. No Santa Cruz, 2026 marcou o retorno do clube à Série B do Campeonato Brasileiro após nove temporadas. Mas o…",
+   "image": "https://s2-ge.glbimg.com/Ska9Xg18EX35p2rOod90cTv2t9g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/I/zUN8J6TUyjq5PdXcDgxw/colagem-1798137147465.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/28/escolha-o-melhor-jogador-e-a-maior-decepcao-do-santa-cruz-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "sport",
+    "nautico",
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "nautico": "Náutico",
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "6c663e6aa2d291e3",
+   "title": "Papa inicia trabalho presencial no Flamengo e acelera planejamento de 2027; veja os primeiro passos",
+   "summary": "Conheça mais sobre Joaquín Papa, novo treinador do Flamengo O técnico Joaquín Papa começa, nesta segunda-feira, o trabalho presencial no Flamengo. Ele já vinha realizando reuniões à distância, mas desembarcou no Rio de Janeiro no domingo para se mudar de vez…",
+   "image": "https://s2-ge.glbimg.com/o269HiS9dQzVfG8-fYfKqnQ_to4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/TdcohwQI6i6TbcsRHwfA/whatsapp-image-2026-12-18-at-1.52.52-pm-2-.jpeg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/papa-inicia-trabalho-presencial-no-flamengo-e-acelera-planejamento-de-2027-veja-os-primeiro-passos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "6fa1b145ffbe40a3",
+   "title": "Janela da Série A tem o menor volume de contratações da história; veja a lista de reforços",
+   "summary": "Central do Mercado: veja as atualizações sobre o mercado da bola O mercado da Série A está tímido para 2027. Desde que a CBF implementou as janelas de transferências, em 2022, nunca houve um fim de ano com tão poucas contratações. Até agora, os 20 clubes da…",
+   "image": "https://s2-ge.glbimg.com/Bz5r7cWiMiX6blEmfRRWr-CvoNQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/m/TcNmaoSXSCDmIdxsd3HA/carrossel-janela-timida.jpg",
+   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/28/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-veja-a-lista-de-reforcos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
+  {
+   "id": "0aadd9d894841716",
+   "title": "Tuma faz balanço da gestão do Conselho do Corinthians: \"Não me arrependo, mas saio frustrado\"",
+   "summary": "Tuma lembra fala sobre dívida pela Arena e revela pedido de reunião de Stabile para Andrés Era o fim de uma entrevista coletiva de quase duas horas em setembro de 2025 quando o presidente do Conselho Deliberativo do Corinthians, Romeu Tuma Júnior, pediu a…",
+   "image": "https://s2-ge.glbimg.com/gYrXNRsIu1EZxr5zoelnYjB928I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/a/piqEy7SmGdMhdGSYsgOg/20261217-220950581-ios.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/tuma-faz-balanco-da-gestao-do-conselho-do-corinthians-nao-me-arrependo-mas-saio-frustrado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "fc83c2c20723b9de",
+   "title": "Palmeiras monitora estrangeiros em busca de reforços e descarta problema com novo limite em 2027",
+   "summary": "Palmeiras quer até três contratações para 2027; veja detalhes Enquanto trabalha em mudanças no elenco de 2027, o Palmeiras deixou clara a busca por contratações dentro do Brasil, como fez com o atacante Lucas Barbosa, do Bragantino, mas também monitora…",
+   "image": "https://s2-ge.glbimg.com/Md-24wp-xUH366QaJt7NzprBD30=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/7/J483ztSASnBfGlTQuITg/whatsapp-image-2026-11-28-at-22.51.35-3-.jpeg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/palmeiras-monitora-estrangeiros-em-busca-de-reforcos-e-descarta-problema-com-novo-limite-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "bragantino"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino"
+   }
+  },
+  {
+   "id": "e80b44f961eb0d44",
+   "title": "Por que Neymar e Arthur assinaram contratos com prazos diferentes no Santos",
+   "summary": "Voz do Setorista: Santos mantém base do time, mas tem desafios financeiros para 2027 Neymar manteve o padrão dos últimos anos e assinou sua renovação com o Santos por apenas mais 12 meses. Esse tem sido o prazo máximo dos contratos do jogador, que chegou ao…",
+   "image": "https://s2-ge.glbimg.com/UZu7nvH4u7n7KkQBX60LUywJUGs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/d/li0py7SD2L25v9IOOv2g/55610249186-d516929148-k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/28/por-que-neymar-e-arthur-assinaram-contratos-com-prazos-diferentes-no-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "dcdb2b0943d9f3ce",
+   "title": "Retrospectiva 2026: Fluminense bate na trave no Carioca e na Libertadores e fecha mais um ano sem títulos",
+   "summary": "Riquelmy destaca sonho de atuar pelo profissional do Fluminense c O Fluminense viveu uma temporada marcada por altos e baixos. Entre frustrações esportivas, mais um ano sem títulos, a mudança no comando técnico e a esperança para a próxima temporada, o que…",
+   "image": "https://s2-ge.glbimg.com/yhARAk33AbTBtXZRmwMMxGPKvAo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/q/PMAHC3RM6M232TsRDH5w/60.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/retrospectiva-2026-fluminense-bate-na-trave-no-carioca-e-na-libertadores-e-fecha-mais-um-ano-sem-titulos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T07:00:00Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores",
+    "estaduais"
+   ],
+   "clubs": [
+    "fluminense",
+    "altos"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "altos": "Altos"
+   }
+  },
   {
    "id": "b9b961d7c8ad4d96",
    "title": "Desportiva anuncia empresa de soluções financeiras como patrocinadora máster",
@@ -2626,57 +2910,6 @@
    }
   },
   {
-   "id": "34f1b62658996786",
-   "title": "Supercopa: preços ficarão entre finais das copas do Brasil e Sul-Americana; faça o reconhecimento facial",
-   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
-   "link": "https://www.metropoles.com/esportes/supercopa-ingressos-ficarao-entre-final-da-copa-do-brasil-e-sul-americana",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-27T05:00:34Z",
-   "module": "sul-americana",
-   "categories": [
-    "supercopa",
-    "sul-americana",
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T04:57:13.103463Z",
-   "image": ""
-  },
-  {
-   "id": "06dd849651aa7918",
-   "title": "Botafogo tenta Lavega, do Fluminense, para abater dívida por Savarino",
-   "summary": "Aos 19 min do 2º tempo - gol de dentro da área de Lavega do Coritiba contra o Bahia Depois de fracassar nas tentativas de contratar Samuel Xavier, que está a caminho do Vitória, o Botafogo mira outro jogador do Fluminense para 2027: Joaquín Lavega. O clube…",
-   "image": "https://s2-ge.glbimg.com/IlLoQ61syK6PQQoTNtnaYrNMTBk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/A/eYgNmqQOOQZ4WgHlzIpA/agif26052521474044.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T05:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "bahia",
-    "coritiba",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "bahia": "Bahia",
-    "coritiba": "Coritiba",
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "2aaa64cfc16074fa",
    "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
    "summary": "Flamengo e Palmeiras ampliaram ainda mais a distância que os separa dos demais clubes brasileiros em 2026. Os dois concentraram as principais conquistas ao longo da temporada e aumentaram a vantagem para 410 e 274 pontos, respectivamente, sobre o terceiro…",
@@ -2695,226 +2928,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "40ff7d1b5423b00e",
-   "title": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse",
-   "summary": "Jogador de 26 anos está com pouco espaço no Vasco",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678955/sao-paulo-abre-conversas-atacante-ex-corinthians-fortaleza-inter-tambem-interesse",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T01:41:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "sao-paulo",
-    "vasco",
-    "fortaleza"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco",
-    "fortaleza": "Fortaleza"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1221%2Fr1762853_1296x729_16%2D9.jpg"
-  },
-  {
-   "id": "e2e100f9bb90ab55",
-   "title": "Técnico do City fala em 'dar um tempo' para Donnarumma após novo erro: 'Não podemos continuar sofrendo gols bobos'",
-   "summary": "Donnarumma cometeu mais uma falha na vitória do Manchester City sobre o Newcastle",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17678851/manchester-city-treinador-fala-dar-tempo-donnarumma-apos-novo-erro-nao-podemos-continuar-sofrendo-gols-bobos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-27T01:02:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764464_1296x729_16%2D9.jpg"
-  },
-  {
-   "id": "01e0066145208dc3",
-   "title": "Manchester City supera falha de Donnarumma e vence Newcastle fora de casa",
-   "summary": "Haaland marca pelo sétimo jogo seguido, goleiro italiano entrega o empate, mas Jeremy Doku garante a vitória",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/Newcastle-Manchestercity.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T00:31:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "bf2264b14d19d7fb",
-   "title": "Piauiense 2027: veja quais clubes estão há mais tempo sem conquistar o título estadual",
-   "summary": "Confira as imagens do arbitral do Campeonato Piauiense 2027 Com oito clubes na disputa pelo título do Campeonato Piauiense de 2027, apenas cinco das equipes participantes conhecem o caminho para levantar a taça do torneio. No entanto, algumas delas enfrentam…",
-   "image": "https://s2-ge.glbimg.com/o4obnn6MAvtuCCH-ZDuVLG7zALM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/P/BiNpy1RmC1zaB5L3ZABQ/img-6500.jpg.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/26/piauiense-2027-veja-quais-clubes-estao-ha-mais-tempo-sem-conquistar-o-titulo-estadual.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T00:01:48Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "3ff354fa938ab3f3",
-   "title": "Com jogo-treino contra o Paysandu, Urumajó define cronograma e elenco para o Parazão",
-   "summary": "Assista aos destaques do esporte paraense no JL1 deste sábado, 26 de dezembro de 2026 Único estreante do Campeonato Paraense de 2027, o Urumajó definiu seu elenco e o cronograma de preparação para a temporada mais importante de sua história de seis anos.…",
-   "image": "https://s2-ge.glbimg.com/WqC192dPKUqs5VK-MeAQDFvYRuo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/t/fvGUd8QBeb4UeZN9ObKQ/whatsapp-image-2026-12-26-at-19.08.36.jpeg",
-   "link": "https://ge.globo.com/pa/futebol/times/urumajo/noticia/2026/12/26/com-jogo-treino-contra-o-paysandu-urumajo-define-cronograma-e-elenco-para-o-parazao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T22:56:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "paysandu",
-    "urumajo"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu",
-    "urumajo": "Urumajo"
-   }
-  },
-  {
-   "id": "9d5332507346b51f",
-   "title": "Altos divulga primeiras imagens do uniforme principal para a temporada de 2027; veja",
-   "summary": "Altos divulga primeiras imagens de uniforme para 2027 O Altos revelou as primeiras imagens do uniforme principal que usará na disputa da temporada de 2027. A camisa do primeiro uniforme do Jacaré será predominantemente verde, com listras verticais pretas. A…",
-   "image": "https://s2-ge.glbimg.com/AZ2jG9aoTqZ3Z0P9cO2yIJYTMnQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/C/AurtMWQIAV02S5FfL77w/colagem-1798325480205.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/26/altos-divulga-primeiras-imagens-do-uniforme-principal-para-a-temporada-de-2027-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-26T22:50:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "altos"
-   ],
-   "club_labels": {
-    "altos": "Altos"
-   }
-  },
-  {
-   "id": "74aef2be067a985e",
-   "title": "Leonardo Jardim encaminha acerto com a seleção da Argélia, revela jornal",
-   "summary": "Ex-treinador do Flamengo estaria no projeto dos argelinos com foco na Copa do Mundo de 2030",
-   "link": "https://www.metropoles.com/esportes/leonardo-jardim-encaminha-acerto-com-a-selecao-da-argelia-revela-jornal",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T22:46:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-28T04:57:13.103463Z",
-   "image": ""
-  },
-  {
-   "id": "d817b85feb3bce35",
-   "title": "Palmeiras se acerta com “Messi da Tanzânia” e disputa atacante senegalês com Barcelona",
-   "summary": "Juma Abushiri, de 18 anos, chega para testes em fevereiro; Ibrahima Dione, destaque sub-17, tem concorrência pesada de clubes europeus",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-se-acerta-com-messi-da-tanzania-e-disputa-atacante-senegales-com-barcelona/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-26T22:02:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-27T16:52:31.243836Z",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ibrahima-dione-e1798322500601.jpg?w=1200&h=630&crop=1"
-  },
-  {
-   "id": "1815aec77d767264",
-   "title": "Manchester City vence o Newcastle fora de casa e retoma a vice-liderança",
-   "summary": "Haaland e Doku marcaram os gols dos Citizens no duelo contra o Newcastle; vitória fora de casa coloca a equipe na vice-colocação da tabela",
-   "link": "https://www.metropoles.com/esportes/manchester-city-vence-o-newcastle-fora-de-casa-e-retoma-a-vice-lideranca",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-26T22:01:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-28T04:57:13.103463Z",
-   "image": ""
-  },
-  {
-   "id": "d657a19dfee587d8",
-   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
-   "summary": "Vencedor será divulgado no próximo dia 31",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e1968f7e17da8af",
-   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
-   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T20:03:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T06:32:28.321038Z"
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2951,23 +2964,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T06:32:28.321038Z"
   },
   {
    "id": "be503741cec34aaf",
