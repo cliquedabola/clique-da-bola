@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:22:17.455083Z",
+ "generated_at": "2026-12-28T10:27:29.977260Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2838,86 +2838,6 @@
    }
   },
   {
-   "id": "03c44d515b744780",
-   "title": "GYM: saída de Yuri Alberto encerra ciclo do trio que fez sucesso no Corinthians; veja números",
-   "summary": "Após acordo com o Corinthians, Yuri Alberto mira a Europa O Corinthians está em contagem regressiva para o fim de uma era. Depois de acertar a saída de Yuri Alberto em acordo extrajudicial, o clube se prepara para o encerramento do trio GYM, que se destacou…",
-   "image": "https://s2-ge.glbimg.com/ReCf2MpqMmcsrPJXHQ-DzJ4tn_I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/A/JzQxAtSN6y0co4QpAUdg/249869.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/gym-saida-de-yuri-alberto-encerra-ciclo-do-trio-que-fez-sucesso-no-corinthians-veja-numeros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dd33e98c82e9b988",
-   "title": "Náutico terá invencibilidade de quase 100 anos a defender na estreia do Pernambucano",
-   "summary": "Campeão olímpico, lateral Zeca busca o quarto acesso da carreira com o Náutico O Náutico estreia na temporada 2027 no dia 3 de janeiro, e de cara terá uma longa escrita a defender. E que já dura quase um século. + ✅Clique aqui para seguir o novo canal ge…",
-   "image": "https://s2-ge.glbimg.com/vauA6Igbd8LCzyKk3npw1LTTVjs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/l/HgAyzsQsO5lttCdOLvsw/magua.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/27/nautico-tera-invencibilidade-de-quase-100-anos-a-defender-na-estreia-do-pernambucano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "361c0e52ff24ea1e",
-   "title": "Vasco encaminha a saída de dez atletas e segue reformulação para enxugar elenco",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF O Vasco já encaminhou a saída de dez jogadores do elenco. Com a nova SAF comandada pela Almirante Participações, empresa de Marcos Lamacchia, o clube trabalha com uma…",
-   "image": "https://s2-ge.glbimg.com/BkB8bUmv5Cgjx6x2hPFQKrRwgzs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/1/eVUN5BQZABR1OtbHiVpw/agif26101020000542.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/vasco-encaminha-a-saida-de-dez-atletas-e-segue-reformulacao-para-enxugar-elenco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "1ae9be59994f8361",
-   "title": "22ª edição do Jogo das Estrelas: veja horário, participantes e onde assistir",
-   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas A 22ª edição do Jogo das Estrelas será realizada neste domingo, às 18h (de Brasília), no Pacaembu, em São Paulo. O tradicional evento beneficente organizado por Zico contará com Léo Ortiz…",
-   "image": "https://s2-ge.glbimg.com/UP1AOXkw3pI0eSMcuuudo4kzcjc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/B/f/nezmUWT1a9HQ3JczA9eQ/60.jpg",
-   "link": "https://ge.globo.com/futebol/noticia/2026/12/27/22a-edicao-do-jogo-das-estrelas-veja-horario-participantes-e-onde-assistir.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "2aaa64cfc16074fa",
    "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
    "summary": "Flamengo e Palmeiras ampliaram ainda mais a distância que os separa dos demais clubes brasileiros em 2026. Os dois concentraram as principais conquistas ao longo da temporada e aumentaram a vantagem para 410 e 274 pontos, respectivamente, sobre o terceiro…",
@@ -2936,6 +2856,48 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "d657a19dfee587d8",
+   "title": "Rei da América 2026 tem dupla do Palmeiras concorrendo contra Messi e astro do Boca",
+   "summary": "Vencedor será divulgado no próximo dia 31",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764298_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677556/rei-america-2026-dupla-palmeiras-concorrendo-contra-messi-astro-boca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T10:27:29.977260Z"
+  },
+  {
+   "id": "8e1968f7e17da8af",
+   "title": "Novo técnico do Flamengo concorre com Abel a prêmio de melhor da América",
+   "summary": "Joaquín Papa está na lista dos melhores da América graças a ótima passagem pelo Independiente Del Valle",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758705_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678043/novo-tecnico-flamengo-concorre-abel-ferreira-palmeiras-premio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T20:03:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-28T10:27:29.977260Z"
   },
   {
    "id": "c1c6c5800edccb73",
@@ -2972,6 +2934,42 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "98e3d20ab28c07ca",
+   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
+   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T17:56:26Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-28T10:27:29.977260Z"
+  },
+  {
+   "id": "2ad70c2934637814",
+   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-26T14:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-28T10:27:29.977260Z"
   },
   {
    "id": "be503741cec34aaf",
