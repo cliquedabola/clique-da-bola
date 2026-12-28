@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-28T08:07:14.288885Z",
+ "generated_at": "2026-12-28T08:12:32.902631Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8691ca41ad2832e9",
+   "title": "Grêmio reduz custos de reforços para cortar folha de pagamento e cumprir regras da Anresf",
+   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Depois de iniciar 2026 com cerca de R$ 100 milhões em contratações, o Grêmio tirou a mão do bolso no começo de 2027. Com dificuldades financeiras, o clube mantém a busca por atletas…",
+   "image": "https://s2-ge.glbimg.com/ztHBLj-xatrSJo58IOpJ_6kwYJY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/z/fRZPDTQxqNKPOAWhXEDg/agif26102821465633.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/28/gremio-reduz-custos-de-reforcos-para-cortar-folha-de-pagamento-e-cumprir-regras-da-anresf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "ceara",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "1567a05cf571104f",
+   "title": "Joia 2027: João Kempes carrega legado do pai para brilhar no Inter",
+   "summary": "Veja gol de João Kempes, de pê O Inter prepara uma nova geração de jogadores para 2027. Entre as promessas está João Gabriel Kempes, de 17 anos, meia que se destaca pela qualidade técnica e capacidade de criação. Filho de Everton Kempes, uma das vítimas da…",
+   "image": "https://s2-ge.glbimg.com/L5Pc-orqYqCnTwhjg2ezCSGRfi0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/3/eF9Mz6RTSAHOwDTTmzug/153788c7-a965-42ee-a66a-e7672f4a522a.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/joia-2027-joao-kempes-carrega-legado-do-pai-para-brilhar-no-inter.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "eb46f24731f2e844",
    "title": "“Problema está nos rótulos”, analisa Guto Ferreira sobre técnicos estrangeiros no Brasil",
@@ -2789,44 +2831,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "3a15eb3402654573",
-   "title": "Lateral supera reforços de R$ 80 milhões e vive temporada artilheira no Atlético-MG",
-   "summary": "Galo se reapresenta na segunda-feira com novo diretor Livre no mercado, sem jogar há um tempo e com uma condição complicada em sua saída da Arábia. Renan Lodi levantou algumas dúvidas em sua chegada ao Atlético-MG. O lateral superou todas as situações…",
-   "image": "https://s2-ge.glbimg.com/fc9D2CjhxsfuarV5GqdM5Ez5BzA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/F/8NWVguRTCya3cRa7Z9Qg/55488876103-311c139947-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/27/lateral-supera-reforcos-de-r-80-milhoes-e-vive-temporada-artilheira-no-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "e6b35080708b9d01",
-   "title": "Pedro e Samuel Lino lideram ranking de quem mais jogou pelo Flamengo em 2026; veja lista",
-   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Dois dos destaques do Flamengo em 2026, Pedro e Samuel Lino terminaram a temporada como os jogadores com mais partidas pela equipe. Com relação ao tempo em campo, são os jogadores da defesa que…",
-   "image": "https://s2-ge.glbimg.com/GaqzkYcldz5f6IFpQNfFRXFKHzw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/B/EDhnngRe2n8Nv2HOxDWg/agif2605032257185.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/27/pedro-e-samuel-lino-lideram-ranking-de-quem-mais-jogou-pelo-flamengo-em-2026-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
