@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:12:24.591658Z",
+ "generated_at": "2026-12-28T13:17:15.929728Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -184,8 +184,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-28T13:12:24.591658Z"
+   }
   },
   {
    "id": "ce1a1241c18693a2",
