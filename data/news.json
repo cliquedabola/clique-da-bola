@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T13:17:15.929728Z",
+ "generated_at": "2026-12-28T13:22:17.626799Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5cb064b4e00e794e",
+   "title": "Jeffinho se reapresenta ao Botafogo, mas não deve continuar no clube em 2027",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Jeffinho foi o destaque da reapresentação do Botafogo, no sábado, mas não deve continuar no clube em 2027. O atacante estava no grupo composto por jovens, mas é cotado para deixar a equipe na virada…",
+   "image": "https://s2-ge.glbimg.com/txkf0kzrtxk7nSuFvqzRv-TpzKg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/D/m/IyPKQpQtapGBtPrStQgQ/dur-1551-1-.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/jeffinho-se-reapresenta-ao-botafogo-mas-nao-deve-continuar-no-clube-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T13:12:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "569fbd25a1899cf8",
    "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
@@ -231,7 +249,7 @@
   {
    "id": "99ddd0270fc555e8",
    "title": "\"É tarde demais\": com provocação, Bahia anuncia a contratação de Wagner Leonardo",
-   "summary": "Central do ge debate chegada de Wagner Leonardo ao Bahia: \"Vai escutar muito\" Com direito a provocação nas redes sociais, o Bahia anunciou, nesta segunda-feira, a contratação do zagueiro Wagner Leonardo. O jogador de 27 anos rescindiu contrato com o Grêmio…",
+   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 Com direito a provocação nas redes sociais, o Bahia anunciou, nesta segunda-feira, a contratação do zagueiro Wagner Leonardo. O jogador de 27 anos rescindiu contrato com o Grêmio para…",
    "image": "https://s2-ge.glbimg.com/aC02WoNoCWRS74o8UesgvaFZBEA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/2/D79bxnTYWDHVAZvntiwQ/whatsapp-image-2026-12-28-at-09.52.37.jpeg",
    "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/28/bahia-anuncia-a-contratacao-de-wagner-leonardo-ex-gremio-e-vitoria.ghtml",
    "source": "GE (Globo Esporte)",
@@ -244,14 +262,12 @@
    "clubs": [
     "gremio",
     "bahia",
-    "vitoria",
-    "central"
+    "vitoria"
    ],
    "club_labels": {
     "gremio": "Grêmio",
     "bahia": "Bahia",
-    "vitoria": "Vitória",
-    "central": "Central"
+    "vitoria": "Vitória"
    }
   },
   {
@@ -2948,25 +2964,6 @@
    ],
    "clubs": [],
    "club_labels": {},
-   "og_tried_at": "2026-12-28T13:12:24.591658Z"
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
    "og_tried_at": "2026-12-28T13:12:24.591658Z"
   },
   {
