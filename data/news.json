@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:12:30.031739Z",
+ "generated_at": "2026-12-28T18:17:16.118719Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -211,6 +211,44 @@
    }
   },
   {
+   "id": "76a1dc9f635e85f2",
+   "title": "Com seis transfer bans, Fortaleza detalha plano para quitar dívidas e descarta compras caras",
+   "summary": "Vice-presidente do Fortaleza, Cláudio Maurício, detalha plano para quitar transfer bans Um dos pontos que vai nortear os trabalhos do Fortaleza em 2027 é a austeridade e o controle de gastos. Em coletiva, nesta segunda-feira (28), o vice-presidente do clube…",
+   "image": "https://s2-ge.glbimg.com/9Va3i2tUJVTHmYOhilM7IyyVvd0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/q/PpySV5TA6vLuyrzQXjRg/img-2005-easy-resize.com.jpg",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/com-seis-transfer-bans-fortaleza-detalha-plano-para-quitar-dividas-e-descarta-compras-caras.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:10:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "fdb04066d6c5b629",
+   "title": "Vasco se reapresenta sem Marino e outros 15 jogadores que estão em barca para 2027",
+   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco se reapresentou nesta segunda-feira, no CT Moacyr Barbosa, para o início dos preparativos para a temporada de 2027. O clube carioca não contou com Marino Hinestroza na reapresentação, que está…",
+   "image": "https://s2-ge.glbimg.com/YG9YuLrABpS4DveRCCHvq00G4_M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/L/TA68orRPqfrQ3eOyn0EA/2026-10-24t234253z-312108092-up1emao1tvg5n-rtrmadp-3-soccer-brazil-vas-cor.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-se-reapresenta-sem-marino-e-outros-15-jogadores-que-estao-em-barca-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:08:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
    "id": "d041efce1c4bc14a",
    "title": "Santos tem princípio de acordo com Cruzeiro por novo empréstimo de Gabigol; veja os detalhes",
    "summary": "",
@@ -407,7 +445,7 @@
   {
    "id": "4dc747063fb6f034",
    "title": "Tiquinho Soares não terá contrato renovado e encerra passagem pelo Botafogo",
-   "summary": "Tiquinho Soares não continuará no Botafogo em 2027. Em meio a um processo de reformulação do elenco, o clube informou ao atacante que não irá renovar seu contrato para a próxima temporada, encerrando assim sua segunda passagem pela equipe alvinegra. A…",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje Tiquinho Soares não continuará no Botafogo em 2027. Em meio a um processo de reformulação do elenco, o clube informou ao atacante que não irá renovar seu contrato para a próxima temporada…",
    "image": "https://s2-ge.glbimg.com/sx9pPa2eTYnwZFsYeBb-DrKA7zY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/v/uTl2CuT2CqtKbRNAHBXg/rib4308.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tiquinho-soares-nao-tera-contrato-renovado-e-encerra-passagem-o-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2876,47 +2914,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "8383333594f562bb",
-   "title": "Supercopa: venda de ingressos começa nesta segunda-feira, às 14h; faça seu reconhecimento facial!",
-   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
-   "image": "https://images.metroimg.com/2026/12/flamengo-palmeiras-supercopa-do-brasil-rei.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-comeca-nesta-segunda-feira-as-14h",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T05:00:37Z",
-   "module": "mercado",
-   "categories": [
-    "supercopa",
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "a98bfdc916041c8f",
-   "title": "Zico se diz chateado com Maracanã e esclarece brincadeira com Xuxa: 'Ela tem história'",
-   "summary": "Ídolo do Flamengo queria que o Jogo das Estrelas fosse disputado no Maracanã, mas estádio foi vetado",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764823_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17681648/zico-diz-chateado-maracana-esclarece-brincadeira-xuxa-ela-historia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T03:21:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
