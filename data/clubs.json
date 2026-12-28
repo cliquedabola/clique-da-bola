@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 140,
+ "count": 141,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -636,6 +636,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-24"
+  },
+  "linhares": {
+   "name": "Linhares",
+   "aliases": [
+    "linhares"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-28"
   },
   "londrina": {
    "name": "Londrina",
