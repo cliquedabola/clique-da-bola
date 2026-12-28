@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-28T15:27:22.520273Z",
+ "generated_at": "2026-12-28T15:32:16.636877Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d76b9c5f8bf37577",
+   "title": "Grêmio anuncia João Klauss; veja lances do atacante no LA Galaxy, da MLS",
+   "summary": "O atacante, que estava no LA Galaxy, dos Estados Unidos, foi anunciado nesta segunda-feira (28/12). Ele assinou contrato até o fim de 2028",
+   "image": "https://images.metroimg.com/2026/12/joao-klauss-gremio.jpg",
+   "link": "https://www.metropoles.com/esportes/gremio-anuncia-joao-klauss-veja-lances-do-atacante-no-la-galaxy-da-mls",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T15:30:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "de0014fb77fbffbc",
+   "title": "ES pode novamente receber etapa decisiva do Mundial de bodyboarding feminino",
+   "summary": "Capixabas brilham no ArcelorMittal Wahine Bodyboarding Pro O Espírito Santo está novamente no calendário do Circuito Mundial de Bodyboarding feminino para receber a etapa decisiva da temporada, em 2027. A programação divulgada pelo International Bodyboarding…",
+   "image": "https://s2-ge.glbimg.com/Ti9wjE7wOLLUSWF01cXy-pbKauo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/c/q0isOQRNGWGIV6yv7U0w/whatsapp-image-2026-09-18-at-19.06.43.jpeg",
+   "link": "https://ge.globo.com/es/noticia/2026/12/28/es-pode-novamente-receber-etapa-decisiva-do-mundial-de-bodyboarding-feminino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T15:24:49Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "espirito-santo": "Espirito Santo"
+   }
+  },
   {
    "id": "8492d2e69aa5ae42",
    "title": "Sport fica próximo de acerto com zagueiro João Paulo, que também recebeu proposta do Santa Cruz",
@@ -2849,44 +2887,6 @@
    "club_labels": {
     "athletico-pr": "Athletico-PR",
     "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "2e4a8b38d2eab0f7",
-   "title": "Hercílio Luz fará jogo-treino com o Juventude na quarta-feira",
-   "summary": "Hercílio Luz corre para deixar o estádio pronto para estreia no Estadual 2027 O Hercílio Luz retomou a preparação neste sábado, após o recesso de Natal, e, na próxima quarta-feira, tem um jogo-treino marcado contra o Juventude. A atividade integra o…",
-   "image": "https://s2-ge.glbimg.com/HREkrHhuZwJfPdaFyq5prbI0DKw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/A/MgYEBzQfOEYExK2feFqw/whatsapp-image-2026-07-09-at-15.54.11.jpeg",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2026/12/27/hercilio-luz-fara-jogo-treino-com-o-juventude-na-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T17:45:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "juventude",
-    "hercilio-luz"
-   ],
-   "club_labels": {
-    "juventude": "Juventude",
-    "hercilio-luz": "Hercílio Luz"
-   }
-  },
-  {
-   "id": "6bf494c10ab6e2e6",
-   "title": "João Pedro faz hat-trick e Chelsea volta a vencer na Premier League",
-   "summary": "Atacante brasileiro brilhou ao marcar os três gols da vitória por 3 a 1 sobre o Coventry City, encerrando jejum do time na competição",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1249649646-e1696962848617.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/joao-pedro-faz-hat-trick-e-chelsea-volta-a-vencer-na-premier-league/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-27T17:44:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
    }
   },
   {
