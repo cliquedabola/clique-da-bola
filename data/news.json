@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T07:12:14.651210Z",
+ "generated_at": "2026-12-28T07:17:15.255232Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "eb46f24731f2e844",
+   "title": "“Problema está nos rótulos”, analisa Guto Ferreira sobre técnicos estrangeiros no Brasil",
+   "summary": "Durante entrevista ao CNN Esportes S/A do último domingo (27), técnico do Vila Nova afirmou que \"não está se avaliando o trabalho\", mas sim a nacionalidade",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/11/guto.png?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/problema-esta-nos-rotulos-analisa-guto-ferreira-sobre-tecnicos-estrangeiros-no-brasil/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T07:00:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vila-nova"
+   ],
+   "club_labels": {
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "fb84186c4223e7e2",
    "title": "Botafogo mira Crystopher, destaque do CRB, e aposta na boa relação com o Boavista para viabilizar contratação",
@@ -2883,30 +2901,6 @@
    ],
    "club_labels": {
     "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "74957f6b3610476d",
-   "title": "Grêmio Prudente anuncia a contratação do zagueiro Guilherme Cerqueira",
-   "summary": "Grêmio Prudente apresenta reforços para 2027 O Grêmio Prudente anunciou neste sábado a contratação do zagueiro Guilherme Cerqueira. O defensor de 1,90 metro de altura foi revelado pelo Ituano e tem 24 anos. O jogador acumula passagens por União Suzano…",
-   "image": "https://s2-ge.glbimg.com/6wJvU6ghIVrtol7xtyAsM6SYHII=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/R/SRdfhsToC7iZe3sJaUDA/286d095e-f936-4362-8883-87ac45712f71.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/gremio-prudente/noticia/2026/12/27/gremio-prudente-anuncia-a-contratacao-do-zagueiro-guilherme-cerqueira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T05:39:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "ituano",
-    "gremio-prudente"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ituano": "Ituano",
-    "gremio-prudente": "Gremio Prudente"
    }
   },
   {
