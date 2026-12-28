@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T16:07:15.212984Z",
+ "generated_at": "2026-12-28T16:12:16.929254Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9d4492d8851aa47f",
+   "title": "Sport encaminha contratação do lateral-esquerdo Patryck Lanza",
+   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport encaminhou a contratação do lateral-esquerdo Patryck Lanza, de 23 anos. O jogador atuou na temporada passada pelo Juventude e deve ser anunciado em breve pelo clube pernambucano. Ex-Sport, Zé…",
+   "image": "https://s2-ge.glbimg.com/W7dOZ-OPjDLOMaBJwnfKlOWDoNM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/R/4QsScwQ4eA7MGtmQpzrg/whatsapp-image-2026-01-02-at-20.50.06.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-encaminha-contratacao-do-lateral-esquerdo-patryck-lanza.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:05:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "juventude"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "juventude": "Juventude"
+   }
+  },
   {
    "id": "6097732540d4843c",
    "title": "Palmeiras renova com Natascha, craque do Paulistão Feminino",
@@ -2893,26 +2915,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "400f56ac0724e95b",
-   "title": "Ex-Gama-DF, zagueiro de 36 anos é novo reforço do Humaitá para a próxima temporada",
-   "summary": "Rede Amazônica e FFAC fecham acordo de 5 anos para transmissão do Campeonato Acreano O experiente zagueiro Rafael Lima, 36 anos, ex-Gama-DF, é a nova contratação do Humaitá para a próxima temporada. O acerto com o jogador foi oficializado nesse sábado (26).…",
-   "image": "https://s2-ge.glbimg.com/Anv_9Y5lYOjngZXXEoVtJD7hL3M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/A/7HYQv3T3W3PWctkO0FOw/whatsapp-image-2026-12-26-at-12.35.04.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/27/ex-gama-df-zagueiro-de-36-anos-reforca-humaita-na-proxima-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T20:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "humaita"
-   ],
-   "club_labels": {
-    "humaita": "Humaitá"
    }
   },
   {
