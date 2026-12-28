@@ -1,12 +1,50 @@
 {
- "generated_at": "2026-12-28T16:12:16.929254Z",
+ "generated_at": "2026-12-28T16:17:17.340340Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "7ca010da6718b138",
+   "title": "Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027",
+   "summary": "Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027 O Atlético-PI anunciou as renovações das goleiras Grazy e Isabel para a temporada de 2027. A permanência da dupla foi confirmada pelo clube nas redes sociais e amplia as opções para a…",
+   "image": "https://s2-ge.glbimg.com/c8tOpqrst2njmKuUCWzTRHnM58g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/a/4Uw1MLQwW9BjT6IaAn1g/colagem-1798473908002.jpg",
+   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/28/atletico-pi-anuncia-as-renovacoes-das-goleiras-grazy-e-isabel-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:11:53Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
+  {
+   "id": "46d26c7247335c24",
+   "title": "Amazonas celebra decisão judicial e promete regularizar pendências: \"Compromisso com os trabalhadores\"",
+   "summary": "Amazonas busca recomeço em 2027 O Amazonas FC obteve uma decisão favorável na Justiça do Trabalho em um processo envolvendo uma dívida trabalhista da Sociedade Anônima do Futebol (SAF) com o jogador Jorge Andrés Roa Jiménez. A liminar suspende as restrições…",
+   "image": "https://s2-ge.glbimg.com/8Odht26T9-Es1NmxKmoCj0vNdlA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/K/ZeyewcSmCznCqnjdK24g/gemini-generated-image-48b65b5bf7de7e14.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/28/amazonas-celebra-decisao-judicial-e-promete-regularizar-pendencias-compromisso-com-os-trabalhadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T16:09:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "amazonas"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
+  },
+  {
    "id": "9d4492d8851aa47f",
-   "title": "Sport encaminha contratação do lateral-esquerdo Patryck Lanza",
+   "title": "Sport encaminha contratação do lateral-esquerdo Patryck Lanza, ex-Juventude e São Paulo",
    "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport encaminhou a contratação do lateral-esquerdo Patryck Lanza, de 23 anos. O jogador atuou na temporada passada pelo Juventude e deve ser anunciado em breve pelo clube pernambucano. Ex-Sport, Zé…",
    "image": "https://s2-ge.glbimg.com/W7dOZ-OPjDLOMaBJwnfKlOWDoNM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/R/4QsScwQ4eA7MGtmQpzrg/whatsapp-image-2026-01-02-at-20.50.06.jpeg",
    "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-encaminha-contratacao-do-lateral-esquerdo-patryck-lanza.ghtml",
@@ -18,10 +56,12 @@
     "mercado"
    ],
    "clubs": [
+    "sao-paulo",
     "sport",
     "juventude"
    ],
    "club_labels": {
+    "sao-paulo": "São Paulo",
     "sport": "Sport",
     "juventude": "Juventude"
    }
@@ -2875,46 +2915,6 @@
     "internacional": "Internacional",
     "vasco": "Vasco",
     "central": "Central"
-   }
-  },
-  {
-   "id": "061db2dd171ddcc4",
-   "title": "Deyverson reforça torcida pelo Vasco e revela propostas do futebol brasileiro",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Deyverson está de saída da LDU e mira um retorno para o futebol brasileiro. Convidado do \"Jogo das Estrelas\", partida amistosa organizada por Zico, o atacante de 35 anos…",
-   "image": "https://s2-ge.glbimg.com/Lsw-jpF12AsLOKr9HcqKLz0LooI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/f/HxCJNUTzyrcoKH5oYRLQ/afp-20260526-b44n9hm-v1-highres-fbllibertadoresligaalways.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/deyverson-reforca-torcida-pelo-vasco-e-revela-propostas-do-futebol-brasileiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T20:50:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "59f66065d04b5e1d",
-   "title": "Breno Bidon revela conversa e reage à saída de Yuri Alberto do Corinthians: \"Respeito a decisão\"",
-   "summary": "Breno Bidon diz que respeita decisão de Yuri Alberto de deixar o Corinthians Breno Bidon disse respeitar as decisões de Yuri Alberto e André, que estão de saída do Corinthians. O meio-campista relatou que teve uma conversa com o centroavante nos últimos dias…",
-   "image": "https://s2-ge.glbimg.com/0yGHw3qsQXp999GZjbLWrKBbxlc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/Q/5TglCrQN21L25lDo1WaA/244316.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/breno-bidon-revela-conversa-e-reage-a-saida-de-yuri-alberto-do-corinthians-respeito-a-decisao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T20:37:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
