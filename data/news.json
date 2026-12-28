@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-28T14:47:27.216830Z",
+ "generated_at": "2026-12-28T14:52:16.701527Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c4e821322e6761a6",
+   "title": "River-PI detalha programação de fim de ano e confirma mudança de local de amistoso com o Atlético-PI",
+   "summary": "Gerson Gusmão avalia preparação do River-PI após vitória em amistoso contra o Piauí O River-PI divulgou a programação de fim de ano e confirmou a mudança de local do jogo-treino contra o Atlético-PI. O confronto, inicialmente previsto para o estádio Jacozão…",
+   "image": "https://s2-ge.glbimg.com/ibUQjtmNsZVSoHIBJqVHIX4vTUk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/L/W3mmlAR0eRQxC0Hv7zMw/118a6972.jpg.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2026/12/28/river-pi-detalha-programacao-de-fim-de-ano-e-confirma-mudanca-de-local-de-amistoso-com-o-atletico-pi.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:45:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "river-pi",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "river-pi": "River-PI",
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "661343a6fa3666a0",
    "title": "Responsável por revelar Endrick aconselha atacante a esperar até junho para decidir futuro",
@@ -2977,22 +2999,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "c5ca009a3e7cb9be",
-   "title": "Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos",
-   "summary": "As três últimas vagas para a Copa do Mundo feminina de 2027 , no Brasil, serão decididas em Rabat, no Marrocos , em 26 de fevereiro, informou nesta quarta-feira (23) a Fifa (Federação Internacional de Futebol ). Leia mais (12/23/2026 - 11h50)",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/23/17980363796b2bdb9bb78ec_1798036379_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/ultimas-vagas-para-copa-feminina-serao-definidas-em-rodada-tripla-no-marrocos.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-23T14:50:00Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
   }
  ]
 }
