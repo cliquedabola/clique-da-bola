@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T10:32:15.336970Z",
+ "generated_at": "2026-12-28T10:37:15.801663Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a761f418f52d6f9f",
+   "title": "Saiba o que falta para a aprovação dos laudos do estádio Felipão, casa do Altos em 2027",
+   "summary": "Assista à entrevista com Marcinho Guerreiro, técnico do Altos O estádio Felipão, em Altos, passa por ajustes solicitados pelo Corpo de Bombeiros e pela Vigilância Sanitária para obter a aprovação dos laudos técnicos e ser liberado a receber partidas oficiais…",
+   "image": "https://s2-ge.glbimg.com/9Mqi5-Dip5zlg15ePLwT4GS6Y68=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/8/cuB6WhSRiWjtjgVSBWBg/screenshot-3.png",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/saiba-o-que-falta-para-a-aprovacao-dos-laudos-do-estadio-felipao-casa-do-altos-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T10:31:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "altos"
+   ],
+   "club_labels": {
+    "altos": "Altos"
+   }
+  },
+  {
+   "id": "a6d24a28f019ed14",
+   "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
+   "summary": "Qual a sua maior lembrança do futebol em 2026? Bruno Guimarães perdendo pênalti na Copa do Mundo masculina? O Flamengo campeão brasileiro pela 10ª vez? O Palmeiras tetracampeão da Copa Libertadores? O rebaixamento do Botafogo e do Internacional? Relembre…",
+   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712926&o=rss",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2026-12-28T10:31:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "a9fb75470c2da5fa",
    "title": "Comercial estima custo mensal de R$ 350 mil para disputa da Série A4 do Paulista",
@@ -2934,42 +2974,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "98e3d20ab28c07ca",
-   "title": "Goleiro de Portugal lembra 'climão' entre Jorge Jesus e Cristiano Ronaldo na seleção: 'A energia não estava boa'",
-   "summary": "Diogo Costa lembrou contou os bastidores da seleção após treta entre JJ e CR7",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1001%2Fr1724689.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17677557/goleiro-portugal-lembra-climao-entre-jorge-jesus-cristiano-ronaldo-a-energia-nao-estava-boa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T17:56:26Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-28T10:27:29.977260Z"
-  },
-  {
-   "id": "2ad70c2934637814",
-   "title": "Sylvinho lembra lesão quando treinou Corinthians e diz que negociou volta em 2026: 'Tive uma conversa'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0528%2Fr860253_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17666406/sylvinho-lesao-treinou-corinthians-negociou-volta-conversa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-26T14:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-28T10:27:29.977260Z"
   },
   {
    "id": "be503741cec34aaf",
