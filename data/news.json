@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-28T22:32:25.086772Z",
+ "generated_at": "2026-12-28T22:37:15.049033Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e67f297d776fe76",
+   "title": "Cleiton Marcelino espera construir história vencedora na era SAF da Desportiva Ferroviária",
+   "summary": "SAF da Desportiva Ferroviária é assinada A nova fase da Desportiva Ferroviária como Sociedade Anônima do Futebol (SAF) desperta expectativa não apenas entre os torcedores, mas também entre os profissionais que fazem parte do projeto. Um deles é o técnico…",
+   "image": "https://s2-ge.glbimg.com/SueyGe7SCtBn8yha8Le-J1dXcUU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2021/h/7/5B2HzxTzqugrxIcXpJug/cleiton-1.jpeg",
+   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/28/cleiton-marcelino-espera-construir-historia-vencedora-na-era-saf-da-desportiva-ferroviaria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T22:29:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "desportiva-ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria"
+   }
+  },
   {
    "id": "6ca54e8f4257ef45",
    "title": "Mini Ronaldinho Gaúcho? Garoto chama atenção pela semelhança e viraliza após seletiva do América-RN",
@@ -82,7 +102,7 @@
   },
   {
    "id": "e85949a8f3028a89",
-   "title": "Elenco da Ponte fica sem treinar em protesto por falta de pagamentos",
+   "title": "Elenco da Ponte Preta fica sem treinar em protesto pela falta de pagamentos",
    "summary": "'Do auge à incerteza': o passado e o presente da Ponte Preta A reapresentação do elenco da Ponte Preta após a folga de Natal foi marcada por protesto contra as pendências financeiras. + ge Ponte Preta tem canal no WhatsApp; clique aqui para seguir! + Veja…",
    "image": "https://s2-ge.glbimg.com/4JTeu6KRVpjr5-6CgRO7YjHcwNc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/b/WADyiaR0Wh9C7cPDSovw/whatsapp-image-2026-09-02-at-09.16.08.jpeg",
    "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/28/elenco-da-ponte-fica-sem-treinar-em-protesto-por-falta-de-pagamentos.ghtml",
@@ -2898,24 +2918,6 @@
     "vitoria": "Vitória",
     "criciuma": "Criciúma",
     "avai": "Avaí"
-   }
-  },
-  {
-   "id": "99b2109477c51e83",
-   "title": "Renatão passa por melhorias e fica sem data de liberação para pré-temporada do Campinense",
-   "summary": "Torcedores do Campinense sonham com título estadual em 2027 O Estádio Renatão, em Campina Grande, é a casa do Campinense desde 2005. O clube nunca mandou jogos oficiais no local, mas realiza os treinamentos para as competições que disputa. Porém, em meio à…",
-   "image": "https://s2-ge.glbimg.com/opHK0mr8w7oP9wDubPPqbyVxLQ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/I/C75jHPTMKN44rbNtvXgQ/campo-do-renatao-centro-de-treinamento-do-campinense.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/28/renatao-passa-por-melhorias-e-fica-sem-data-de-liberacao-para-pre-temporada-do-campinense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T14:17:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "campinense"
-   ],
-   "club_labels": {
-    "campinense": "Campinense"
    }
   },
   {
