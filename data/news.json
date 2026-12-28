@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:37:13.750481Z",
+ "generated_at": "2026-12-28T21:42:16.128411Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -400,8 +400,8 @@
   },
   {
    "id": "7f6763c24b538c36",
-   "title": "Zagueiro é a oitava contratação anunciada pelo Guarani para 2027",
-   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani abriu a semana com o anúncio de mais uma contratação para 2027. Trata-se do zagueiro Gustavo Fagundes, de 25 anos e que defendeu o Itabaiana nas duas últimas…",
+   "title": "Guarani anuncia mais duas contratações para 2027",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani abriu a semana com o anúncio de mais duas contratações para 2027. Foram oficializados o zagueiro Gustavo Fagundes, de 25 anos, e o atacante Felipe Garcia, de 36…",
    "image": "https://s2-ge.glbimg.com/9N1BMqtQFLGck1v_QwnVXUXTxaI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/B/2SNPuxTUSnuPqDEnKSBQ/whatsapp-image-2026-12-28-at-17.28.12-1-.jpeg",
    "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/28/zagueiro-e-a-oitava-contratacao-anunciada-pelo-guarani-para-2027.ghtml",
    "source": "GE (Globo Esporte)",
@@ -412,12 +412,10 @@
     "mercado"
    ],
    "clubs": [
-    "guarani",
-    "itabaiana"
+    "guarani"
    ],
    "club_labels": {
-    "guarani": "Guarani",
-    "itabaiana": "Itabaiana"
+    "guarani": "Guarani"
    }
   },
   {
