@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T19:12:15.474304Z",
+ "generated_at": "2026-12-28T19:17:13.941524Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "648c3eb0fb80bd37",
+   "title": "Gustavo Scarpa revela que foi excluído de reapresentação no Atlético-MG",
+   "summary": "Pelo Instagram, Scarpa explicou que recebeu uma mensagem informando para não se reapresentar com o elenco do Atlético-MG",
+   "image": "https://images.metroimg.com/2025/08/25112213/gustavo-scarpa-4.jpg",
+   "link": "https://www.metropoles.com/esportes/gustavo-scarpa-revela-que-foi-excluido-de-reapresentacao-no-atletico-mg",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-28T19:14:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "08144b6fae6386b9",
+   "title": "Paraná Clube anuncia a contratação do atacante Ruan Assis, ex-Coritiba",
+   "summary": "30 anos depois: Paraná Clube lança camisa em homenagem à Caio Júnior e ao penta de 97 O Paraná Clube anunciou nesta segunda-feira a contratação do atacante Ruan Assis, revelado pelo Coritiba e que estava no AVS, de Portugal. Paraná Clube compra em definitivo…",
+   "image": "https://s2-ge.glbimg.com/DcDPH4CqdStHWncSlCVtEIGL6rA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/4/wx8Hy8TzePr39Cb4ElPQ/bem-vindo-19-819x1024.png",
+   "link": "https://ge.globo.com/pr/futebol/times/parana-clube/noticia/2026/12/28/parana-clube-anuncia-a-contratacao-do-atacante-ruan-assis-ex-coritiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:13:16Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "coritiba",
+    "parana-clube"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba",
+    "parana-clube": "Parana Clube"
+   }
+  },
   {
    "id": "ebf65a63cdff222d",
    "title": "Retrospectiva 2026: relembre momentos marcantes do esporte do Rio Grande do Norte",
@@ -51,7 +91,7 @@
   {
    "id": "f93b3d99be4007c0",
    "title": "Técnico afirma que Montoro e Medina, do Botafogo, estão no radar do River Plate",
-   "summary": "O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem a contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, no radar para a próxima temporada. Montoro e Medina, do Botafogo Vitor Silva/Botafogo Em entrevista ao…",
+   "summary": "O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem interesse na contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, para a próxima temporada. Montoro e Medina, do Botafogo Vitor Silva/Botafogo Em entrevista ao…",
    "image": "https://s2-ge.glbimg.com/1DxPpXhasb-QAqD_MkFgjK62HQo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/y/GZRzBZTeO79RvDWOR7tQ/montoro-medina.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tecnico-afirma-que-montoro-e-medina-do-botafogo-estao-no-radar-do-river-plate.ghtml",
    "source": "GE (Globo Esporte)",
@@ -109,7 +149,7 @@
   {
    "id": "c61d87939cba3dff",
    "title": "Gustavo Scarpa desabafa e explica por que não se apresentou ao Atlético-MG",
-   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentando ao Atlético-MG para a pré-temporada. Em uma publicação nas redes sociais, o jogador disse que foi pego de surpresa com um comunicado do…",
+   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentado ao Atlético-MG para a pré-temporada. Em uma publicação nas redes sociais, o jogador disse que foi pego de surpresa com um comunicado do…",
    "image": "https://s2-ge.glbimg.com/Lds2ze4OC4xD7GM0OjZ7IDbR80g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/6/OKUvDUQkuCBXvBfjdf4A/55396148290-981c5517bb-k.jpg",
    "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2900,45 +2940,6 @@
     "sport": "Sport",
     "nautico": "Náutico",
     "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "6c663e6aa2d291e3",
-   "title": "Papa inicia trabalho presencial no Flamengo e acelera planejamento de 2027; veja os primeiro passos",
-   "summary": "Conheça mais sobre Joaquín Papa, novo treinador do Flamengo O técnico Joaquín Papa começa, nesta segunda-feira, o trabalho presencial no Flamengo. Ele já vinha realizando reuniões à distância, mas desembarcou no Rio de Janeiro no domingo para se mudar de vez…",
-   "image": "https://s2-ge.glbimg.com/o269HiS9dQzVfG8-fYfKqnQ_to4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/TdcohwQI6i6TbcsRHwfA/whatsapp-image-2026-12-18-at-1.52.52-pm-2-.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/papa-inicia-trabalho-presencial-no-flamengo-e-acelera-planejamento-de-2027-veja-os-primeiro-passos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "6fa1b145ffbe40a3",
-   "title": "Janela da Série A tem segundo menor volume de contratações da história; veja a lista",
-   "summary": "Central do Mercado: veja as atualizações sobre o mercado da bola O mercado da Série A está tímido para 2027. Desde que a CBF implementou as janelas de transferências, em 2022, este é o segundo fim de ano com menos contratações. Até o último domingo, os 20…",
-   "image": "https://s2-ge.glbimg.com/Bz5r7cWiMiX6blEmfRRWr-CvoNQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/m/TcNmaoSXSCDmIdxsd3HA/carrossel-janela-timida.jpg",
-   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/28/janela-da-serie-a-tem-o-menor-volume-de-contratacoes-da-historia-veja-a-lista-de-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
    }
   },
   {
