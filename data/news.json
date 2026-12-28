@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:42:16.128411Z",
+ "generated_at": "2026-12-28T21:47:13.917114Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -1235,6 +1235,25 @@
    "club_labels": {
     "fluminense": "Fluminense"
    }
+  },
+  {
+   "id": "cff03416e68063ce",
+   "title": "Meu Campo, Minha História: conheça quatro campos peculiares do Espírito Santo",
+   "summary": "Globo Esporte estreia o quadro \"Meu Campo, Minha História\" nesta segunda (7) O que faz um campo de futebol ser especial? A história, as pessoas, as lembranças ou as particularidades de cada lugar? Na série Meu Campo, Minha História, o repórter Alberto Borém…",
+   "image": "https://s2-ge.glbimg.com/XV0qTDSAf54Aku4VJkrKy8zvZgY=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/35/14/15311435",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/28/meu-campo-minha-historia-conheca-quatro-campos-peculiares-do-espirito-santo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:16:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "espirito-santo": "Espirito Santo"
+   },
+   "og_tried_at": "2026-12-28T21:47:13.917114Z"
   },
   {
    "id": "bd7ab334f194a8c9",
@@ -2897,28 +2916,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "756cbfe94ec4002d",
-   "title": "Supercopa: ingressos de Flamengo x Palmeiras começam a ser vendidos às 14h",
-   "summary": "Supercopa Rei entre Flamengo x Palmeiras será disputada em 24 de janeiro, um domingo, na Arena Mané Garrincha",
-   "image": "https://images.metroimg.com/ad30ba9e-gettyimages-2249123718.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-ingressos-de-flamengo-x-palmeiras-comecam-a-ser-vendidos-as-14h",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T13:37:26Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   },
   {
