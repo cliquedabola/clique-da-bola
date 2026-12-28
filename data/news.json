@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-28T18:02:15.651937Z",
+ "generated_at": "2026-12-28T18:07:16.424263Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b9925fc94d682ff9",
+   "title": "Lagarto anuncia trio de novos reforços para a temporada 2027",
+   "summary": "O Lagarto segue sua montagem de elenco para a temporada 2027, e confirmou no último domingo (27) três novos reforços. Tratam-se dos zagueiros Henrique Medeiros e Fernando, e do meia Luiz Fernando. FSF detalha tabela das cinco primeiras rodadas do Sergipano…",
+   "image": "https://s2-ge.glbimg.com/300P2U9UFf3yS3aiIIRmQiONwIQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/V/i4G6AWQLK9fuFROXxYsA/henrique.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/lagarto/noticia/2026/12/28/lagarto-anuncia-trio-de-novos-reforcos-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:03:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "lagarto"
+   ],
+   "club_labels": {
+    "lagarto": "Lagarto"
+   }
+  },
+  {
+   "id": "9de9e5548139a433",
+   "title": "Adson é liberado de reapresentação do Vasco e fica perto de reforçar o São Paulo",
+   "summary": "Veja gols e lances de Adson, provável reforço do São Paulo O atacante Adson não se reapresentou com o elenco do Vasco nesta segunda-feira, no CT Moacyr Barbosa. O jogador foi liberado para acertar os últimos detalhes de sua transferência para o São Paulo e…",
+   "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/28/adson-e-liberado-de-reapresentacao-do-vasco-e-fica-perto-de-reforcar-o-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T18:02:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "9f8b5d420c4a36aa",
    "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
@@ -2875,44 +2917,6 @@
    "club_labels": {
     "ferroviaria": "Ferroviária",
     "desportiva-ferroviaria": "Desportiva Ferroviaria"
-   }
-  },
-  {
-   "id": "dfa6ce7dbc3696d0",
-   "title": "João Pedro faz hat-trick em vitória do Chelsea",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764582_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/premier-league/artigo/_/id/17679834/joao-pedro-brilha-hat-trick-comanda-vitoria-chelsea-sobre-coventry-city-deixa-campo-lesionado",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T00:58:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "73a5f96bd5a89a4b",
-   "title": "Yuri no Palmeiras? Hugo Souza 'se revolta'",
-   "summary": "Hugo Souza ironizou o convite de Carlos Miguel para Yuri Alberto trocar o Corinthians pelo Palmeiras",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1020%2Fr1733265_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17681283/corinthians-hugo-souza-brinca-campanha-carlos-miguel-e-manda-recado-yuri-alberto-mato-se-for-para-palmeiras",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T00:58:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
    }
   },
   {
