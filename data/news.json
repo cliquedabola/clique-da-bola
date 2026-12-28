@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-28T14:12:16.051489Z",
+ "generated_at": "2026-12-28T14:17:17.220236Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5ee04119a680f8f2",
+   "title": "Rio Branco é campeão do Torneio Feminino 5x5 em alusão ao aniversário de 36 anos da Feab",
+   "summary": "O Rio Branco venceu o Winx por 25 a 18, nesse sábado (26), na quadra do bairro Cidade Nova, em Rio Branco (AC), e conquistou o título do Torneio Feminino 5x5 em comemoração ao aniversário de 36 anos de fundação da Federação Acreana de Basquete (Feab). Rio…",
+   "image": "https://s2-ge.glbimg.com/R6S4w4-ZUbsmlI72SXGZP_DiVHk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/V/TDibtlTTSVOsl9D3Au4Q/saveclip.app-958842219-18082926338743162-7735472090554121230-n.jpg",
+   "link": "https://ge.globo.com/ac/noticia/2026/12/28/rio-branco-e-campeao-do-torneio-feminino-5x5-em-alusao-aniversario-de-36-anos-da-feab.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:11:19Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "rio-branco-ac"
+   ],
+   "club_labels": {
+    "rio-branco-ac": "Rio Branco-AC"
+   }
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
+   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T14:11:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "ce8b640100b0a517",
    "title": "Grêmio anuncia contratação de João Klauss; veja detalhes",
@@ -248,26 +288,6 @@
    "club_labels": {
     "atletico-mg": "Atlético-MG",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T13:28:52Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -2875,26 +2895,6 @@
    ],
    "club_labels": {
     "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "2e24bc6d478b4136",
-   "title": "Rio Branco-AC libera goleiro lesionado e empresta lateral-direito para rival do Acreano",
-   "summary": "O goleiro Eduardo Capellari e o lateral-direito João Felipe estão fora do Rio Branco-AC para a sequência da pré-temporada. Após menos de duas semanas de treinos no CT José de Melo, na capital acreana, os dois atletas foram liberados por motivos distintos.…",
-   "image": "https://s2-ge.glbimg.com/yOnRaIUqW6oOfqk5xodVivTQIw8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/z/fmG1YGRnWLkswRGBnSjw/saveclip.app-650113282-18098608306766836-2696206055380782653-n.jpg",
-   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/27/rio-branco-ac-libera-goleiro-lesionado-e-empresta-lateral-direito-para-rival-do-acreano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-27T16:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC"
    }
   },
   {
