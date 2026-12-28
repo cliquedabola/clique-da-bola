@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:42:14.855393Z",
+ "generated_at": "2026-12-28T23:47:14.752504Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -63,6 +63,22 @@
     "flamengo": "Flamengo",
     "botafogo": "Botafogo"
    }
+  },
+  {
+   "id": "73194400d010dea8",
+   "title": "Morre Ana Gabriela Amato, esposa do atacante Julián Quiñones, da Seleção Mexicana",
+   "summary": "Al-Qadisiyah FC confirma falecimento da esposa do jogador colombiano naturalizado mexicano e envia condolências ao atleta",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cristiano-ronaldo-al-nassr-e1798049044428.jpeg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/morre-ana-gabriela-amato-esposa-do-atacante-julian-quinones-da-selecao-mexicana/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-28T23:22:59Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "1cdd35540251243b",
@@ -2911,24 +2927,6 @@
    ],
    "club_labels": {
     "america-sp": "America-SP"
-   }
-  },
-  {
-   "id": "2be5020db54d4889",
-   "title": "Alex Sandro cita dificuldades em 2026 e projeta novo ano no Flamengo: \"Se não estivermos 100%, outros vão estar\"",
-   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Alex Sandro encerrou 2026 com o sorriso no rosto após a conquista do decacampeonato brasileiro, mas admite que o ano teve momentos difíceis. Em entrevista ao MengoCast, da FlamengoTV, o…",
-   "image": "https://s2-ge.glbimg.com/ETQHx_C1kTxti5hGp5jyAzqiAkk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/h/Mv9fnpTvCt2AMMjSkA7A/rib7175.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/alex-sandro-revela-conversa-apos-dificuldades-em-2026-e-projeta-novo-ano-no-flamengo-se-nao-estivermos-100percent-outros-vao-estar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:04:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
