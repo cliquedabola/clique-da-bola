@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-28T19:17:13.941524Z",
+ "generated_at": "2026-12-28T19:22:17.055695Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8f8006429c6b7971",
+   "title": "Vasco promove reforma interna no CT Moacyr Barbosa e faz corredor de ídolos e conquistas",
+   "summary": "Vasco promove reformas internas no CT Moacyr Barbosa e faz corredor de ídolos e conquistas O Vasco promoveu reformas estéticas no CT Moacyr Barbosa. A direção de Pedrinho deu alguns retoques na estrutura interna do centro de treinamentos vascaíno, onde foram…",
+   "image": "https://s2-ge.glbimg.com/PqSNqvCApc2tUGr1O2Fo0ORUyqk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/1/7hnV9BTzCzs49OlVlYyg/hapledswmaathnv.png",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-promove-reforma-interna-no-ct-moacyr-barbosa-e-faz-corredor-de-idolos-e-conquistas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-28T19:16:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "648c3eb0fb80bd37",
    "title": "Gustavo Scarpa revela que foi excluído de reapresentação no Atlético-MG",
@@ -2916,30 +2934,6 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "d10a103fbdd026d6",
-   "title": "Escolha o melhor jogador e a maior decepção do Santa Cruz em 2026",
-   "summary": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico Com o fim da temporada, é hora de fazer o balanço do ano. No Santa Cruz, 2026 marcou o retorno do clube à Série B do Campeonato Brasileiro após nove temporadas. Mas o…",
-   "image": "https://s2-ge.glbimg.com/Ska9Xg18EX35p2rOod90cTv2t9g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/I/zUN8J6TUyjq5PdXcDgxw/colagem-1798137147465.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/28/escolha-o-melhor-jogador-e-a-maior-decepcao-do-santa-cruz-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T07:00:01Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "sport",
-    "nautico",
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "nautico": "Náutico",
-    "santa-cruz": "Santa Cruz"
    }
   },
   {
