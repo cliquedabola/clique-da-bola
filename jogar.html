@@ -2,39 +2,597 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quiz da Bola — Clique da Bola</title>
-<meta name="description" content="Jogue o Quiz da Bola, da Clique da Bola: a história do futebol brasileiro, DNA do Torcedor e Ranking da Torcida. Entre em campo!">
+<meta name="description" content="Quiz da Bola: a história do futebol brasileiro, DNA do Torcedor e Ranking da Torcida.">
 <meta name="theme-color" content="#063d20">
 <link rel="icon" href="assets/quiz-icon.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Clique da Bola">
-<meta property="og:title" content="Quiz da Bola — Clique da Bola">
-<meta property="og:description" content="Quanto você conhece de futebol brasileiro? Jogue, entre no Ranking da Torcida e desafie seus amigos.">
-<meta property="og:url" content="https://cliquedabola.com.br/jogar.html">
-<meta property="og:image" content="https://cliquedabola.com.br/assets/quiz-icon.svg">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Quiz da Bola — Clique da Bola">
-<meta name="twitter:description" content="Quanto você conhece de futebol brasileiro? Jogue, entre no Ranking da Torcida e desafie seus amigos.">
-<meta http-equiv="refresh" content="0; url=https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY">
-<script>location.replace("https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY");</script>
+<link rel="manifest" href="quiz-manifest.json">
 <style>
-  html,body{margin:0;height:100%;background:#042d17;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-  body{display:flex;align-items:center;justify-content:center;text-align:center}
-  .box{padding:24px}
-  .logo{width:96px;height:96px;border-radius:24px}
-  h1{font-size:22px;margin:16px 0 4px;letter-spacing:.02em}
-  h1 span{color:#f2c230}
-  p{margin:0;color:#cfe6d6;font-size:15px}
-  a{color:#f2c230}
+:root{--green:#063d20;--green2:#042d17;--gold:#f2b705;--gold2:#ffd94d;--bg:#f4f6f3;--card:#fff;--ink:#14231a;--muted:#5c6b61;--line:#dfe6df;--ok:#177245;--bad:#c0392b;--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100dvh}
+header{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;padding:14px 16px 12px}
+.head{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.head img{width:48px;height:48px;border-radius:12px;flex:0 0 auto}
+.head h1{font-size:1.35rem;line-height:1.1;letter-spacing:.02em}
+.head p{color:var(--gold2);font-size:.82rem;margin-top:2px}
+main{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+.tabs{display:flex;background:#e3eae3;border-radius:999px;padding:4px;margin-bottom:14px}
+.tabs button{flex:1;border:0;background:transparent;padding:10px 6px;border-radius:999px;font:inherit;font-weight:700;font-size:.92rem;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--green);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 2px 10px rgba(4,45,23,.06)}
+.card h2{font-size:1.12rem;margin-bottom:4px}
+.sub{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+label{display:block;font-size:.85rem;font-weight:700;margin:12px 0 5px}
+input[type=text],input[type=tel]{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;text-align:center;text-decoration:none}
+.btn-gold{background:var(--gold);color:#231a00;margin-top:16px}
+.btn-gold:disabled{opacity:.55;cursor:wait}
+.btn-green{background:var(--green);color:#fff;margin-top:12px}
+.btn-ghost{background:transparent;color:var(--green);border:1.5px solid var(--line);margin-top:10px}
+.switch{margin-top:14px;text-align:center;font-size:.92rem;color:var(--muted)}
+.switch button{border:0;background:none;font:inherit;font-weight:800;color:var(--green);cursor:pointer;text-decoration:underline}
+.error{display:none;background:#fdeceb;color:var(--bad);border:1px solid #f5c6c0;border-radius:12px;padding:11px 12px;font-size:.9rem;margin-top:14px}
+.error.show{display:block}
+.error button{border:0;background:none;font:inherit;font-weight:800;color:var(--bad);text-decoration:underline;cursor:pointer}
+.notice{background:#fff8dd;border:1px solid #f0df9a;border-radius:12px;padding:11px 12px;font-size:.9rem;margin-top:12px}
+.teambox{position:relative}
+.teamlist{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);background:#fff;border:1.5px solid var(--line);border-radius:12px;max-height:240px;overflow:auto;z-index:20;box-shadow:0 10px 24px rgba(0,0,0,.14)}
+.teamlist.open{display:block}
+.teamlist button{display:flex;justify-content:space-between;gap:8px;width:100%;border:0;background:#fff;padding:11px 12px;font:inherit;font-size:.96rem;text-align:left;cursor:pointer}
+.teamlist button:hover,.teamlist button.sel{background:#eef5ee}
+.badge{font-size:.72rem;font-weight:800;color:var(--green);background:#e2f0e2;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.badge.soon{color:#7a5b00;background:#fdf0bd}
+.account{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.account .who{font-weight:800}
+.account .team{color:var(--muted);font-size:.88rem}
+.account button{border:0;background:none;font:inherit;font-size:.88rem;font-weight:700;color:var(--muted);text-decoration:underline;cursor:pointer}
+.modes{display:grid;gap:10px}
+.mode{border:2px solid var(--line);border-radius:14px;padding:14px;text-align:left;background:#fff;font:inherit;cursor:pointer;width:100%}
+.mode[aria-pressed="true"]{border-color:var(--gold);background:#fffaf0}
+.mode strong{display:block;font-size:1.02rem}
+.mode span{color:var(--muted);font-size:.88rem}
+.progress{display:flex;justify-content:space-between;font-size:.85rem;font-weight:700;color:var(--muted);margin-bottom:8px}
+.timer{height:8px;background:#e3eae3;border-radius:999px;overflow:hidden;margin-bottom:16px}
+.timer i{display:block;height:100%;background:var(--gold);border-radius:999px;transition:width .1s linear}
+.timer i.low{background:var(--bad)}
+.cat{display:inline-block;background:#e2f0e2;color:var(--green);font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.question{font-size:1.18rem;font-weight:800;line-height:1.35;margin-bottom:16px}
+.options{display:grid;gap:10px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:13px 14px;font:inherit;font-size:1rem;text-align:left;cursor:pointer}
+.opt:disabled{cursor:default;opacity:1}
+.opt.right{border-color:var(--ok);background:#e7f5ec;font-weight:800}
+.opt.wrong{border-color:var(--bad);background:#fdeceb}
+.feedback{display:none;margin-top:16px;border-radius:12px;padding:13px;font-size:.95rem}
+.feedback.show{display:block}
+.feedback.ok{background:#e7f5ec}
+.feedback.bad{background:#fdeceb}
+.feedback strong{display:block;margin-bottom:3px}
+.result{text-align:center}
+.result .big{font-size:2.6rem;font-weight:900;color:var(--green);line-height:1}
+.result .level{font-size:1.25rem;font-weight:900;margin:10px 0 4px}
+.result .msg{color:var(--muted);margin-bottom:6px}
+.saved{font-size:.9rem;margin-top:12px;color:var(--muted)}
+.saved.ok{color:var(--ok);font-weight:700}
+.saved.bad{color:var(--bad)}
+.seg{display:flex;background:#e3eae3;border-radius:999px;padding:4px;margin-bottom:14px}
+.seg button{flex:1;border:0;background:transparent;padding:9px 6px;border-radius:999px;font:inherit;font-weight:700;font-size:.88rem;color:var(--muted);cursor:pointer}
+.seg button[aria-selected="true"]{background:var(--gold);color:#231a00}
+.rank{list-style:none}
+.rank li{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line)}
+.rank li:last-child{border-bottom:0}
+.rank .pos{font-weight:900;color:var(--green);width:2em;text-align:center;flex:0 0 auto}
+.rank .who{flex:1;min-width:0}
+.rank .who strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .who span{color:var(--muted);font-size:.84rem}
+.rank .pts{text-align:right;font-weight:900}
+.rank .pts span{display:block;color:var(--muted);font-size:.78rem;font-weight:600}
+.rank li.me{background:#fffaf0;border-radius:10px}
+.empty{text-align:center;color:var(--muted);padding:22px 8px}
+.loading{text-align:center;color:var(--muted);padding:28px 8px}
+footer{text-align:center;color:var(--muted);font-size:.82rem;padding:0 14px 26px}
+footer a{color:var(--green);font-weight:700}
+.hidden{display:none!important}
+@media (min-width:640px){.head h1{font-size:1.55rem}main{padding-top:20px}}
 </style>
 </head>
 <body>
-<div class="box">
-  <img class="logo" src="assets/quiz-icon.svg" alt="Quiz da Bola">
-  <h1>QUIZ DA <span>BOLA</span></h1>
-  <p>Entrando em campo...</p>
-  <p style="margin-top:12px;font-size:13px">Se não abrir sozinho, <a href="https://muse.ai/s/quiz-sobre-futebol-com-ranking-ak72m4mxexxec/NqhmhI30XCkd8uJdee0CvNJsvz2BoZM3bndPbOx7uSY">toque aqui para jogar</a>.</p>
-</div>
+<header>
+  <div class="head">
+    <img src="assets/quiz-icon.svg" alt="Clique da Bola">
+    <div>
+      <h1>Quiz da Bola</h1>
+      <p>A história do futebol brasileiro</p>
+    </div>
+  </div>
+</header>
+<main>
+  <nav class="tabs" role="tablist" aria-label="Quiz da Bola">
+    <button id="tabPlay" role="tab" aria-selected="true">Jogar</button>
+    <button id="tabRank" role="tab" aria-selected="false">Ranking da Torcida</button>
+  </nav>
+
+  <section id="viewPlay">
+    <div id="loading" class="card loading">Carregando o quiz…</div>
+
+    <div id="authCard" class="card hidden">
+      <h2 id="authTitle">Criar conta</h2>
+      <p class="sub" id="authSub">Cadastre-se uma vez e jogue os dois modos.</p>
+      <form id="authForm" novalidate>
+        <div id="fieldFullName">
+          <label for="fullName">Nome Completo</label>
+          <input id="fullName" type="text" autocomplete="name" maxlength="120">
+        </div>
+        <label for="username">Nome de usuário</label>
+        <input id="username" type="text" autocomplete="username" maxlength="30" placeholder="sem espaços, ex.: torcedor_10">
+        <label for="phone">Número de telefone</label>
+        <input id="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999">
+        <div id="fieldTeam">
+          <label for="teamSearch">Time que você torce</label>
+          <div class="teambox">
+            <input id="teamSearch" type="text" autocomplete="off" placeholder="Busque e toque no seu time">
+            <div id="teamList" class="teamlist" role="listbox" aria-label="Times"></div>
+          </div>
+        </div>
+        <div id="authError" class="error" role="alert"></div>
+        <button id="authSubmit" class="btn btn-gold" type="submit">Criar conta e jogar</button>
+      </form>
+      <p class="switch" id="authSwitch"></p>
+    </div>
+
+    <div id="homeCard" class="card hidden">
+      <div class="account">
+        <div>
+          <div class="who" id="whoName"></div>
+          <div class="team" id="whoTeam"></div>
+        </div>
+        <button id="signOut" type="button">Sair</button>
+      </div>
+      <div class="modes">
+        <button class="mode" id="modeQuiz" type="button" aria-pressed="true">
+          <strong>Quiz da Bola</strong>
+          <span>A história do futebol brasileiro: 8 times + Seleção Brasileira</span>
+        </button>
+        <button class="mode" id="modeDna" type="button" aria-pressed="false">
+          <strong>DNA do Torcedor</strong>
+          <span>Teste a sua paixão pelo seu time: 10 perguntas só dele</span>
+        </button>
+      </div>
+      <div id="dnaSoon" class="notice hidden"></div>
+      <div id="homeError" class="error" role="alert"></div>
+      <button id="startBtn" class="btn btn-gold" type="button">Começar</button>
+    </div>
+
+    <div id="gameCard" class="card hidden">
+      <div class="progress"><span id="qCount"></span><span id="qScore"></span><span id="qTime"></span></div>
+      <div class="timer"><i id="timerBar"></i></div>
+      <span class="cat" id="qCat"></span>
+      <p class="question" id="qText"></p>
+      <div class="options" id="qOptions"></div>
+      <div class="feedback" id="qFeedback"></div>
+      <button id="nextBtn" class="btn btn-green hidden" type="button">Próxima pergunta</button>
+    </div>
+
+    <div id="resultCard" class="card result hidden">
+      <p class="sub" id="resultMode"></p>
+      <div class="big" id="resultHits"></div>
+      <p class="sub" id="resultPoints"></p>
+      <div class="level" id="resultLevel"></div>
+      <p class="msg" id="resultMsg"></p>
+      <p class="saved" id="saveStatus"></p>
+      <button id="retrySave" class="btn btn-ghost hidden" type="button">Tentar salvar de novo</button>
+      <a id="whatsBtn" class="btn btn-gold" href="#" target="_blank" rel="noopener">Desafiar no WhatsApp</a>
+      <button id="copyBtn" class="btn btn-ghost" type="button">Copiar resultado</button>
+      <button id="againBtn" class="btn btn-green" type="button">Jogar de novo</button>
+      <button id="seeRankBtn" class="btn btn-ghost" type="button">Ver o Ranking da Torcida</button>
+    </div>
+  </section>
+
+  <section id="viewRank" class="hidden">
+    <div class="card">
+      <div class="seg" role="tablist" aria-label="Modo do ranking">
+        <button id="rankQuiz" role="tab" aria-selected="true">Quiz da Bola</button>
+        <button id="rankDna" role="tab" aria-selected="false">DNA do Torcedor</button>
+      </div>
+      <div id="rankBody" class="loading">Carregando ranking…</div>
+      <div id="rankError" class="error" role="alert"></div>
+    </div>
+  </section>
+</main>
+<footer>CLIQUE DA BOLA · <a href="./">cliquedabola.com.br</a></footer>
+
+<script>
+"use strict";
+var SUPABASE_URL = "https://vbfsecheruwgpxpkpgjl.supabase.co";
+var SUPABASE_KEY = "sb_publishable_IxLfOABSR-xNfDqlfmEKKw_HKsRlk6l";
+var PLAY_URL = "https://cliquedabola.com.br/jogar.html";
+var STORE_KEY = "cliqueQuizPlayer";
+
+var bank = null;
+var player = null;
+var authMode = "signup";
+var selectedTeam = null;
+var gameMode = "quiz";
+var rankMode = "quiz";
+var game = null;
+var timerId = null;
+
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function shuffle(a){ a = a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function norm(s){ return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(); }
+function show(id){ ["loading","authCard","homeCard","gameCard","resultCard"].forEach(function(x){ $(x).classList.toggle("hidden", x!==id); }); }
+function setError(id, msg){ var e=$(id); if(msg){ e.innerHTML = esc(msg); e.classList.add("show"); } else { e.textContent=""; e.classList.remove("show"); } }
+
+function api(path, opts){
+  opts = opts || {};
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var to = ctrl ? setTimeout(function(){ ctrl.abort(); }, 15000) : null;
+  return fetch(SUPABASE_URL + "/rest/v1" + path, {
+    method: opts.method || "GET",
+    headers: { "apikey": SUPABASE_KEY, "Authorization": "Bearer " + SUPABASE_KEY, "Content-Type": "application/json" },
+    body: opts.body ? JSON.stringify(opts.body) : undefined,
+    signal: ctrl ? ctrl.signal : undefined
+  }).then(function(res){
+    if(to) clearTimeout(to);
+    return res.text().then(function(text){
+      var data = null;
+      try { data = text ? JSON.parse(text) : null; } catch(e) {}
+      if(!res.ok){ var err = new Error("http " + res.status); err.status = res.status; err.data = data; throw err; }
+      return data;
+    });
+  }, function(e){ if(to) clearTimeout(to); throw e; });
+}
+function netMsg(){ return "Não consegui falar com o servidor do quiz. Confira sua internet e tente de novo."; }
+
+function loadPlayer(){
+  try { player = JSON.parse(localStorage.getItem(STORE_KEY) || "null"); } catch(e){ player = null; }
+  if(player && (!player.id || !player.username)) player = null;
+}
+function savePlayer(p){ player = p; try { localStorage.setItem(STORE_KEY, JSON.stringify(p)); } catch(e){} }
+function teamInfo(name){
+  if(!bank) return null;
+  for(var i=0;i<bank.teams.length;i++) if(bank.teams[i].name === name) return bank.teams[i];
+  return null;
+}
+function renderAuth(){
+  var signup = authMode === "signup";
+  $("authTitle").textContent = signup ? "Criar conta" : "Entrar";
+  $("authSub").textContent = signup ? "Cadastre-se uma vez e jogue os dois modos." : "Use seu nome de usuário e telefone.";
+  $("fieldFullName").classList.toggle("hidden", !signup);
+  $("fieldTeam").classList.toggle("hidden", !signup);
+  $("authSubmit").textContent = signup ? "Criar conta e jogar" : "Entrar e jogar";
+  $("authSwitch").innerHTML = signup
+    ? 'Já tem conta? <button type="button" id="toLogin">Entrar</button>'
+    : 'Ainda não tem conta? <button type="button" id="toSignup">Criar conta</button>';
+  var b = $(signup ? "toLogin" : "toSignup");
+  b.addEventListener("click", function(){ authMode = signup ? "login" : "signup"; setError("authError",""); renderAuth(); });
+  setError("authError","");
+  show("authCard");
+}
+function renderTeamList(filter){
+  var list = $("teamList");
+  var f = norm(filter || "");
+  var items = bank.teams.filter(function(t){ return !f || norm(t.name).indexOf(f) !== -1; }).slice(0, 47);
+  list.innerHTML = items.map(function(t){
+    var badge = t.dnaReady ? '<span class="badge">DNA pronto</span>' : '<span class="badge soon">Em breve</span>';
+    var sel = selectedTeam && selectedTeam.name === t.name ? ' class="sel"' : "";
+    return '<button type="button" role="option" data-team="' + esc(t.name) + '"' + sel + '><span>' + esc(t.name) + '</span>' + badge + '</button>';
+  }).join("") || '<button type="button" disabled>Nenhum time encontrado</button>';
+  Array.prototype.forEach.call(list.querySelectorAll("button[data-team]"), function(btn){
+    btn.addEventListener("click", function(){
+      selectedTeam = teamInfo(btn.getAttribute("data-team"));
+      $("teamSearch").value = selectedTeam.name;
+      list.classList.remove("open");
+    });
+  });
+}
+function uuid(){
+  if(window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function(c){
+    var r = Math.random()*16|0, v = c === "x" ? r : (r&0x3|0x8); return v.toString(16);
+  });
+}
+function onAuthSubmit(ev){
+  ev.preventDefault();
+  var username = $("username").value.trim().replace(/^@/, "");
+  var phone = $("phone").value.replace(/\D/g, "");
+  if(!/^[A-Za-z0-9_.-]{3,30}$/.test(username)) return setError("authError","Nome de usuário inválido: use de 3 a 30 letras, números, ponto, hífen ou underline, sem espaços.");
+  if(phone.length < 10 || phone.length > 13) return setError("authError","Confira o número de telefone com DDD.");
+  var btn = $("authSubmit"); btn.disabled = true;
+  function done(){ btn.disabled = false; }
+  if(authMode === "login"){
+    api("/rpc/login_player", { method:"POST", body:{ p_username: username, p_phone: phone } }).then(function(rows){
+      done();
+      if(!rows || !rows.length) return setError("authError","Nome de usuário ou telefone não conferem. Confira e tente de novo.");
+      savePlayer({ id: rows[0].id, username: rows[0].username, team: rows[0].team, full_name: rows[0].full_name });
+      renderHome();
+    }).catch(function(){ done(); setError("authError", netMsg()); });
+    return;
+  }
+  var fullName = $("fullName").value.trim();
+  if(fullName.length < 2) { done(); return setError("authError","Informe seu Nome Completo."); }
+  if(!selectedTeam) { done(); return setError("authError","Escolha o time que você torce na lista."); }
+  var id = uuid();
+  api("/players", { method:"POST", body:{ id:id, full_name:fullName, username:username, phone:phone, team:selectedTeam.name } }).then(function(){
+    done();
+    savePlayer({ id:id, username:username, team:selectedTeam.name, full_name:fullName });
+    renderHome();
+  }).catch(function(e){
+    done();
+    if(e.status === 409) setError("authError","Esse nome de usuário já existe. Escolha outro e tente de novo.");
+    else setError("authError", netMsg());
+  });
+}
+
+function renderHome(){
+  $("whoName").textContent = "@" + player.username;
+  $("whoTeam").textContent = player.team;
+  setMode(gameMode);
+  setError("homeError","");
+  show("homeCard");
+}
+function setMode(mode){
+  gameMode = mode;
+  $("modeQuiz").setAttribute("aria-pressed", mode === "quiz" ? "true" : "false");
+  $("modeDna").setAttribute("aria-pressed", mode === "dna" ? "true" : "false");
+  var info = player ? teamInfo(player.team) : null;
+  var soon = mode === "dna" && info && !info.dnaReady;
+  $("dnaSoon").classList.toggle("hidden", !soon);
+  if(soon) $("dnaSoon").textContent = "O DNA do " + player.team + " está em breve. Por enquanto, jogue o Quiz da Bola — ele já vale para o ranking.";
+  $("startBtn").textContent = soon ? "Jogar o Quiz da Bola" : "Começar";
+}
+
+function pickQuestions(mode, seen){
+  var qs = bank.questions;
+  function unseenFirst(pool, idOf){
+    var fresh = [], old = [];
+    shuffle(pool).forEach(function(q){ (seen.indexOf(idOf(q)) === -1 ? fresh : old).push(q); });
+    return fresh.concat(old);
+  }
+  if(mode === "dna"){
+    var info = teamInfo(player.team);
+    var mine = qs.filter(function(q){ return q.teamKey === info.key; });
+    var quotas = { facil:4, media:4, dificil:2 }, out = [];
+    ["facil","media","dificil"].forEach(function(d){
+      var pool = unseenFirst(mine.filter(function(q){ return q.difficulty === d; }), function(q){ return q.ids.dna; });
+      out = out.concat(pool.slice(0, quotas[d]));
+    });
+    return shuffle(out);
+  }
+  var myKey = (teamInfo(player.team) || {}).key;
+  var teamQs = qs.filter(function(q){ return q.teamKey !== myKey && q.teamKey !== "selecao-brasileira"; });
+  var selQs = qs.filter(function(q){ return q.teamKey === "selecao-brasileira"; });
+  for(var attempt=0; attempt<300; attempt++){
+    var usedTeams = {}, picked = [], ok = true;
+    var quotas2 = [["facil",3],["media",3],["dificil",2]];
+    for(var qi=0; qi<quotas2.length && ok; qi++){
+      var d = quotas2[qi][0], n = quotas2[qi][1];
+      var pool = unseenFirst(teamQs.filter(function(q){ return q.difficulty === d; }), function(q){ return q.ids.quiz; });
+      var got = 0;
+      for(var i=0;i<pool.length && got<n;i++){
+        if(usedTeams[pool[i].teamKey]) continue;
+        usedTeams[pool[i].teamKey] = true; picked.push(pool[i]); got++;
+      }
+      if(got < n) ok = false;
+    }
+    if(!ok) continue;
+    var selF = unseenFirst(selQs.filter(function(q){ return q.difficulty === "facil"; }), function(q){ return q.ids.quiz; });
+    var selM = unseenFirst(selQs.filter(function(q){ return q.difficulty === "media"; }), function(q){ return q.ids.quiz; });
+    if(selF.length && selM.length) return shuffle(picked.concat([selF[0], selM[0]]));
+  }
+  return null;
+}
+
+function startGame(){
+  var mode = gameMode;
+  var info = teamInfo(player.team);
+  if(mode === "dna" && info && !info.dnaReady) mode = "quiz";
+  var btn = $("startBtn"); btn.disabled = true; btn.textContent = "Preparando…";
+  setError("homeError","");
+  api("/rpc/seen_questions", { method:"POST", body:{ p_player: player.id, p_mode: mode } }).then(function(seen){
+    btn.disabled = false; setMode(gameMode);
+    var questions = pickQuestions(mode, Array.isArray(seen) ? seen : []);
+    if(!questions || questions.length !== 10){ setError("homeError","Não consegui montar a partida agora. Tente de novo."); return; }
+    game = { mode:mode, questions:questions, idx:0, score:0, hits:0, streak:0, answered:false, startedAt:0, saved:false };
+    show("gameCard");
+    renderQuestion();
+  }).catch(function(){
+    btn.disabled = false; setMode(gameMode);
+    setError("homeError", netMsg());
+  });
+}
+function renderQuestion(){
+  var q = game.questions[game.idx];
+  game.answered = false;
+  $("qCount").textContent = "Pergunta " + (game.idx+1) + " de 10";
+  $("qScore").textContent = game.score + " pts";
+  $("qCat").textContent = game.mode === "dna" ? q.category : q.team;
+  $("qText").textContent = q.question;
+  $("qFeedback").className = "feedback"; $("qFeedback").innerHTML = "";
+  $("nextBtn").classList.add("hidden");
+  $("nextBtn").textContent = game.idx === 9 ? "Ver resultado" : "Próxima pergunta";
+  var opts = shuffle(q.options.map(function(text, i){ return { text:text, right: i === q.correctIndex }; }));
+  game.currentOpts = opts;
+  $("qOptions").innerHTML = opts.map(function(o, i){
+    return '<button type="button" class="opt" data-i="' + i + '">' + esc(o.text) + '</button>';
+  }).join("");
+  Array.prototype.forEach.call($("qOptions").querySelectorAll(".opt"), function(btn){
+    btn.addEventListener("click", function(){ answer(parseInt(btn.getAttribute("data-i"), 10)); });
+  });
+  game.startedAt = Date.now();
+  var total = 20000;
+  clearInterval(timerId);
+  function tick(){
+    var left = Math.max(0, total - (Date.now() - game.startedAt));
+    $("timerBar").style.width = (left/total*100) + "%";
+    $("timerBar").className = left <= 5000 ? "low" : "";
+    $("qTime").textContent = Math.ceil(left/1000) + "s";
+    if(left <= 0 && !game.answered) answer(-1);
+  }
+  tick();
+  timerId = setInterval(tick, 100);
+}
+function answer(i){
+  if(game.answered) return;
+  game.answered = true;
+  clearInterval(timerId);
+  var q = game.questions[game.idx];
+  var elapsed = Date.now() - game.startedAt;
+  var right = i >= 0 && game.currentOpts[i].right;
+  var points = 0;
+  if(right){
+    game.hits++; game.streak++;
+    points = 100 + Math.max(0, 20 - Math.floor(elapsed/1000)) * 5 + Math.min(50, (game.streak-1) * 10);
+    game.score += points;
+  } else {
+    game.streak = 0;
+  }
+  Array.prototype.forEach.call($("qOptions").querySelectorAll(".opt"), function(btn, bi){
+    btn.disabled = true;
+    if(game.currentOpts[bi].right) btn.classList.add("right");
+    else if(bi === i) btn.classList.add("wrong");
+  });
+  $("qScore").textContent = game.score + " pts";
+  var fb = $("qFeedback");
+  fb.className = "feedback show " + (right ? "ok" : "bad");
+  fb.innerHTML = "<strong>" + (right ? "Acertou! +" + points + " pontos" : (i === -1 ? "Tempo esgotado!" : "Errou!")) + "</strong>" + esc(q.explanation || "");
+  $("nextBtn").classList.remove("hidden");
+}
+function levelFor(mode, hits){
+  var levels = bank.scoring.levels[mode] || [];
+  for(var i=0;i<levels.length;i++) if(hits >= levels[i].minHits && hits <= levels[i].maxHits) return levels[i];
+  return { title:"", message:"" };
+}
+function shareText(){
+  var lvl = levelFor(game.mode, game.hits);
+  var modeName = game.mode === "dna" ? "DNA do Torcedor" : "Quiz da Bola";
+  var about = game.mode === "dna" ? " sobre o " + player.team : " sobre a história do futebol brasileiro";
+  return modeName + " — Clique da Bola\n" +
+    "Eu, @" + player.username + ", fiz " + game.hits + "/10 acertos e " + game.score + " pontos" + about + "!\n" +
+    "Nível: " + lvl.title + "\n" +
+    "E você, quanto conhece? Joga aqui: " + PLAY_URL;
+}
+function finishGame(){
+  var lvl = levelFor(game.mode, game.hits);
+  $("resultMode").textContent = (game.mode === "dna" ? "DNA do Torcedor · " + player.team : "Quiz da Bola");
+  $("resultHits").textContent = game.hits + "/10";
+  $("resultPoints").textContent = game.score + " pontos";
+  $("resultLevel").textContent = lvl.title;
+  $("resultMsg").textContent = lvl.message;
+  $("whatsBtn").href = "https://wa.me/?text=" + encodeURIComponent(shareText());
+  $("copyBtn").textContent = "Copiar resultado";
+  show("resultCard");
+  saveMatch();
+}
+function saveMatch(){
+  var st = $("saveStatus");
+  st.className = "saved"; st.textContent = "Salvando no Ranking da Torcida…";
+  $("retrySave").classList.add("hidden");
+  var ids = game.questions.map(function(q){ return game.mode === "dna" ? q.ids.dna : q.ids.quiz; });
+  api("/matches", { method:"POST", body:{ player_id: player.id, mode: game.mode, score: game.score, correct: game.hits, total: 10, question_ids: ids } }).then(function(){
+    game.saved = true;
+    st.className = "saved ok"; st.textContent = "Resultado salvo no Ranking da Torcida.";
+  }).catch(function(){
+    st.className = "saved bad";
+    st.textContent = "Não consegui salvar seu resultado no ranking. Confira sua internet e tente de novo — ele ainda não foi registrado.";
+    $("retrySave").classList.remove("hidden");
+  });
+}
+
+function loadRanking(){
+  var body = $("rankBody");
+  setError("rankError","");
+  body.className = "loading"; body.textContent = "Carregando ranking…";
+  api("/ranking?select=*&mode=eq." + rankMode + "&order=best_score.desc,best_correct.desc&limit=100").then(function(rows){
+    if(!rows || !rows.length){
+      body.className = "empty";
+      body.textContent = "Ainda ninguém pontuou neste modo. Seja o primeiro a entrar para o Ranking da Torcida!";
+      return;
+    }
+    body.className = "";
+    body.innerHTML = '<ol class="rank">' + rows.map(function(r, i){
+      var me = player && r.username === player.username;
+      return '<li' + (me ? ' class="me"' : '') + '><span class="pos">' + (i+1) + 'º</span>' +
+        '<span class="who"><strong>@' + esc(r.username) + '</strong><span>' + esc(r.team) + '</span></span>' +
+        '<span class="pts">' + r.best_score + ' pts<span>' + r.best_correct + '/10 acertos</span></span></li>';
+    }).join("") + "</ol>";
+  }).catch(function(){
+    body.className = "empty"; body.textContent = "";
+    var e = $("rankError");
+    e.innerHTML = esc(netMsg()) + ' <button type="button" id="rankRetry">Tentar de novo</button>';
+    e.classList.add("show");
+    $("rankRetry").addEventListener("click", loadRanking);
+  });
+}
+function setTab(rank){
+  $("tabPlay").setAttribute("aria-selected", rank ? "false" : "true");
+  $("tabRank").setAttribute("aria-selected", rank ? "true" : "false");
+  $("viewPlay").classList.toggle("hidden", rank);
+  $("viewRank").classList.toggle("hidden", !rank);
+  if(rank) loadRanking();
+}
+function setRankMode(mode){
+  rankMode = mode;
+  $("rankQuiz").setAttribute("aria-selected", mode === "quiz" ? "true" : "false");
+  $("rankDna").setAttribute("aria-selected", mode === "dna" ? "true" : "false");
+  loadRanking();
+}
+
+function init(){
+  loadPlayer();
+  fetch("assets/quiz-bank.json").then(function(res){
+    if(!res.ok) throw new Error("bank " + res.status);
+    return res.json();
+  }).then(function(data){
+    bank = data;
+    if(player) renderHome(); else renderAuth();
+  }).catch(function(){
+    $("loading").innerHTML = 'Não consegui carregar o quiz. <button type="button" id="reloadBtn" style="border:0;background:none;font:inherit;font-weight:800;color:var(--green);text-decoration:underline;cursor:pointer">Tentar de novo</button>';
+    $("reloadBtn").addEventListener("click", function(){ location.reload(); });
+  });
+}
+$("tabPlay").addEventListener("click", function(){ setTab(false); });
+$("tabRank").addEventListener("click", function(){ setTab(true); });
+$("rankQuiz").addEventListener("click", function(){ setRankMode("quiz"); });
+$("rankDna").addEventListener("click", function(){ setRankMode("dna"); });
+$("authForm").addEventListener("submit", onAuthSubmit);
+$("teamSearch").addEventListener("focus", function(){ if(bank){ renderTeamList(this.value === (selectedTeam||{}).name ? "" : this.value); $("teamList").classList.add("open"); } });
+$("teamSearch").addEventListener("input", function(){
+  if(selectedTeam && this.value !== selectedTeam.name) selectedTeam = null;
+  if(bank){ renderTeamList(this.value); $("teamList").classList.add("open"); }
+});
+document.addEventListener("click", function(ev){
+  if(!$("teamList").contains(ev.target) && ev.target !== $("teamSearch")) $("teamList").classList.remove("open");
+});
+$("signOut").addEventListener("click", function(){
+  try { localStorage.removeItem(STORE_KEY); } catch(e){}
+  player = null; authMode = "login"; renderAuth();
+});
+$("modeQuiz").addEventListener("click", function(){ setMode("quiz"); });
+$("modeDna").addEventListener("click", function(){ setMode("dna"); });
+$("startBtn").addEventListener("click", startGame);
+$("nextBtn").addEventListener("click", function(){
+  if(game.idx < 9){ game.idx++; renderQuestion(); } else finishGame();
+});
+$("retrySave").addEventListener("click", saveMatch);
+$("againBtn").addEventListener("click", function(){ renderHome(); startGame(); });
+$("seeRankBtn").addEventListener("click", function(){ setRankMode(game.mode); setTab(true); });
+$("copyBtn").addEventListener("click", function(){
+  var text = shareText();
+  function done(){ $("copyBtn").textContent = "Resultado copiado!"; }
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+  else fallback();
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch(e){}
+    document.body.removeChild(ta);
+  }
+});
+init();
+</script>
 </body>
 </html>
