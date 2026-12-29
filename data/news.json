@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T21:37:15.216232Z",
+ "generated_at": "2026-12-29T21:42:19.144054Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dd8dcf15198f000d",
+   "title": "Estádio Paulo Coelho passa por melhorias para receber jogos do Petrolina no Pernambucano",
+   "summary": "Pedro Manta celebra classificação do Petrolina no Pernambucano O Estádio Municipal Paulo de Souza Coelho vem passando por melhorias para receber os jogos do Petrolina Social Futebol Clube no Campeonato Pernambucano 2027. As intervenções são executadas pela…",
+   "image": "https://s2-ge.glbimg.com/AQq1L5PhvkuudfuDyHF1tCcGOGM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/y/KaO2CARO2AO6kahZT97Q/estadio-paulo-coelho-5-.jpeg",
+   "link": "https://ge.globo.com/pe/petrolina-regiao/futebol/times/petrolina/noticia/2026/12/29/estadio-paulo-coelho-passa-por-melhorias-para-receber-jogos-do-petrolina-no-pernambucano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:39:42Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "petrolina"
+   ],
+   "club_labels": {
+    "petrolina": "Petrolina"
+   }
+  },
   {
    "id": "0bd7d87531c9e86a",
    "title": "Botafogo-SP vence Noroeste em jogo-treino preparatório para o Paulista",
@@ -115,7 +135,7 @@
   {
    "id": "f84697152870024d",
    "title": "Corinthians libera André para viajar à Itália e realizar exames pelo Napoli",
-   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida A diretoria do Corinthians liberou o volante André, nesta terça-feira, para viajar à Itália e realizar exames médicos pelo Napoli. Caso seja aprovado, o jogador de 20 anos assinará contrato…",
+   "summary": "Indefinições no ataque do time do Corinthians preocupam torcida A diretoria do Corinthians liberou o volante André, nesta terça-feira, para viajar à Itália e realizar exames médicos pelo Napoli. Caso seja aprovado, o jogador de 20 anos assinará contrato…",
    "image": "https://s2-ge.glbimg.com/J6V98HG-3dcy9waOulw67ckRQk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/45scQWTYSHeWAbaxVo0A/whatsapp-image-2026-05-30-at-20.42.08.jpeg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2831,26 +2851,6 @@
    "club_labels": {
     "fluminense": "Fluminense",
     "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "d2178de49e9c8606",
-   "title": "Torcida do Marília se mobiliza para pintar estádio antes da estreia na Série A2",
-   "summary": "Marília anuncia atacante Silvano como 22º reforço para a temporada de 2027 A torcida do Marília se mobilizou para ajudar a preparar o estádio Bento de Abreu, o Abreuzão, para a estreia do time na Série A2 do Campeonato Paulista. A iniciativa foi proposta pelo…",
-   "image": "https://s2-ge.glbimg.com/rU1gKy-UEOgnouV_T8XXgo-XS4E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/Z/LSjZI3QdCdLx7mDBuA1A/whatsapp-image-2026-12-28-at-20.57.59.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/marilia/noticia/2026/12/29/torcida-do-marilia-se-mobiliza-para-pintar-estadio-antes-da-estreia-na-serie-a2.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:00:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "marilia"
-   ],
-   "club_labels": {
-    "marilia": "Marilia"
    }
   },
   {
