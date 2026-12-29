@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:07:14.101064Z",
+ "generated_at": "2026-12-29T23:12:17.791656Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -40,6 +40,42 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "dd29dca032a506df",
+   "title": "Goleiro Diógenes, do Santos, está desaparecido após acidente de lancha em Búzios",
+   "summary": "O goleiro Diógenes, do Santos, está desaparecido após um acidente de lancha na Praia dos Ossos, em Armação de Búzios, no Rio de Janeiro. O desaparecimento foi confirmado pela Polícia Civil estadual (PCERJ). Mais informações em instantes. Goleiro Diógenes, do…",
+   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/goleiro-diogenes-do-santos-esta-desaparecido-apos-acidente-de-lancha-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:10:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "1145c8a6edff4dd0",
+   "title": "Conselho aprova orçamento do São Paulo para 2027",
+   "summary": "Renata Mendonça sobre o São Paulo: \"Montou elencos ruins gastando muito nos últimos anos\" O Conselho Deliberativo do São Paulo aprovou nesta terça-feira a previsão orçamentária de 2027. O documento prevê R$ 78 milhões de déficit no ano que vem. + Siga o canal…",
+   "image": "https://s2-ge.glbimg.com/EmX104-gRsCmp2SSSgwN0-xBZAk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/o/J2n0LYQgOgkDUOsE4Hrg/whatsapp-image-2026-12-10-at-20.55.03.jpeg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/conselho-aprova-orcamento-do-sao-paulo-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:06:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2825,40 +2861,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "fb0b99d7edb4d337",
-   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:54:36Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
     "corinthians": "Corinthians"
    }
   },
