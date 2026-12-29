@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T02:22:14.480423Z",
+ "generated_at": "2026-12-29T02:27:12.697812Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "28fc989aa28bd39b",
+   "title": "Oeirense acerta a contratação do volante Cremosinho, ex-Parnahyba e Campinense, para 2027",
+   "summary": "ge revela mapa de técnicos do futebol piauiense em 2027 Oeirense acertou a contratação do volante Cremosinho, de 21 anos, para a disputa do Campeonato Piauiense de 2027. O jogador chega ao Cachorro Louco após passagens por Parnahyba e Campinense na temporada…",
+   "image": "https://s2-ge.glbimg.com/w-AHDwiEnm3gfvVLS__QTzgF6bk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/j/nAIo54TqAKqASVAxPldw/whatsapp-image-2026-05-03-at-17.45.36-3-.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/oeirense-acerta-a-contratacao-do-volante-cremosinho-ex-parnahyba-e-campinense-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T02:21:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "campinense"
+   ],
+   "club_labels": {
+    "campinense": "Campinense"
+   }
+  },
   {
    "id": "cb1f14cab5484021",
    "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
@@ -2906,26 +2926,6 @@
    ],
    "club_labels": {
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
