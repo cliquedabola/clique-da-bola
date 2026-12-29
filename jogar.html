@@ -394,7 +394,7 @@ function pickQuestions(mode, seen){
     }
     if(!ok) continue;
     var selF = unseenFirst(selQs.filter(function(q){ return q.difficulty === "media"; }), function(q){ return q.ids.quiz; });
-    var selM = unseenFirst(selQs.filter(function(q){ return q.difficulty === "media"; }), function(q){ return q.ids.quiz; });
+    var selM = unseenFirst(selQs.filter(function(q){ return q.difficulty === "dificil"; }), function(q){ return q.ids.quiz; });
     if(selF.length && selM.length) return shuffle(picked.concat([selF[0], selM[0]]));
   }
   return null;
