@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T18:57:15.479432Z",
+ "generated_at": "2026-12-29T19:02:16.988996Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3ff4302733a6fa64",
+   "title": "Destaque do ASA na pré-temporada, colombiano renova contrato até o fim de 2028",
+   "summary": "Técnico Itamar Schülle analisa primeiro teste do ASA na pré-temporada para 2027 O colombiano Garcia Valência é um destaque do ASA na pré-temporada 2027. Promovido das categorias de base, o atleta, de 20 anos, mostrou personalidade no amistoso contra o Falcon…",
+   "image": "https://s2-ge.glbimg.com/w9supsfhKhh8d1OqgeVuF9OQRUg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/U/IIk8oQSCajcjtBdJuoRA/whatsapp-image-2026-12-28-at-16.20.54.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/29/destaque-do-asa-na-pre-temporada-colombiano-renova-contrato-ate-o-fim-de-2028.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T18:59:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "asa"
+   ],
+   "club_labels": {
+    "asa": "ASA"
+   }
+  },
   {
    "id": "de12adaf45ff35a5",
    "title": "Transmissão do Campeonato Acreano 2027",
@@ -2855,22 +2875,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "35eed04ca476d4a2",
-   "title": "Supercopa Rei reunirá jogadores que disputaram Copa do Mundo 2026; veja",
-   "summary": "A bola rola no dia 24 de janeiro, na Arena Mané Garrincha, em Brasília, pelo título da Supercopa do Brasil",
-   "image": "https://images.metroimg.com/2026/12/flaco-lopez-arrascaeta-palmeiras-flamengo.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-rei-reunira-jogadores-que-disputaram-copa-do-mundo-2026-veja",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T05:00:31Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
