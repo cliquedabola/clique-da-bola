@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-29T14:32:16.001084Z",
+ "generated_at": "2026-12-29T14:37:22.890022Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "8e0f2e5ca7338c78",
-   "title": "Com estádio em obras, Sporting tem mais duas opções para sediar jogos",
-   "summary": "Investidor sueco diz que se inspira no modelo Bodø/Glimt para gerenciar o Sporting em AL O Sporting tenta atender a uma série de exigências da Diretoria de Competições da Federação Alagoana de Futebol (FAF) para o gramado, para as instalações das equipes…",
-   "image": "https://s2-ge.glbimg.com/X5faj6Z1KOPCjnRw5iDKKSSdS1s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/92/38/14503892",
-   "link": "https://ge.globo.com/al/futebol/times/sporting-al/noticia/2026/12/29/com-estadio-em-obras-sporting-tem-mais-duas-opcoes-para-sediar-jogos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:22:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sporting-al"
-   ],
-   "club_labels": {
-    "sporting-al": "Sporting-AL"
-   }
-  },
   {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
@@ -30,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:22:30.379859Z",
+   "published_at": "2026-12-29T14:37:23.089415Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -48,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:22:30.379346Z",
+   "published_at": "2026-12-29T14:37:23.088875Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -70,7 +52,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:22:30.378813Z",
+   "published_at": "2026-12-29T14:37:23.088361Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -92,13 +74,94 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:22:30.378189Z",
+   "published_at": "2026-12-29T14:37:23.087765Z",
    "module": "libertadores",
    "categories": [
     "libertadores"
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "3052c163913319e8",
+   "title": "Viña retorna ao Flamengo, mas passará por reavaliação com Joaquín Papa para definir futuro",
+   "summary": "+ Papa terá missão de ser primeiro técnico da \"safra Del Valle\" a vingar no Brasil + De estagiário a coordenador: Barroca volta ao Flamengo após 26 anos + Contratações do Flamengo para 2027: veja quem chega, quem fica e quem vai embora 🎧 Ouça o podcast ge…",
+   "image": "https://s2-ge.glbimg.com/99o_3IHlJAa7N80Qk-GtK6dw1AQ=/2738x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/vina-retorna-ao-flamengo-mas-passara-por-reavaliacao-com-joaquin-papa-para-definir-futuro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:36:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2026-12-29T14:37:22.890022Z"
+  },
+  {
+   "id": "5edb233134f1fdbb",
+   "title": "Vasco x Americano: jogo em Cariacica tem 8 mil ingressos vendidos no primeiro dia",
+   "summary": "Estádio Kleber Andrade, em Cariacica A torcida do Vasco mostrou sua força mais uma vez no Espírito Santo. O confronto com o Americano, marcado para o dia 31 de janeiro, no Estádio Kleber Andrade, em Cariacica, teve 8 mil ingressos vendidos logo no primeiro…",
+   "image": "https://s2-ge.glbimg.com/0-nWWJLjrOducV3_0-UlYdgt7-M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/7/3/QwXKVWQY2AvJFOtoWLZw/whatsapp-image-2024-03-01-at-17.47.38.jpeg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/vasco-x-americano-jogo-em-cariacica-tem-8-mil-ingressos-vendidos-no-primeiro-dia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:31:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "espirito-santo": "Espirito Santo"
+   }
+  },
+  {
+   "id": "23eba7936e998e1b",
+   "title": "Cruzeiro oficializa saída de Matías Viña, que retorna ao Flamengo",
+   "summary": "Confira alguns gols e assistências do lateral uruguaio Matías Viña O Cruzeiro oficializou a saída do lateral-esquerdo Matías Viña. Ele retorna ao Flamengo, após não chegar a um acordo para permanência em Belo Horizonte. + Nova proposta do Santos e recuo do…",
+   "image": "https://s2-ge.glbimg.com/2Uohm2p6dg610hNt3jzhdG1m3Bc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/1/hZYOnYQ5uczgiBbNzvaw/vina2.jpg",
+   "link": "https://ge.globo.com/mg/futebol/noticia/2026/12/29/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:27:28Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "8e0f2e5ca7338c78",
+   "title": "Com estádio em obras, Sporting tem mais duas opções para sediar jogos",
+   "summary": "Investidor sueco diz que se inspira no modelo Bodø/Glimt para gerenciar o Sporting em AL O Sporting tenta atender a uma série de exigências da Diretoria de Competições da Federação Alagoana de Futebol (FAF) para o gramado, para as instalações das equipes…",
+   "image": "https://s2-ge.glbimg.com/X5faj6Z1KOPCjnRw5iDKKSSdS1s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/92/38/14503892",
+   "link": "https://ge.globo.com/al/futebol/times/sporting-al/noticia/2026/12/29/com-estadio-em-obras-sporting-tem-mais-duas-opcoes-para-sediar-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:22:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sporting-al"
+   ],
+   "club_labels": {
+    "sporting-al": "Sporting-AL"
+   }
   },
   {
    "id": "d0e02b4a39614b3f",
@@ -2526,108 +2589,6 @@
    }
   },
   {
-   "id": "43f9aef6995e02d6",
-   "title": "Fora dos planos do Atlético-MG, Dudu e Scarpa não se reapresentam para pré-temporada",
-   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada Fora dos planos do Atlético-MG, o atacante Dudu e o meia Gustavo Scarpa não se reapresentaram para pré-temporada no clube. Parte principal do elenco iniciou os trabalhos na Cidade do Galo nesta…",
-   "image": "https://s2-ge.glbimg.com/Qp3CQelxOoIUPmosU4rA0lqC8Pc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/Y/BH8ZSHSYKwPbzzXKWwUQ/55616338279-8e8e07bf59-o.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/fora-dos-planos-do-atletico-mg-dudu-e-scarpa-nao-se-apresentam-para-pre-temporada-1.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:32:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "f81e895f18f6a804",
-   "title": "Elton Bassi minimiza empate em amistoso e vê Galvez evoluindo em pré-temporada",
-   "summary": "O Galvez empatou com o Atlético-AC por 1 a 1, nesse sábado (26), no Estádio Florestinha, em Rio Branco, em amistoso de pré-temporada, e o técnico Elton Bassi avalia que o Imperador está numa crescente física, técnica e tática neste período de preparação antes…",
-   "image": "https://s2-ge.glbimg.com/ZofYCIf29I8WZcmwyf4c8fyti7w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/P/tC3RkeQe2sEzx1ObLeDg/whatsapp-image-2026-12-15-at-12.08.08-3-.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/times/galvez/noticia/2026/12/28/elton-bassi-minimiza-empate-em-amistoso-e-ve-galvez-evoluindo-em-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:30:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "galvez",
-    "atletico-ac"
-   ],
-   "club_labels": {
-    "galvez": "Galvez",
-    "atletico-ac": "Atletico-AC"
-   }
-  },
-  {
-   "id": "e4cfd5724bb84dc2",
-   "title": "Ricardinho realiza primeira reunião com funcionários do Corinthians no CT",
-   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli O executivo de futebol Ricardinho se reuniu pela primeira vez com funcionários do Corinthians no CT Joaquim Grava nesta segunda-feira. + Siga o canal ge Corinthians no…",
-   "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/ricardinho-realiza-primeira-reuniao-com-funcionarios-do-corinthians-no-ct.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:28:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "4da141aac44fa5bf",
-   "title": "Amadense x Cruzeiro - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Amadense x Cruzeiro: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/copa-sp-de-futebol-junior/jogo/08-01-2027/amadense-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:27:51Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "3efa840789ea1c21",
-   "title": "Palmeiras renova com o goleiro Bruno Bertinato até o meio de 2027",
-   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras confirmou nesta segunda-feira a renovação de contrato do goleiro Bruno Bertinato. Aos 28 anos, o jogador estendeu seu vínculo por mais seis meses, até junho…",
-   "image": "https://s2-ge.glbimg.com/Pm-zp4iUIMYqk_ne79dzL5FQKy8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/l/SeyBgrROG64bs8zGZfSg/saveclip.app-935784288-2220829012645540-2325008381559099271-n.png",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/palmeiras-renova-com-o-goleiro-bruno-bertinato-ate-o-meio-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:21:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
    "id": "be90c549b7d6dc1d",
    "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
    "summary": "",
@@ -2924,6 +2885,44 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2d689df458a386e6",
+   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:24:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T14:37:22.890022Z"
+  },
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T14:37:22.890022Z"
   },
   {
    "id": "a6d24a28f019ed14",
