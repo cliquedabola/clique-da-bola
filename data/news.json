@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-29T17:37:15.534163Z",
+ "generated_at": "2026-12-29T17:42:18.680699Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f1672725e0b46c53",
+   "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
+   "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
+   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713667&o=rss",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2026-12-29T17:34:00Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "b1ee30447eb88912",
    "title": "São Paulo x Quixadá - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -22,8 +38,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+   }
   },
   {
    "id": "b07691a4bba1fa5b",
@@ -47,8 +62,7 @@
     "sao-paulo": "São Paulo",
     "santos": "Santos",
     "itabaiana": "Itabaiana"
-   },
-   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+   }
   },
   {
    "id": "4b180bcaf2769c37",
@@ -93,8 +107,7 @@
     "sao-paulo": "São Paulo",
     "botafogo": "Botafogo",
     "capivariano": "Capivariano"
-   },
-   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+   }
   },
   {
    "id": "815ea9c52e8857ef",
@@ -118,8 +131,7 @@
     "sao-paulo": "São Paulo",
     "atletico-mg": "Atlético-MG",
     "ponte-preta": "Ponte Preta"
-   },
-   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+   }
   },
   {
    "id": "2eb7293761734af1",
@@ -2845,32 +2857,6 @@
    "club_labels": {
     "goias": "Goiás",
     "central": "Central"
-   }
-  },
-  {
-   "id": "f00db5576477104c",
-   "title": "Sport Sinop acerta com ex-Bragantino e mais três jogadores para o Mato-grossense e a Copa do Brasil",
-   "summary": "Campeonato Mato-grossense está prevista para começar no dia 09 de janeiro O Sport Sinop acertou a contratação de mais quatro jogadores para a temporada 2027. Entre os reforços está o volante Cauã Andrade, de 24 anos, que passou pelas categorias de base do…",
-   "image": "https://s2-ge.glbimg.com/F06BAwgQ0g6xAeTXKtRnMxLZtok=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/2/5KWChKTayRyDWgSTwKpA/saveclip.app-653599220-18204754111328647-493790005713244576-n.jpg",
-   "link": "https://ge.globo.com/mt/futebol/times/sport-sinop/noticia/2026/12/28/sport-sinop-acerta-com-ex-bragantino-e-mais-tres-jogadores-para-o-mato-grossense-e-a-copa-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:07:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "copa-do-brasil",
-    "estaduais"
-   ],
-   "clubs": [
-    "bragantino",
-    "sport",
-    "sport-sinop"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino",
-    "sport": "Sport",
-    "sport-sinop": "Sport Sinop"
    }
   },
   {
