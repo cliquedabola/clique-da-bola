@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:42:18.369659Z",
+ "generated_at": "2026-12-29T14:47:14.554282Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -85,8 +85,8 @@
   {
    "id": "3052c163913319e8",
    "title": "Viña retorna ao Flamengo, mas passará por reavaliação com Joaquín Papa para definir futuro",
-   "summary": "+ Papa terá missão de ser primeiro técnico da \"safra Del Valle\" a vingar no Brasil + De estagiário a coordenador: Barroca volta ao Flamengo após 26 anos + Contratações do Flamengo para 2027: veja quem chega, quem fica e quem vai embora 🎧 Ouça o podcast ge…",
-   "image": "https://s2-ge.glbimg.com/99o_3IHlJAa7N80Qk-GtK6dw1AQ=/2738x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
+   "summary": "Viña não chega a acordo com o Cruzeiro e deve voltar ao Flamengo O Cruzeiro oficializou, nesta terça-feira, que Matías Viña não seguirá no clube e retornará ao Flamengo. Mas isso não significa que o lateral-esquerdo defenderá a equipe rubro-negra na próxima…",
+   "image": "https://s2-ge.glbimg.com/mleADANu0xw16noXHtjGyfQWAC8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/vina-retorna-ao-flamengo-mas-passara-por-reavaliacao-com-joaquin-papa-para-definir-futuro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -94,10 +94,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo"
+    "flamengo",
+    "cruzeiro"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -122,7 +124,7 @@
   },
   {
    "id": "23eba7936e998e1b",
-   "title": "Cruzeiro oficializa saída de Matías Viña, que retorna ao Flamengo",
+   "title": "Cruzeiro oficializa saída de Matías Viña; Flamengo avalia futuro de lateral",
    "summary": "Confira alguns gols e assistências do lateral uruguaio Matías Viña O Cruzeiro oficializou a saída do lateral-esquerdo Matías Viña. Ele retorna ao Flamengo, após não chegar a um acordo para permanência em Belo Horizonte. + Nova proposta do Santos e recuo do…",
    "image": "https://s2-ge.glbimg.com/2Uohm2p6dg610hNt3jzhdG1m3Bc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/1/hZYOnYQ5uczgiBbNzvaw/vina2.jpg",
    "link": "https://ge.globo.com/mg/futebol/noticia/2026/12/29/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo.ghtml",
