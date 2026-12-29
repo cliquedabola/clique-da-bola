@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-29T23:27:15.471533Z",
+ "generated_at": "2026-12-29T23:32:16.214230Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "33b1cff8f496162a",
+   "title": "Santos confirma desaparecimento do goleiro Diógenes após acidente em Búzios",
+   "summary": "O arqueiro defendeu o Peixe em 15 partidas ao longo da temporada 2026 e se destacou positivamente",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santosfc.jpg",
+   "link": "https://www.metropoles.com/esportes/santos-confirma-desaparecimento-do-goleiro-diogenes-apos-acidente-em-buzios",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T23:28:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "62ab68f2a82e9e44",
+   "title": "Imperatriz enfrenta o Águia de Marabá em segundo amistoso da pré-temporada",
+   "summary": "Imperatriz encara o Águia no Pará em amistoso de volta após empate em 1 a 1 O Imperatriz enfrenta o Águia de Marabá nesta quarta-feira (30), às 18h, no estádio Gecilhão, em Nova Ipixuna (PA). Este será o segundo amistoso entre as equipes como parte da…",
+   "image": "https://s2-ge.glbimg.com/P-6TEK59ylu3bamyAup1xwAwxCU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/O/OKQjBQSXakaunG03qqjA/ultimo-treino-no-caldeirao-do-frei-antes-do-nosso-primeiro-teste-da-temporada.-amanha-as-19h-e.png",
+   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/29/imperatriz-enfrenta-o-aguia-de-maraba-em-segundo-amistoso-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:26:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "imperatriz",
+    "aguia-de-maraba"
+   ],
+   "club_labels": {
+    "imperatriz": "Imperatriz",
+    "aguia-de-maraba": "Aguia de Maraba"
+   }
+  },
   {
    "id": "5b3bc99f950e469f",
    "title": "Santos diz que \"acompanha com atenção\" acidente com goleiro Diógenes",
@@ -461,7 +499,7 @@
   {
    "id": "0bd7d87531c9e86a",
    "title": "Botafogo-SP vence Noroeste em jogo-treino preparatório para o Paulista",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP venceu o Noroeste por 2 a 1 na tarde desta terça-feira no terceiro jogo-treino da pré-temporada para 2027. Os gols da vitória foram marcados por Gabriel Inocêncio e Hygor. A atividade foi realizada no…",
+   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP venceu o Noroeste por 2 a 1 na tarde desta terça-feira no terceiro jogo-treino da pré-temporada para 2027. Os gols da vitória foram marcados por Gabriel Inocêncio e Hygor. Marlyson fez para o time de Bauru…",
    "image": "https://s2-ge.glbimg.com/5rtG6zLHAx_SiNerPE9FEzyW7kk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/V/EMDMQ4SLasQBvdjEuL6w/55732627793-a1595e60c7-k.jpg",
    "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/29/botafogo-sp-vence-noroeste-em-jogo-treino-preparatorio-para-o-paulista.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2823,45 +2861,6 @@
    "club_labels": {
     "monte-roraima": "Monte Roraima"
    }
-  },
-  {
-   "id": "52e635b56656530a",
-   "title": "Tiago Volpi aceita proposta do Oriente Médio e deixa o Bragantino",
-   "summary": "Aos 35 min do 2º tempo, Volpi esbanja confiança e aplica lindo lençol em Aguirre O goleiro Tiago Volpi vai deixar o Red Bull Bragantino. Nesta terça-feira, 29, o clube de Bragança Paulista anunciou a saída do arqueiro, que tinha contrato até o fim deste ano.…",
-   "image": "https://s2-ge.glbimg.com/jUHZvaq7cyWnT9vbu43UclA7BA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/i/mPjlCgRmuEE50V9ulMsw/55509953654-d508d3d70a-k.jpg",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/29/tiago-volpi-aceita-proposta-do-oriente-medio-e-deixa-o-bragantino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:10:07Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bragantino",
-    "confianca"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino",
-    "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "3b0656214d853406",
-   "title": "Rondoniense anuncia Jonathan Balotelli para a temporada de 2027",
-   "summary": "O Rondoniense Social Clube oficializou a contratação do centroavante Jonathan Balotelli para a temporada 2027. A confirmação encerra a movimentação nas redes sociais da equipe, que já havia sinalizado a chegada de um atacante experiente antes de bater o…",
-   "image": "https://s2-ge.glbimg.com/sDrlFCsNCCwx8ogvgng0WqvEnfc=/s.glbimg.com/es/ge/f/original/2017/08/01/636366174387048216.jpg",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/29/rondoniense-anuncia-jonathan-balotelli-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:10:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
