@@ -359,7 +359,7 @@ function setMode(mode){
 function pickQuestions(mode, seen){
   var qs = bank.questions;
   var seenOrder = {};
-  seen.forEach(function(id, i){ seenOrder[seenKey(id)] = i; });
+  seen.forEach(function(id, i){ var k = seenKey(id); if(seenOrder[k] === undefined) seenOrder[k] = i; });
   function unseenFirst(pool, idOf){
     var fresh = [], old = [];
     shuffle(pool).forEach(function(q){ (seenOrder[seenKey(idOf(q))] === undefined ? fresh : old).push(q); });
