@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-29T08:02:16.305421Z",
+ "generated_at": "2026-12-29T08:07:15.755156Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4d0107b0d1e56add",
+   "title": "Bernabei fica no Inter? Sem voltar aos treinos, lateral tem futuro incerto e aguarda ofertas",
+   "summary": "Vice-presidente do Inter confirma saída de preparador físico A reformulação do Inter indica que Bernabei é mais um jogador que dificilmente permanecerá no Beira-Rio em 2027. O lateral-esquerdo ainda não se apresentou no CT Parque Gigante e acompanha a…",
+   "image": "https://s2-ge.glbimg.com/D2AdeE35MvIBa1n_-Q2VmwDixro=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/3/bA2OaVT3GB7nRxNDpfUw/rfd-29047-b6f9ddcd16.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/29/bernabei-fica-no-inter-sem-voltar-aos-treinos-lateral-tem-futuro-incerto-e-aguarda-ofertas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T08:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "5318f858fcb1d2e6",
+   "title": "Quem é João Klauss, centroavante que retorna ao Grêmio depois de 10 anos",
+   "summary": "Central do Mercado: Grêmio anuncia reforço Dez anos depois, João Klauss está de volta ao Grêmio. O centroavante foi anunciado nesta segunda-feira e assinou contrato válido por duas temporadas. Ele chega para preencher a vaga aberta por Carlos Vinicius e…",
+   "image": "https://s2-ge.glbimg.com/7kgZKP243ThUh3vr9g1wouoQiQU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/H/83aMEjQda9K76l3bdmoA/20307835929-c54a16da9f-o.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/29/quem-e-joao-klauss-centroavante-que-retorna-ao-gremio-depois-de-10-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "2a585a4a9cfb522d",
    "title": "Ronald explica escolha pelo Náutico após acesso com o Santa Cruz",
@@ -2859,42 +2897,6 @@
    "module": "mercado",
    "categories": [
     "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2e574e1a6f187998",
-   "title": "Náutico perde jogo-treino para o Vitória; veja escalação que deve começar a temporada 2027",
-   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico realizou, na manhã desta segunda-feira, um jogo-treino contra o Vitória, no CT Wilson Campos, que serviu como mais uma etapa da preparação para o Campeonato Pernambucano. Náutico se…",
-   "image": "https://s2-ge.glbimg.com/9U-KekIgFyVcagMFbjlRpZMPIwo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/z/QSYL5ATwadVqU3MjEUrA/55721108314-c7a8205db5-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/nautico-perde-jogo-treino-para-o-vitoria-veja-escalacao-que-deve-comecar-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T16:28:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "nautico"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
