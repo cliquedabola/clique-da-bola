@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-29T21:22:16.923367Z",
+ "generated_at": "2026-12-29T21:27:15.323505Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "468f2ac87d827249",
+   "title": "Avaí faz jogo-treino contra o sub-20 do Grêmio nesta quarta-feira",
+   "summary": "Avaí apresenta reforços para a temporada O Avaí recebe o sub-20 do Grêmio nesta quarta-feira, em jogo-treino preparatório para o Campeonato Catarinense de 2027. O adversário será a equipe que representará o Tricolor nas primeiras rodadas do Campeonato Gaúcho.…",
+   "image": "https://s2-ge.glbimg.com/8TZRFiyx8uTFweS9lkNyE-q92Lo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/S/Ynwy8cTAis1Sdhh3BllA/55732821112-d04077c496-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/29/avai-faz-jogo-treino-contra-o-sub-20-do-gremio-nesta-quarta-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:23:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "gremio",
+    "avai"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "cb16c15ae25df648",
    "title": "Volante decide deixar o Guarani dias depois de renovar contrato",
@@ -50,7 +72,7 @@
    "id": "53ccab8087ebcc1d",
    "title": "Atlético-PI: veja entrevistas do técnico Jerson Testoni, do volante Norton e do atacante Vitor Jacaré",
    "summary": "",
-   "image": "https://s2-ge.glbimg.com/g7JkF6e6lmfDNnrqYa0XBwboEk4=/s01.video.glbimg.com/deo/vi/54/09/15370954",
+   "image": "https://s2-ge.glbimg.com/mqnQFDpV0V08YKY3u5ceri6skhY=/s01.video.glbimg.com/deo/vi/62/09/15370962",
    "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/playlist/atletico-pi-veja-entrevistas-do-tecnico-jerson-testoni-do-volante-norton-e-do-atacante-vitor-jacare.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2828,26 +2850,6 @@
     "flamengo": "Flamengo",
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "dd763f6aab6e2008",
-   "title": "Enquete ge: mais de 52% dizem que Sampaio vai ganhar o MAC no Samará",
-   "summary": "O clássico Samará entre Sampaio Corrêa e Maranhão Atlético Clube promete movimentar o futebol maranhense nesta quarta-feira. Em enquete realizada pelo ge, o Sampaio apareceu na frente na preferência dos torcedores, com 52,38% dos votos. O MAC recebeu 28,57%…",
-   "image": "https://s2-ge.glbimg.com/DNSopeu6g_x-CwU4HskvrTB3Igg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/5/8982iwRbC1NCv2ppIF4g/classico-no-nhozinho-santos.png",
-   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/29/enquete-ge-mais-de-52percent-dizem-que-sampaio-vai-ganhar-o-mac-no-samara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:47:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sampaio-correa",
-    "maranhao"
-   ],
-   "club_labels": {
-    "sampaio-correa": "Sampaio Corrêa",
-    "maranhao": "Maranhao"
    }
   },
   {
