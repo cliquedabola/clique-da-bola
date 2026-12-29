@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T22:22:17.183897Z",
+ "generated_at": "2026-12-29T22:27:13.654643Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fa895660c9f5c8eb",
+   "title": "Falcon anuncia três contratações e chega a 19 nomes para a temporada 2027",
+   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) Com o Campeonato Sergipano batendo na porta, o Falcon segue se reforçando e encorpando o seu elenco. Nesta terça-feira (29), o clube anunciou mais três reforços: o zagueiro Diego Clemente, e os…",
+   "image": "https://s2-ge.glbimg.com/6NPf4S_DhjoOmuM3vf4_C2eNMkc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/y/x/Lmg5llSdSckEwJLLWY3A/9c99fed3-6956-48cf-863c-71342343472c.jfif",
+   "link": "https://ge.globo.com/se/futebol/times/falcon/noticia/2026/12/29/falcon-anuncia-tres-contratacoes-e-chega-a-19-nomes-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:24:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "falcon"
+   ],
+   "club_labels": {
+    "falcon": "Falcon"
+   }
+  },
   {
    "id": "963ba19f5aa436e6",
    "title": "Inter de Limeira: empresa de Roberto Carlos e Ronaldo conclui compra da SAF",
@@ -2827,28 +2847,6 @@
    ],
    "club_labels": {
     "sporting-al": "Sporting-AL"
-   }
-  },
-  {
-   "id": "d0e02b4a39614b3f",
-   "title": "Lucas Freitas, do Vasco, desperta interesse do Ludogorets, da Bulgária",
-   "summary": "Vasco 3 x 1 Cruzeiro | Melhores momentos | 25ª rodada | Brasileirão 2026 O Ludogorets, da Búlgaria, tem interesse na contratação de Lucas Freitas, zagueiro do Vasco. O jogador de 25 anos recebeu sondagens do clube búlgaro, que sinalizou com uma proposta de…",
-   "image": "https://s2-ge.glbimg.com/hbQeOhVxQl5x-nZbJkgsCFrks5U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/Q/aOX5etRTqnlmPK3YSk6Q/dur-8454.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/lucas-freitas-do-vasco-desperta-interesse-do-ludogorets-da-bulgaria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:21:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "vasco"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "vasco": "Vasco"
    }
   },
   {
