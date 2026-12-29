@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:32:23.018986Z",
+ "generated_at": "2026-12-29T15:37:16.483109Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -193,6 +193,28 @@
     "palmeiras": "Palmeiras",
     "santos": "Santos",
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "c5fd914ba2fbfe42",
+   "title": "Bastidores: Vasco entende que fez tudo por Lucas Rodrigues, mas Goiás prefere venda para o Bragantino",
+   "summary": "Lucas Rodrigues, do Goiás, fez belo gol pela seleção sub-20 contra a Dinamarca A novela Lucas Rodrigues ainda não tem um desfecho. As negociações entre Goiás e Vasco se arrastam há mais de um mês, e o Bragantino surge agora como forte concorrente na disputa…",
+   "image": "https://s2-ge.glbimg.com/nsRhXPwxYp-n1yXaaH9Q4eWN-zw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/dD67njSvW0ts4mdeTQFw/hvbsfcbw8aa6fzp.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/bastidores-vasco-entende-que-fez-tudo-por-lucas-rodrigues-mas-goias-prefere-venda-para-o-bragantino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:32:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "bragantino",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "bragantino": "Bragantino",
+    "goias": "Goiás"
    }
   },
   {
@@ -2912,26 +2934,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
