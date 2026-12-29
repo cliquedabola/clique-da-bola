@@ -1,9 +1,83 @@
 {
- "generated_at": "2026-12-29T20:52:17.173781Z",
+ "generated_at": "2026-12-29T20:57:13.923834Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "31b79bb031effff4",
+   "title": "Retrospectiva 2026: A4 turbulenta, renúncias e SAF marcam ano do Comercial",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O ano de 2026 do Comercial resumiu o choque entre um presente turbulento e a busca por um recomeço. Dentro de campo, o Leão do Norte conviveu com a ameaça do terceiro rebaixamento consecutivo no…",
+   "image": "https://s2-ge.glbimg.com/FOWRndquoMe-qcKU8XNUy9RG9_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/F/5Qhk69TXGJrUSEEvs8Vg/whatsapp-image-2026-09-30-at-20.26.46.jpeg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/29/retrospectiva-2026-a4-turbulenta-renuncias-e-saf-marcam-ano-do-comercial.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:56:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
+  {
+   "id": "a151e484dc2b72bc",
+   "title": "Corinthians: técnico da base diz que pode ceder atletas ao elenco principal",
+   "summary": "Os jogadores do elenco Sub-20 irão disputar a Copinha 2027, que terá início neste sábado (2/1)",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-34-1.jpg",
+   "link": "https://www.metropoles.com/esportes/corinthians-tecnico-da-base-diz-que-pode-ceder-atletas-ao-elenco-principal",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T20:52:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "6cb2e551cd112ed3",
+   "title": "Quem foram os campeões do futebol de MS em 2026? Relembre as campanhas",
+   "summary": "Operário vence, conquista o bi e chega ao 14° título estadual A temporada de 2026 do futebol sul-mato-grossense terminou em dezembro com o título do Naviraiense na Copa MS. O campeão do Sul-Mato-Grossense masculino foi o Operário-MS e o Pantanal ficou com o…",
+   "image": "https://s2-ge.glbimg.com/wB95F---obgK6l6UxpuPIGPTyL0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/n/sLA2F9QIiNvKCRQzRigg/pantanal-x-operario.jpg",
+   "link": "https://ge.globo.com/ms/futebol/noticia/2026/12/29/quem-foram-os-campeoes-do-futebol-de-ms-em-2026-relembre-as-campanhas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:52:34Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "naviraiense"
+   ],
+   "club_labels": {
+    "naviraiense": "Naviraiense"
+   }
+  },
+  {
+   "id": "8c43eb61177636d8",
+   "title": "Santa Cruz notifica empresa e cobra suspensão de cobranças de planos de sócio para 2027",
+   "summary": "Santa Cruz paga parte dos atrasados aos funcionários do clube O Santa Cruz notificou formalmente a FutebolCard e cobrou a suspensão imediata da comercialização de planos de sócio-torcedor referentes à temporada de 2027. Em nota oficial divulgada nesta…",
+   "image": "https://s2-ge.glbimg.com/XyAErpH4_4JNfehv2g5Z-MB8jHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/z/c3czS9Sw22UgpvBNXIjg/agif26010814473013.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/29/santa-cruz-notifica-empresa-e-cobra-suspensao-de-cobrancas-de-planos-de-socio-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:52:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
   {
    "id": "54e116fff86ef95b",
    "title": "SAF conclui processo para assumir a Inter de Limeira e inicia anúncios do elenco para 2027",
@@ -2765,80 +2839,6 @@
    "club_labels": {
     "serra-branca": "Serra Branca"
    }
-  },
-  {
-   "id": "4461ea4ef4a4ddc3",
-   "title": "Com gol de Leandro Cearense, Planalto vence o Sem Terra por 2 a 0 e é bicampeão do Santareno Master +40",
-   "summary": "Planalto campeão do Santareno Master 2026 Divulgação O Planalto é bicampeão do Campeonato Santareno Master +40. Na decisão disputada no último sábado (26), no Estádio Panterão, a equipe venceu o Sem Terra por 2 a 0 e garantiu mais um troféu da competição…",
-   "image": "https://s2-ge.glbimg.com/mjZVs2ZCMI7ZmwPIFnL8u0jKHd0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/j/PVbL1tRaOOp8G0BLZdTw/whatsapp-image-2026-12-27-at-17.25.16.jpeg",
-   "link": "https://ge.globo.com/pa/santarem-regiao/noticia/2026/12/29/com-gol-de-leandro-cearense-planalto-vence-o-sem-terra-por-2-a-0-e-e-bicampeao-do-santareno-master-40.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T12:43:40Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "830b66c8ab3a3d5c",
-   "title": "Ex-Palmeiras, goleiro de quase dois metros reforça o Maringá; conheça",
-   "summary": "Maringá FC projeta aumentar receita em R$ 15 milhões em 2027 O Maringá terá um goleiro de quase dois metros no elenco para a temporada de 2027. O clube anunciou a contratação de Mateus Oliveira, o Mateusão, de 24 anos e 1,99m de altura, que estava no Alverca…",
-   "image": "https://s2-ge.glbimg.com/Trb_mw2IafVhvE3Ul4iLOv4y5mI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/g/n/wjQ0zNQ5eM8Ak6gs1ckA/51843690990-c343a8c8a8-h.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/maringa/noticia/2026/12/29/ex-palmeiras-goleiro-de-quase-dois-metros-reforca-o-maringa-conheca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T12:20:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "maringa"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "maringa": "Maringá"
-   }
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T20:47:21.790463Z"
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T20:47:21.790463Z"
   },
   {
    "id": "d445ca48cd64218d",
