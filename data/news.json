@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:52:33.112601Z",
+ "generated_at": "2026-12-29T14:57:15.361793Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -64,6 +64,26 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "e5e2feacf784f953",
+   "title": "Pedro Rocha aproveita férias no Espírito Santo após temporada artilheira pelo Coritiba",
+   "summary": "Pedro Rocha aproveita férias no Espírito Santo após temporada artilheira pelo Coritiba Depois de uma tempada de destaque pelo Coritiba, Pedro Rocha está de volta ao Espírito Santo para aproveitar as férias. Autor de 12 gols em 2026, o atacante foi um dos…",
+   "image": "https://s2-ge.glbimg.com/xLGfMcYdAlbMO4ubLuTCFojz9zA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/K/5Mu7LOQCGvW4kHYYv3yg/coritiba-1-7.jpg.jpeg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/pedro-rocha-aproveita-ferias-no-espirito-santo-apos-temporada-artilheira-pelo-coritiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:54:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba",
+    "espirito-santo": "Espirito Santo"
    }
   },
   {
@@ -2901,26 +2921,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   }
   },
   {
    "id": "a6d24a28f019ed14",
