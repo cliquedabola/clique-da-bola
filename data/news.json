@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-29T06:02:33.854764Z",
+ "generated_at": "2026-12-29T06:07:15.032684Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "eb534d68760d7f10",
+   "title": "Paulo André no Atlético-MG? Entenda papel de ex-zagueiro em reestruturação do clube",
+   "summary": "Novo diretor do Atlético-MG cita janela como prioridade: \"Muitos ajustes\" Um dos pilares do Atlético-MG para 2027 é a reestruturação dos departamentos que rodeiam a pasta do futebol. Desde meados de 2026, o Galo tem um acordo de consultoria com a empresa de…",
+   "image": "https://s2-ge.glbimg.com/1sHunl47MfxHZ1A2ZbF5XKW_r3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/U/D/QL7f3bRrqUZyTepAS8Qw/53584616647-50e6a27d37-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/paulo-andre-no-atletico-mg-entenda-papel-de-ex-zagueiro-em-reestruturacao-do-clube.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T06:02:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "8f6407ba277a8098",
+   "title": "Antes de Papa, Flamengo dividiu técnico uruguaio com o Vasco e teve primeiro campeão estrangeiro",
+   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Joaquín Papa terá a missão de dar continuidade ao legado dos treinadores uruguaios que passaram pelo Flamengo. A lista é curta, com apenas dois antecessores, mas reúne títulos, pioneirismo e…",
+   "image": "https://s2-ge.glbimg.com/CaV14Ze4-oJ43Apr4154ps_ZWCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/Z/k/moI9bQQEy3EddPoWkUEg/gringo1-gs.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/antes-de-papa-flamengo-dividiu-tecnico-uruguaio-com-o-vasco-e-teve-primeiro-campeao-estrangeiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T06:00:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "vasco"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "7e656587283fa5d4",
+   "title": "Veja quem são os jovens do Cruzeiro que podem ganhar espaço em 2027",
+   "summary": "Cruzeiro se reapresenta para a temporada 2027 O Cruzeiro entra em 2027 com um objetivo claro: utilizar jovens do elenco. Pedro Lourenço, dono da SAF celeste, considera que o momento financeiro do futebol brasileiro pede que os times repensem contratações. Por…",
+   "image": "https://s2-ge.glbimg.com/An2u57YsctAp8I8cKD61NRbbo74=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/A/BNlAFxQ0GkTPP1B2IYqQ/agif26050923031975.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/29/veja-quem-sao-os-jovens-do-cruzeiro-que-podem-ganhar-espaco-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T06:00:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "35eed04ca476d4a2",
    "title": "Supercopa Rei reunirá jogadores que disputaram Copa do Mundo 2026; veja",
@@ -2863,70 +2919,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "5cb4bf13d4fa31b6",
-   "title": "Fluminense-PI define semana de trabalho e roteiro de viagem para a Copinha; veja programação",
-   "summary": "Técnico do Fluminense-PI analisa sorteio dos grupos da Copinha O Fluminense-PI divulgou a programação de atividades da equipe sub-20 para a última semana de preparação antes da Copa São Paulo de Futebol Júnior de 2027. O Vaqueiro terá três dias de…",
-   "image": "https://s2-ge.glbimg.com/m3wo5K1-vy2EMv4w27-65iuDN4Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/r/zBnEqnSryF2Tw5rAI6pg/whatsapp-image-2026-12-05-at-19.12.38.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/times/fluminense-pi/noticia/2026/12/28/fluminense-pi-define-semana-de-trabalho-e-roteiro-de-viagem-para-a-copinha-veja-programacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:31:15Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "fluminense-pi"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "fluminense-pi": "Fluminense-PI"
-   }
-  },
-  {
-   "id": "2de8dd8a4e1d662b",
-   "title": "Vasco x Madureira em Manaus tem venda de ingressos liberada; valores vão de R$ 150 a R$ 1,2 mil",
-   "summary": "Vasco x Madureira - Melhores Momentos do 1º Tempo O Vasco estreia na temporada 2027 em Manaus, diante do Madureira, no próximo dia 13 de janeiro, às 21h30 (de Brasília), pela primeira rodada do Campeonato Carioca. Os torcedores já podem adquirir os ingressos…",
-   "image": "https://s2-ge.glbimg.com/PjihuZCTcPQm-8RUnkJB5nU9ulQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/u/3/FjPVRbQfmw55XNnQZ4yw/agif25012322132125.jpg",
-   "link": "https://ge.globo.com/am/noticia/2026/12/28/vasco-x-madureira-em-manaus-tem-venda-de-ingressos-liberada-valores-vao-de-r-150-a-r-12-mil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:30:58Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
