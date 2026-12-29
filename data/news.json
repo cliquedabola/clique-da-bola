@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-29T20:22:17.515890Z",
+ "generated_at": "2026-12-29T20:27:15.083628Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a2959d0fb0293a40",
+   "title": "Atlético Santa Rita anuncia Guilherme Leite como primeiro reforço para 2027",
+   "summary": "Atlético Santa Rita ou Itapororoca FC? O Atlético Santa Rita confirmou o primeiro jogador para compor o elenco que disputará o Campeonato Paraibano 2027. O lateral-esquerdo Guilherme Leite foi anunciado pelo clube nesta terça-feira (29) e chega para reforçar…",
+   "image": "https://s2-ge.glbimg.com/bVa5LbMnj-7s3Xet1BA2xDd3Bdg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/f/C74O1VTgqYjzbTbMzxbQ/saveclip.app-476664529-18486866437033914-3649730030330347835-n.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/29/atletico-santa-rita-anuncia-guilherme-leite-primeiro-reforco-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:19:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-santa-rita"
+   ],
+   "club_labels": {
+    "atletico-santa-rita": "Atletico Santa Rita"
+   }
+  },
+  {
+   "id": "f458b61245b5975b",
+   "title": "Campeão mundial pelo São Paulo, Thiago Ribeiro chega a clube do AM e fala sobre estreia: \"Quero fazer gols\"",
+   "summary": "Planejamento Fast: equipe retorna para a primeira divisão do Barezão após quatro temporada O Campeonato Amazonense de 2027 terá um nome de peso em campo. Campeão mundial pelo São Paulo, multicampeão por grandes clubes do futebol brasileiro e artilheiro da…",
+   "image": "https://s2-ge.glbimg.com/x0DwCoYq_CTFN-DmhOtSXM-YV4c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/6/rd6rpiRsuROTzcHAepEg/gemini-generated-image-6dc0d51975117e2a.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/fast/noticia/2026/12/29/campeao-mundial-pelo-sao-paulo-thiago-ribeiro-chega-a-clube-do-am-e-fala-sobre-estreia-quero-fazer-gols.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:18:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fast"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fast": "Fast"
+   }
+  },
+  {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:18:21Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "1f94d23f79ac196e",
    "title": "Riquelme se apresenta à Seleção no início de janeiro e fica fora do começo da temporada do Fluminense",
@@ -23,22 +81,6 @@
    "club_labels": {
     "fluminense": "Fluminense"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:13:46Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "da75d6b79cc90b4a",
@@ -2823,50 +2865,6 @@
    "club_labels": {
     "novorizontino": "Novorizontino",
     "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "b64493f505958bdb",
-   "title": "Títulos, auge no Bahia e grave lesão no América-MG: conheça Vitor Jacaré, novo atacante do Atlético-PI",
-   "summary": "Vitor Jacaré anuncia acerto com Atlético-PI para 2027, após título com Icasa O Atlético-PI anunciou a contratação do atacante Vítor Jacaré, de 27 anos, para a disputa de competições como Campeonato Piauiense, Copa do Brasil, Copa do Nordeste e Série D do…",
-   "image": "https://s2-ge.glbimg.com/qg50fN8P3RAqmqLCyWbxQStrMyk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/N/FIqFa2QuibvPDXbAOPgQ/carrossel-jacare.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/29/titulos-auge-no-bahia-e-grave-lesao-no-america-mg-conheca-vitor-jacare-novo-atacante-do-atletico-pi.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:01:43Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia",
-    "america-mg",
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "america-mg": "América-MG",
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "7b9cbd34c9a4170d",
-   "title": "Presidente do Juventude revela proposta do exterior por meia Raí Silva",
-   "summary": "Juventude conhece tabela base da Série A 2027 Em meio à busca por reforços, o Juventude lida com investidas a atletas valorizados durante a Série B. Caso do meia Raí Silva. O presidente Fábio Pizzamiglio revelou que há proposta do exterior pelo jogador de 24…",
-   "image": "https://s2-ge.glbimg.com/HPDRZOzTp2cXqLVLpJQMAk6XxXU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/f/jblZvNQ2WPKDLn5V2w1Q/agif26111418330287.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/29/presidente-do-juventude-revela-proposta-do-exterior-por-meia-rai-silva.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "juventude"
-   ],
-   "club_labels": {
-    "juventude": "Juventude"
    }
   },
   {
