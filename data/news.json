@@ -1,9 +1,160 @@
 {
- "generated_at": "2026-12-29T15:27:20.851083Z",
+ "generated_at": "2026-12-29T15:32:23.018986Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.236979Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.236547Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.236103Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.235675Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.235217Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "3ff51dd46d29d312",
+   "title": "São Paulo? Barletta tem acordo com outro clube",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.234798Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+  },
+  {
+   "id": "100617656be96655",
+   "title": "Vasco encaminha a renovação com Pedro Emanuel",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:32:23.234358Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
@@ -12,7 +163,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:27:21.001701Z",
+   "published_at": "2026-12-29T15:32:23.233911Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -28,7 +179,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:27:21.001043Z",
+   "published_at": "2026-12-29T15:32:23.233254Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -42,6 +193,46 @@
     "palmeiras": "Palmeiras",
     "santos": "Santos",
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "b4336bbd0a8e25ea",
+   "title": "Ceará anuncia contratação de lateral-direito Kauê Leonardo",
+   "summary": "Torcida do Ceará apoia elenco em treino aberto neste sábado (26) O Ceará anunciou, na manhã desta terça (29), a contratação do lateral-direito Kauê Leonardo, de 21 anos. O jogador atuou no Londrina na temporada de 2026 e tem passagem pelo Ferroviário, onde…",
+   "image": "https://s2-ge.glbimg.com/wbH3SqKcXAzfkzImJjqijrtmkO0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/Z/7T50mXSXyHOntZnAA3qQ/saveclip.app-725985574-18427267045132705-5269008768408763589-n-1-.jpg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/ceara-anuncia-contratacao-de-lateral-direito-kaue-leonardo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:27:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ceara",
+    "londrina"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "londrina": "Londrina"
+   }
+  },
+  {
+   "id": "24a25d014f01dec2",
+   "title": "Monte Roraima inicia pré-temporada com avaliações médicas e físicas",
+   "summary": "O Monte Roraima iniciou a preparação para a temporada de 2027 na tarde desta segunda-feira (28), na Toca do Tamanduá, em Boa Vista. Da esquerda para a direita, Samuka, Elmi e Jonathan, jogadores que retornam ao Monte Roraima Reprodução/Monte Roraima FC Quarto…",
+   "image": "https://s2-ge.glbimg.com/eSxVBk21PzzyKNKaYyIPSxsAMFQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/E/FSDsKDQJGi54lNdArIYA/renova-monte-2027-1.638.1.png",
+   "link": "https://ge.globo.com/rr/futebol/times/monte-roraima/noticia/2026/12/29/monte-roraima-inicia-pre-temporada-com-avaliacoes-medicas-e-fisicas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:25:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "monte-roraima"
+   ],
+   "club_labels": {
+    "monte-roraima": "Monte Roraima"
    }
   },
   {
@@ -231,32 +422,10 @@
    }
   },
   {
-   "id": "58359e1663e3f954",
-   "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "e376c2abc8f2db1e",
    "title": "Corinthians projeta R$ 39,6 milhões com vendas até a posse de Sergio Janikian",
    "summary": "Timão atravessa crise financeira, com cinco meses de direitos de imagem atrasados do elenco masculino, débitos com o grupo feminino e dois transfer bans que impedem o registro de novos jogadores",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Ricardinho_Reuniao.jpeg?w=200",
+   "image": "https://img.youtube.com/vi/C1VyLlNOFwE/sddefault.jpg",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2634,26 +2803,6 @@
    }
   },
   {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "72fe772d5104a29c",
    "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
    "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
@@ -2674,177 +2823,6 @@
    }
   },
   {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "6b412c4009fbba8e",
-   "title": "Reviravolta? Corinthians resiste e quer segurar Gui Negão",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0828%2Fr1537739_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682749/corinthians-resiste-quer-segurar-gui-negao-agentes-marcam-reuniao-tentam-destravar-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "33bb2c46128dc310",
-   "title": "'Novo Vasco' se reapresenta com 'pacotão' de saída definido para 2027",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1002%2Fr1554640_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
-  },
-  {
-   "id": "630c277ffd386e9e",
-   "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0310%2Fr1462160_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
-  },
-  {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
-  },
-  {
    "id": "9f8b5d420c4a36aa",
    "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
    "summary": "",
@@ -2862,8 +2840,7 @@
    ],
    "club_labels": {
     "bahia": "Bahia"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+   }
   },
   {
    "id": "5acfc2bfd5b29c35",
@@ -2883,8 +2860,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+   }
   },
   {
    "id": "d445ca48cd64218d",
@@ -2916,8 +2892,27 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+   "club_labels": {}
+  },
+  {
+   "id": "33bb2c46128dc310",
+   "title": "'Novo Vasco' se reapresenta ainda sem primeiros reforços, mas com 'pacotão' de saída definido",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1002%2Fr1554640_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:20:46Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "569fbd25a1899cf8",
@@ -2937,8 +2932,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+   }
   },
   {
    "id": "a6d24a28f019ed14",
