@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:42:35.214423Z",
+ "generated_at": "2026-12-29T11:47:25.795457Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2866,8 +2866,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+   }
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -2883,8 +2882,7 @@
     "mercado"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+   "club_labels": {}
   },
   {
    "id": "2d689df458a386e6",
@@ -2900,8 +2898,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+   "club_labels": {}
   },
   {
    "id": "569fbd25a1899cf8",
@@ -2921,8 +2918,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+   }
   },
   {
    "id": "a6d24a28f019ed14",
