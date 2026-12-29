@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-29T21:17:15.537845Z",
+ "generated_at": "2026-12-29T21:22:16.923367Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cb16c15ae25df648",
+   "title": "Volante decide deixar o Guarani dias depois de renovar contrato",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C Dias depois de acertar a renovação contratual com o Guarani, o volante Igor Pereira decidiu deixar o Brinco de Ouro. Com uma proposta da Ferroviária, ele solicitou…",
+   "image": "https://s2-ge.glbimg.com/uDStBw4atW6Mp9ajBf3GLbdQruQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/w2wDc2QxWQmOZ0wcCcdA/igor-pereira.png",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/29/volante-decide-deixar-o-guarani-dias-depois-de-renovar-contrato.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:16:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "guarani": "Guarani",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "2a1a22aa6e497baf",
    "title": "Rochet, ex-Internacional, acerta com Inter Miami, da MLS",
@@ -2826,24 +2848,6 @@
    "club_labels": {
     "sampaio-correa": "Sampaio Corrêa",
     "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "e11a8d34eb1f5a97",
-   "title": "Lautaro diz que seu gol contra a Inglaterra será lembrado como o de Maradona em 1986",
-   "summary": "Aos 46 min do 2º tempo - gol de cabeça de Lautaro Martínez da Argentina contra a Inglaterra A dramática virada da Argentina por 2 a 1 diante da Inglaterra, pela semifinal da Copa do Mundo 2026, foi um dos grandes jogos do Mundial. O gol da vitória argentina…",
-   "image": "https://s2-ge.glbimg.com/CGbo1ShstRNRRmetnq85T_WG42c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/z/67k1pzQuSV1JV6VNIv6A/2026-07-15t205712z-2017465351-up1em7f1m7bgj-rtrmadp-3-soccer-worldcup-eng-arg.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/29/lautaro-diz-que-gol-contra-a-inglaterra-sera-lembrado-como-o-de-maradona-em-1986.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:41:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
    }
   },
   {
