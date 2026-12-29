@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-29T23:32:16.214230Z",
+ "generated_at": "2026-12-29T23:37:15.857811Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "154887c804975b76",
+   "title": "Quem é Diógenes, goleiro do Santos desaparecido após acidente de lancha",
+   "summary": "Titular do Santos, Diógenes está desaparecido após um acidente envolvendo duas lanchas em Búzios (RJ)",
+   "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
+   "link": "https://www.metropoles.com/esportes/quem-e-diogenes-goleiro-do-santos-desaparecido-apos-acidente-de-lancha",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T23:35:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "9a77074522b53cb4",
+   "title": "Santos se manifesta sobre o desaparecimento do goleiro Diógenes; veja",
+   "summary": "Clube afirmou que \"acompanha o caso com atenção\"; atleta está desaparecido após naufrágio de duas lanchas na Praia dos Ossos, em Búzios-RJ",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes-santos-1-e1798586222766.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-se-manifesta-sobre-o-desaparecimento-do-goleiro-diogenes-veja/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T23:30:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "33b1cff8f496162a",
    "title": "Santos confirma desaparecimento do goleiro Diógenes após acidente em Búzios",
@@ -40,6 +76,24 @@
    "club_labels": {
     "imperatriz": "Imperatriz",
     "aguia-de-maraba": "Aguia de Maraba"
+   }
+  },
+  {
+   "id": "f372051df4452fa0",
+   "title": "Quem é Diógenes, goleiro do Santos desaparecido em acidente com lanchas",
+   "summary": "Atleta ganhou espaço no Peixe no segundo semestre de 2026 após lesão de Gabriel Brazão",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/21259_E7C59C6BD8CAA801-2.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T23:23:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -436,7 +490,7 @@
   },
   {
    "id": "e79c715086bc7237",
-   "title": "Luisão, ex-Santos, chega à Ferroviária e aguarda anuncio oficial",
+   "title": "Luisão, ex-Santos, chega à Ferroviária e aguarda anúncio oficial",
    "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 O zagueiro Luisão já está em Araraquara (SP) para fechar com a Ferroviária. O jogador de 23 anos pertence ao Santos e chega ao clube do interior de São Paulo por empréstimo.…",
    "image": "https://s2-ge.glbimg.com/7ygQleGTmchzuEqMo5z9gMVoMu4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/S/8OPIBhTaKMnrZOAeMQUw/agif25012709445025.jpg",
    "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/29/luisao-ex-santos-se-apresenta-a-ferroviaria-e-aguarda-anuncio-oficial.ghtml",
@@ -2799,68 +2853,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c5fd914ba2fbfe42",
-   "title": "Bastidores: Goiás força venda para o Bragantino e tenta melar acordo entre Lucas Rodrigues e Vasco",
-   "summary": "Lucas Rodrigues, do Goiás, fez belo gol pela seleção sub-20 contra a Dinamarca A novela Lucas Rodrigues ainda não tem um desfecho. As negociações entre Goiás e Vasco se arrastam há mais de um mês, e o Bragantino surge agora como forte concorrente na disputa…",
-   "image": "https://s2-ge.glbimg.com/nsRhXPwxYp-n1yXaaH9Q4eWN-zw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/dD67njSvW0ts4mdeTQFw/hvbsfcbw8aa6fzp.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/bastidores-vasco-entende-que-fez-tudo-por-lucas-rodrigues-mas-goias-prefere-venda-para-o-bragantino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:32:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "bragantino",
-    "goias"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "bragantino": "Bragantino",
-    "goias": "Goiás"
-   }
-  },
-  {
-   "id": "b4336bbd0a8e25ea",
-   "title": "Ceará anuncia contratação de lateral-direito Kauê Leonardo",
-   "summary": "Torcida do Ceará apoia elenco em treino aberto neste sábado (26) O Ceará anunciou, na manhã desta terça (29), a contratação do lateral-direito Kauê Leonardo, de 21 anos. O jogador atuou no Londrina na temporada de 2026 e tem passagem pelo Ferroviário, onde…",
-   "image": "https://s2-ge.glbimg.com/wbH3SqKcXAzfkzImJjqijrtmkO0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/Z/7T50mXSXyHOntZnAA3qQ/saveclip.app-725985574-18427267045132705-5269008768408763589-n-1-.jpg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/ceara-anuncia-contratacao-de-lateral-direito-kaue-leonardo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:27:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ceara",
-    "londrina"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "londrina": "Londrina"
-   }
-  },
-  {
-   "id": "24a25d014f01dec2",
-   "title": "Monte Roraima inicia pré-temporada com avaliações médicas e físicas",
-   "summary": "O Monte Roraima iniciou a preparação para a temporada de 2027 na tarde desta segunda-feira (28), na Toca do Tamanduá, em Boa Vista. Da esquerda para a direita, Samuka, Elmi e Jonathan, jogadores que retornam ao Monte Roraima Reprodução/Monte Roraima FC Quarto…",
-   "image": "https://s2-ge.glbimg.com/eSxVBk21PzzyKNKaYyIPSxsAMFQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/E/FSDsKDQJGi54lNdArIYA/renova-monte-2027-1.638.1.png",
-   "link": "https://ge.globo.com/rr/futebol/times/monte-roraima/noticia/2026/12/29/monte-roraima-inicia-pre-temporada-com-avaliacoes-medicas-e-fisicas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:25:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "monte-roraima"
-   ],
-   "club_labels": {
-    "monte-roraima": "Monte Roraima"
-   }
   },
   {
    "id": "d445ca48cd64218d",
