@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:57:32.616707Z",
+ "generated_at": "2026-12-29T16:02:17.745150Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -214,6 +214,24 @@
    }
   },
   {
+   "id": "31d48d006f27a4da",
+   "title": "De férias no Uruguai, Arrascaeta acelera preparação física antes de retorno ao Flamengo",
+   "summary": "De férias no Uruguai, Arrascaeta antecipa preparação física antes de retorno ao Flamengo O elenco do Flamengo só se reapresenta no dia 4 de janeiro, mas a preparação para a próxima temporada já começou para Arrascaeta. De férias no Uruguai, o meia realizou…",
+   "image": "https://s2-ge.glbimg.com/sscteIaiWx0_b4kjlnEBq_hRaLY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/a/fIB760RCA3oqxC0FOwKQ/1.png",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/de-ferias-no-uruguai-arrascaeta-acelera-preparacao-fisica-antes-de-retorno-ao-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:55:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
    "id": "6402870cabe3c81c",
    "title": "Atlético-PI contrata lateral Katielle, ex-Santos e Grêmio, e anuncia mais três renovações",
    "summary": "Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027 O Atlético-PI acertou a contratação da lateral-esquerda Katielle, de 29 anos, para a temporada de 2027. A jogadora, que acumula passagens por Santos, Grêmio e Atlético-MG, chega ao…",
@@ -258,7 +276,7 @@
   {
    "id": "deb2f16723c4c64f",
    "title": "Vasco obtém certidão negativa de débitos junto à Receita Federal",
-   "summary": "O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos junto à Receita Federal. - O compromisso da atual gestão é que estar em dia deixe de ser um acontecimento e passe a fazer parte da rotina do Vasco, de forma permanente, e não como…",
+   "summary": "O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos junto à Receita Federal. O documento comprova que o clube está em dia com seus tributos federais e não tem pendências financeiras com a União. A conquista da CND, além de aumentar a…",
    "image": "",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/vasco-obtem-certidao-negativa-de-debitos-junto-a-receita-federal.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2875,28 +2893,6 @@
    "club_labels": {
     "santos": "Santos",
     "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "91b3de1e41d7b8cd",
-   "title": "Wescley Gonçalves planeja montagem de elenco assertiva para o Atlético Santa Rita",
-   "summary": "Cruzeiro-PB vence o Atlético Santa Rita e conquista a 2ª divisão do Paraibano Anunciado no último domingo (27), o técnico Wescley Gonçalves já trabalha no planejamento do Atlético Santa Rita para a disputa do Campeonato Paraibano 2027. Com início marcado para…",
-   "image": "https://s2-ge.glbimg.com/78ymNq0LB4g__W9Kx1BQZoSxKK4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/K/e80wUxRTqbzkBGYMWn7Q/whatsapp-image-2026-12-27-at-11.05.00.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/28/wescley-goncalves-planeja-montagem-de-elenco-assertiva-para-o-atletico-santa-rita.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:39:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro",
-    "atletico-santa-rita",
-    "cruzeiro-pb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "atletico-santa-rita": "Atletico Santa Rita",
-    "cruzeiro-pb": "Cruzeiro-PB"
    }
   },
   {
