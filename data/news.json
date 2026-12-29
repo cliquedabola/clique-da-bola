@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-29T23:42:16.416377Z",
+ "generated_at": "2026-12-29T23:47:13.596120Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ef72804d25ba1139",
+   "title": "Órgão do Cade recomenda aprovação de venda coletiva de direitos de TV no futebol",
+   "summary": "A Superintendência do Cade (Conselho Administrativo de Defesa Econômica) recomendou a aprovação da negociação coletiva de direitos de transmissão adotados no futebol brasileiro e deu aval às operações envolvendo a Libra (Liga do Futebol Brasileiro) e a FFU…",
+   "image": "https://f.i.uol.com.br/fotografia/2018/02/01/15174557045a7289581c5c0_1517455704_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/orgao-do-cade-recomenda-aprovacao-de-venda-coletiva-de-direitos-de-tv-no-futebol.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-29T23:44:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T23:47:13.596120Z"
+  },
+  {
+   "id": "d4e984df0e76aeb8",
+   "title": "Atlético-MG encaminha empréstimo de Júnior Santos a clube da Série A",
+   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Atlético-MG tem conversas avançadas para emprestar o atacante Júnior Santos ao Juventude. As partes pretendem fechar o negócio nesta quarta-feira, com vínculo até o fim de 2027. + 🔍 Adicione o ge nas…",
+   "image": "https://s2-ge.glbimg.com/D9a7M-9xvam94CYqPj1V2j8zVGQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/m/s/soRJnwT1GbgB8YhVP3zg/54742860374-36adb645a0-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/atletico-mg-encaminha-emprestimo-de-junior-santos-a-clube-da-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:41:40Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "santos",
+    "atletico-mg",
+    "juventude"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG",
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "b9d1f0f110908768",
+   "title": "Alajhony Silva destaca evolução do Luminense na pré-temporada: \"Estamos muito motivados\"",
+   "summary": "Moto Club e Luminense fazem amistoso na reta final da pré-temporada O Luminense segue em preparação para o Campeonato Maranhense de 2027. O Leão de Paço está na quarta semana de pré-temporada e vem de um empate sem gols com o Moto Club, em amistoso…",
+   "image": "https://s2-ge.glbimg.com/fnJQjqtw48wLoqKE6bfiwgNWVHc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/C/QPuR8wSFyvw5mvxBfdnA/semana-comecou-com-foco-total-e-muito-trabalho-na-tarde-desta-segunda-feira-o-elenco-do-l.png",
+   "link": "https://ge.globo.com/ma/futebol/times/luminense/noticia/2026/12/29/alajhony-silva-destaca-evolucao-do-luminense-na-pre-temporada-estamos-muito-motivados.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:40:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "luminense",
+    "moto-club"
+   ],
+   "club_labels": {
+    "luminense": "Luminense",
+    "moto-club": "Moto Club"
+   }
+  },
   {
    "id": "6f79bb0bbf2cbcee",
    "title": "Corinthians define Gabriel Amaral como novo técnico do Sub-17",
@@ -2793,70 +2853,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "00cbe11c13aff383",
-   "title": "Serra Branca anuncia contratação do atacante Guilherme Costa para o Paraibano 2027",
-   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca segue reforçando seu elenco para a temporada 2027. Nesta terça-feira (29), o Carcará do Cariri confirmou a contratação do jovem atacante Guilherme Costa, de 21 anos, que estava…",
-   "image": "https://s2-ge.glbimg.com/-nTk9dk-CtFPMahKU_WB1azpCKE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/P/JEm7uoT66qdEV4TPx5UQ/guilherme-costa-ex-farroupilha-e-o-novo-reforco-do-serra-branca.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/29/serra-branca-anuncia-contratacao-do-atacante-guilherme-costa-para-o-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:44:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "serra-branca"
-   ],
-   "club_labels": {
-    "serra-branca": "Serra Branca"
-   }
-  },
-  {
-   "id": "c8c282460ff560ae",
-   "title": "Rescisão de Vinícius com o Náutico é publicada no BID, e atacante fica livre no mercado",
-   "summary": "Técnico Bruno PIvetti comenta saída de Vinícius do Náutico A rescisão de contrato do atacante Vinícius com o Náutico foi publicada no Boletim Informativo Diário (BID) da CBF nesta terça-feira. Com isso, o jogador de 33 anos está oficialmente livre no mercado…",
-   "image": "https://s2-ge.glbimg.com/GJgfcb-HNWKY5zXoRuzmUth4re0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/N/BWBvNQTDupep7q1MQ2nQ/captura-de-tela-2026-12-29-123412.png",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/29/rescisao-de-vinicius-com-o-nautico-e-publicada-no-bid-e-atacante-fica-livre-no-mercado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:43:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "e6111eacf3285baa",
-   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:42:32.252692Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
   },
   {
    "id": "d445ca48cd64218d",
