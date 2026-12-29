@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T00:42:15.321074Z",
+ "generated_at": "2026-12-29T00:47:20.019097Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cb1f14cab5484021",
+   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T00:47:20.250756Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "4c4e207bc23ae471",
    "title": "Fora do Náutico, Paulo Sérgio dispara contra gestão de Bruno Becker: \"Enganador, omisso e covarde\"",
@@ -41,27 +61,6 @@
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "cb1f14cab5484021",
-   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T00:02:31.528268Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-29T00:02:31.379177Z"
   },
   {
    "id": "da5f4c5ad6aac3a5",
@@ -2912,22 +2911,25 @@
    }
   },
   {
-   "id": "b58f4def7e1e0afc",
-   "title": "Joaquín Papa antecipa chegada no Brasil e inicia trabalhos no Flamengo",
-   "summary": "Treinador uruguaio desembarcou no Rio de Janeiro neste domingo (27) para encontros no Ninho do Urubu e avaliação do elenco antes da temporada 2027",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ederson-flamengo-e1798139103489.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/joaquin-papa-antecipa-chegada-no-brasil-e-inicia-trabalhos-no-flamengo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T15:21:27Z",
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo"
+    "flamengo",
+    "cruzeiro"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
-   }
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T00:47:20.019097Z"
   },
   {
    "id": "a6d24a28f019ed14",
