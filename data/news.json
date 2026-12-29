@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-29T22:27:13.654643Z",
+ "generated_at": "2026-12-29T22:32:14.701332Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "70b3f37dba8113b8",
+   "title": "Presidente do Nacional-URU demonstra interesse em Lavega, do Fluminense",
+   "summary": "Aos 19 min do 2º tempo - gol de dentro da área de Lavega do Coritiba contra o Bahia O presidente do Nacional, do Uruguai, Flávio Perchman, revelou que fez consulta por Joaquín Lavega, do Fluminense. Em entrevista no Uruguai, ele afirmou que o jogador de 21…",
+   "image": "https://s2-ge.glbimg.com/LICnxCpMI7FWeXksvnRHI8aqD5Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/B/pJRU4XT9Oe4E9bg5SLaQ/agif26052521474044.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/presidente-do-nacional-uru-demonstra-interesse-em-lavega-do-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:29:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "bahia",
+    "coritiba"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bahia": "Bahia",
+    "coritiba": "Coritiba"
+   }
+  },
   {
    "id": "fa895660c9f5c8eb",
    "title": "Falcon anuncia três contratações e chega a 19 nomes para a temporada 2027",
@@ -2829,24 +2853,6 @@
     "flamengo": "Flamengo",
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "8e0f2e5ca7338c78",
-   "title": "Com estádio em obras, Sporting tem mais duas opções para sediar jogos",
-   "summary": "Investidor sueco diz que se inspira no modelo Bodø/Glimt para gerenciar o Sporting em AL O Sporting tenta atender a uma série de exigências da Diretoria de Competições da Federação Alagoana de Futebol (FAF) para o gramado, para as instalações das equipes…",
-   "image": "https://s2-ge.glbimg.com/X5faj6Z1KOPCjnRw5iDKKSSdS1s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/92/38/14503892",
-   "link": "https://ge.globo.com/al/futebol/times/sporting-al/noticia/2026/12/29/com-estadio-em-obras-sporting-tem-mais-duas-opcoes-para-sediar-jogos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:22:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sporting-al"
-   ],
-   "club_labels": {
-    "sporting-al": "Sporting-AL"
    }
   },
   {
