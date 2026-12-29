@@ -1,9 +1,125 @@
 {
- "generated_at": "2026-12-29T16:32:17.159372Z",
+ "generated_at": "2026-12-29T16:37:25.383619Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "4b180bcaf2769c37",
+   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:37:25.542076Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:37:25.540075Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T16:37:25.383619Z"
+  },
+  {
+   "id": "5be31ba57c978f0c",
+   "title": "Técnicos de Polônia e Suécia exaltam Seleção Brasileira, rival em amistosos",
+   "summary": "A Seleção Brasileira confirmou amistosos contra Polônia e Suécia na primeira Data Fifa de 2027",
+   "image": "https://images.metroimg.com/2026/12/graham-potter-selecao-brasileira.jpg",
+   "link": "https://www.metropoles.com/esportes/tecnicos-de-polonia-e-suecia-exaltam-selecao-brasileira-rival-em-amistosos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T16:32:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "c2cc07a0f6dc9648",
+   "title": "Eduardo Souza projeta Noroeste na briga por classificação no Paulistão: “Este ano será diferente”",
+   "summary": "Novo técnico do Noroeste, Eduardo Souza fala sobre expectativas para a temporada Em reta final de montagem do elenco para a disputa do Campeonato Paulista de 2027, o técnico Eduardo Souza demonstrou confiança no grupo do Noroeste e projetou uma campanha…",
+   "image": "https://s2-ge.glbimg.com/LuBD1Yv2ZLeQJq84Rvg95zmL3So=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/j/jdgY0QTEygS18UFI5mgA/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/29/eduardo-souza-projeta-noroeste-na-briga-por-classificacao-no-paulistao-este-ano-sera-diferente.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:30:06Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "confianca",
+    "noroeste"
+   ],
+   "club_labels": {
+    "confianca": "Confiança",
+    "noroeste": "Noroeste"
+   }
+  },
   {
    "id": "100617656be96655",
    "title": "Vasco encaminha a renovação com Pedro Emanuel",
@@ -173,67 +289,6 @@
    "club_labels": {
     "america-mg": "América-MG",
     "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "4b180bcaf2769c37",
-   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:22:29.753173Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:22:29.748236Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:22:29.747491Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -2141,6 +2196,24 @@
    }
   },
   {
+   "id": "4c89dcd2a2372df6",
+   "title": "Galo explica ausências de Dudu e Scarpa",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765039_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/atletico-mg/artigo/_/id/17683413/atletico-mg-explica-ausencias-dudu-gustavo-scarpa-desabafa-apos-nao-se-reapresentar-com-elenco-fiquei-surpreso",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T04:03:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
    "id": "da5f4c5ad6aac3a5",
    "title": "Tiquinho desabafa sobre saída do Botafogo",
    "summary": "Centroavante retornou para a sua segunda passagem pelo Glorioso",
@@ -2738,24 +2811,6 @@
    }
   },
   {
-   "id": "4c89dcd2a2372df6",
-   "title": "Atlético-MG explica ausências de Dudu e Scarpa, que desabafa após não se reapresentar com elenco: 'Fiquei surpreso'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765039_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/atletico-mg/artigo/_/id/17683413/atletico-mg-explica-ausencias-dudu-gustavo-scarpa-desabafa-apos-nao-se-reapresentar-com-elenco-fiquei-surpreso",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T21:37:27Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
    "id": "29cf65f8c6211309",
    "title": "Fluminense assina contrato com novo patrocinador para o uniforme",
    "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense acertou, nos últimos dias, com um novo patrocinador. Será o Grupo Gazin, que volta a patrocinar o time carioca após quatro anos e estampará a parte superior das costas da camisa, além de…",
@@ -2829,70 +2884,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "56a4bf90f91b3bd4",
-   "title": "Retrospectiva 2026: “novo” Botafogo-SP flerta com perigo, mas termina ano em paz",
-   "summary": "Botafogo-SP inicia preparação para 2027 Entre esperança, sustos e alívio, o 2026 para o torcedor do Botafogo-SP termina mais positivo do que negativo. Com o departamento de futebol todo reformulado após quase cair para a Série C em 2025, o clube iniciou e…",
-   "image": "https://s2-ge.glbimg.com/MN6qahA8VJNY-2b80Mb02zcPf1M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/8/HnlDEXS0yjMnQprdKAYQ/55635394074-70aadb3177-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2026/12/28/retrospectiva-2026-novo-botafogo-sp-flerta-com-perigo-mas-termina-ano-em-paz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:17:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "22f07906b5575bc4",
-   "title": "Náutico x Central - Campeonato Pernambucano 2026/2027 - globoesporte.com",
-   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Náutico x Central: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/03-01-2027/nautico-central.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:15:59Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "nautico",
-    "central"
-   ],
-   "club_labels": {
-    "nautico": "Náutico",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "3fec6724d45f5b5b",
-   "title": "Fluminense-PI: veja entrevistas do técnico e de jogadores antes da disputa da Copinha 2027",
-   "summary": "",
-   "image": "https://s2-ge.glbimg.com/Pyt615GYQyQhIsniZA6j18zj58I=/s01.video.glbimg.com/deo/vi/71/83/15368371",
-   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/playlist/fluminense-pi-veja-entrevistas-do-tecnico-e-de-jogadores-antes-da-disputa-da-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:15:25Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "fluminense",
-    "fluminense-pi"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "fluminense-pi": "Fluminense-PI"
    }
   },
   {
