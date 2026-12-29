@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-29T17:17:14.285639Z",
+ "generated_at": "2026-12-29T17:22:16.294214Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f06c8753d5066fee",
+   "title": "Novorizontino encaminha a contratação do atacante Vinícius, ex-Náutico",
+   "summary": "Enderson Moreira e Edgard Montemor detalham planos do Novorizontino para 2027 A Furia Novorizontino encaminhou a contratação do atacante Vinícius para a temporada 2027. O jogador de 33 anos teve sua rescisão de contrato com o Náutico publicada no BID da CBF…",
+   "image": "https://s2-ge.glbimg.com/fMeDvvOrWVdxGrPMyrD99kROyCU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/B/wNVzw0Sw6Gwm2XKhJpgw/55507261063-6d9ce335b0-o.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/29/novorizontino-encaminha-a-contratacao-do-atacante-vinicius-ex-nautico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:13:43Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "novorizontino",
+    "nautico"
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino",
+    "nautico": "Náutico"
+   }
+  },
   {
    "id": "4b180bcaf2769c37",
    "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
@@ -40,6 +62,27 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "dfd55a57fcd524eb",
+   "title": "Com retorno, Lagarto confirma mais três reforços para a disputa do Sergipano",
+   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) A menos de duas semanas do início do Campeonato Sergipano, o Lagarto vem anunciando mais reforços para o estadual. O clube confirmou na última segunda-feira (28) mais três jogadores visando a…",
+   "image": "https://s2-ge.glbimg.com/9QhL7WYZVM0eZjP_4RSFUCZHzRE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/6/PkQBAFTEiB7yLdktV6EQ/joshua-1-.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/lagarto/noticia/2026/12/29/com-retorno-lagarto-confirma-mais-tres-reforcos-para-a-disputa-do-sergipano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:12:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "lagarto"
+   ],
+   "club_labels": {
+    "lagarto": "Lagarto"
+   }
   },
   {
    "id": "7aac2f681b09e15f",
@@ -2831,44 +2874,6 @@
    ],
    "club_labels": {
     "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "d84c428ec1b136f0",
-   "title": "Naviraiense anuncia comissão técnica para temporada de 2027; veja os nomes",
-   "summary": "Dourados e Naviraiense disputam título da Copa MS, domingo O Naviraiense anunciou a comissão técnica para a temporada de 2027. O clube terá pela frente a primeira fase da Copa do Brasil, na próxima semana contra o São Joseense, e o Campeonato…",
-   "image": "https://s2-ge.glbimg.com/cEttRYkJnNh_MPPIk1M2XOoCCe8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/L/PQpMdrTFWDkHjQePFRQg/naviraiense.png",
-   "link": "https://ge.globo.com/ms/futebol/times/naviraiense/noticia/2026/12/28/naviraiense-anuncia-comissao-tecnica-para-temporada-de-2027-veja-os-nomes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:26:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "naviraiense"
-   ],
-   "club_labels": {
-    "naviraiense": "Naviraiense"
-   }
-  },
-  {
-   "id": "6fa9610702b74885",
-   "title": "Eduardo Baptista busca feito inédito entre técnicos do Remo neste século",
-   "summary": "Remo apresenta de forma oficial o técnico Eduardo Baptista Anunciado no dia 9 de dezembro, o técnico Eduardo Baptista iniciou presencialmente os trabalhos no Remo no último domingo, em Castanhal. De volta ao Leão Azul após uma passagem meteórica em 2021, ele…",
-   "image": "https://s2-ge.glbimg.com/C47RHPMbJK1z8yNIBvDftivIdXE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/g83uJ2QSS9pKCCHCNB8A/55729737400-ed52e9c9ab-k.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/28/eduardo-baptista-busca-feito-inedito-entre-tecnicos-do-remo-neste-seculo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:26:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "remo",
-    "castanhal"
-   ],
-   "club_labels": {
-    "remo": "Remo",
-    "castanhal": "Castanhal"
    }
   },
   {
