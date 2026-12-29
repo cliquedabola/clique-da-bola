@@ -1,13 +1,73 @@
 {
- "generated_at": "2026-12-29T17:57:14.383576Z",
+ "generated_at": "2026-12-29T18:02:17.439834Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "d2484e95f7905732",
+   "title": "Kuscevic, Pochettino e Crispim: executivo do Fortaleza abre o jogo sobre saídas e renovações",
+   "summary": "Fica ou sai do Fortaleza? Executivo de futebol explica situações de jogadores Ainda no processo de reformulação do elenco para 2027, a diretoria do Fortaleza encaminha saídas de atletas com história no clube. Em entrevista coletiva, nesta terça-feira (29), o…",
+   "image": "https://s2-ge.glbimg.com/4k_bYIhQtg-U4e1RRooM-JI7uFk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/i/PF3FK8RTKav28IRmR6GQ/whatsapp-image-2026-11-14-at-16.39.53.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/29/kuscevic-pochettino-e-crispim-executivo-do-fortaleza-abre-o-jogo-sobre-saidas-e-renovacoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:58:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "68ed491adbb7b896",
+   "title": "Com oito reforços entre titulares, Guarani empata jogo-treino; veja escalação",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani realizou nesta terça-feira (29) o segundo jogo-treino preparatório para a disputa do Campeonato Paulista. Contra o Paulista de Jundiaí, da Série A3, o time comandado…",
+   "image": "https://s2-ge.glbimg.com/ZAOZqV8ypX7E3xiqbVreiEacxyk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/e/GPHrmjQNWj3bTEWszdcw/jogo-treino.guarani.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/29/com-oito-reforcos-entre-titulares-guarani-empata-jogo-treino-veja-escalacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:55:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
+   }
+  },
+  {
+   "id": "d2ef105733377946",
+   "title": "Técnico da Desportiva vê Troféu Camilo Cola como \"teste valendo\" para ajustar equipe",
+   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária terá mais um teste importante na preparação para a temporada 2027. Nesta quarta-feira, às 18h30, a Locomotiva Grená enfrenta o Estrela do Norte, no estádio Sumaré, em Cachoeiro de Itapemirim…",
+   "image": "https://s2-ge.glbimg.com/p4Al8fufSD8O9HkGdEzv_Voypks=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/5/kBB2RXS0OFUwtEFhEkiQ/whatsapp-image-2026-12-19-at-10.52.39.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/29/tecnico-da-desportiva-ve-trofeu-camilo-cola-como-teste-valendo-para-ajustar-equipe.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:54:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "desportiva-ferroviaria",
+    "estrela-do-norte"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria",
+    "estrela-do-norte": "Estrela do Norte"
+   }
+  },
+  {
    "id": "ac8f1aa31631218d",
    "title": "Técnico do Sub-20 admite ceder jogadores ao profissional do Corinthians durante a Copinha",
-   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida O técnico do Sub-20 do Corinthians, William Batista, reconheceu a possibilidade ceder jogadores da categoria ao elenco profissional durante a disputa da Copa São Paulo de Futebol Júnior, que será…",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida O técnico do Sub-20 do Corinthians, William Batista, reconheceu a possibilidade de ceder jogadores da categoria ao elenco profissional durante a disputa da Copa São Paulo de Futebol Júnior, que…",
    "image": "https://s2-ge.glbimg.com/tNT4JNfPh7N7oQHwfLaKO_Z8EHg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/o/5Md6xJTtCiyBFc9AsWUg/whatsapp-image-2026-12-29-at-14.29.38.jpeg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/tecnico-do-sub-20-admite-ceder-jogadores-ao-profissional-do-corinthians-durante-a-copinha.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2805,64 +2865,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "4c4e207bc23ae471",
-   "title": "Fora do Náutico, Paulo Sérgio dispara contra gestão de Bruno Becker: \"Enganador, omisso e covarde\"",
-   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O atacante Paulo Sérgio, que deixou o Náutico após três temporadas, fez duras críticas à gestão do presidente Bruno Becker em uma publicação nas redes sociais, nesta segunda-feira. Sem citar…",
-   "image": "https://s2-ge.glbimg.com/DWbrmjyYZONiLZNhCYGc1-uH0kQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/J/AoIqTQSU6GbO9Geq4sfA/paulosergio.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/fora-do-nautico-paulo-sergio-dispara-contra-gestao-de-bruno-becker-enganador-omisso-e-covarde.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T00:22:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "69df46c947672f97",
-   "title": "Cruzeiro propõe obrigação de compra ao Santos e pode receber “bolada” por Gabigol",
-   "summary": "Negociações entre os clubes pelo atacante avançou nas últimas horas; Raposa incluiu obrigação de compra de 5 milhões de euros após cumprimento de metas",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Mexi-e1798500039743.jpeg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/cruzeiro-propoe-obrigacao-de-compra-ao-santos-e-pode-receber-bolada-por-gabigol/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T00:02:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "26fffe5d4f4290d0",
-   "title": "Perto do Grêmio, Melk obtém liminar para rescindir contrato com o Ceará",
-   "summary": "Alex analisa situação de Melk no Ceará: \"Se seguir junto ótimo\" O meia-atacante Melk, de 20 anos, conseguiu nesta segunda-feira uma liminar na Câmara Nacional de Resolução de Disputas (CNRD) da CBF para rescindir o contrato com o Ceará. O jogador tem…",
-   "image": "https://s2-ge.glbimg.com/NG_Xfc4eZ4F4mOcQLIN3LDMbX3A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/Q6qxuqRmaZ3vpMVWCJPA/img-8370.jpg-1-.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/28/perto-do-gremio-melk-obtem-liminar-para-rescindir-contrato-com-o-ceara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:30:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "ceara"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará"
    }
   },
   {
