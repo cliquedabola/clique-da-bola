@@ -1,9 +1,63 @@
 {
- "generated_at": "2026-12-29T20:42:17.922571Z",
+ "generated_at": "2026-12-29T20:47:21.790463Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "54e116fff86ef95b",
+   "title": "SAF conclui processo para assumir a Inter de Limeira e inicia anúncios do elenco para 2027",
+   "summary": "Plano SAF: Enrico Ambrogini conta detalhes do projeto da Inter de Limeira ) A Inter de Limeira anunciou na tarde desta terça-feira (29) que os últimos documentos para a constituição da SAF (Sociedade Anônima do Futebol) do clube foram assinados na noite de…",
+   "image": "https://s2-ge.glbimg.com/O2NvBjsgatqjpNrMQwZjzGs96D0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/t/P/vznq94SRem67ItlDVVrg/2019-03-10t183204z-1881434714-rc19896f6570-rtrmadp-3-soccer-spain-rev-mad.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/12/29/saf-conclui-processo-para-assumir-a-inter-de-limeira-e-inicia-anuncios-do-elenco-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:43:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "inter-de-limeira"
+   ],
+   "club_labels": {
+    "inter-de-limeira": "Inter de Limeira"
+   }
+  },
+  {
+   "id": "7b0f81b4ababf55b",
+   "title": "Geovane se despede do CRB e retorna ao futebol ucraniano",
+   "summary": "Geovane faz o terceiro do CRB e aumenta a vantagem sobre o Cuiabá O meia Geovane vai retornar ao futebol ucraniano. Vinculado ao Epitsentr, da Ucrânia, até junho de 2027, o jogador encerra sua passagem pelo CRB e tem reapresentação prevista até a segunda…",
+   "image": "https://s2-ge.glbimg.com/vOkhFKMKsujASt0DkWgxN8YVv2w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/A/Cmr7G9Tvm8kHwtzKVcHQ/55043677402-c778824049-k.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/29/geovane-se-despede-do-crb-e-retorna-ao-futebol-ucraniano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:41:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cuiaba",
+    "crb"
+   ],
+   "club_labels": {
+    "cuiaba": "Cuiabá",
+    "crb": "CRB"
+   }
+  },
+  {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:38:31Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "bb2df8a4cf58866a",
    "title": "Retrospectiva 2026: Itabaiana cai para a Série D em ano de desempenhos ruins e pouca força em casa",
@@ -105,22 +159,6 @@
     "sao-paulo": "São Paulo",
     "fast": "Fast"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:18:21Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "1f94d23f79ac196e",
@@ -2765,95 +2803,42 @@
    }
   },
   {
-   "id": "001a29471cb550f0",
-   "title": "Ex-Flamengo e Corinthians, técnico Vítor Pereira é alvo de clube inglês",
-   "summary": "Vítor Pereira está sem clube desde julho, quando deixou o Nottingham Forest. No Brasil, treinador passou por Flamengo e Corinthians",
-   "image": "https://images.metroimg.com/2024/09/27141731/Vitor-Pereira-Corinthians.jpg",
-   "link": "https://www.metropoles.com/esportes/ex-flamengo-e-corinthians-tecnico-vitor-pereira-e-alvo-de-clube-ingles",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T12:18:41Z",
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo",
     "corinthians"
    ],
    "club_labels": {
-    "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
+   },
+   "og_tried_at": "2026-12-29T20:47:21.790463Z"
   },
   {
-   "id": "fa41dea371d0f735",
-   "title": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
-   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O Athletic apostou em um nome conhecido do mundo do futebol para ser o novo diretor do departamento no time mineiro. O ex-volante Hudson, com passagens por Cruzeiro, São Paulo e Fluminense, foi…",
-   "image": "https://s2-ge.glbimg.com/JiMIlX1dx_uU5E978-KpSR2SQFE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/p/Aqn5ZiSc2D2rQ6UUWIUA/whatsapp-image-2026-12-29-at-08.51.30.jpeg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T12:09:01Z",
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "sao-paulo",
-    "cruzeiro",
-    "fluminense",
-    "athletic-club"
+    "corinthians"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo",
-    "cruzeiro": "Cruzeiro",
-    "fluminense": "Fluminense",
-    "athletic-club": "Athletic Club"
-   }
-  },
-  {
-   "id": "20b737da6394041b",
-   "title": "Copinha 2027: União-TO divulga relacionados para o torneio",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O União-TO divulgou a lista com 19 jogadores relacionados para a Copa São Paulo de Futebol Júnior de 2027 nesta segunda-feira (28). Parte da delegação embarca nesta terça-feira (29), e o restante…",
-   "image": "https://s2-ge.glbimg.com/LHOsNTfAj_A0dvm0Cps6adV2geo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/R/v3BJJcSxSdXZD39mxiRA/img-1052.jpg-1-.jpeg",
-   "link": "https://ge.globo.com/to/futebol/times/uniao-araguainense/noticia/2026/12/29/copinha-2027-uniao-to-divulga-relacionados-para-o-torneio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T12:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "uniao-araguainense"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "uniao-araguainense": "Uniao Araguainense"
-   }
-  },
-  {
-   "id": "72325d3043ed877a",
-   "title": "Cruzeiro-PB anuncia a contratação de zagueiro campeão paraibano pelo Treze em 2023",
-   "summary": "Cruzeiro-PB confirma que jogará no Almeidão, em João Pessoa O Cruzeiro-PB anunciou, nessa segunda-feira (28), a contratação do zagueiro Saulo Ananias, de 30 anos. Ele disputou a última Copa Paraíba pelo Treze e chega para reforçar o setor defensivo da Raposa…",
-   "image": "https://s2-ge.glbimg.com/amOJXaEi1yo9ulT4NNQEvSuORBI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/B/C4izyARBaOWW3axusntg/saveclip.app-944853500-18653900437024812-1991107274803182491-n-1200x800.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/cruzeiro-pb/noticia/2026/12/29/cruzeiro-pb-anuncia-a-contratacao-de-zagueiro-campeao-paraibano-pelo-treze-em-2023.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:53:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "treze",
-    "cruzeiro-pb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "treze": "Treze",
-    "cruzeiro-pb": "Cruzeiro-PB"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T20:47:21.790463Z"
   },
   {
    "id": "d445ca48cd64218d",
