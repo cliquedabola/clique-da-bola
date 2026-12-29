@@ -1,14 +1,30 @@
 {
- "generated_at": "2026-12-29T20:12:20.261197Z",
+ "generated_at": "2026-12-29T20:17:17.943760Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:13:46Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "da75d6b79cc90b4a",
    "title": "Goiás renova com zagueiro Luiz Felipe por mais um ano",
    "summary": "Goiás apresenta Igor Cariús, lateral ex-Vila Nova e Atlético-GO O Goiás renovou por mais uma temporada com o zagueiro Luiz Felipe. O jogador de 33 anos assinou com o Verdão até o fim de 2027 e vai permanecer no clube. Em 2026, ele disputou 38 partidas com a…",
-   "image": "https://s2-ge.glbimg.com/Wg12sW6w7ufiRlSbEmaelCFdHRU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/E/RP9eHcRPmLNQCiRdxy2w/luiz-felipe.jpg",
+   "image": "https://s2-ge.glbimg.com/hgWfvXP-srNa-nANctqekU4xeX8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/T/DEIKmHTFaDcfF6Xq9T4Q/luiz-felipe.jpg",
    "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/goias-renova-com-zagueiro-luiz-felipe-por-mais-um-ano.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -437,22 +453,6 @@
    "club_labels": {
     "asa": "ASA"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:49:12Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "14d9d08c3effdbd2",
