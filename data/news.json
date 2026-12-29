@@ -1,9 +1,106 @@
 {
- "generated_at": "2026-12-29T02:37:14.457022Z",
+ "generated_at": "2026-12-29T02:42:29.254433Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e6111eacf3285baa",
+   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T02:42:29.480928Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "da5f4c5ad6aac3a5",
+   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T02:42:29.480452Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T02:42:29.474023Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T02:42:29.473486Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "cb1f14cab5484021",
+   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T02:42:29.471792Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "28fc989aa28bd39b",
    "title": "Oeirense acerta a contratação do volante Cremosinho, ex-Parnahyba e Campinense, para 2027",
@@ -22,26 +119,6 @@
    ],
    "club_labels": {
     "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "cb1f14cab5484021",
-   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T01:42:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -98,47 +175,6 @@
    "club_labels": {
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "da5f4c5ad6aac3a5",
-   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
-   "summary": "Centroavante retornou para a sua segunda passagem pelo Glorioso",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T00:02:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "e6111eacf3285baa",
-   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T00:02:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -779,42 +815,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T21:10:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T21:10:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -2909,24 +2909,25 @@
    }
   },
   {
-   "id": "68e18981d62fc05a",
-   "title": "Aposentadoria precoce e técnico campeão: conheça espanhol que comanda Athletico no Paranaense",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico será comandado pelo técnico espanhol Daniel Llácer no Campeonato Paranaense 2027. O treinador é responsável por dirigir a categoria sub-20 e ficará à frente da equipe de…",
-   "image": "https://s2-ge.glbimg.com/cHkAoDatDM40E-5s00GG4fwrij0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/l/BTB7JMTBuuyi36JPDRkQ/20261216152126-0c87ad-scaled.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/28/aposentadoria-precoce-e-tecnico-campeao-conheca-espanhol-que-comanda-athletico-no-paranaense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:29:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "athletico-pr"
+    "flamengo",
+    "cruzeiro"
    ],
    "club_labels": {
-    "athletico-pr": "Athletico-PR"
-   }
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T02:42:29.254433Z"
   },
   {
    "id": "a6d24a28f019ed14",
