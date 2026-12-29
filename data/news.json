@@ -1,28 +1,9 @@
 {
- "generated_at": "2026-12-29T22:57:15.446620Z",
+ "generated_at": "2026-12-29T23:02:27.006891Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T22:52:25.930519Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-29T22:52:25.790372Z"
-  },
   {
    "id": "c7611b359b95404e",
    "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
@@ -31,11 +12,29 @@
    "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T22:52:25.929883Z",
+   "published_at": "2026-12-29T23:14:09Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "palmeiras"
    ],
@@ -2762,31 +2761,6 @@
    "club_labels": {}
   },
   {
-   "id": "3b4be3f405c45996",
-   "title": "CRB anuncia lateral-direito que estava em clube da Série A do Brasileirão",
-   "summary": "Aos 35 min do 1º tempo - chute dentro da área para fora de Bruno Tubarão da Chapecoense contra o Cruzeiro O CRB anunciou nesta terça-feira (29) um novo lateral-direito. Trata-se de Bruno Tubarão, de 31 anos, que em 2026 defendeu a Chapecoense em nove partidas…",
-   "image": "https://s2-ge.glbimg.com/g_Ka_L15Bd1O1UevMXjf8e_LO8U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/R/I0yvqmQ6W8XFwdSyeP6A/whatsapp-image-2026-12-29-at-11.44.00.jpeg",
-   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/29/crb-anuncia-lateral-direito-que-estava-em-clube-da-serie-a-do-brasileirao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:09:07Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a",
-    "mercado"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "chapecoense",
-    "crb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "chapecoense": "Chapecoense",
-    "crb": "CRB"
-   }
-  },
-  {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
    "summary": "",
@@ -2840,8 +2814,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T22:52:25.790372Z"
+   "club_labels": {}
   },
   {
    "id": "f4eca38a1c82eb6c",
@@ -2859,8 +2832,26 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    },
-   "og_tried_at": "2026-12-29T22:52:25.790372Z"
+   "og_tried_at": "2026-12-29T23:02:27.006891Z"
   },
   {
    "id": "d445ca48cd64218d",
