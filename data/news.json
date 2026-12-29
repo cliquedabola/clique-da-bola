@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-29T22:17:14.640980Z",
+ "generated_at": "2026-12-29T22:22:17.183897Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "963ba19f5aa436e6",
+   "title": "Inter de Limeira: empresa de Roberto Carlos e Ronaldo conclui compra da SAF",
+   "summary": "O contrato foi assinado e divulgado pelo clube do interior de São Paulo nesta terça-feira (29/12)",
+   "image": "https://images.metroimg.com/2026/12/gettyimages-1130215681.jpg",
+   "link": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T22:20:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "inter-de-limeira"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "inter-de-limeira": "Inter de Limeira"
+   }
+  },
+  {
+   "id": "e79c715086bc7237",
+   "title": "Luisão, ex-Santos, chega à Ferroviária e aguarda anuncio oficial",
+   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 O zagueiro Luisão já está em Araraquara (SP) para fechar com a Ferroviária. O jogador de 23 anos pertence ao Santos e chega ao clube do interior de São Paulo por empréstimo.…",
+   "image": "https://s2-ge.glbimg.com/7ygQleGTmchzuEqMo5z9gMVoMu4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/S/8OPIBhTaKMnrZOAeMQUw/agif25012709445025.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/29/luisao-ex-santos-se-apresenta-a-ferroviaria-e-aguarda-anuncio-oficial.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:20:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "santos",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "c7611b359b95404e",
    "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
@@ -191,7 +233,7 @@
   },
   {
    "id": "f84697152870024d",
-   "title": "Corinthians libera André para viajar à Itália e realizar exames pelo Napoli",
+   "title": "Corinthians libera André para viajar à Itália e fazer exames pelo Napoli",
    "summary": "Indefinições no ataque do time do Corinthians preocupam torcida A diretoria do Corinthians liberou o volante André, nesta terça-feira, para viajar à Itália e realizar exames médicos pelo Napoli. Caso seja aprovado, o jogador de 20 anos assinará contrato…",
    "image": "https://s2-ge.glbimg.com/J6V98HG-3dcy9waOulw67ckRQk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/45scQWTYSHeWAbaxVo0A/whatsapp-image-2026-05-30-at-20.42.08.jpeg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
@@ -2808,44 +2850,6 @@
     "cruzeiro": "Cruzeiro",
     "vasco": "Vasco"
    }
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T22:07:26.827881Z"
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T22:07:26.827881Z"
   },
   {
    "id": "d445ca48cd64218d",
