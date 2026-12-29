@@ -1,9 +1,34 @@
 {
- "generated_at": "2026-12-29T11:57:15.452694Z",
+ "generated_at": "2026-12-29T12:02:16.329389Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "72325d3043ed877a",
+   "title": "Cruzeiro-PB anuncia a contratação de zagueiro campeão paraibano pelo Treze em 2023",
+   "summary": "Cruzeiro-PB confirma que jogará no Almeidão, em João Pessoa O Cruzeiro-PB anunciou, nessa segunda-feira (28), a contratação do zagueiro Saulo Ananias, de 30 anos. Ele disputou a última Copa Paraíba pelo Treze e chega para reforçar o setor defensivo da Raposa…",
+   "image": "https://s2-ge.glbimg.com/amOJXaEi1yo9ulT4NNQEvSuORBI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/B/C4izyARBaOWW3axusntg/saveclip.app-944853500-18653900437024812-1991107274803182491-n-1200x800.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/cruzeiro-pb/noticia/2026/12/29/cruzeiro-pb-anuncia-a-contratacao-de-zagueiro-campeao-paraibano-pelo-treze-em-2023.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:53:22Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "treze",
+    "cruzeiro-pb"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "treze": "Treze",
+    "cruzeiro-pb": "Cruzeiro-PB"
+   }
+  },
   {
    "id": "c63bd71616ba2ef6",
    "title": "Tombense anuncia retorno de Pedro Oliveira, destaque do Mineiro 2026",
@@ -2899,26 +2924,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   }
   },
   {
    "id": "a6d24a28f019ed14",
