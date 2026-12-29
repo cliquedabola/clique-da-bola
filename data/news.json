@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:02:27.604016Z",
+ "generated_at": "2026-12-29T20:07:34.176495Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2841,8 +2841,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T20:02:27.604016Z"
+   }
   },
   {
    "id": "bfe914df50760f30",
@@ -2860,8 +2859,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T20:02:27.604016Z"
+   }
   },
   {
    "id": "d445ca48cd64218d",
