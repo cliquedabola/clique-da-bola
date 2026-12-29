@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-29T13:12:33.511893Z",
+ "generated_at": "2026-12-29T13:17:15.148341Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "02f211b8959c963a",
+   "title": "Retrospectiva Amazonas 2026: crise financeira, saídas e luta para permanecer na Série C marcam o ano da Onça",
+   "summary": "Amazonas conquista título de campeão do 1º turno do Barezão Assim como em 2025, o Amazonas teve uma temporada de altos e baixos em 2026. O ano começou com motivos para o torcedor acreditar em uma campanha de recuperação, mas terminou marcado por uma profunda…",
+   "image": "https://s2-ge.glbimg.com/PB7C1U-47Do2RWJY733sGqVEzo8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/A/rQOSSATuObfNNAmiHVQA/whatsapp-image-2026-08-29-at-16.27.23.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/29/retrospectiva-amazonas-2026-crise-financeira-saidas-e-luta-para-permanecer-na-serie-c-marcam-o-ano-da-onca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:10:50Z",
+   "module": "brasileirao-c",
+   "categories": [
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "amazonas",
+    "altos"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas",
+    "altos": "Altos"
+   }
+  },
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
+   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:10:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T13:17:15.148341Z"
+  },
   {
    "id": "cb1f14cab5484021",
    "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
@@ -22,6 +65,26 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "56281dff6417e871",
+   "title": "Rodrigo Ramos comenta visita de Pimentinha no CT do Sampaio na semana do Samará: \"Bateu saudade\"",
+   "summary": "A presença de Pimentinha no CT do Sampaio Corrêa movimentou os bastidores do clube e levantou especulações sobre um possível retorno do atacante à Bolívia Querida para a temporada 2027. Atualmente no Maranhão Atlético Clube, rival do Tricolor, o jogador…",
+   "image": "https://s2-ge.glbimg.com/uGTUDmpFIlxmg7gaf3RHZLkfxko=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/H/EtVjdSRUKyDsMLoB1iyQ/whatsapp-image-2026-12-29-at-09.58.19.jpeg",
+   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/29/rodrigo-ramos-comenta-visita-de-pimentinha-no-ct-do-sampaio-na-semana-do-samara-bateu-saudade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:08:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sampaio-correa",
+    "maranhao"
+   ],
+   "club_labels": {
+    "sampaio-correa": "Sampaio Corrêa",
+    "maranhao": "Maranhao"
    }
   },
   {
@@ -2869,58 +2932,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
