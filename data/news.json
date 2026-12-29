@@ -1,13 +1,33 @@
 {
- "generated_at": "2026-12-29T19:27:15.847758Z",
+ "generated_at": "2026-12-29T19:32:14.461256Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "cdb089909ab55cd8",
+   "title": "Com Ponte em crise, presidente diz que renuncia se oposição tiver proposta \"factível'",
+   "summary": "Entrevista de Luiz Antônio Alves Torrano, presidente da Ponte Preta, à Rádio CBN Em meio a mais um episódio da crise sem fim da Ponte Preta, desta vez com nova paralisação do elenco por falta de pagamentos, o presidente do clube, Luiz Torrano, concedeu…",
+   "image": "https://s2-ge.glbimg.com/8r4eURMxzNcEa5_MC31sGbK7XB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/w/SPfaI4SuWmblY0fBu6ag/torrano1.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/29/com-ponte-em-crise-presidente-diz-que-renuncia-se-oposicao-tiver-proposta-factivel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:29:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
+  {
    "id": "8bcab64828800652",
    "title": "Remo adapta calendário de jogos para dividir Mangueirão com shows",
-   "summary": "A divisão de datas entre jogos de futebol e grandes eventos musicais no estádio Mangueirão, em Belém, gerou adaptações no calendário do Remo. Para conciliar a agenda do local, o clube precisou remanejar partidas do Campeonato Paraense de 2027 e já havia…",
+   "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo A divisão de datas entre jogos de futebol e grandes eventos musicais no estádio Mangueirão, em Belém, gerou adaptações no calendário do Remo. Para conciliar a agenda do local, o clube precisou…",
    "image": "https://s2-ge.glbimg.com/4smVr0ZoQaBA0JmlHd7T2Aw5vi4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/p/oqN28yQialrYFFHkKveg/baenao.jpg",
    "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/remo-adapta-calendario-de-jogos-para-dividir-mangueirao-com-shows.ghtml",
    "source": "GE (Globo Esporte)",
@@ -26,7 +46,7 @@
    "id": "a4519d4a240f69b3",
    "title": "Brasileiro deixa time de Modric e Snoop Dogg para atuar ao lado de ex-Palmeiras no México",
    "summary": "De férias em Corumbá, Ronald fala da carreira no Swansea City Ao comentar a despedida do Swansea, o atacante destacou o aprendizado adquirido durante as três temporadas no futebol inglês e a marca histórica alcançada pelo clube. - Muito aprendizado e…",
-   "image": "https://s2-ge.glbimg.com/yHZQNyNHzHPgmwOR15Yhq3AoGfk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/Z/xMjECVTvW0a8L1Srd3BA/saveclip.app-960752682-1708959014207645-7336329499541396331-n.png",
+   "image": "https://s2-ge.glbimg.com/-aLB-dMkD1lUG3nzESGDS_GOba8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/t/hyG7xMT9aHGpuBNGOnZw/saveclip.app-990557971-1165367219678450-1701813830593079138-n.png",
    "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/29/brasileiro-deixa-time-de-modric-e-snoop-dogg-para-atuar-ao-lado-de-ex-palmeiras-no-mexico.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2850,26 +2870,6 @@
     "botafogo": "Botafogo",
     "botafogo-pb": "Botafogo-PB",
     "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "a23e972dae56d80a",
-   "title": "Joia 2027: Lucas Emanuel, o atacante iluminado e com faro de gol lapidado pelo Botafogo",
-   "summary": "Imagine completar 17 anos, começar a treinar com o time profissional do Botafogo e receber a notícia de que será titular em uma partida do Brasileirão. Bastaram 41 minutos em campo para marcar um gol no Nilton Santos. Essa é parte da história de Lucas…",
-   "image": "https://s2-ge.glbimg.com/mEtQ_i0SMk38mf0J_GK5LpJ2y7g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/n/RfWqAqRGeEK8JWrAwzZg/lucas-emanuel.jpeg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/joia-2027-lucas-emanuel-o-atacante-iluminado-e-com-faro-de-gol-lapidado-pelo-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "botafogo": "Botafogo"
    }
   },
   {
