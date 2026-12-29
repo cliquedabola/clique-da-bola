@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-29T16:12:16.822104Z",
+ "generated_at": "2026-12-29T16:17:14.511849Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "46a36b435f207842",
+   "title": "Melk tem rescisão com o Ceará publicada no BID e está livre para acertar com novo clube",
+   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Melk, até então meia do Ceará, teve sua rescisão contratual com o clube alvinegro registrada no Boletim Informativo Diário (BID) da CBF na tarde desta terça-feira (29) e está livre…",
+   "image": "https://s2-ge.glbimg.com/NG_Xfc4eZ4F4mOcQLIN3LDMbX3A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/Q6qxuqRmaZ3vpMVWCJPA/img-8370.jpg-1-.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/melk-tem-rescisao-com-o-ceara-publicada-no-bid-e-esta-livre-para-acertar-com-novo-clube.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:10:58Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "ceara",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "5af7e6cc5ce7ef7b",
+   "title": "Seleção Brasileira anuncia amistosos contra Polônia e Suécia em 2027",
+   "summary": "Duelos contra Polônia e Suécia acontecerão em março de 2027, durante a primeira Data Fifa do próximo ano",
+   "image": "https://images.metroimg.com/2026/11/selecao-brasileira-x-singapura-amistoso.jpg",
+   "link": "https://www.metropoles.com/esportes/selecao-brasileira-anuncia-amistosos-contra-polonia-e-suecia-em-2027",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T16:10:34Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "31f1c22711f42f01",
+   "title": "Seleção brasileira vai disputar amistosos contra Polônia e Suécia em março de 2027",
+   "summary": "A seleção brasileira já tem definido os seus dois primeiros compromissos em 2027. Na Data Fifa de março, que acontece entre os dias 22 e 30, o time comandado por Carlo Ancelotti fará amistosos contra Polônia e Suécia. O primeiro duelo será contra os…",
+   "image": "https://s2-ge.glbimg.com/q6rvOlUdAeJbAtxqicxaGtiHvck=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/f/IizJ3EQ4e7M0svAW0uMQ/2026-11-17t100954z-1691400676-up1embh0s8hgo-rtrmadp-3-soccer-mizuhocup-sgp-bra.jpg",
+   "link": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/29/selecao-brasileira-vai-disputar-amistosos-contra-polonia-e-suecia-em-marco-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:09:47Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "10e0f237c7c2aa0b",
    "title": "Vitor Bueno se despede do Remo para disputar a Série A",
@@ -2832,63 +2888,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "503598a9cfca8457",
-   "title": "De volta! Amazonas regulariza goleiro espanhol de 2,07m para 2027",
-   "summary": "Lana é a solução do Amazonas para o Barezão O Amazonas segue investindo em jogadores estrangeiros para reforçar o elenco na temporada 2027. A novidade da vez é o goleiro Abdourahamane Mendy Ndiaye, de 24 anos, que chega ao clube após passagem pelo futebol…",
-   "image": "https://s2-ge.glbimg.com/rNbf_JZXCOOw0Ifj0QgdBId5JRQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/5/0YQwsxRiqV1BAZuxRTPA/gemini-generated-image-6a8d994b1f5b24b8.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/28/de-volta-amazonas-regulariza-goleiro-espanhol-de-207m-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:53:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "amazonas"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas"
-   }
-  },
-  {
-   "id": "4a031668a3e1e148",
-   "title": "Técnico do River revela que jogadores do Botafogo estão na mira do clube",
-   "summary": "Leonardo Ponzio concedeu entrevista a um jornal argentino e afirmou que os Milionários estão de olho em dois atletas do Fogão",
-   "image": "https://images.metroimg.com/2026/08/gettyimages-2273609098.jpg",
-   "link": "https://www.metropoles.com/esportes/tecnico-do-river-revela-que-jogadores-do-botafogo-estao-na-mira-do-clube",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T20:48:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "b4e9ea812dff9512",
-   "title": "Pouso Alegre abre venda de ingressos para estreia no Mineiro contra o América-MG no Manduzão; veja preços",
-   "summary": "Pouso Alegre abre venda de ingressos para estreia Mineiro contra o América-MG no Manduzão; veja preços Roma de Barros/Pouso Alegre SAF O Pouso Alegre vai estrear no Campeonato Mineiro 2027 diante do América-MG, no dia 6 de janeiro, uma quarta-feira, às 19h…",
-   "image": "https://s2-ge.glbimg.com/8Ll28m80zKrMp5Anplgi60IXV-g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/P/Rm7jM2Te6B4WpDtUfXBQ/pousao.png",
-   "link": "https://ge.globo.com/mg/sul-de-minas/futebol/noticia/2026/12/28/pouso-alegre-abre-venda-de-ingressos-para-estreia-mineiro-contra-o-america-mg-no-manduzao-veja-precos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:47:13Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "america-mg"
-   ],
-   "club_labels": {
-    "america-mg": "América-MG"
-   }
   },
   {
    "id": "d445ca48cd64218d",
