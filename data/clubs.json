@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 148,
+ "count": 149,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -103,6 +103,14 @@
     "athletic mg"
    ],
    "source": "cadastro"
+  },
+  "athletic-club": {
+   "name": "Athletic Club",
+   "aliases": [
+    "athletic club"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-29"
   },
   "athletico-pr": {
    "name": "Athletico-PR",

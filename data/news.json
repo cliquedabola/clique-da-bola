@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-29T12:07:16.434707Z",
+ "generated_at": "2026-12-29T12:12:15.007571Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fa41dea371d0f735",
+   "title": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
+   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O Athletic apostou em um nome conhecido do mundo do futebol para ser o novo diretor do departamento no time mineiro. O ex-volante Hudson, com passagens por Cruzeiro, São Paulo e Fluminense, foi…",
+   "image": "https://s2-ge.glbimg.com/JiMIlX1dx_uU5E978-KpSR2SQFE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/p/Aqn5ZiSc2D2rQ6UUWIUA/whatsapp-image-2026-12-29-at-08.51.30.jpeg",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/29/lembra-dele-ex-cruzeiro-sao-paulo-e-flu-hudson-e-o-novo-diretor-de-futebol-do-athletic.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T12:09:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "cruzeiro",
+    "fluminense",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "cruzeiro": "Cruzeiro",
+    "fluminense": "Fluminense",
+    "athletic-club": "Athletic Club"
+   }
+  },
   {
    "id": "20b737da6394041b",
    "title": "Copinha 2027: União-TO divulga relacionados para o torneio",
@@ -2242,11 +2266,13 @@
    ],
    "clubs": [
     "sao-paulo",
-    "america-sp"
+    "america-sp",
+    "athletic-club"
    ],
    "club_labels": {
     "sao-paulo": "São Paulo",
-    "america-sp": "America-SP"
+    "america-sp": "America-SP",
+    "athletic-club": "Athletic Club"
    }
   },
   {
@@ -2914,22 +2940,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "a6d24a28f019ed14",
