@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T18:22:17.773501Z",
+ "generated_at": "2026-12-29T18:27:15.621084Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "541584c8b611cc36",
+   "title": "Por reforma na Curuzu, FPF marca jogos do Paysandu na 1ª fase do Parazão no Mangueirão",
+   "summary": "Vice do Paysandu mostra processo de plantação do gramado da Curuzu O Paysandu mandará todos os seus três jogos da primeira fase do Parazão de 2027 no Estádio Olímpico do Pará, o Mangueirão. A decisão foi confirmada nesta terça-feira, dia 29, pela Federação…",
+   "image": "https://s2-ge.glbimg.com/h0MJ1VvTlYYp_Tf7t47ryhnyUoY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/w/TfXQP2RQCNkw4Z7uh5eA/384217035.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/por-reforma-na-curuzu-fpf-marca-jogos-do-paysandu-na-1a-fase-do-paraazao-no-mangueirao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T18:22:20Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
   {
    "id": "0c17119ca43fd4f9",
    "title": "Portuguesa aguarda regularização para anunciar reforços antes do Paulistão",
@@ -2848,24 +2868,6 @@
    "summary": "",
    "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-29T03:11:26Z",
