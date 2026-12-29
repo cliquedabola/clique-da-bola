@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:37:13.224489Z",
+ "generated_at": "2026-12-29T13:42:15.221758Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -42,8 +42,7 @@
    ],
    "club_labels": {
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T13:37:13.224489Z"
+   }
   },
   {
    "id": "019f1634ff9e25b9",
