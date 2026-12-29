@@ -1,9 +1,73 @@
 {
- "generated_at": "2026-12-29T15:12:16.677333Z",
+ "generated_at": "2026-12-29T15:17:16.684055Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "52e635b56656530a",
+   "title": "Tiago Volpi aceita proposta do Oriente Médio e deixa o Bragantino",
+   "summary": "Aos 35 min do 2º tempo, Volpi esbanja confiança e aplica lindo lençol em Aguirre O goleiro Tiago Volpi vai deixar o Red Bull Bragantino. Nesta terça-feira, 29, o clube de Bragança Paulista anunciou a saída do arqueiro, que tinha contrato até o fim deste ano.…",
+   "image": "https://s2-ge.glbimg.com/jUHZvaq7cyWnT9vbu43UclA7BA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/i/mPjlCgRmuEE50V9ulMsw/55509953654-d508d3d70a-k.jpg",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/29/tiago-volpi-aceita-proposta-do-oriente-medio-e-deixa-o-bragantino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:10:07Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bragantino",
+    "confianca"
+   ],
+   "club_labels": {
+    "bragantino": "Bragantino",
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "3b0656214d853406",
+   "title": "Rondoniense anuncia Jonathan Balotelli para a temporada de 2027",
+   "summary": "O Rondoniense Social Clube oficializou a contratação do centroavante Jonathan Balotelli para a temporada 2027. A confirmação encerra a movimentação nas redes sociais da equipe, que já havia sinalizado a chegada de um atacante experiente antes de bater o…",
+   "image": "https://s2-ge.glbimg.com/sDrlFCsNCCwx8ogvgng0WqvEnfc=/s.glbimg.com/es/ge/f/original/2017/08/01/636366174387048216.jpg",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/29/rondoniense-anuncia-jonathan-balotelli-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:10:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "3b4be3f405c45996",
+   "title": "CRB anuncia lateral-direito que estava em clube da Série A do Brasileirão",
+   "summary": "Aos 35 min do 1º tempo - chute dentro da área para fora de Bruno Tubarão da Chapecoense contra o Cruzeiro O CRB anunciou nesta terça-feira (29) um novo lateral-direito. Trata-se de Bruno Tubarão, de 31 anos, que em 2026 defendeu a Chapecoense em nove partidas…",
+   "image": "https://s2-ge.glbimg.com/g_Ka_L15Bd1O1UevMXjf8e_LO8U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/R/I0yvqmQ6W8XFwdSyeP6A/whatsapp-image-2026-12-29-at-11.44.00.jpeg",
+   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/29/crb-anuncia-lateral-direito-que-estava-em-clube-da-serie-a-do-brasileirao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:09:07Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a",
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "chapecoense",
+    "crb"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "chapecoense": "Chapecoense",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "22503a9b081f1534",
    "title": "O futebol brasileiro começa a cair na real?",
@@ -263,7 +327,7 @@
   },
   {
    "id": "3052c163913319e8",
-   "title": "Viña retorna ao Flamengo e passará por avaliação com Joaquín Papa para definir futuro",
+   "title": "Viña retorna ao Flamengo, mas tem permanência incerta e será reavaliado por Joaquín Papa",
    "summary": "Viña não chega a acordo com o Cruzeiro e deve voltar ao Flamengo O Cruzeiro oficializou, nesta terça-feira, que Matías Viña não seguirá no clube e retornará ao Flamengo. Mas isso não significa que o lateral-esquerdo defenderá a equipe rubro-negra na próxima…",
    "image": "https://s2-ge.glbimg.com/mleADANu0xw16noXHtjGyfQWAC8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/vina-retorna-ao-flamengo-mas-passara-por-reavaliacao-com-joaquin-papa-para-definir-futuro.ghtml",
@@ -2844,66 +2908,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "33bb2c46128dc310",
-   "title": "'Novo Vasco' se reapresenta com 'pacotão' de saída definido para 2027",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1002%2Fr1554640_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "630c277ffd386e9e",
-   "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0310%2Fr1462160_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "2bd1e175544f9d31",
-   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
-   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
