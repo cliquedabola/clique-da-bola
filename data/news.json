@@ -1,9 +1,50 @@
 {
- "generated_at": "2026-12-29T22:02:14.963012Z",
+ "generated_at": "2026-12-29T22:07:26.827881Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T22:07:26.979942Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T22:07:26.827881Z"
+  },
+  {
+   "id": "a0bb27493107798b",
+   "title": "Com Copinha e venda histórica, diretor da base do Paysandu celebra 2026: \"Extraordinário\"",
+   "summary": "Paysandu conquista título do Campeonato Paraense Sub-20 de 2026 Atual diretor da base do Paysandu, Matheus Mangabeira fez um balanço positivo da temporada de 2026. Dentro de campo, o clube conquistou títulos nas categorias sub-15, sub-17 e sub-20. Fora das…",
+   "image": "https://s2-ge.glbimg.com/3kl3flR2xJoR8CmM47QQ0XyBLZY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/K/s16qgqRkiAsbsCAlIeSA/55719907115-201faa722f-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/com-copinha-e-venda-historica-diretor-da-base-do-paysandu-celebra-2026-extraordinario.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:02:31Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
   {
    "id": "de12adaf45ff35a5",
    "title": "Transmissão do Campeonato Acreano 2027",
@@ -186,7 +227,7 @@
   },
   {
    "id": "77878291e74a635f",
-   "title": "Vitória anuncia que não vai renovar com sete jogadores para 2027",
+   "title": "Vitória anuncia que não vai renovar com sete jogadores e chega a 11 saídas para 2027",
    "summary": "Traição? Ex-Vitória, Wagner Leonardo acerta com o Bahia Em reformulação para a próxima temporada, o Vitória anunciou, na tarde desta terça-feira, que não vai renovar o contrato de sete jogadores do elenco principal para 2027. São eles: Yuri Reis, Darlan…",
    "image": "https://s2-ge.glbimg.com/iELdI_vOq559Ps3SYSyu6PT5ol0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/t/QhJvTdSRCFBw18RdLcaA/55658471988-9c3bdadb4a-3k.jpg",
    "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/29/vitoria-anuncia-que-nao-vai-renovar-com-sete-jogadores-para-2027.ghtml",
@@ -2769,89 +2810,42 @@
    }
   },
   {
-   "id": "9e8dcb07e1c29dfc",
-   "title": "Atlético Santa Rita seguirá utilizando nome antigo para manter vaga no Paraibano 2027",
-   "summary": "Seis estádios devem receber jogos do Campeonato Paraibano 2027 O Atlético Santa Rita confirmou, nessa segunda-feira (28), que vai continuar utilizando o nome e o registro federativo do clube na disputa do Campeonato Paraibano 2027. Apesar da mudança de…",
-   "image": "https://s2-ge.glbimg.com/cxfua104LipIC5gMkNN9CId5IWo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/z/5Gbl6rSZOTnC3mA33zjw/tres-escudos-em-verde-e-ouro-1-.png",
-   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/29/atletico-santa-rita-seguira-utilizando-nome-antigo-para-manter-vaga-no-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:19:22Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "atletico-santa-rita"
+    "corinthians"
    ],
    "club_labels": {
-    "atletico-santa-rita": "Atletico Santa Rita"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T22:07:26.827881Z"
   },
   {
-   "id": "d7533adeb6a7f2bd",
-   "title": "Náutico vai ceder o atacante Kayon por empréstimo ao Avaí",
-   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico está cedendo o atacante Kayon, de 22 anos, por empréstimo ao Avaí até o fim da temporada de 2027. Revelado nas categorias de base do Timbu, o jogador ficará fora dos planos da equipe…",
-   "image": "https://s2-ge.glbimg.com/jq6hkshKxqYGVYgEIYG4nMfJ6I4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/W/DbyInQRWGIzs6QTBmZog/kayon.jfif",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/29/nautico-esta-cedendo-o-atacante-kayon-por-emprestimo-ao-avai.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:15:40Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "avai",
-    "nautico"
+    "corinthians"
    ],
    "club_labels": {
-    "avai": "Avaí",
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "4e3b4337731b9f2a",
-   "title": "Humaitá acerta contratação de atacante ex-Madureira para disputa do Acreano 2027",
-   "summary": "O atacante Ruan Henrique Barbosa, o Ruan Buiu, é a nova contratação do Humaitá para a disputa do Campeonato Acreano Série A de 2027. O acordo com o jogador de 22 anos foi anunciado pelo Tourão de Porto Acre no último domingo (27). Initial plugin text Ruan…",
-   "image": "https://s2-ge.glbimg.com/544S1dGPCspBPF_jIzbzv5SO66Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/s/wCOouVRRClrSkwmvV3pA/saveclip.app-656820118-18116707207642655-935972248016393442-n.jpg",
-   "link": "https://ge.globo.com/ac/futebol/times/humaita/noticia/2026/12/29/humaita-acerta-contratacao-de-atacante-ex-madureira-para-disputa-do-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:15:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "humaita"
-   ],
-   "club_labels": {
-    "humaita": "Humaitá"
-   }
-  },
-  {
-   "id": "b737c42e6dbdd00b",
-   "title": "Coritiba avança na contratação de zagueiro do Fluminense que estava nos Estados Unidos",
-   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba avançou na contratação do zagueiro João Loiola, de 21 anos, que pertence ao Fluminense e estava emprestado ao New York City, dos Estados Unidos. Os clubes alinham os últimos detalhes para fechar um acordo…",
-   "image": "https://s2-ge.glbimg.com/9LjYMqiIy_VUJyUFdhw8-mBFM0o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/E/QR3lXOTQijW5Pf8Miz4Q/54251800595-fe9e3f1760-o.jpg",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/29/coritiba-avanca-na-contratacao-de-zagueiro-do-fluminense-que-estava-nos-estados-unidos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:11:52Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "coritiba"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "coritiba": "Coritiba"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T22:07:26.827881Z"
   },
   {
    "id": "d445ca48cd64218d",
