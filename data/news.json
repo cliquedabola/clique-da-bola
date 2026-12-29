@@ -1,9 +1,54 @@
 {
- "generated_at": "2026-12-29T14:02:17.535580Z",
+ "generated_at": "2026-12-29T14:07:16.799174Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d2178de49e9c8606",
+   "title": "Torcida do Marília se mobiliza para pintar estádio antes da estreia na Série A2",
+   "summary": "Marília anuncia atacante Silvano como 22º reforço para a temporada de 2027 A torcida do Marília se mobilizou para ajudar a preparar o estádio Bento de Abreu, o Abreuzão, para a estreia do time na Série A2 do Campeonato Paulista. A iniciativa foi proposta pelo…",
+   "image": "https://s2-ge.glbimg.com/rU1gKy-UEOgnouV_T8XXgo-XS4E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/Z/LSjZI3QdCdLx7mDBuA1A/whatsapp-image-2026-12-28-at-20.57.59.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/marilia/noticia/2026/12/29/torcida-do-marilia-se-mobiliza-para-pintar-estadio-antes-da-estreia-na-serie-a2.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:00:21Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "marilia"
+   ],
+   "club_labels": {
+    "marilia": "Marilia"
+   }
+  },
+  {
+   "id": "38f9d1353cb156c3",
+   "title": "Conheça Benedetti: reforço do Botafogo enfrentou o Palmeiras na Libertadores e marcou contra Flamengo",
+   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O lateral-esquerdo Gastón Benedetti, acertado com o Botafogo para 2027, não é um desconhecido do futebol brasileiro. O jogador defendeu o Estudiantes na decisão da última Libertadores, contra o…",
+   "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/conheca-benedetti-reforco-do-botafogo-enfrentou-o-palmeiras-na-libertadores-e-marcou-contra-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:00:00Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores",
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "dd763f6aab6e2008",
    "title": "Enquete ge: mais de 52% dizem que Sampaio vai ganhar o MAC no Samará",
@@ -2873,44 +2918,6 @@
     "vitoria": "Vitória",
     "altos": "Altos",
     "lago-verde": "Lago Verde"
-   }
-  },
-  {
-   "id": "76a1dc9f635e85f2",
-   "title": "Com seis transfer bans, Fortaleza detalha plano para quitar dívidas e descarta compras caras",
-   "summary": "Vice-presidente do Fortaleza, Cláudio Maurício, detalha plano para quitar transfer bans Um dos pontos que vai nortear os trabalhos do Fortaleza em 2027 é a austeridade e o controle de gastos. Em coletiva, nesta segunda-feira (28), o vice-presidente do clube…",
-   "image": "https://s2-ge.glbimg.com/9Va3i2tUJVTHmYOhilM7IyyVvd0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/q/PpySV5TA6vLuyrzQXjRg/img-2005-easy-resize.com.jpg",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/com-seis-transfer-bans-fortaleza-detalha-plano-para-quitar-dividas-e-descarta-compras-caras.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:10:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "fdb04066d6c5b629",
-   "title": "Vasco se reapresenta sem 15 jogadores que estão de saída e aguarda volta de Marino",
-   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco se reapresentou, nesta segunda-feira, no CT Moacyr Barbosa, para o início dos preparativos para a temporada de 2027. Marino Hinestroza, por enfrentar problemas particulares na Colômbia, foi…",
-   "image": "https://s2-ge.glbimg.com/YG9YuLrABpS4DveRCCHvq00G4_M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/L/TA68orRPqfrQ3eOyn0EA/2026-10-24t234253z-312108092-up1emao1tvg5n-rtrmadp-3-soccer-brazil-vas-cor.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-se-reapresenta-sem-marino-e-outros-15-jogadores-que-estao-em-barca-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:08:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
