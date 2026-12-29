@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:42:17.105108Z",
+ "generated_at": "2026-12-29T18:47:13.805825Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -169,6 +169,24 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "963e3e3299378c96",
+   "title": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro",
+   "summary": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro Depois do Richard, o Ceará também se despediu do zagueiro e ídolo Luiz Otávio, na tarde desta terça-feira (29), após 10 temporadas vestindo a camisa do clube alvinegro. O Vovô não…",
+   "image": "https://s2-ge.glbimg.com/zTQJ8dnnvtwg2n_5xwP13-pLq_A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/0/VlzsBuTxaJHH7Dq2kghg/img-1224.jpg.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/ceara-se-despede-de-luiz-otavio-e-encerra-era-de-idolos-no-elenco-alvinegro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T18:42:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
    }
   },
   {
@@ -2855,25 +2873,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T18:37:26.889375Z"
   },
   {
    "id": "d445ca48cd64218d",
