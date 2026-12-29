@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:37:13.716203Z",
+ "generated_at": "2026-12-29T19:42:15.629937Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,8 +22,7 @@
    ],
    "club_labels": {
     "tombense": "Tombense"
-   },
-   "og_tried_at": "2026-12-29T19:37:13.716203Z"
+   }
   },
   {
    "id": "cdb089909ab55cd8",
