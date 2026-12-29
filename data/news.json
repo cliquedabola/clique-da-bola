@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-29T15:22:16.502727Z",
+ "generated_at": "2026-12-29T15:27:20.851083Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:27:21.001701Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:27:21.001043Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "52e635b56656530a",
    "title": "Tiago Volpi aceita proposta do Oriente Médio e deixa o Bragantino",
@@ -216,7 +256,7 @@
    "id": "e376c2abc8f2db1e",
    "title": "Corinthians projeta R$ 39,6 milhões com vendas até a posse de Sergio Janikian",
    "summary": "Timão atravessa crise financeira, com cinco meses de direitos de imagem atrasados do elenco masculino, débitos com o grupo feminino e dois transfer bans que impedem o registro de novos jogadores",
-   "image": "https://img.youtube.com/vi/C1VyLlNOFwE/sddefault.jpg",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Ricardinho_Reuniao.jpeg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -265,47 +305,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:52:33.352662Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:52:33.352004Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-29T14:52:33.112601Z"
   },
   {
    "id": "911f4a2f59692b75",
@@ -2635,180 +2634,6 @@
    }
   },
   {
-   "id": "b5653f87cc9aab62",
-   "title": "Vila Nova oficializa contratação do lateral-esquerdo Rafael Santos",
-   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Vila Nova oficializou nesta segunda-feira a contratação do lateral-esquerdo Rafael Santos, de 28 anos. O jogador assinou com o Tigrão em definitivo por uma temporada. Rafael estava no…",
-   "image": "https://s2-ge.glbimg.com/30LN6e_QNDFT1hYag7C0AQIBPRw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/l/mwNew9TpaqTKGk7GferQ/rafael-santos.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/28/vila-nova-oficializa-contratacao-do-lateral-esquerdo-rafael-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:23:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "vila-nova",
-    "central"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "vila-nova": "Vila Nova",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "23e94995d1d3e99f",
-   "title": "Retrospectiva 2026: no primeiro ano da SAF, Confiança amarga decepções e sofre com queda à Série D",
-   "summary": "Confira as notícias do esporte sergipano desta segunda-feira (28) O torcedor do Confiança iniciou o ano de 2026 cheio de esperanças. Vislumbrando um futuro promissor com a transformação do seu futebol em Sociedade Anônima do Futebol (SAF), o azulino tinha…",
-   "image": "https://s2-ge.glbimg.com/zdGDX5sa5AMFx6llGyfCrJ1KYUM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/D/XkcTHHQj6wRe4GLONZ2A/55481611766-32e073833d-k.jpg",
-   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2026/12/28/retrospectiva-2026-no-primeiro-ano-da-saf-confianca-amarga-decepcoes-e-sofre-com-queda-a-serie-d.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:21:26Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "confianca"
-   ],
-   "club_labels": {
-    "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "141baa3b05aec613",
-   "title": "Santa Cruz oficializa contratação do atacante Hélio Borges para 2027",
-   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz oficializou a contratação do atacante Hélio Borges, de 26 anos, para a temporada 2027. O jogador chega ao Arruda para reforçar o setor ofensivo da equipe comandada pelo técnico Zé Ricardo.…",
-   "image": "https://s2-ge.glbimg.com/_QF8BJ9VJ43WOPKwVK2DjEaTOsI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/5/M/JlHJfyRvib6kUj4yaAzQ/heliobor.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/28/santa-cruz-oficializa-contratacao-do-atacante-helio-borges-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:18:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "f9fc0e13ea628c93",
-   "title": "Sul-Mato-Grossense 2027: Operário-MS x Naviraiense é antecipado e muda jogo de abertura",
-   "summary": "Globo Esporte MS - edição de sábado, 19/12/2026 - Bloco 1 O jogo entre Operário-MS e Naviraiense será o de abertura do Campeonato Sul-Mato-Grossense 2027. A partida é válida pela segunda rodada da competição e foi remarcada para o dia 10 de janeiro (domingo)…",
-   "image": "https://s2-ge.glbimg.com/YgdkLQBGI1xEEJ3bPOVwB8yp0o0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/I/DHhiwCSXWjBBRKvQKpVA/moreninhas-2.jpg",
-   "link": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2026/12/28/sul-mato-grossense-2027-operario-ms-x-naviraiense-e-antecipado-e-muda-jogo-de-abertura.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:16:47Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "naviraiense"
-   ],
-   "club_labels": {
-    "naviraiense": "Naviraiense"
-   }
-  },
-  {
-   "id": "046fdd9e5c140e32",
-   "title": "Raphael Borges destaca organização e projeta futebol de alto nível no Paysandu",
-   "summary": "De volta ao Paysandu, Alex Silva é apresentado pelo clube Cativado pela organização que encontrou no Paysandu, o zagueiro Raphael Borges explicou os motivos que o levaram a acertar com o clube para a temporada de 2027. O jogador foi apresentado oficialmente…",
-   "image": "https://s2-ge.glbimg.com/OBKURZplqzzgbfLxAWIOjM5B_zo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/5/5WvANxQS6m6Kaz760RVg/55718271210-b3bc759f0c-k-1-.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/28/raphael-borges-destaca-organizacao-e-projeta-futebol-de-alto-nivel-no-paysandu.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:07:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "paysandu"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu"
-   }
-  },
-  {
-   "id": "673c93f00fa8e377",
-   "title": "Lamar Lima admite erros do Nacional de Patos, mas projeta evolução contra o Atlético-PB",
-   "summary": "Nacional de Patos e Esporte de Patos empatam em 0 a 0 em amistoso da pré-temporada 2027 De olho na preparação para o Campeonato Paraibano 2027, o Nacional de Patos realizou seu primeiro teste com o elenco no último domingo (27). A equipe ficou no empate sem…",
-   "image": "https://s2-ge.glbimg.com/eOQ7DIKwZhrnLfHyNs09dsc0TgA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/8/PAxFeNSgS41jywkmvzXQ/sonora-lamar-00-01-21.png",
-   "link": "https://ge.globo.com/pb/futebol/times/nacional-de-patos/noticia/2026/12/28/lamar-lima-admite-erros-do-nacional-de-patos-mas-projeta-evolucao-contra-o-atletico-pb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:05:34Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nacional-de-patos"
-   ],
-   "club_labels": {
-    "nacional-de-patos": "Nacional de Patos"
-   }
-  },
-  {
-   "id": "2c80db90c5608f74",
-   "title": "Papa e comissão técnica vão ao Ninho e dão novos passos para planejamento da temporada do Flamengo",
-   "summary": "Bastidores do primeiro dia de Joaquín Papa no Ninho do Urubu O técnico Joaquín Papa iniciou, nesta segunda-feira, o trabalho presencial no Flamengo. Após antecipar a sua viagem e desembarcar no Rio de Janeiro no último domingo, ele foi até o Ninho do Urubu…",
-   "image": "https://s2-ge.glbimg.com/d7ZcPKphRisAlXJu4X5affTfFXA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/n/GBBvJcTIKuTEfozDUvig/778505-chegada-do-joaquin-papa-e-sua-comissao-28-12-2026-23.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/papa-e-comissao-tecnica-vao-ao-ninho-e-dao-novos-passos-para-planejamento-da-temporada-do-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:01:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "c58ff6f501f34eb1",
-   "title": "“Quarentões”: técnicos do Campeonato Paraibano 2027 têm média de idade de 45 anos",
-   "summary": "Sete times têm técnicos para o Campeonato Paraibano 2027 Parece que os clubes da Paraíba resolveram deixar um pouco de lado os medalhões e apostar em nomes mais jovens para comandá-los nas últimas edições do Campeonato Paraibano. A média de idade dos técnicos…",
-   "image": "https://s2-ge.glbimg.com/fVFDVwqEUo6vVGx6ZiY_8WIPWZ4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/y/zO6PN7RpA3YA3sNTBviA/tres-mestres-a-beira-do-campo.png",
-   "link": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2026/12/28/quarentoes-tecnicos-do-campeonato-paraibano-2027-tem-media-de-idade-de-45-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "0102f145fbe4600d",
-   "title": "Goleiro Carlos Miguel enaltece conquistas da Copa do Brasil e Libertadores",
-   "summary": "Arqueiro do Palmeiras comentou sobre os títulos do clube na temporada de 2026 depois de vencer o torneio nacional",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-2308070210.jpg",
-   "link": "https://www.metropoles.com/esportes/goleiro-carlos-miguel-enaltece-conquistas-da-copa-do-brasil-e-libertadores",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T19:51:02Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "be90c549b7d6dc1d",
    "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
    "summary": "",
@@ -2911,6 +2736,157 @@
    }
   },
   {
+   "id": "33bb2c46128dc310",
+   "title": "'Novo Vasco' se reapresenta com 'pacotão' de saída definido para 2027",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1002%2Fr1554640_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17682631/vasco-reapresentacao-2027-sem-reforcos-pacotao-saida-definido",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:34:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "630c277ffd386e9e",
+   "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0310%2Fr1462160_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17682657/ainda-no-corinthians-yuri-alberto-entra-no-radar-do-fenerbahce-para-substituir-carrasco-do-brasil-na-copa",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:34:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "2bd1e175544f9d31",
+   "title": "Botafogo acerta contratação do volante Jair, do Vasco",
+   "summary": "Jair não renovou com o Vasco e optou por permanecer no Rio de Janeiro ao assinar com o Botafogo",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2023%2F0214%2Fr1131133_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17678426/botafogo-acerta-contratacao-jair-vasco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:34:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "258984fdb3f0bfae",
+   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
+   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:34:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "fluminense",
+    "vitoria"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vitoria": "Vitória"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "7c99e936dc7b1a3f",
+   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
+   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:34:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "9f8b5d420c4a36aa",
+   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:00:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "5acfc2bfd5b29c35",
+   "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F1203%2Fr785168_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682930/ex-palmeiras-revela-quase-ida-europa-desabafa-admite-ficou-mexido-com-fama-povo-atira-muito-pedra",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T17:56:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
    "id": "d445ca48cd64218d",
    "title": "A São Silvestre carioca",
    "summary": "Ao longo de seus 101 anos, a São Silvestre já teve distâncias muito diferentes: de 6,5km aos atuais 15km, fixados em 1991. Foi disputada pouco antes da virada do Ano Novo e há tempos ocorre pela manhã. O que nunca muda é a data: 31 de dezembro. Leia mais…",
@@ -2925,6 +2901,44 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2d689df458a386e6",
+   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:24:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
+  },
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T15:27:20.851083Z"
   },
   {
    "id": "a6d24a28f019ed14",
