@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-29T23:47:13.596120Z",
+ "generated_at": "2026-12-29T23:52:15.968271Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6c15e75443c9c37c",
+   "title": "Homem que estava com Diógenes explica acidente; goleiro está desaparecido",
+   "summary": "O goleiro do Santos estava junto com a família em embarcações em Búzios, no litoral do Rio de Janeiro, no momento do acidente",
+   "image": "https://images.metroimg.com/2026/12/diogenes-santosfc.jpg",
+   "link": "https://www.metropoles.com/esportes/homem-que-estava-com-diogenes-explica-acidente-goleiro-esta-desaparecido",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T23:49:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "3566f042f87ffd07",
+   "title": "Inter recebe ajuda financeira de Sonda pela quarta vez em pouco mais de 100 dias; veja valor",
+   "summary": "Vice-presidente do Inter fala sobre novo aporte financeiro ao clube Delcir Sonda voltou a socorrer o Inter. O empresário realizou um novo aporte de R$ 3,5 milhões para auxiliar o clube no pagamento de dívidas. Foi a quarta vez que o parceiro colorado…",
+   "image": "https://s2-ge.glbimg.com/9oV20pqbUzVOOtrRWcrDM6BwsLU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/3/O/5p06zqTxaPijLkxHOBZw/delcir-sonda-2008.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/29/inter-recebe-ajuda-financeira-de-sonda-pela-quarta-vez-em-pouco-mais-de-100-dias-veja-valor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:45:28Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "ef72804d25ba1139",
    "title": "Órgão do Cade recomenda aprovação de venda coletiva de direitos de TV no futebol",
@@ -16,8 +54,7 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T23:47:13.596120Z"
+   "club_labels": {}
   },
   {
    "id": "d4e984df0e76aeb8",
@@ -2821,38 +2858,6 @@
    "club_labels": {
     "internacional": "Internacional"
    }
-  },
-  {
-   "id": "fd5965c8b4eb88f0",
-   "title": "Ypiranga anuncia Coca como primeiro reforço para o Amapazão 2027",
-   "summary": "Atacante Coca é o primeiro reforço do Ypiranga para a temporada 2027 Redes sociais O Ypiranga anunciou nesta terça-feira (29) a contratação do centroavante Coca, primeiro reforço oficializado pelo clube para a disputa do Campeonato Amapaense de 2027. Aos 26…",
-   "image": "https://s2-ge.glbimg.com/KQr5u2H8M9rzdv411hFrnkPM8N8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/L/2oetFsTwWAIGDDV4AFqQ/whatsapp-image-2026-12-29-at-12.43.58.jpeg",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/29/ypiranga-anuncia-coca-como-primeiro-reforco-para-o-amapazao-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:45:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "f8d27c6710cf1dc8",
-   "title": "Anitta gera mudança em estreia do Remo em 2027; Re-Pa também sofre alteração por show de Safadão",
-   "summary": "Show de Anitta cria impasse em estreia do Remo no Parazão A Federação Paraense de Futebol (FPF) atualizou a tabela do Parazão 2027 com algumas alterações. A estreia do Remo na competição, diante do São Raimundo, estava prevista para às 18h do dia 9 de…",
-   "image": "https://s2-ge.glbimg.com/zNHzEBZt3uKMtCp-fZMhUdKAMkg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/3/Yuf7BfR1SNrDHECyvDvQ/colagem-1798559042149.jpg",
-   "link": "https://ge.globo.com/pa/futebol/campeonato-paraense/noticia/2026/12/29/anitta-gera-mudanca-em-estreia-do-campeonato-paraense-em-2027-re-pa-tambem-sofre-alteracao-por-show-de-safadao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:45:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
