@@ -1,9 +1,58 @@
 {
- "generated_at": "2026-12-29T11:07:16.292986Z",
+ "generated_at": "2026-12-29T11:12:18.050637Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c63bd71616ba2ef6",
+   "title": "Tombense anuncia retorno de Pedro Oliveira, destaque do Mineiro 2026",
+   "summary": "Esporte: veja os gols de Tombense 1 x 2 Cruzeiro pelo Campeonato Mineiro O Tombense já tem camisa 10 para 2027. E o nome é um velho conhecido do torcedor. Pedro Oliveira foi confirmado e está de volta ao Gavião Carcará. O jogador foi destaque no Campeonato…",
+   "image": "https://s2-ge.glbimg.com/GLHlUyRqS1qV-RAsonWGQbbZrp4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/m/8ztZgtSf2e7H7nCZ7TGA/whatsapp-image-2026-02-18-at-11.01.55-2-.jpeg",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/tombense/noticia/2026/12/29/tombense-anuncia-retorno-de-pedro-oliveira-destaque-do-mineiro-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:07:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "tombense"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "tombense": "Tombense"
+   }
+  },
+  {
+   "id": "121f5e664984269d",
+   "title": "Retrospectiva 2026: 3ª final seguida no Estadual e frustração na Série D marcam ano do Sousa",
+   "summary": "Botafogo-PB 0 x 0 Sousa | Campeonato Paraibano 2026 | 2° jogo da final A temporada 2026 foi marcada por altos e baixos no Sousa. O Dinossauro, mais uma vez, chegou à decisão do Campeonato Paraibano, mas perdeu a hegemonia estadual para o Botafogo-PB. Nas…",
+   "image": "https://s2-ge.glbimg.com/l2RaP1ftjsq8xhJBDOct6rdm6ME=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/g/r0SHy6T06mHBHJ16yaxw/sousa-campeao-recopa-paraibana-2026.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/29/retrospectiva-2026-3a-final-seguida-no-estadual-e-frustracao-na-serie-d-marcam-ano-do-sousa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:04:26Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "sousa",
+    "altos"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "sousa": "Sousa",
+    "altos": "Altos"
+   }
+  },
   {
    "id": "49d055832558c957",
    "title": "Enderson fala sobre desafio do Novorizontino de evitar queda na Série A: “Vamos lutar contra”",
@@ -2851,47 +2900,6 @@
    "module": "ultimas",
    "categories": [
     "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "93bba187e429e950",
-   "title": "Guilherme Nascimento deixa o sub-17 do Corinthians para integrar a comissão de Seedorf",
-   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli O técnico Guilherme Nascimento aceitou o convite para deixar o Sub-17 do Corinthians e integrar, a partir de janeiro de 2027, a comissão técnica fixa de Clarence Seedorf no…",
-   "image": "https://s2-ge.glbimg.com/-53Uzq4_SV52A6cl0tzo61AjELY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/0/SdONMxSCa25GWlQuAvwQ/4b2e7a91-2754-4770-967f-b365cc41de8e.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/28/guilherme-nascimento-deixa-o-sub-17-do-corinthians-para-integrar-comissao-de-seedorf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T17:02:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "b9796e2143d804df",
-   "title": "Supercopa: venda de ingressos para Flamengo x Palmeiras está aberta",
-   "summary": "Ingressos para a Supercopa do Brasil, em Brasília, já estão à venda. A decisão será entre Flamengo e Palmeiras, no dia 24 de janeiro",
-   "image": "https://images.metroimg.com/2026/12/palmeiras-flamengo.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-venda-de-ingressos-para-flamengo-x-palmeiras-esta-aberta",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T17:02:24Z",
-   "module": "mercado",
-   "categories": [
-    "supercopa",
-    "mercado"
    ],
    "clubs": [
     "flamengo",
