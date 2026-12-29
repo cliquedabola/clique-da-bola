@@ -1,9 +1,138 @@
 {
- "generated_at": "2026-12-29T19:22:17.904203Z",
+ "generated_at": "2026-12-29T19:27:15.847758Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8bcab64828800652",
+   "title": "Remo adapta calendário de jogos para dividir Mangueirão com shows",
+   "summary": "A divisão de datas entre jogos de futebol e grandes eventos musicais no estádio Mangueirão, em Belém, gerou adaptações no calendário do Remo. Para conciliar a agenda do local, o clube precisou remanejar partidas do Campeonato Paraense de 2027 e já havia…",
+   "image": "https://s2-ge.glbimg.com/4smVr0ZoQaBA0JmlHd7T2Aw5vi4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/p/oqN28yQialrYFFHkKveg/baenao.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/remo-adapta-calendario-de-jogos-para-dividir-mangueirao-com-shows.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:25:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
+  {
+   "id": "a4519d4a240f69b3",
+   "title": "Brasileiro deixa time de Modric e Snoop Dogg para atuar ao lado de ex-Palmeiras no México",
+   "summary": "De férias em Corumbá, Ronald fala da carreira no Swansea City Ao comentar a despedida do Swansea, o atacante destacou o aprendizado adquirido durante as três temporadas no futebol inglês e a marca histórica alcançada pelo clube. - Muito aprendizado e…",
+   "image": "https://s2-ge.glbimg.com/yHZQNyNHzHPgmwOR15Yhq3AoGfk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/Z/xMjECVTvW0a8L1Srd3BA/saveclip.app-960752682-1708959014207645-7336329499541396331-n.png",
+   "link": "https://ge.globo.com/mt/futebol/noticia/2026/12/29/brasileiro-deixa-time-de-modric-e-snoop-dogg-para-atuar-ao-lado-de-ex-palmeiras-no-mexico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:25:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "b2fccf10171bf96d",
+   "title": "Jogador que teve parada cardíaca aos 20 anos relembra episódio: \"Agradeço por estar vivo\"",
+   "summary": "Conheça a história de Andryl, o ex-jogador do Paulista que sobreviveu a uma parada cardíaca O dia 22 de junho de 2026 ficará marcado para sempre na memória de Andryl Miguel Lourenço da Silva. Foi na manhã daquela segunda-feira que o então atacante do Paulista…",
+   "image": "https://s2-ge.glbimg.com/eywwDWaIixjZqZpvBEmMY0BNuqc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/c/ruCEB7Twm93j4wagE4Eg/whatsapp-image-2026-12-29-at-16.15.46.jpeg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/paulista/noticia/2026/12/29/jogador-que-teve-parada-cardiaca-aos-20-anos-relembra-episodio-agradeco-por-estar-vivo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:25:04Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "46193fc50110e53f",
+   "title": "Nogueira celebra volta ao Paysandu e deixa disputa no gol nas mãos de Ignácio: “Quem decide é ele”",
+   "summary": "Assista aos destaques do esporte paraense no JL1 desta terça-feira, 29 de dezembro de 2026 Com contrato válido até o fim de 2028, o goleiro Matheus Nogueira voltou a se apresentar ao Paysandu. Nesta terça-feira, dia 29, ele falou pela primeira vez desde o seu…",
+   "image": "https://s2-ge.glbimg.com/diQCWxXnxW5YQUEUOuZaZ02G5vc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/P/pElYQRTcOVQEC0B4vi8Q/55721584514-e1a111ce40-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/nogueira-celebra-volta-ao-paysandu-e-deixa-disputa-no-gol-nas-maos-de-ignacio-quem-decide-e-ele.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:24:34Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu"
+   }
+  },
+  {
+   "id": "e851399ab3c480f5",
+   "title": "Nasce Mariah, filha de Neymar e Bruna Biancardi: \"Já era amada antes de chegar\"",
+   "summary": "Nasce Mariah, filha de Neymar e Bruna Biancardi Nasceu nesta terça-feira, em São Paulo, a terceira filha de Neymar com Bruna Biancardi, Maryah. Eles também são pais de Mavie e Mel. O atacante ainda tem outros dois filhos: Davi Lucca e Helena, de outros…",
+   "image": "https://s2-ge.glbimg.com/lMwgMhklactIkFE0SiuBchWAyG8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/a/Cwh2vYTCqmMydCZ1Egjg/neymar-e-bruna.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/nasce-mariah-filha-de-neymar-e-bruna-biancardi-ja-era-amada-antes-de-chegar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:23:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "santos"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "17b78b722df68869",
+   "title": "Sport não seguirá com Felipe Ximenes como CEO em 2027",
+   "summary": "Sport negocia Barletta com o Houston Dynamo, dos Estados Unidos O Sport não seguirá com Felipe Ximenes como CEO em 2027. Havia possibilidade de o profissional continuar mesmo com a mudança de gestão no clube, após a eleição no início de dezembro, mas as…",
+   "image": "https://s2-ge.glbimg.com/abvHygLjMcqJJgZy2E0Ea4JGITM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/5/RNw3MWRqGk0nZA9tb6mw/55338678117-66abc3c2eb-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/29/sport-nao-seguira-com-felipe-ximenes-como-ceo-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:22:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "6c131fe737a6b0d5",
+   "title": "Vitória-ES x Porto-BA: veja preços e locais de venda de ingressos para jogo da Copa do Brasil",
+   "summary": "Salvador Costa passa a ter capacidade para receber 6.500 torcedores Os ingressos para o confronto entre Vitória-ES e Porto-BA, marcado para o dia 6 de janeiro de 2027, às 19h30 (de Brasília), no Estádio Salvador Costa, em Bento Ferreira, já estão à venda. A…",
+   "image": "https://s2-ge.glbimg.com/rbj-dr32uyw72YE2ak3OiNwNhaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/n/5lPrrfSN6cXedG3S0LYw/vitoriafutebolclube-1796172089-4042905741235173828-1212968093-1-.jpg",
+   "link": "https://ge.globo.com/es/futebol/copa-do-brasil/noticia/2026/12/29/vitoria-es-x-porto-ba-veja-precos-e-locais-de-venda-de-ingressos-para-jogo-da-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:20:31Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil",
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "46e7e04334f28e33",
    "title": "Ninguém ganha ou perde campeonatos na montagem dos elencos",
@@ -2741,140 +2870,6 @@
    "club_labels": {
     "santos": "Santos",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "77ead9b9320407f2",
-   "title": "Corinthians inicia reformulação e chega a quase 20 mudanças no departamento de futebol",
-   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli Entre chegadas e saídas, o Corinthians já promoveu 18 mudanças no departamento de futebol profissional ao longo de dezembro. + Siga o canal ge Corinthians no WhatsApp A…",
-   "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-inicia-reformulacao-e-chega-a-quase-20-mudancas-no-departamento-de-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "fe42924c4b370c16",
-   "title": "Técnico efetivado pelo Coritiba ganha voto de confiança e assume maior desafio da carreira: \"Sonho\"",
-   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba investiu em uma opção da casa para comandar a equipe durante a temporada de 2027 e, depois de três anos à frente das categorias de base do clube, Guilherme Bossle, o Guila, terá o desafio inédito na…",
-   "image": "https://s2-ge.glbimg.com/PRDuoi9w37063H6wPHhuTbR6lBY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/Z/35SAsOQlKWFejXLBrgrA/55680570643-6a0f10c38a-o.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/29/tecnico-efetivado-pelo-coritiba-ganha-voto-de-confianca-e-assume-maior-desafio-da-carreira-sonho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba",
-    "confianca"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba",
-    "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "1ea06fe9ca4a184f",
-   "title": "Sport aposta em Fábio Matias por perfil de trabalho com jovens e orçamento reduzido",
-   "summary": "Apresentação de Fábio Matias como novo técnico do Sport Homem forte do futebol do Sport na gestão do presidente eleito Paulo Bivar, o diretor de futebol Augusto Caldas explicou por que o clube optou por apostar no técinco Fábio Matias para 2027. De acordo com…",
-   "image": "https://s2-ge.glbimg.com/C7lnepPlc52zje2KbT9SfDm8xhQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/q/Y1AjleSBCpqqcMs2BlqA/55724335866-46b01b2899-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/29/sport-aposta-em-fabio-matias-por-perfil-de-trabalho-com-jovens-e-orcamento-reduzido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "20ebecb14b146878",
-   "title": "Lezcano retorna de empréstimo do Olimpia, mas futuro no Fluminense está indefinido",
-   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O meia Lezcano retorna de empréstimo do Olimpia, do Paraguai, mas sua apresentação ao Fluminense no começo da pré-temporada, no dia 2 de janeiro, ainda não está garantida. Aos 22 anos, o atleta tem…",
-   "image": "https://s2-ge.glbimg.com/C0U2xSds5XacKRfLmUKjNvtJt2c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/7/ZTI8wvRZudES8G2KAK0Q/55042099205-e52d7ccb30-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/lezcano-retorna-de-emprestimo-do-olimpia-mas-futuro-no-fluminense-esta-indefinido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "82e93d4732667c32",
-   "title": "Santa Cruz completa 20 dias de pré-temporada blindada e chega à reta final com mistério sobre time",
-   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz completa, nesta terça-feira, 20 dias de pré-temporada para 2027. A pouco menos de uma semana da estreia no Campeonato Pernambucano, domingo, às 16h, contra o Petrolina, o Tricolor chega à…",
-   "image": "https://s2-ge.glbimg.com/03Qa-LEgHPEqd_lG2za2Ysrn3OQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/A/N1AMyVSjyJuVewwiWUxg/captura-de-tela-2026-12-28-164054.png",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/29/santa-cruz-completa-20-dias-de-pre-temporada-blindada-e-chega-a-reta-final-com-misterio-sobre-time.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santa-cruz",
-    "petrolina"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz",
-    "petrolina": "Petrolina"
-   }
-  },
-  {
-   "id": "eadf5e11250d6336",
-   "title": "Entenda como o Vasco se planeja para responder à Anresf e liberar a venda da SAF",
-   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF A venda da SAF do Vasco já está sacramentada, mas ainda não pode ser formalizada na CBF porque a Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) aponta…",
-   "image": "https://s2-ge.glbimg.com/fpd8m7q-27XSs9M4B7-9ff_SIm0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/I/T1C9pRSKG9DfQSJwSTyQ/agif26110823065725.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/entenda-como-o-vasco-se-planeja-para-responder-a-anresf-e-liberar-a-venda-da-saf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
