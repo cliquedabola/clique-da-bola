@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:37:15.479314Z",
+ "generated_at": "2026-12-29T11:42:35.214423Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2833,84 +2833,6 @@
    }
   },
   {
-   "id": "adf1a572bf82901e",
-   "title": "River Plate lidera ranking mundial de média de público em 2026, e Flamengo aparece no top-10; veja lista",
-   "summary": "Transfermarkt revela as maiores torcidas de 2026, com o clube argentino na ponta do ranking",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Lider-da-Premier-League-Arsenal-cede-empate-ao-Crystal-Palace-Manchester-United-consolida-lugar-fora-do-Z3-e1798406548174.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-lidera-ranking-mundial-de-media-de-publico-em-2026-e-flamengo-aparece-no-top-10-veja-lista/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T17:34:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "150249d0f42c8b91",
-   "title": "Tanabi anuncia dupla de zagueiros para a Série A4",
-   "summary": "O Tanabi anunciou mais dois zagueiros para a Série A4 do Campeonato Paulista de 2027. Alisson Verissimo e Léo Lima são as novidades na defesa no time principal do Índio. Alisson, de 21 anos, atuou nas bases do Água Santa e José Bonifácio antes de chegar ao…",
-   "image": "https://s2-ge.glbimg.com/4BpplelE2zAxXp5Hx-nZYSkSsCI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/X/QPI8gyQUywkHwh3nMMAA/snapinsta-1798477570759-1-1-.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/tanabi/noticia/2026/12/28/tanabi-anuncia-dupla-de-zagueiros-para-a-serie-a4.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T17:18:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "tanabi"
-   ],
-   "club_labels": {
-    "tanabi": "Tanabi"
-   }
-  },
-  {
-   "id": "ca41c1ff30a0de6b",
-   "title": "Botafogo está próximo de acertar a contratação de Gastón Benedetti",
-   "summary": "O Glorioso encaminhou a contratação de Gastón Benedetti, lateral-esquerdo do Estudiantes, para reforçar o elenco na temporada 2027",
-   "image": "https://images.metroimg.com/2026/12/gaston-benedetti-botafogo.jpg",
-   "link": "https://www.metropoles.com/esportes/botafogo-esta-proximo-de-acertar-a-contratacao-de-gaston-benedetti",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T17:17:08Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "369ee30f8f54c867",
-   "title": "Supercopa Rei: veja preços e como comprar ingressos para Flamengo x Palmeiras",
-   "summary": "Sergio prevê Palmeiras e Flamengo na disputa por mais títulos em 2027: \"Modelos\" Os ingressos para a decisão da Supercopa Rei já estão à venda. Flamengo e Palmeiras se enfrentam no dia 24 de janeiro, às 16h (de Brasília), no Mané Garrincha, em Brasília. A…",
-   "image": "https://s2-ge.glbimg.com/0mppPy6r-T7_eI9d9OrqSg2KKjk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/v/Vqw3PHSguRT9PvOIbuxA/whatsapp-image-2026-12-04-at-18.07.41.jpeg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/supercopa-rei-veja-como-comprar-ingressos-para-palmeiras-x-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T17:09:34Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "d445ca48cd64218d",
    "title": "A São Silvestre carioca",
    "summary": "Ao longo de seus 101 anos, a São Silvestre já teve distâncias muito diferentes: de 6,5km aos atuais 15km, fixados em 1991. Foi disputada pouco antes da virada do Ano Novo e há tempos ocorre pela manhã. O que nunca muda é a data: 31 de dezembro. Leia mais…",
@@ -2925,6 +2847,82 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "09859ff534dcdebf",
+   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:29:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:29:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+  },
+  {
+   "id": "2d689df458a386e6",
+   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:24:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T11:42:35.214423Z"
+  },
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T11:42:35.214423Z"
   },
   {
    "id": "a6d24a28f019ed14",
