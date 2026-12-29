@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-29T21:32:16.941541Z",
+ "generated_at": "2026-12-29T21:37:15.216232Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0bd7d87531c9e86a",
+   "title": "Botafogo-SP vence Noroeste em jogo-treino preparatório para o Paulista",
+   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP venceu o Noroeste por 2 a 1 na tarde desta terça-feira no terceiro jogo-treino da pré-temporada para 2027. Os gols da vitória foram marcados por Gabriel Inocêncio e Hygor. A atividade foi realizada no…",
+   "image": "https://s2-ge.glbimg.com/5rtG6zLHAx_SiNerPE9FEzyW7kk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/V/EMDMQ4SLasQBvdjEuL6w/55732627793-a1595e60c7-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/29/botafogo-sp-vence-noroeste-em-jogo-treino-preparatorio-para-o-paulista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:30:19Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "botafogo",
+    "vitoria",
+    "botafogo-sp",
+    "noroeste"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vitoria": "Vitória",
+    "botafogo-sp": "Botafogo-SP",
+    "noroeste": "Noroeste"
+   }
+  },
   {
    "id": "468f2ac87d827249",
    "title": "Avaí faz jogo-treino contra o sub-20 do Grêmio nesta quarta-feira",
@@ -2825,31 +2851,6 @@
    ],
    "club_labels": {
     "marilia": "Marilia"
-   }
-  },
-  {
-   "id": "38f9d1353cb156c3",
-   "title": "Conheça Benedetti: reforço do Botafogo enfrentou o Palmeiras na Libertadores e marcou contra Flamengo",
-   "summary": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O lateral-esquerdo Gastón Benedetti, acertado com o Botafogo para 2027, não é um desconhecido do futebol brasileiro. O jogador defendeu o Estudiantes na decisão da última Libertadores, contra o…",
-   "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/conheca-benedetti-reforco-do-botafogo-enfrentou-o-palmeiras-na-libertadores-e-marcou-contra-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:00:00Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores",
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
