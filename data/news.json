@@ -1,12 +1,33 @@
 {
- "generated_at": "2026-12-29T19:32:14.461256Z",
+ "generated_at": "2026-12-29T19:37:13.716203Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "ab05108b9faaf149",
+   "title": "Tombense x Democrata SL - Campeonato Mineiro 2027 - globoesporte.com",
+   "summary": "Campeonato Mineiro 2027 no globoesporte.com - acompanhe tudo sobre Tombense x Democrata SL: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/campeonato-mineiro/jogo/06-01-2027/tombense-democrata-sl.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:34:27Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "tombense"
+   ],
+   "club_labels": {
+    "tombense": "Tombense"
+   },
+   "og_tried_at": "2026-12-29T19:37:13.716203Z"
+  },
+  {
    "id": "cdb089909ab55cd8",
-   "title": "Com Ponte em crise, presidente diz que renuncia se oposição tiver proposta \"factível'",
+   "title": "Com Ponte em crise, presidente diz que renuncia se oposição tiver proposta \"factível''",
    "summary": "Entrevista de Luiz Antônio Alves Torrano, presidente da Ponte Preta, à Rádio CBN Em meio a mais um episódio da crise sem fim da Ponte Preta, desta vez com nova paralisação do elenco por falta de pagamentos, o presidente do clube, Luiz Torrano, concedeu…",
    "image": "https://s2-ge.glbimg.com/8r4eURMxzNcEa5_MC31sGbK7XB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/w/SPfaI4SuWmblY0fBu6ag/torrano1.jpg",
    "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/29/com-ponte-em-crise-presidente-diz-que-renuncia-se-oposicao-tiver-proposta-factivel.ghtml",
@@ -169,6 +190,24 @@
    ],
    "club_labels": {
     "avai": "Avaí"
+   }
+  },
+  {
+   "id": "8fed6321ae2e6cd1",
+   "title": "Nasce Mariah Biancardi da Silva, quinta filha de Neymar Jr",
+   "summary": "Bebê é a terceira filha do jogador com a influenciadora Bruna Biancardi; ele ainda é pai de Davi Lucca, Helena, Mavie e Mel",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Neymar-e-familia-em-fotos-de-Natal.webp?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/nasce-mariah-biancardi-da-silva-quinta-filha-de-neymar-jr/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T19:13:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -2830,46 +2869,6 @@
     "sao-paulo": "São Paulo",
     "vasco": "Vasco",
     "central": "Central"
-   }
-  },
-  {
-   "id": "f5832e9797d1315a",
-   "title": "Palmeiras reestrutura departamento de futebol e não terá substituto para chefe de scout",
-   "summary": "O Palmeiras se prepara para 2027 com poucas mudanças no elenco! O Palmeiras prepara uma reestruturação no departamento de futebol para a temporada de 2027. Por isso, alguns profissionais têm deixado o clube nos últimos dias. + Siga o ge Palmeiras no WhatsApp…",
-   "image": "https://s2-ge.glbimg.com/cqUNr50G3A6v74ZUGtoO5Vmq-Xw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/A/7mJhalRCm3OQPALUG88A/rib6254.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/palmeiras-reestrutura-departamento-de-futebol-e-nao-tera-substituto-para-chefe-de-scout.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "2cb6935019afd886",
-   "title": "Coutinho minimiza derrota contra o QFC e projeta último teste do Botafogo-PB em 2026",
-   "summary": "Botafogo-PB perde jogo-treino para o QFC por 2 a 1 Após ser derrotado pelo QFC em jogo-treino na semana passada, o Botafogo-PB está se preparando para o seu último teste de 2026. Nesta quarta-feira (30), o Belo vai encarar o Santa Cruz-RN, às 15h30, no CT da…",
-   "image": "https://s2-ge.glbimg.com/DJUdy2zjZJByTjoZIRWcQTtF-wg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/4/IAI7y8SsmOaMm8hegubg/andre-coutinho-novo-meia-do-botafogo-pb.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/29/coutinho-minimiza-derrota-contra-o-qfc-e-projeta-ultimo-teste-do-botafogo-pb-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T07:05:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "santa-cruz-rn"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "santa-cruz-rn": "Santa Cruz-RN"
    }
   },
   {
