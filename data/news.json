@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:27:16.870807Z",
+ "generated_at": "2026-12-29T16:32:17.159372Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -153,6 +153,29 @@
    }
   },
   {
+   "id": "d39d1c70ded9bbd8",
+   "title": "Noroeste acerta a contratação do goleiro Gustavo, ex-América-MG",
+   "summary": "Noroeste anuncia retorno do atacante Fabrício Daniel para o Paulistão 2027 O Noroeste acertou a contratação do goleiro Gustavo, de 33 anos, para a disputa do Campeonato Paulista de 2027. O jogador defendeu o América-MG nas últimas duas temporadas, somando 50…",
+   "image": "https://s2-ge.glbimg.com/eFbC0VYnZLIbt8KouH0Dbt-mscE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/V/HdNz3fQMifTjYjiW9Bbg/55421610496-19c9aadac4-k.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/29/noroeste-acerta-a-contratacao-do-goleiro-gustavo-ex-america-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:26:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "america-mg",
+    "noroeste"
+   ],
+   "club_labels": {
+    "america-mg": "América-MG",
+    "noroeste": "Noroeste"
+   }
+  },
+  {
    "id": "4b180bcaf2769c37",
    "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
    "summary": "",
@@ -253,6 +276,22 @@
    }
   },
   {
+   "id": "134b8ca420298fb7",
+   "title": "Seleção Brasileira vai enfrentar Polônia e Suécia em março de 2027",
+   "summary": "CBF confirmou os compromissos do time comandado por Carlo Ancelotti na próxima Data Fifa",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/savio-selecao-brasileira-e1796933728670.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-brasileira-vai-enfrentar-polonia-e-suecia-em-marco-de-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T16:13:31Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
    "id": "46a36b435f207842",
    "title": "Melk tem rescisão com o Ceará publicada no BID e está livre para acertar com novo clube",
    "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Melk, até então meia do Ceará, teve sua rescisão contratual com o clube alvinegro registrada no Boletim Informativo Diário (BID) da CBF na tarde desta terça-feira (29) e está livre…",
@@ -307,6 +346,26 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "a523ab1e2a9fac43",
+   "title": "Palmeiras renova contrato de goleiro por mais 6 meses e aguarda mais uma ampliação de vínculo",
+   "summary": "Acordo com Bruno Bertinato, de 28 anos, foi estendido até junho de 2027",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Brasil-5-e1795024828260.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-renova-contrato-de-goleiro-por-mais-6-meses-e-aguarda-mais-uma-ampliacao-de-vinculo/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T16:04:56Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
   },
   {
    "id": "10e0f237c7c2aa0b",
@@ -410,8 +469,8 @@
   },
   {
    "id": "57701a59e427762a",
-   "title": "Seleção da Europa anuncia amistoso contra o Brasil em março de 2027",
-   "summary": "Polônia será adversária do time de Carlo Ancelotti na próxima Data Fifa",
+   "title": "Seleções da Europa anuncia amistoso contra o Brasil em março de 2027",
+   "summary": "Polônia e Suécia serão adversárias do time de Carlo Ancelotti na próxima Data Fifa",
    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1f5-1f1f1.png",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-da-europa-anuncia-amistoso-contra-o-brasil-em-marco-de-2027/",
    "source": "CNN Brasil",
@@ -2834,64 +2893,6 @@
    "club_labels": {
     "fluminense": "Fluminense",
     "fluminense-pi": "Fluminense-PI"
-   }
-  },
-  {
-   "id": "563d197f6c34cfd2",
-   "title": "Petrolina x Santa Cruz - Campeonato Pernambucano 2026/2027 - globoesporte.com",
-   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Petrolina x Santa Cruz: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/03-01-2027/petrolina-santa-cruz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:14:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "petrolina"
-   ],
-   "club_labels": {
-    "petrolina": "Petrolina"
-   }
-  },
-  {
-   "id": "e802122a01fa03b9",
-   "title": "Sport x Decisão - Campeonato Pernambucano 2026/2027 - globoesporte.com",
-   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Sport x Decisão: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/02-01-2027/sport-decisao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:13:04Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "01167b9d52f0894a",
-   "title": "Vasco faz alterações na comissão técnica de Pedro Emanuel; entenda o que muda",
-   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 O Vasco anunciou mudanças na comissão técnica de Pedro Emanuel para a temporada de 2027. O clube contará com um novo auxiliar técnico e também com uma nova dupla de preparador de goleiros. Pedro…",
-   "image": "https://s2-ge.glbimg.com/fs1-n0kepe2I-h4hKmtI3swhoXk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/8/w/p4YjPKTGCjFLad4LsTkA/1.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/28/vasco-faz-alteracoes-na-comissao-tecnica-de-pedro-emanuel-entenda-o-que-muda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:12:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
