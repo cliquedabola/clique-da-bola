@@ -1,9 +1,91 @@
 {
- "generated_at": "2026-12-29T14:07:16.799174Z",
+ "generated_at": "2026-12-29T14:12:30.806521Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:12:30.993277Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:12:30.992764Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:12:30.992239Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:12:30.991652Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
   {
    "id": "d2178de49e9c8606",
    "title": "Torcida do Marília se mobiliza para pintar estádio antes da estreia na Série A2",
@@ -2507,130 +2589,6 @@
    }
   },
   {
-   "id": "ebf65a63cdff222d",
-   "title": "Retrospectiva 2026: relembre momentos marcantes do esporte do Rio Grande do Norte",
-   "summary": "Torcida do ABC apresenta mosaico em jogo do acesso na Série D O esporte do Rio Grande do Norte teve um ano de conquistas, despedidas e acontecimentos históricos em 2026. No futebol, o ABC voltou à Série C do Campeonato Brasileiro, conquistando o acesso diante…",
-   "image": "https://s2-ge.glbimg.com/ufR7tS0nu8CyenKJsqIJerpLXeQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/g/R8ktynSy6FFzWWGTAOrg/arena-acesso-abc.jpg",
-   "link": "https://ge.globo.com/rn/noticia/2026/12/28/retrospectiva-2026-relembre-momentos-marcantes-do-esporte-do-rio-grande-do-norte.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:07:06Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "abc"
-   ],
-   "club_labels": {
-    "abc": "ABC"
-   }
-  },
-  {
-   "id": "67591e1fd1d3ecde",
-   "title": "Fluminense-PI inicia atividades para semana decisiva antes de viagem para Copinha 2027",
-   "summary": "Técnico do Fluminense-PI analisa sorteio dos grupos da Copinha O Fluminense-PI iniciou nesta segunda-feira a última semana de treinamentos em Teresina antes da viagem para a Copa São Paulo de Futebol Júnior de 2027. Após o recesso de Natal, a equipe sub-20…",
-   "image": "https://s2-ge.glbimg.com/fyoweg1jsvvcrKoIM_5KGrE-4Jg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/2/jU51VtS7Kif8gBdmfD2g/whatsapp-image-2026-12-28-at-14.46.19.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/times/fluminense-pi/noticia/2026/12/28/fluminense-pi-inicia-atividades-para-semana-decisiva-antes-de-viagem-para-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:03:50Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "fluminense-pi"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "fluminense-pi": "Fluminense-PI"
-   }
-  },
-  {
-   "id": "f93b3d99be4007c0",
-   "title": "Técnico do River Plate afirma que Montoro e Medina, do Botafogo, estão no radar do clube argentino",
-   "summary": "Paulo Pezzolano é o novo técnico do Botafogo para a próxima temporada; saiba detalhes O técnico do River Plate, Leonardo Ponzio, afirmou que a direção do clube tem interesse na contratação do meia Álvaro Montoro e Cristian Medina, ambos do Botafogo, para a…",
-   "image": "https://s2-ge.glbimg.com/1DxPpXhasb-QAqD_MkFgjK62HQo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/y/GZRzBZTeO79RvDWOR7tQ/montoro-medina.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/tecnico-afirma-que-montoro-e-medina-do-botafogo-estao-no-radar-do-river-plate.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:02:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "7e1b222056fee336",
-   "title": "Ituano vende meia Stefanello a clube finlandês",
-   "summary": "Guilherme Xavier recusa sondagens e renova com o Ituano até o fim de 2027 O meia Lucas Stefanello está de saída do Ituano. O jogador de 21 anos foi negociado com o Ilves Tampere, da Finlândia, e não integrará o elenco rubro-negro em 2027. Formado na base do…",
-   "image": "https://s2-ge.glbimg.com/RhP_XeIYCT8Y0skpy4iLB0THtpQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/S/aqNInbTWqhTINJKjIKxg/639693512-1314839200453258-354541694489419458-n.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/ituano/noticia/2026/12/28/ituano-vende-meia-stefanello-a-clube-finlandes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:00:42Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ituano"
-   ],
-   "club_labels": {
-    "ituano": "Ituano"
-   }
-  },
-  {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:55:07Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
-   }
-  },
-  {
-   "id": "c61d87939cba3dff",
-   "title": "Gustavo Scarpa desabafa e explica por que não se apresentou ao Atlético-MG",
-   "summary": "Scarpa e Dudu não se reapresentam pra pré-temporada O meia Gustavo Scarpa explicou o motivo de não ter se reapresentado ao Atlético-MG para a pré-temporada. Em uma publicação nas redes sociais, o jogador disse que foi pego de surpresa com um comunicado do…",
-   "image": "https://s2-ge.glbimg.com/Lds2ze4OC4xD7GM0OjZ7IDbR80g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/6/OKUvDUQkuCBXvBfjdf4A/55396148290-981c5517bb-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:52:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
    "id": "be90c549b7d6dc1d",
    "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
    "summary": "",
@@ -2837,88 +2795,46 @@
    }
   },
   {
-   "id": "e79d5503c43406f6",
-   "title": "Ciel, ex-Fluminense, é reforço do Maracanã para a disputa do Campeonato Cearense",
-   "summary": "Ciel está de casa nova. O goleador foi anunciado como o presente de Natal para a torcida do Maracanã, equipe que disputará a Primeira Divisão do Campeonato Cearense e a Série D do Campeonato Brasileiro. O artilheiro somou 14 gols e duas assistências em 32…",
-   "image": "https://s2-ge.glbimg.com/OEftXB7wnapHiT8UF7DmvI0gkEw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/W/YBExXDQFikhOoBUpyfyg/whatsapp-image-2026-05-11-at-20.27.24.jpeg",
-   "link": "https://ge.globo.com/blogs/meio-de-campo/post/2026/12/28/ciel-ex-fluminense-e-reforco-do-maracana-para-a-disputa-do-campeonato-cearense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:19:03Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado",
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "cff03416e68063ce",
-   "title": "Meu Campo, Minha História: conheça quatro campos peculiares do Espírito Santo",
-   "summary": "Globo Esporte estreia o quadro \"Meu Campo, Minha História\" nesta segunda (7) O que faz um campo de futebol ser especial? A história, as pessoas, as lembranças ou as particularidades de cada lugar? Na série Meu Campo, Minha História, o repórter Alberto Borém…",
-   "image": "https://s2-ge.glbimg.com/XV0qTDSAf54Aku4VJkrKy8zvZgY=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/35/14/15311435",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/28/meu-campo-minha-historia-conheca-quatro-campos-peculiares-do-espirito-santo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:16:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "bd7ab334f194a8c9",
-   "title": "Saiba quem é Sayago e entenda por que o Flamengo decidiu renovar empréstimo",
-   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Além de se movimentar no elenco profissional, como o feito com as contratações de Joaquín Papa e Eduardo Barroca, o Flamengo também tem novidades na sua base. E uma chamou a atenção: a…",
-   "image": "https://s2-ge.glbimg.com/b1mu-tN35zPgErc0tMaG91RhizE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/C/yrDGucT3SzfZd10zUXnw/1771014238.webp",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/28/saiba-quem-e-sayago-e-entenda-por-que-o-flamengo-decidiu-renovar-emprestimo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:16:29Z",
+   "id": "9f8b5d420c4a36aa",
+   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T18:00:10Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "flamengo"
+    "bahia"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
-   }
+    "bahia": "Bahia"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
   },
   {
-   "id": "4615bbc8e6e1d1e8",
-   "title": "Marcinho Guerreiro admite elenco reduzido no Altos e aponta necessidade de contratações",
-   "summary": "Altos vence Lago Verde por 2 a 0 em último amistoso na pré-temporada para 2027 O técnico Marcinho Guerreiro confirmou que o Altos segue no mercado buscando reforços para a disputa do Campeonato Piauiense de 2027. Após a vitória por 2 a 0 sobre o Lago Verde…",
-   "image": "https://s2-ge.glbimg.com/vTQ-yDQ00lvw4PPPIVjY-XbOeTY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/o/iUJcPEQJ2BWO39cyl72g/screenshot-1.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/altos/noticia/2026/12/28/marcinho-guerreiro-admite-elenco-reduzido-no-altos-e-aponta-necessidade-de-contratacoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:12:30Z",
+   "id": "5acfc2bfd5b29c35",
+   "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F1203%2Fr785168_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682930/ex-palmeiras-revela-quase-ida-europa-desabafa-admite-ficou-mexido-com-fama-povo-atira-muito-pedra",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T17:56:12Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "vitoria",
-    "altos",
-    "lago-verde"
+    "palmeiras"
    ],
    "club_labels": {
-    "vitoria": "Vitória",
-    "altos": "Altos",
-    "lago-verde": "Lago Verde"
-   }
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
   },
   {
    "id": "d445ca48cd64218d",
@@ -2935,6 +2851,82 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "09859ff534dcdebf",
+   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:29:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:29:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "2d689df458a386e6",
+   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T16:24:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
+  },
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T14:12:30.806521Z"
   },
   {
    "id": "a6d24a28f019ed14",
