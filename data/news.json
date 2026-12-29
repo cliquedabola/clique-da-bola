@@ -1,9 +1,36 @@
 {
- "generated_at": "2026-12-29T18:12:16.844386Z",
+ "generated_at": "2026-12-29T18:17:15.689779Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "be2d78d9f2265fcd",
+   "title": "Coritiba x Botafogo-SP - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Coritiba x Botafogo-SP: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/coritiba-botafogo-sp.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T18:12:09Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "coritiba",
+    "botafogo-sp"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "coritiba": "Coritiba",
+    "botafogo-sp": "Botafogo-SP"
+   },
+   "og_tried_at": "2026-12-29T18:17:15.689779Z"
+  },
   {
    "id": "d2484e95f7905732",
    "title": "Kuscevic, Pochettino e Crispim: executivo do Fortaleza abre o jogo sobre saídas e renovações",
@@ -2847,24 +2874,6 @@
    ],
    "club_labels": {
     "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "3ee2bccb543cd47f",
-   "title": "Atlético-MG se pronuncia sobre situações de Dudu e Scarpa, ausências em reapresentação",
-   "summary": "Meio-campista e atacante estão fora dos planos do técnico Eduardo Domínguez, o \"Barba\", e devem deixar a Cidade do Galo na próxima janela de transferências",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/dudu_scarpa_atletico-e1798467378783.avif?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-se-pronuncia-sobre-situacoes-de-dudu-e-scarpa-ausencias-em-reapresentacao/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T00:38:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
