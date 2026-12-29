@@ -1,9 +1,100 @@
 {
- "generated_at": "2026-12-29T22:47:14.007963Z",
+ "generated_at": "2026-12-29T22:52:25.790372Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T22:52:25.930519Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-29T22:52:25.790372Z"
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T22:52:25.929883Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "f958cd505f6cbd48",
+   "title": "\"Vai jogar a Copa do Mundo de 2030\", afirma Craque Neto sobre Neymar Jr.",
+   "summary": "Em entrevista ao TCAR, Craque Neto afirmou ter ouvido de Neymar que o jogador do Santos não vai se aposentar e que vai jogar a Copa de 2030",
+   "image": "https://images.metroimg.com/2026/07/neymar-ancelotti-copa-do-mundo.jpg",
+   "link": "https://www.metropoles.com/esportes/vai-jogar-a-copa-do-mundo-de-2030-afirma-craque-neto-sobre-neymar-jr",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T22:47:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "6dd4d34185eedfbe",
+   "title": "Mayk assume responsabilidade por queda do Remo, mas projeta virada de chave em 2027",
+   "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo Contratado no primeiro semestre de 2026, o lateral-esquerdo Mayk é um dos remanescentes do Remo para a temporada de 2027. Titular em grande parte da campanha que culminou no rebaixamento do Leão…",
+   "image": "https://s2-ge.glbimg.com/Mz7KGvRChdPwFqS2uG8GhNeCccI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/e/yL5LJYRxAvivijODmlXw/55733716751-1f66205f03-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/mayk-assume-responsabilidade-por-queda-do-remo-mas-projeta-virada-de-chave-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:45:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
+  {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:43:11Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "7a104c85594fc37d",
    "title": "Do Botafogo ao interior do Amazonas: Zé Carlos inicia nova fase como técnico no Itacoatiara",
@@ -206,27 +297,6 @@
    }
   },
   {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T22:07:26.979942Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-29T22:07:26.827881Z"
-  },
-  {
    "id": "a0bb27493107798b",
    "title": "Com Copinha e venda histórica, diretor da base do Paysandu celebra 2026: \"Extraordinário\"",
    "summary": "Paysandu conquista título do Campeonato Paraense Sub-20 de 2026 Atual diretor da base do Paysandu, Matheus Mangabeira fez um balanço positivo da temporada de 2026. Dentro de campo, o clube conquistou títulos nas categorias sub-15, sub-17 e sub-20. Fora das…",
@@ -245,22 +315,6 @@
    "club_labels": {
     "paysandu": "Paysandu"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:42:41Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "dd8dcf15198f000d",
@@ -2713,24 +2767,6 @@
    }
   },
   {
-   "id": "22503a9b081f1534",
-   "title": "O futebol brasileiro começa a cair na real?",
-   "summary": "Gabigol, André e Adson agitam Central do Mercado; confira! Uso uma interrogação no título porque, em se tratando de futebol brasileiro, seria otimismo tratar como afirmação. Mas repare neste finzinho de ano, uma época geralmente barulhenta em contratações: é…",
-   "image": "https://s2-ge.glbimg.com/8Ek_j6q5yA-7_VCUJEvdoXac3xk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/S/dmhCwcQU6QiKMVYme9UA/max-7600-jpg-517b90ae36.jpeg",
-   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/29/o-futebol-brasileiro-comeca-a-cair-na-real.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:06:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
    "summary": "",
@@ -2746,70 +2782,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "2e041f38652302ae",
-   "title": "Atlético-MG x Minas do Sul - Campeonato Mineiro 2027 - globoesporte.com",
-   "summary": "Campeonato Mineiro 2027 no globoesporte.com - acompanhe tudo sobre Atlético-MG x Minas do Sul: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/futebol/campeonato-mineiro/jogo/06-01-2027/atletico-mg-minas-do-sul.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:00:53Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "f1dd0bd9dac7903c",
-   "title": "Késia Sena renova com o São Paulo até 2029 e projeta novas conquistas",
-   "summary": "Aos 43 min do 2º tempo - gol de dentro da área de Késia Senna do São Paulo contra o Flamengo O São Paulo confirmou a renovação de contrato da atacante Késia Sena até 31 de dezembro de 2029, mantendo em evidência um dos nomes de Rondônia no futebol feminino…",
-   "image": "https://s2-ge.glbimg.com/2zgeEpmein0mRFlpT35RNprVrzo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/C/0nAsSWQCAw5px09PcjwQ/kesia-4705.jpg",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/29/kesia-sena-renova-com-o-sao-paulo-ate-2029-e-projeta-novas-conquistas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:00:51Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "flamengo",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "6c1d0b1a2100ae41",
-   "title": "Jhon Jhon aproveita férias no Espírito Santo após primeira temporada no Zenit",
-   "summary": "Jhon Jhon troca frio da Rússia pelo calor brasileiro e tira férias no ES Depois de conquistar o Campeonato Brasileiro com o Palmeiras, fazer uma grande temporada pelo Red Bull Bragantino e iniciar a trajetória no futebol internacional, Jhon Jhon está de volta…",
-   "image": "https://s2-ge.glbimg.com/rxZA0KImix5Mao_WiFn8Vh0ZF9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/A/0bACKXSwayVAJiLONrrg/1565871-spict.jpg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/jhon-jhon-aproveita-ferias-no-espirito-santo-apos-primeira-temporada-no-zenit.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:00:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "bragantino",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino",
-    "espirito-santo": "Espirito Santo"
    }
   },
   {
@@ -2835,14 +2807,31 @@
    }
   },
   {
-   "id": "e376c2abc8f2db1e",
-   "title": "Corinthians projeta R$ 39,6 milhões com vendas até a posse de Sergio Janikian",
-   "summary": "Timão atravessa crise financeira, com cinco meses de direitos de imagem atrasados do elenco masculino, débitos com o grupo feminino e dois transfer bans que impedem o registro de novos jogadores",
-   "image": "https://img.youtube.com/vi/C1VyLlNOFwE/sddefault.jpg",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T14:57:03Z",
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T22:52:25.790372Z"
+  },
+  {
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2850,27 +2839,27 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
+   },
+   "og_tried_at": "2026-12-29T22:52:25.790372Z"
   },
   {
-   "id": "e5e2feacf784f953",
-   "title": "Pedro Rocha aproveita férias no Espírito Santo após temporada artilheira pelo Coritiba",
-   "summary": "Pedro Rocha aproveita férias no Espírito Santo após temporada artilheira pelo Coritiba Depois de uma tempada de destaque pelo Coritiba, Pedro Rocha está de volta ao Espírito Santo para aproveitar as férias. Autor de 12 gols em 2026, o atacante foi um dos…",
-   "image": "https://s2-ge.glbimg.com/xLGfMcYdAlbMO4ubLuTCFojz9zA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/K/5Mu7LOQCGvW4kHYYv3yg/coritiba-1-7.jpg.jpeg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/pedro-rocha-aproveita-ferias-no-espirito-santo-apos-temporada-artilheira-pelo-coritiba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:54:47Z",
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "coritiba",
-    "espirito-santo"
+    "corinthians"
    ],
    "club_labels": {
-    "coritiba": "Coritiba",
-    "espirito-santo": "Espirito Santo"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T22:52:25.790372Z"
   },
   {
    "id": "d445ca48cd64218d",
