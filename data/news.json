@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-29T16:02:17.745150Z",
+ "generated_at": "2026-12-29T16:07:14.251783Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f09a8f042b0711f8",
+   "title": "Flamengo x Americano: vendas de ingressos começam nos pontos físicos",
+   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 Os torcedores já podem comprar presencialmente os ingressos para Flamengo x Americano, no Estádio Kleber Andrade, em Cariacica. As vendas nos pontos físicos começaram nesta terça-feira…",
+   "image": "https://s2-ge.glbimg.com/8FCo88VnPT-xFJlhe02I6GF_FbI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/t/M/JyJx9yQKKyALerVkTmVQ/mg-0013.jpg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/flamengo-x-americano-vendas-de-ingressos-comecam-nos-pontos-fisicos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:03:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "a48564a989ede40f",
+   "title": "Novo diretor do Atlético-MG promete \"muitos ajustes\" no elenco; veja entrevista",
+   "summary": "Novo diretor do Atlético-MG cita janela como prioridade: \"Muitos ajustes\" Contratado para o lugar de Paulo Bracks, Cadu Santoro teve o primeiro mergulho no futebol do Atlético-MG nessa segunda-feira. Em entrevista à TV do clube, ele destacou que a janela será…",
+   "image": "https://s2-ge.glbimg.com/A81BJqmmeyXs0av2e034GCu7J6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/q/G0RKReQKqrKqgJrOf15w/55732718739-7f700647ba-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/novo-diretor-do-atletico-mg-promete-muitos-ajustes-no-futebol-veja-entrevista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:01:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "4b180bcaf2769c37",
    "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
@@ -277,7 +313,7 @@
    "id": "deb2f16723c4c64f",
    "title": "Vasco obtém certidão negativa de débitos junto à Receita Federal",
    "summary": "O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos junto à Receita Federal. O documento comprova que o clube está em dia com seus tributos federais e não tem pendências financeiras com a União. A conquista da CND, além de aumentar a…",
-   "image": "",
+   "image": "https://s2-ge.glbimg.com/ZCeKYE5MjvfvgbG4ig76txk0K_Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/K/GIck0lSkGzHbh23lXO9g/pedrinho.png",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/vasco-obtem-certidao-negativa-de-debitos-junto-a-receita-federal.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -289,8 +325,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-29T15:52:15.179840Z"
+   }
   },
   {
    "id": "6a64a62913242737",
@@ -2851,48 +2886,6 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "f3df1bad1a6cda80",
-   "title": "Focado no Parazão, David Braga elogia pré-temporada do Remo e aprova métodos de Eduardo Baptista",
-   "summary": "Remo apresenta de forma oficial o técnico Eduardo Baptista Faltando pouco mais de 10 dias para a estreia no Campeonato Paraense, o Remo acelera o ritmo dos trabalhos físicos e táticos. O Leão escolheu fazer parte da pré-temporada em Castanhal, no nordeste do…",
-   "image": "https://s2-ge.glbimg.com/rh-aaFXtrXpNmWtEOgqMTs-W__c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/g/Gj19tZQaOnx2zq9taVPQ/agif26100721245382.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/28/focado-no-parazao-david-braga-elogia-pre-temporada-do-remo-e-aprova-metodos-de-eduardo-baptista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:44:40Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "remo",
-    "castanhal"
-   ],
-   "club_labels": {
-    "remo": "Remo",
-    "castanhal": "Castanhal"
-   }
-  },
-  {
-   "id": "afbd5f49845300d1",
-   "title": "Santos deve emprestar zagueiro Luisão para a Ferroviária",
-   "summary": "Coutinho deve permanecer no Santos em 2027, explica setorista do Peixe O zagueiro Luisão se apresentaria ao Santos em janeiro, mas não deve jogar pelo clube em 2027. O técnico Cuca cogitou observá-lo durante a pré-temporada, mas o clube decidiu se adiantar e…",
-   "image": "https://s2-ge.glbimg.com/7ygQleGTmchzuEqMo5z9gMVoMu4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/S/8OPIBhTaKMnrZOAeMQUw/agif25012709445025.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/28/santos-deve-emprestar-zagueiro-luisao-para-a-ferroviaria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:42:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "ferroviaria": "Ferroviária"
    }
   },
   {
