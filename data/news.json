@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:57:15.361793Z",
+ "generated_at": "2026-12-29T15:02:17.777426Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -63,6 +63,24 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "e376c2abc8f2db1e",
+   "title": "Corinthians projeta R$ 39,6 milhões com vendas até a posse de Sergio Janikian",
+   "summary": "Timão atravessa crise financeira, com cinco meses de direitos de imagem atrasados do elenco masculino, débitos com o grupo feminino e dois transfer bans que impedem o registro de novos jogadores",
+   "image": "https://img.youtube.com/vi/C1VyLlNOFwE/sddefault.jpg",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-projeta-r-396-milhoes-com-vendas-ate-a-posse-de-sergio-janikian/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T14:57:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
     "corinthians": "Corinthians"
    }
   },
@@ -2902,22 +2920,6 @@
    "module": "estaduais",
    "categories": [
     "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
