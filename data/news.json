@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-29T21:12:17.079224Z",
+ "generated_at": "2026-12-29T21:17:15.537845Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2a1a22aa6e497baf",
+   "title": "Rochet, ex-Internacional, acerta com Inter Miami, da MLS",
+   "summary": "Central do Mercado: Rochet fora, Bruno Gomes de saída e Tadeu chegando no Inter De saída do Internacional, o goleiro Sergio Rochet jogará no Inter Miami em 2027. O ge confirmou que o jogador de 33 anos atuará na equipe de Lionel Messi na Major League Soccer…",
+   "image": "https://s2-ge.glbimg.com/Nfs2k8ySyJV7oOtXxhITPVE0094=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/2/LZ83esTOCj9ONAWLD0KA/gettyimages-2283503710.jpg",
+   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/29/rochet-ex-internacional-acerta-com-inter-miami-da-mls.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:15:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
+  {
+   "id": "53ccab8087ebcc1d",
+   "title": "Atlético-PI: veja entrevistas do técnico Jerson Testoni, do volante Norton e do atacante Vitor Jacaré",
+   "summary": "",
+   "image": "https://s2-ge.glbimg.com/g7JkF6e6lmfDNnrqYa0XBwboEk4=/s01.video.glbimg.com/deo/vi/54/09/15370954",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/playlist/atletico-pi-veja-entrevistas-do-tecnico-jerson-testoni-do-volante-norton-e-do-atacante-vitor-jacare.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:15:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
+  {
+   "id": "f84697152870024d",
+   "title": "Corinthians libera André para viajar à Itália e realizar exames pelo Napoli",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida A diretoria do Corinthians liberou o volante André, nesta terça-feira, para viajar à Itália e realizar exames médicos pelo Napoli. Caso seja aprovado, o jogador de 20 anos assinará contrato…",
+   "image": "https://s2-ge.glbimg.com/J6V98HG-3dcy9waOulw67ckRQk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/45scQWTYSHeWAbaxVo0A/whatsapp-image-2026-05-30-at-20.42.08.jpeg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:13:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "b56b1d16f0fff419",
    "title": "Abel Ferreira, do Palmeiras, recebe homenagem de clube que o revelou em Portugal: \"Um de nós\"",
@@ -45,7 +101,7 @@
   {
    "id": "770bf31673f777d0",
    "title": "Cuiabá recebe R$ 570 mil do Vitória por negociação de Matheus Silva",
-   "summary": "O Cuiabá recebeu R$ 570 mil do Vitória pela transferência do lateral-direito Matheus Silva. O pagamento foi realizado na segunda-feira (28), último dia do prazo estabelecido pela Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF). A…",
+   "summary": "Lorenzo, do Cuiabá, segue como um alvo para o Cruzeiro O Cuiabá recebeu R$ 570 mil do Vitória pela transferência do lateral-direito Matheus Silva. O pagamento foi realizado na segunda-feira (28), último dia do prazo estabelecido pela Agência Nacional de…",
    "image": "https://s2-ge.glbimg.com/Y3r8XJNJmn4jZA_IDfI06B8P5mw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/N/eAzAcTSequLTBwDGiGIw/img-0147.jpg.jpeg",
    "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/29/cuiaba-recebe-r-570-mil-do-vitoria-por-negociacao-de-matheus-silva.ghtml",
    "source": "GE (Globo Esporte)",
@@ -56,10 +112,12 @@
     "mercado"
    ],
    "clubs": [
+    "cruzeiro",
     "vitoria",
     "cuiaba"
    ],
    "club_labels": {
+    "cruzeiro": "Cruzeiro",
     "vitoria": "Vitória",
     "cuiaba": "Cuiabá"
    }
@@ -2786,66 +2844,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "990a22a7812650f6",
-   "title": "Mozart se diz pronto para Série A e fala sobre volta ao Mirassol: “Sabia que era uma história inacabada”",
-   "summary": "Mirassol apresenta o técnico Mozart para comandar o elenco na temporada 2027 Responsável pelo acesso inédito do Mirassol à Série A do Campeonato Brasileiro, em 2024, o técnico Mozart foi apresentado oficialmente na manhã desta terça-feira para sua segunda…",
-   "image": "https://s2-ge.glbimg.com/ihQoXS6Z0WaT8MpXWELVSY8y6zA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/c/ABiL0gQ5uJkFZHsEeJ5w/2.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/29/mozart-se-diz-pronto-para-serie-a-e-fala-sobre-volta-ao-mirassol-sabia-que-era-uma-historia-inacabada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:30:03Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "0bfa79f8091560f8",
-   "title": "Villa Nova-MG x Cruzeiro - Campeonato Mineiro 2027 - globoesporte.com",
-   "summary": "Campeonato Mineiro 2027 no globoesporte.com - acompanhe tudo sobre Villa Nova-MG x Cruzeiro: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/futebol/campeonato-mineiro/jogo/06-01-2027/villa-nova-mg-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:29:34Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "019f1634ff9e25b9",
-   "title": "Moto Club anuncia contratação do zagueiro Jenilson para a temporada 2027",
-   "summary": "O Moto Club anunciou nesta terça-feira (29) a contratação do zagueiro Jenilson, de 21 anos, para a temporada de 2027. O defensor acumula passagens pelas categorias de base de Amazonas, Paraná e Juventus-SP, além de ter atuado profissionalmente pelo Brasília.…",
-   "image": "https://s2-ge.glbimg.com/_9csCle56wVpQJKBler8U-wU0gE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/4/RAE9PETya3R0DTCJhMSQ/whatsapp-image-2026-12-29-at-10.15.15.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/29/moto-club-anuncia-contratacao-do-zagueiro-jenilson-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:24:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "moto-club"
-   ],
-   "club_labels": {
-    "moto-club": "Moto Club"
    }
   },
   {
