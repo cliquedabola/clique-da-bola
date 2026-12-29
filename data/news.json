@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:02:17.777426Z",
+ "generated_at": "2026-12-29T15:07:18.069761Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,6 +20,71 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "2e041f38652302ae",
+   "title": "Atlético-MG x Minas do Sul - Campeonato Mineiro 2027 - globoesporte.com",
+   "summary": "Campeonato Mineiro 2027 no globoesporte.com - acompanhe tudo sobre Atlético-MG x Minas do Sul: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/futebol/campeonato-mineiro/jogo/06-01-2027/atletico-mg-minas-do-sul.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:00:53Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   },
+   "og_tried_at": "2026-12-29T15:07:18.069761Z"
+  },
+  {
+   "id": "f1dd0bd9dac7903c",
+   "title": "Késia Sena renova com o São Paulo até 2029 e projeta novas conquistas",
+   "summary": "Aos 43 min do 2º tempo - gol de dentro da área de Késia Senna do São Paulo contra o Flamengo O São Paulo confirmou a renovação de contrato da atacante Késia Sena até 31 de dezembro de 2029, mantendo em evidência um dos nomes de Rondônia no futebol feminino…",
+   "image": "https://s2-ge.glbimg.com/2zgeEpmein0mRFlpT35RNprVrzo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/C/0nAsSWQCAw5px09PcjwQ/kesia-4705.jpg",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/29/kesia-sena-renova-com-o-sao-paulo-ate-2029-e-projeta-novas-conquistas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:00:51Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "flamengo",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "6c1d0b1a2100ae41",
+   "title": "Jhon Jhon aproveita férias no Espírito Santo após primeira temporada no Zenit",
+   "summary": "Jhon Jhon troca frio da Rússia pelo calor brasileiro e tira férias no ES Depois de conquistar o Campeonato Brasileiro com o Palmeiras, fazer uma grande temporada pelo Red Bull Bragantino e iniciar a trajetória no futebol internacional, Jhon Jhon está de volta…",
+   "image": "https://s2-ge.glbimg.com/IKYbB5pytHsMed9hU-hKHuH1AEo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/5/FrBbB4RHOHwKYrJGmAJg/1567921-spict.jpg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/jhon-jhon-aproveita-ferias-no-espirito-santo-apos-primeira-temporada-no-zenit.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:00:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "espirito-santo": "Espirito Santo"
    }
   },
   {
@@ -2844,68 +2909,6 @@
     "botafogo": "Botafogo",
     "fluminense": "Fluminense",
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "7c99e936dc7b1a3f",
-   "title": "Botafogo encaminha contratação de Ademir, do Bahia",
-   "summary": "Ademir não está nos planos do Bahia para 2027 e tem tudo para reforçar o Botafogo",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764326_984x554_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17677851/botafogo-encaminha-contratacao-atacante-ademir-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "9f8b5d420c4a36aa",
-   "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764975_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682961/anunciado-pelo-inter-preparador-fabio-mahseredjian-desfaz-acordo-encaminha-acerto-com-bahia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:00:10Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "5acfc2bfd5b29c35",
-   "title": "Ex-Palmeiras revela 'quase ida' à Europa, desabafa e admite que ficou 'mexido' com a fama: 'O povo atira muito a pedra'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2020%2F1203%2Fr785168_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17682930/ex-palmeiras-revela-quase-ida-europa-desabafa-admite-ficou-mexido-com-fama-povo-atira-muito-pedra",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T17:56:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
