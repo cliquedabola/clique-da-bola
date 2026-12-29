@@ -1,9 +1,165 @@
 {
- "generated_at": "2026-12-29T07:07:14.239851Z",
+ "generated_at": "2026-12-29T07:12:17.279217Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "229d28e04ec458e3",
+   "title": "Retrospectiva 2026: crise dentro e fora de campo marca temporada de frustrações do Ceará",
+   "summary": "Richardson expõe dívida do Ceará, revela nove meses de direitos de imagem atrasados Na temporada de 2026, o Ceará disputou quatro competições e atingiu a meta apenas em uma delas: chegar à final do Cearense. Na Série B do Campeonato Brasileiro, brigou até a…",
+   "image": "https://s2-ge.glbimg.com/WqKg3Fh3Xgdr5DPR19M9OtXtUEo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/6/UhHdoSQAAFjM9pA9fB0g/9e9d2ba4-9adc-46bf-83b5-e69c2cea3d0e.png",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/retrospectiva-2026-crise-dentro-e-fora-de-campo-marca-temporada-de-frustracoes-do-ceara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:06:15Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "6f055b209d0a5e1d",
+   "title": "Treze vive impasse jurídico com o Foz do Iguaçu para tentar manter o meia Hiago Monteiro",
+   "summary": "Com calendário cheio em 2027, Treze começa a pré-temporada O Treze tenta resolver um impasse com o Foz do Iguaçu para garantir a permanência do meia Hiago Monteiro, de 24 anos, para a temporada 2027. O jogador voltou ao clube paranaense após a Copa Paraíba…",
+   "image": "https://s2-ge.glbimg.com/gJS1jNHdl-EiEZeB3ur6nr5-KMQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/l/OtywW0S8G2MDePM9DFeQ/saveclip.app-944756518-18115710620463166-8170913091081463744-n-1200x800.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/29/treze-vive-impasse-juridico-com-o-foz-do-iguacu-para-tentar-manter-o-meia-hiago-monteiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:06:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "treze"
+   ],
+   "club_labels": {
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "2cb6935019afd886",
+   "title": "Coutinho minimiza derrota contra o QFC e projeta último teste do Botafogo-PB em 2026",
+   "summary": "Botafogo-PB perde jogo-treino para o QFC por 2 a 1 Após ser derrotado pelo QFC em jogo-treino na semana passada, o Botafogo-PB está se preparando para o seu último teste de 2026. Nesta quarta-feira (30), o Belo vai encarar o Santa Cruz-RN, às 15h30, no CT da…",
+   "image": "https://s2-ge.glbimg.com/DJUdy2zjZJByTjoZIRWcQTtF-wg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/4/IAI7y8SsmOaMm8hegubg/andre-coutinho-novo-meia-do-botafogo-pb.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/29/coutinho-minimiza-derrota-contra-o-qfc-e-projeta-ultimo-teste-do-botafogo-pb-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "santa-cruz-rn"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "santa-cruz-rn": "Santa Cruz-RN"
+   }
+  },
+  {
+   "id": "a23e972dae56d80a",
+   "title": "Joia 2027: Lucas Emanuel, o atacante iluminado e com faro de gol lapidado pelo Botafogo",
+   "summary": "Imagine completar 17 anos, começar a treinar com o time profissional do Botafogo e receber a notícia de que será titular em uma partida do Brasileirão. Bastaram 41 minutos em campo para marcar um gol no Nilton Santos. Essa é parte da história de Lucas…",
+   "image": "https://s2-ge.glbimg.com/mEtQ_i0SMk38mf0J_GK5LpJ2y7g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/n/RfWqAqRGeEK8JWrAwzZg/lucas-emanuel.jpeg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/joia-2027-lucas-emanuel-o-atacante-iluminado-e-com-faro-de-gol-lapidado-pelo-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "77ead9b9320407f2",
+   "title": "Corinthians inicia reformulação e chega a quase 20 mudanças no departamento de futebol",
+   "summary": "Vitor Chicarolli detalha encaminhamento da venda de André, do Corinthians, ao Napoli Entre chegadas e saídas, o Corinthians já promoveu 18 mudanças no departamento de futebol profissional ao longo de dezembro. + Siga o canal ge Corinthians no WhatsApp A…",
+   "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-inicia-reformulacao-e-chega-a-quase-20-mudancas-no-departamento-de-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "fe42924c4b370c16",
+   "title": "Técnico efetivado pelo Coritiba ganha voto de confiança e assume maior desafio da carreira: \"Sonho\"",
+   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba investiu em uma opção da casa para comandar a equipe durante a temporada de 2027 e, depois de três anos à frente das categorias de base do clube, Guilherme Bossle, o Guila, terá o desafio inédito na…",
+   "image": "https://s2-ge.glbimg.com/PRDuoi9w37063H6wPHhuTbR6lBY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/Z/35SAsOQlKWFejXLBrgrA/55680570643-6a0f10c38a-o.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/29/tecnico-efetivado-pelo-coritiba-ganha-voto-de-confianca-e-assume-maior-desafio-da-carreira-sonho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "coritiba",
+    "confianca"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba",
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "20ebecb14b146878",
+   "title": "Lezcano retorna de empréstimo do Olimpia, mas futuro no Fluminense está indefinido",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O meia Lezcano retorna de empréstimo do Olimpia, do Paraguai, mas sua apresentação ao Fluminense no começo da pré-temporada, no dia 2 de janeiro, ainda não está garantida. Aos 22 anos, o atleta tem…",
+   "image": "https://s2-ge.glbimg.com/C0U2xSds5XacKRfLmUKjNvtJt2c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/7/ZTI8wvRZudES8G2KAK0Q/55042099205-e52d7ccb30-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/lezcano-retorna-de-emprestimo-do-olimpia-mas-futuro-no-fluminense-esta-indefinido.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "eadf5e11250d6336",
+   "title": "Entenda como o Vasco se planeja para responder à Anresf e liberar a venda da SAF",
+   "summary": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF A venda da SAF do Vasco já está sacramentada, mas ainda não pode ser formalizada na CBF porque a Anresf (Agência Nacional de Regulação e Sustentabilidade do Futebol) aponta…",
+   "image": "https://s2-ge.glbimg.com/fpd8m7q-27XSs9M4B7-9ff_SIm0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/I/T1C9pRSKG9DfQSJwSTyQ/agif26110823065725.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/entenda-como-o-vasco-se-planeja-para-responder-a-anresf-e-liberar-a-venda-da-saf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T07:05:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "cb1f14cab5484021",
    "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
@@ -2745,182 +2901,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "103687a7f342e78f",
-   "title": "Londrina acerta a contratação do goleiro Vagner, ex-Operário-PR",
-   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina acertou a contratação do goleiro Vagner, que defendeu o Operário-PR nas últimas duas temporadas. O experiente jogador de 40 anos assina com o Tubarão como reforço para 2027. Filho de Danilo…",
-   "image": "https://s2-ge.glbimg.com/fBdTNxt3YQu_HIdiMQKF0lcnAtQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/m/OkMXLKQcyyW0JxAWjAXQ/752150796-18610104205008279-4143129282456621498-n.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/28/londrina-acerta-a-contratacao-do-goleiro-vagner-ex-operario-pr.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T16:00:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "operario-pr",
-    "nautico",
-    "londrina"
-   ],
-   "club_labels": {
-    "operario-pr": "Operário-PR",
-    "nautico": "Náutico",
-    "londrina": "Londrina"
-   }
-  },
-  {
-   "id": "058f7056241098f0",
-   "title": "Criciúma anuncia retorno de Paulo Vitor por empréstimo junto ao Atlético-MG",
-   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O volante Paulo Vitor está de volta ao Criciúma por empréstimo junto ao Atlético-MG. Com 22 anos, ele esteve no time catarinense em 2024, quando sofreu uma grave lesão no joelho na estreia. Agora chega para disputa do…",
-   "image": "https://s2-ge.glbimg.com/_1rTQVhC8AnGaM6-S4j0SURwkJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/q/5OU1oLTOqOaGAxBrT1tw/whatsapp-image-2025-02-22-at-09.39.44.avif",
-   "link": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-anuncia-retorno-de-paulo-vitor-por-emprestimo-junto-ao-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:55:31Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "criciuma",
-    "avai"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "criciuma": "Criciúma",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "784d74cf3fd06314",
-   "title": "Luizinho Lopes tem esboço para o CRB em 2027 com últimos anúncios; veja",
-   "summary": "CRB anuncia contratação do meia Robert, ex-Chapecoense Com a divulgação dos acertos com o zagueiro Abner, o meio-campista Robert e o atacante Diego Gonçalves, o técnico do CRB, Luizinho Lopes, já consegue pensar em um time-base com o elenco que iniciou os…",
-   "image": "https://s2-ge.glbimg.com/DLGjdjEaOLNZPPzlepNbpPwL0oQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/7/n9BllZSd6SLgJR3vinww/55729271129-5523254776-o-1-.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/28/luizinho-lopes-tem-esboco-para-o-crb-em-2027-com-ultimos-anuncios-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:55:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "crb"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "01c068ea4c61f272",
-   "title": "Seedorf revela bastidores do Corinthians e fala sobre racismo no futebol",
-   "summary": "O treinador holandês, que voltou a comandar uma equipe após sete anos, livrou o Corinthians do rebaixamento no Brasileirão",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-2307426428.jpg",
-   "link": "https://www.metropoles.com/esportes/seedorf-revela-bastidores-do-corinthians-e-fala-sobre-racismo-no-futebol",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T15:55:06Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "8e2064b36055c288",
-   "title": "Ceará anuncia contratação do colombiano Alejandro García até 2027",
-   "summary": "Torcida do Ceará apoia elenco em treino aberto neste sábado (26) O Ceará anunciou a contratação do meio-campista colombiano Alejandro García, que defendeu as cores do Athletico-PR em 2026. O jogador chega com contrato até o fim de 2027 e é o 11º reforço…",
-   "image": "https://s2-ge.glbimg.com/NATMalgOG1_P275LDDmvnFXQI1U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/k/xF59CrTo2ph8L6jmA4RQ/alejandrociaxcap-1600-scaled.jpg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/28/ceara-anuncia-contratacao-do-colombiano-alejandro-garcia-ate-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:53:40Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr",
-    "ceara"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "27058061a5cb572e",
-   "title": "Juventude acerta contratação de lateral-direito Willean Lepo, do Vitória",
-   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude encaminhou acerto com o lateral-direito Willean Lepo, do Vitória. O atleta de 29 anos disputou a Série B pelo Criciúma e assinará por empréstimo por uma temporada. Ele já está em Caxias do…",
-   "image": "https://s2-ge.glbimg.com/0o2Zp-WBq2EFsCJENGHyXx8EHUo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/u/xXiwnqQ1emc0l1Rm99Lg/willean-lepo-criciuma-x-avai-serie-b.jpg",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/28/juventude-acerta-contratacao-de-lateral-direito-willean-lepo-do-vitoria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:52:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "vitoria",
-    "juventude",
-    "criciuma",
-    "caxias"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "vitoria": "Vitória",
-    "juventude": "Juventude",
-    "criciuma": "Criciúma",
-    "caxias": "Caxias"
-   }
-  },
-  {
-   "id": "5495dcc775b5a532",
-   "title": "Professor da Unifap conquista prata inédita no Tiro Esportivo no Rio de Janeiro",
-   "summary": "Jacks Andrade ficou com o 2º lugar no Campeonato Estadual de Tiro Esportivo do Rio de Janeiro Redes sociais O professor universitário Jacks Andrade, da Universidade Federal do Amapá (Unifap), conquistou a medalha de prata na 3ª etapa do Campeonato Estadual de…",
-   "image": "https://s2-ge.glbimg.com/ejE3mJ3X7cjWPGVDTRGx0NJ9_r4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/B/JUzSS6RLiUAuiex9Dazw/atirador-em-estande-indoor.png",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/28/professor-da-unifap-conquista-prata-inedita-no-tiro-esportivo-no-rio-de-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:41:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
