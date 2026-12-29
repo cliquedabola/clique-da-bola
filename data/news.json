@@ -1,9 +1,72 @@
 {
- "generated_at": "2026-12-29T15:37:16.483109Z",
+ "generated_at": "2026-12-29T15:42:32.014405Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e6111eacf3285baa",
+   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:42:32.252692Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "da5f4c5ad6aac3a5",
+   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:42:32.252227Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "4b180bcaf2769c37",
+   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:42:32.250287Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-29T15:42:32.014405Z"
+  },
   {
    "id": "18754f2b89fa00bf",
    "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
@@ -12,7 +75,7 @@
    "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.236979Z",
+   "published_at": "2026-12-29T15:42:32.248393Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -34,7 +97,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.236547Z",
+   "published_at": "2026-12-29T15:42:32.247958Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -56,7 +119,7 @@
    "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.236103Z",
+   "published_at": "2026-12-29T15:42:32.247527Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -76,7 +139,7 @@
    "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.235675Z",
+   "published_at": "2026-12-29T15:42:32.247106Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -86,8 +149,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+   }
   },
   {
    "id": "58359e1663e3f954",
@@ -97,7 +159,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.235217Z",
+   "published_at": "2026-12-29T15:42:32.246668Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -119,7 +181,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.234798Z",
+   "published_at": "2026-12-29T15:42:32.246237Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -131,8 +193,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+   }
   },
   {
    "id": "100617656be96655",
@@ -142,7 +203,7 @@
    "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.234358Z",
+   "published_at": "2026-12-29T15:42:32.245806Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -152,8 +213,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-29T15:32:23.018986Z"
+   }
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -163,7 +223,7 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.233911Z",
+   "published_at": "2026-12-29T15:42:32.245346Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -179,7 +239,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T15:32:23.233254Z",
+   "published_at": "2026-12-29T15:42:32.244684Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -887,26 +947,6 @@
    "club_labels": {
     "amazonas": "Amazonas",
     "altos": "Altos"
-   }
-  },
-  {
-   "id": "cb1f14cab5484021",
-   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T13:08:37Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -1705,6 +1745,26 @@
    "club_labels": {}
   },
   {
+   "id": "cb1f14cab5484021",
+   "title": "Compra de Gabigol tem cláusula definida",
+   "summary": "Centroavante seguirá no Peixe, mas dessa vez com a possibilidade de contratação em definitivo",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T04:03:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "09859ff534dcdebf",
    "title": "Leonardo Jardim encaminha acerto com seleção",
    "summary": "",
@@ -1745,47 +1805,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "da5f4c5ad6aac3a5",
-   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:12:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "e6111eacf3285baa",
-   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:12:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -2800,51 +2819,6 @@
    }
   },
   {
-   "id": "1e3a4604e15007d7",
-   "title": "Diretor do Novorizontino fala sobre dívida antiga do Santos na compra de dois jogadores",
-   "summary": "Trocas entre Mirassol e Novorizontino geram polêmica, mas são comuns na região Entre a busca por reforços e a resolução de pendências financeiras com outros clubes, a Furia Novorizontino segue o planejamento para a estreia na Série A do Campeonato Brasileiro.…",
-   "image": "https://s2-ge.glbimg.com/89CaQW8FJGCezsyyJS-s0dSbD9k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/A/J0g4BiQFepbvcVknHyXw/55712623616-4eff8aa146-k.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/28/diretor-do-novorizontino-cobra-o-santos-por-dividas-antigas-pela-compra-de-dois-jogadores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T20:26:22Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "santos",
-    "novorizontino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "novorizontino": "Novorizontino",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "72fe772d5104a29c",
-   "title": "Enzo Díaz negocia rescisão e deve trocar São Paulo por time argentino",
-   "summary": "Lateral-esquerdo não atua pelo Tricolor desde antes da disputa da Copa do Mundo",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0208%2Fr1449026_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17678379/enzo-diaz-negocia-rescisao-amigavel-sao-paulo-deve-reforcar-time-argentino",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "9f8b5d420c4a36aa",
    "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
    "summary": "",
@@ -2935,6 +2909,27 @@
    "club_labels": {
     "vasco": "Vasco"
    }
+  },
+  {
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T15:42:32.014405Z"
   },
   {
    "id": "a6d24a28f019ed14",
