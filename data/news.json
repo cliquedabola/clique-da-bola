@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-29T23:52:15.968271Z",
+ "generated_at": "2026-12-29T23:57:23.565757Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:57:23.748292Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
+  },
+  {
+   "id": "4abb63464c980e83",
+   "title": "Diógenes, do Santos, postou fotos em lancha e usando colete horas antes de acidente em Búzios",
+   "summary": "Acidente entre duas lanchas deixa dois mortos e goleiro desaparecido em Búzios, no RJ Desaparecido após um acidente de lancha em Armação de Búzios, no Rio de Janeiro, na tarde desta terça-feira (29), o goleiro Diógenes, do Santos, postou fotos da embarcação…",
+   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/diogenes-do-santos-postou-fotos-em-lancha-e-usando-colete-horas-antes-de-acidente-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:51:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "6c15e75443c9c37c",
    "title": "Homem que estava com Diógenes explica acidente; goleiro está desaparecido",
@@ -1385,7 +1422,7 @@
   {
    "id": "cdb089909ab55cd8",
    "title": "Com Ponte em crise, presidente diz que renuncia se oposição tiver proposta \"factível''",
-   "summary": "Em meio a mais um episódio da crise sem fim da Ponte Preta, desta vez com nova paralisação do elenco por falta de pagamentos, o presidente do clube, Luiz Torrano, concedeu entrevista à Rádio CBN de Campinas nesta terça-feira (ouça à íntegra no vídeo acima). +…",
+   "summary": "Entrevista de Luiz Antônio Alves Torrano, presidente da Ponte Preta, à Rádio CBN Em meio a mais um episódio da crise sem fim da Ponte Preta, desta vez com nova paralisação do elenco por falta de pagamentos, o presidente do clube, Luiz Torrano, concedeu…",
    "image": "https://s2-ge.glbimg.com/8r4eURMxzNcEa5_MC31sGbK7XB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/w/SPfaI4SuWmblY0fBu6ag/torrano1.jpg",
    "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/29/com-ponte-em-crise-presidente-diz-que-renuncia-se-oposicao-tiver-proposta-factivel.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2728,136 +2765,101 @@
    }
   },
   {
-   "id": "f09a8f042b0711f8",
-   "title": "Flamengo x Americano: vendas de ingressos começam nos pontos físicos",
-   "summary": "Flamengo vai enfrentar o Americano-RJ no Estádio Kleber Andrade em 2027 Os torcedores já podem comprar presencialmente os ingressos para Flamengo x Americano, no Estádio Kleber Andrade, em Cariacica. As vendas nos pontos físicos começaram nesta terça-feira…",
-   "image": "https://s2-ge.glbimg.com/8FCo88VnPT-xFJlhe02I6GF_FbI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/t/M/JyJx9yQKKyALerVkTmVQ/mg-0013.jpg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/flamengo-x-americano-vendas-de-ingressos-comecam-nos-pontos-fisicos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:03:03Z",
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:02:14Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "flamengo"
+    "santos"
    ],
    "club_labels": {
-    "flamengo": "Flamengo"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
-   "id": "a48564a989ede40f",
-   "title": "Novo diretor do Atlético-MG promete \"muitos ajustes\" no elenco; veja entrevista",
-   "summary": "Novo diretor do Atlético-MG cita janela como prioridade: \"Muitos ajustes\" Contratado para o lugar de Paulo Bracks, Cadu Santoro teve o primeiro mergulho no futebol do Atlético-MG nessa segunda-feira. Em entrevista à TV do clube, ele destacou que a janela será…",
-   "image": "https://s2-ge.glbimg.com/A81BJqmmeyXs0av2e034GCu7J6c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/q/G0RKReQKqrKqgJrOf15w/55732718739-7f700647ba-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/novo-diretor-do-atletico-mg-promete-muitos-ajustes-no-futebol-veja-entrevista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:01:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "31d48d006f27a4da",
-   "title": "De férias no Uruguai, Arrascaeta acelera preparação física antes de retorno ao Flamengo",
-   "summary": "De férias no Uruguai, Arrascaeta antecipa preparação física antes de retorno ao Flamengo O elenco do Flamengo só se reapresenta no dia 4 de janeiro, mas a preparação para a próxima temporada já começou para Arrascaeta. De férias no Uruguai, o meia realizou…",
-   "image": "https://s2-ge.glbimg.com/sscteIaiWx0_b4kjlnEBq_hRaLY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/a/fIB760RCA3oqxC0FOwKQ/1.png",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/de-ferias-no-uruguai-arrascaeta-acelera-preparacao-fisica-antes-de-retorno-ao-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:55:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "6402870cabe3c81c",
-   "title": "Atlético-PI contrata lateral Katielle, ex-Santos e Grêmio, e anuncia mais três renovações",
-   "summary": "Atlético-PI anuncia as renovações das goleiras Grazy e Isabel para 2027 O Atlético-PI acertou a contratação da lateral-esquerda Katielle, de 29 anos, para a temporada de 2027. A jogadora, que acumula passagens por Santos, Grêmio e Atlético-MG, chega ao…",
-   "image": "https://s2-ge.glbimg.com/Anmm3Q2k7mqMpHt_hhe9YVvbcE0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/U/O1qtBCQZ6x12vC3U5AQQ/colagem-1798559309782.jpg",
-   "link": "https://ge.globo.com/pi/futebol/futebol-feminino/noticia/2026/12/29/atletico-pi-contrata-lateral-katielle-ex-santos-e-gremio-e-anuncia-mais-tres-renovacoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:53:38Z",
-   "module": "futebol-feminino",
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
+   "module": "mercado",
    "categories": [
-    "futebol-feminino"
+    "mercado"
    ],
    "clubs": [
-    "santos",
-    "gremio",
-    "atletico-mg",
-    "atletico-pi"
+    "palmeiras",
+    "corinthians"
    ],
    "club_labels": {
-    "santos": "Santos",
-    "gremio": "Grêmio",
-    "atletico-mg": "Atlético-MG",
-    "atletico-pi": "Atlético-PI"
-   }
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
-   "id": "57701a59e427762a",
-   "title": "Seleções da Europa anuncia amistoso contra o Brasil em março de 2027",
-   "summary": "Polônia e Suécia serão adversárias do time de Carlo Ancelotti na próxima Data Fifa",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1f5-1f1f1.png",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-da-europa-anuncia-amistoso-contra-o-brasil-em-marco-de-2027/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T15:48:54Z",
-   "module": "selecao",
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
    "categories": [
-    "selecao"
+    "libertadores"
    ],
    "clubs": [],
-   "club_labels": {}
+   "club_labels": {},
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
-   "id": "deb2f16723c4c64f",
-   "title": "Vasco obtém Certidão Negativa de Débitos junto à Receita Federal",
-   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos (CND) junto à Receita Federal. O documento comprova que o clube está em dia com seus tributos…",
-   "image": "https://s2-ge.glbimg.com/ZCeKYE5MjvfvgbG4ig76txk0K_Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/K/GIck0lSkGzHbh23lXO9g/pedrinho.png",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/vasco-obtem-certidao-negativa-de-debitos-junto-a-receita-federal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:47:12Z",
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vasco"
+    "corinthians"
    ],
    "club_labels": {
-    "vasco": "Vasco"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
-   "id": "6a64a62913242737",
-   "title": "Inter notifica jogadores que ainda não se apresentaram: \"Serão descontados\"",
-   "summary": "Vice-presidente do Inter confirma saída de preparador físico O Inter notificou Maripán, Bernabei, Carbonero e Vitinho pelas ausências nos primeiros dias de pré-temporada. O quarteto ainda não se reapresentou no Centro de Treinamentos Parque Gigante e terão as…",
-   "image": "https://s2-ge.glbimg.com/bGwm99TgzJUXZsujUmP3mUZH1Ss=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/T/DOkoHxQ460n7JNoooF7Q/55524730305-21f8834a53-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/29/inter-notifica-jogadores-que-ainda-nao-se-apresentaram-serao-descontados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T15:46:04Z",
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "internacional"
+    "corinthians"
    ],
    "club_labels": {
-    "internacional": "Internacional"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
    "id": "d445ca48cd64218d",
