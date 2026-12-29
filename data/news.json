@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T13:17:15.148341Z",
+ "generated_at": "2026-12-29T13:22:17.818083Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5727088568b1b885",
+   "title": "Mercado da Bola 2027",
+   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
+   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
+   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:13:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "02f211b8959c963a",
    "title": "Retrospectiva Amazonas 2026: crise financeira, saídas e luta para permanecer na Série C marcam o ano da Onça",
@@ -25,27 +45,6 @@
     "amazonas": "Amazonas",
     "altos": "Altos"
    }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:10:39Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-29T13:17:15.148341Z"
   },
   {
    "id": "cb1f14cab5484021",
@@ -89,7 +88,7 @@
   },
   {
    "id": "d8147a17fab97e99",
-   "title": "Juventude anuncia a contratação de Vítor Bueno; confira detalhes",
+   "title": "Juventude anuncia a contratação de Vitor Bueno; confira detalhes",
    "summary": "Juventude encaminha contratação de lateral do Vitória O Juventude anunciou na manhã desta terça-feira a contratação de Vitor Bueno. O meia, que disputou o Brasileirão pelo Remo, assinou com o clube gaúcho até o fim de 2027. Aos 49 min do 2º tempo - gol de…",
    "image": "https://s2-ge.glbimg.com/ZnR0S0JooF0Hy1c8NZDsbJxEq84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/9/JeCbYgSxKTaZETfffLcA/qnku4ytc8qvxiauwlixtliqmbtxq4ivz2ud524zc.jpg",
    "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/29/juventude-anuncia-a-contratacao-de-vitor-bueno-confira-detalhes.ghtml",
