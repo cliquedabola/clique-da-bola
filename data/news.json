@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T12:17:16.389210Z",
+ "generated_at": "2026-12-29T12:22:16.380778Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "001a29471cb550f0",
+   "title": "Ex-Flamengo e Corinthians, técnico Vítor Pereira é alvo de clube inglês",
+   "summary": "Vítor Pereira está sem clube desde julho, quando deixou o Nottingham Forest. No Brasil, treinador passou por Flamengo e Corinthians",
+   "image": "https://images.metroimg.com/2024/09/27141731/Vitor-Pereira-Corinthians.jpg",
+   "link": "https://www.metropoles.com/esportes/ex-flamengo-e-corinthians-tecnico-vitor-pereira-e-alvo-de-clube-ingles",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T12:18:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "fa41dea371d0f735",
    "title": "Lembra dele? Ex-Cruzeiro, São Paulo e Flu, Hudson é o novo diretor de futebol do Athletic",
@@ -2920,26 +2940,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "09859ff534dcdebf",
-   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
   },
   {
    "id": "a6d24a28f019ed14",
