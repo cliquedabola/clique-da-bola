@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:47:14.554282Z",
+ "generated_at": "2026-12-29T14:52:33.112601Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:37:23.089415Z",
+   "published_at": "2026-12-29T15:02:14Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -23,28 +23,6 @@
    }
   },
   {
-   "id": "58359e1663e3f954",
-   "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:37:23.088875Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "171e48bda230eae6",
    "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
    "summary": "",
@@ -52,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:37:23.088361Z",
+   "published_at": "2026-12-29T14:59:49Z",
    "module": "mercado",
    "categories": [
     "mercado"
@@ -67,6 +45,28 @@
    }
   },
   {
+   "id": "58359e1663e3f954",
+   "title": "Interesse de Corinthians e Flamengo? A resposta de Edu Gaspar à ESPN sobre possível procura de gigantes do Brasil",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   }
+  },
+  {
    "id": "fb0b99d7edb4d337",
    "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
    "summary": "",
@@ -74,7 +74,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-29T14:37:23.087765Z",
+   "published_at": "2026-12-29T14:54:36Z",
    "module": "libertadores",
    "categories": [
     "libertadores"
@@ -83,8 +83,67 @@
    "club_labels": {}
   },
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:52:33.352662Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:52:33.352004Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-29T14:52:33.112601Z"
+  },
+  {
+   "id": "911f4a2f59692b75",
+   "title": "Sem pagamento, sem treino: jogadores da Ponte Preta nem aparecem no CT",
+   "summary": "Elenco da Ponte mantém paralisação em protesto pela falta de pagamento Pelo segundo dia consecutivo, o elenco da Ponte Preta não treinou em protesto à falta de pagamento. Desta vez, os jogadores sequer apareceram no CT do Jardim Eulina na manhã desta…",
+   "image": "https://s2-ge.glbimg.com/Y46Q-mZZP4iXPy3zV4E-dSJbuvo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/V/N9oXBPTvS0B8lUid006w/whatsapp-image-2026-12-29-at-08.56.53.jpeg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/29/sem-pagamento-sem-treino-jogadores-da-ponte-preta-nem-aparecem-no-ct.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:47:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
+  {
    "id": "3052c163913319e8",
-   "title": "Viña retorna ao Flamengo, mas passará por reavaliação com Joaquín Papa para definir futuro",
+   "title": "Viña retorna ao Flamengo e passará por avaliação com Joaquín Papa para definir futuro",
    "summary": "Viña não chega a acordo com o Cruzeiro e deve voltar ao Flamengo O Cruzeiro oficializou, nesta terça-feira, que Matías Viña não seguirá no clube e retornará ao Flamengo. Mas isso não significa que o lateral-esquerdo defenderá a equipe rubro-negra na próxima…",
    "image": "https://s2-ge.glbimg.com/mleADANu0xw16noXHtjGyfQWAC8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/vina-retorna-ao-flamengo-mas-passara-por-reavaliacao-com-joaquin-papa-para-definir-futuro.ghtml",
@@ -1270,6 +1329,26 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "09859ff534dcdebf",
+   "title": "Leonardo Jardim encaminha acerto com seleção",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T04:03:53Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "dc6ea4e794581538",
@@ -2546,50 +2625,6 @@
    }
   },
   {
-   "id": "71a5dd344acf0bd1",
-   "title": "Juventude anuncia contratação do volante Edenilson",
-   "summary": "Atlético negocia empréstimo de Júnior Santos ao Juventude O Juventude anunciou nesta segunda-feira a contratação do volante Edenilson. O jogador de 37 anos estava livre no mercado ao encerrar o vínculo com o Botafogo e assinou com a equipe alviverde até o fim…",
-   "image": "https://s2-ge.glbimg.com/0etKfU2Cf-mzugu8QFpn609XSVY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/m/2pyAp8Qims0y3VcN2NuQ/edenilson.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/28/juventude-anuncia-contratacao-do-volante-edenilson.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:45:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "botafogo",
-    "juventude"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "botafogo": "Botafogo",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "b859ee6ff31bf3df",
-   "title": "Fortaleza não descarta venda de mando de campo na Série A de 2027; entenda",
-   "summary": "Fortaleza não descarta venda de mando de campo na Série A 2027, Bruno Acioli explica O questionamento o va o v o o De olho em dificuldades que terá com a Arena Castelão por conta da Copa do Mundo feminina e de shows programados para 2027, o Fortaleza não…",
-   "image": "https://s2-ge.glbimg.com/OVgNClan7U_VodumDuhtJB0-Pfg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/9/utX9ERSOABGv8gJMglMg/whatsapp-image-2026-03-01-at-14.54.58.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/28/fortaleza-nao-descarta-venda-de-mando-de-campo-na-serie-a-de-2027-entenda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T19:39:59Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
    "id": "be90c549b7d6dc1d",
    "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
    "summary": "",
@@ -2852,42 +2887,6 @@
    "club_labels": {}
   },
   {
-   "id": "09859ff534dcdebf",
-   "title": "Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0730%2Fr1695424_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17682515/leonardo-jardim-encaminha-acerto-com-selecao-que-disputou-a-copa-de-2026-apos-deixar-o-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "2d689df458a386e6",
    "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
    "summary": "",
@@ -2901,8 +2900,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T14:37:22.890022Z"
+   "club_labels": {}
   },
   {
    "id": "569fbd25a1899cf8",
@@ -2922,8 +2920,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T14:37:22.890022Z"
+   }
   },
   {
    "id": "a6d24a28f019ed14",
