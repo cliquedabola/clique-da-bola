@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:37:25.383619Z",
+ "generated_at": "2026-12-29T16:42:14.734453Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -81,6 +81,24 @@
    "clubs": [],
    "club_labels": {},
    "og_tried_at": "2026-12-29T16:37:25.383619Z"
+  },
+  {
+   "id": "5b91197064e837d4",
+   "title": "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: \"Tenho aprendido muito\"",
+   "summary": "\"Freitas tem muita chance de ser xodó da torcida do Flamengo\", diz Leno Joaquín Freitas precisou de pouco minutos para cair nas graças da torcida do Flamengo. Dá até para chamá-lo de xodó. Mas, os títulos conquistados em 2026 não foram suficientes. o. Em…",
+   "image": "https://s2-ge.glbimg.com/ihvDCNjx3z0rwLl3oI5lHAC7b7c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/7/4MapztSdO4vs0JK2496w/whatsapp-image-2026-09-13-at-20.14.32.jpeg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/freitas-revela-que-tenta-imitar-pedro-nos-treinos-do-flamengo-tenho-aprendido-muito.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:36:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "5be31ba57c978f0c",
@@ -2866,24 +2884,6 @@
    "club_labels": {
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "1855ef2969130e5a",
-   "title": "Corinthians reformula comissão técnica e quadro de funcionários; veja mudanças",
-   "summary": "Armando Mendonça (presidente em exercício), Ricardinho (executivo de futebol) e Julio Cesar (gerente de futebol) conversaram com staff no CT Joaquim Grava",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/andre-corinthians-e1796834358326.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-reformula-comissao-tecnica-e-quadro-de-funcionarios-veja-mudancas/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T21:18:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
