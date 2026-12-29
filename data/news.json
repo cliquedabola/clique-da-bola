@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T12:57:13.337325Z",
+ "generated_at": "2026-12-29T13:02:14.809799Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e594797e587b9087",
+   "title": "Serra Branca contrata o lateral-direito Felipinho, revelado pelo Atlético-PB, para a temporada 2027",
+   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 Nessa segunda-feira (28), o Serra Branca anunciou a contratação do lateral-direito Felipinho. Revelado nas categorias de base do Atlético-PB, o defensor chega para reforçar o elenco comandado por Tiago…",
+   "image": "https://s2-ge.glbimg.com/4qMunLtWCeWCg9YNffJa2gz-DIA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/Z/AMzYCfQCa7M8sz5gPgtg/saveclip.app-901617975-18574468462073676-1751652368268231171-n.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/29/serra-branca-contrata-o-lateral-direito-felipinho-revelado-pelo-atletico-pb-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T12:56:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "serra-branca"
+   ],
+   "club_labels": {
+    "serra-branca": "Serra Branca"
+   }
+  },
   {
    "id": "4461ea4ef4a4ddc3",
    "title": "Com gol de Leandro Cearense, Planalto vence o Sem Terra por 2 a 0 e é bicampeão do Santareno Master +40",
@@ -2907,24 +2927,6 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "a64549a724160667",
-   "title": "Massaro exalta jovens da base do Sergipe após empate em amistoso de pré-temporada",
-   "summary": "O Sergipe entrou em campo no último domingo (28) para enfrentar a seleção do município de Barra dos Coqueiros em amistoso de pré-temporada. O jogo terminou empatado em 1 a 1, com o técnico Paulo Massaro utilizando atletas que não vinham atuando em outros…",
-   "image": "https://s2-ge.glbimg.com/B5iN026NJalpciCiJRonGbLGo7I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/J/AnvA21QA6tNodMoBLHbg/massaro-1-1-.jpg",
-   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/28/massaro-exalta-jovens-da-base-do-sergipe-apos-empate-em-amistoso-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T17:40:34Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sergipe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe"
    }
   },
   {
