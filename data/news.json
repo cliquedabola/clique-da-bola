@@ -1,9 +1,100 @@
 {
- "generated_at": "2026-12-29T22:37:20.428238Z",
+ "generated_at": "2026-12-29T22:42:17.918249Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7a104c85594fc37d",
+   "title": "Do Botafogo ao interior do Amazonas: Zé Carlos inicia nova fase como técnico no Itacoatiara",
+   "summary": "Zé Carlos inicia nova fase como técnico no Itacoatiara Sair dos grandes centros do futebol brasileiro para assumir um projeto no interior do Amazonas representa um novo desafio na carreira de Zé Carlos. Ex-jogador com trajetória vitoriosa, principalmente pela…",
+   "image": "https://s2-ge.glbimg.com/c0MDZia6y0vSiVOjsKzzAMbRYao=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/z/k0Aqg8TNuWqLrXwfiwAw/colagem-1798581517773.jpg",
+   "link": "https://ge.globo.com/am/futebol/times/itacoatiara/noticia/2026/12/29/do-botafogo-ao-interior-do-amazonas-ze-carlos-inicia-nova-fase-como-tecnico-no-itacoatiara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:40:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "itacoatiara"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "itacoatiara": "Itacoatiara"
+   }
+  },
+  {
+   "id": "a8f3cd86e83a488e",
+   "title": "Botafogo acerta a contratação de Túlio Eduardo, atacante da Chapecoense",
+   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, conta gostos e trajetória no futebol Matéria em atualização O Botafogo fechou, na noite desta terça-feira, a contratação do atacante Túlio Eduardo, da Chapecoense. O clube carioca desembolsou a multa rescisória de R$ 8…",
+   "image": "https://s2-ge.glbimg.com/q2gi2zIXrnaentbxeDZNWKjfjIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/L/u2FTNzTAaVGKqNujDXoA/55452758955-21cab031fc-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/botafogo-acerta-a-contratacao-de-tulio-eduardo-atacante-da-chapecoense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:38:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "chapecoense": "Chapecoense"
+   }
+  },
+  {
+   "id": "86717b4bf53e37fe",
+   "title": "América-MG acerta com o goleiro Yuri Sena, do Vitória, para disputa da Série C 2027",
+   "summary": "Central do Mercado: Inter tenta reformular time para competir a Série B em 2027 O América-MG acertou a chegada do goleiro Yuri Sena, de 25 anos, para a disputa da Série C na próxima temporada. O atleta tem contrato com o Vitória até o dia 31 de dezembro, mas…",
+   "image": "https://s2-ge.glbimg.com/Ryxd5aIipL5QcIq0Vhr5qO3weVo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/c/76Yh3mSY2CrtzfOBSnKQ/55476818261-8a74802e3d-3k.jpg",
+   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/29/america-mg-acerta-com-o-goleiro-yuri-sena-do-vitoria-para-disputa-da-serie-c-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:37:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "internacional",
+    "vitoria",
+    "america-mg",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "vitoria": "Vitória",
+    "america-mg": "América-MG",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "0defc2efd5e7e93b",
+   "title": "Goiás encerra negociação com Vasco para venda de Lucas Rodrigues",
+   "summary": "Lucas Rodrigues, do Goiás, fez belo gol pela seleção sub-20 contra a Dinamarca O Goiás informou no início da noite desta terça-feira que encerrou as negociações com o Vasco para venda do volante Lucas Rodrigues, de 19 anos. Os clubes haviam acertado a…",
+   "image": "https://s2-ge.glbimg.com/C1XUB8olgNguUCLmlvA7CvQCpps=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/P/GHyOSzQ7WWfjGlfFICRw/agif26021418055782.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/goias-encerra-negociacao-com-vasco-para-venda-de-lucas-rodrigues.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T22:37:20Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "561577fc61005952",
    "title": "CRB divulga a lista de 23 jogadores para a disputa da Copa São Paulo",
@@ -2778,80 +2869,6 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba",
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "fb0b99d7edb4d337",
-   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:54:36Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "911f4a2f59692b75",
-   "title": "Sem pagamento, sem treino: jogadores da Ponte Preta nem aparecem no CT",
-   "summary": "Elenco da Ponte fica mais um dia sem treinar por falta de pagamento Pelo segundo dia consecutivo, o elenco da Ponte Preta não treinou em protesto à falta de pagamento. Desta vez, os jogadores sequer apareceram no CT do Jardim Eulina na manhã desta terça-feira…",
-   "image": "https://s2-ge.glbimg.com/Y46Q-mZZP4iXPy3zV4E-dSJbuvo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/V/N9oXBPTvS0B8lUid006w/whatsapp-image-2026-12-29-at-08.56.53.jpeg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/29/sem-pagamento-sem-treino-jogadores-da-ponte-preta-nem-aparecem-no-ct.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:47:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ponte-preta"
-   ],
-   "club_labels": {
-    "ponte-preta": "Ponte Preta"
-   }
-  },
-  {
-   "id": "3052c163913319e8",
-   "title": "Viña retorna ao Flamengo, mas tem permanência incerta e será reavaliado por Joaquín Papa",
-   "summary": "Viña não chega a acordo com o Cruzeiro e deve voltar ao Flamengo O Cruzeiro oficializou, nesta terça-feira, que Matías Viña não seguirá no clube e retornará ao Flamengo. Mas isso não significa que o lateral-esquerdo defenderá a equipe rubro-negra na próxima…",
-   "image": "https://s2-ge.glbimg.com/mleADANu0xw16noXHtjGyfQWAC8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/f/o9RBvDRPiet72j5m5s8w/agif26110522132982.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/vina-retorna-ao-flamengo-mas-passara-por-reavaliacao-com-joaquin-papa-para-definir-futuro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:36:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "5edb233134f1fdbb",
-   "title": "Vasco x Americano: jogo em Cariacica tem 8 mil ingressos vendidos no primeiro dia",
-   "summary": "Estádio Kleber Andrade, em Cariacica A torcida do Vasco mostrou sua força mais uma vez no Espírito Santo. O confronto com o Americano, marcado para o dia 31 de janeiro, no Estádio Kleber Andrade, em Cariacica, teve 8 mil ingressos vendidos logo no primeiro…",
-   "image": "https://s2-ge.glbimg.com/0-nWWJLjrOducV3_0-UlYdgt7-M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/7/3/QwXKVWQY2AvJFOtoWLZw/whatsapp-image-2024-03-01-at-17.47.38.jpeg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/vasco-x-americano-jogo-em-cariacica-tem-8-mil-ingressos-vendidos-no-primeiro-dia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T14:31:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
     "espirito-santo": "Espirito Santo"
    }
   },
