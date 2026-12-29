@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T17:02:16.678262Z",
+ "generated_at": "2026-12-29T17:07:15.519559Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "413a91614a8b3e62",
+   "title": "São Paulo define três novos membros para Conselho de Administração; veja lista",
+   "summary": "Adson muito próximo de reforçar o São Paulo! Central do mercado detalha a negociação A nova diretoria do São Paulo anunciou nesta terça-feira três novos membros do Conselho de Administração do clube. + Siga o canal ge São Paulo no WhatsApp Alfredo Egydio…",
+   "image": "https://s2-ge.glbimg.com/O5n2o1ux7RSTHM5rHtS8_RMeZ3o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/S/9gku60R328U0OUv7kCQg/agif26100218042213.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/sao-paulo-define-tres-novos-membros-para-conselho-de-administracao-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:03:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "central"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "central": "Central"
+   }
+  },
   {
    "id": "0f93ce0652005a3c",
    "title": "Com Benedetti, Botafogo se antecipa a possível saída de Alex Telles em 2027",
@@ -2850,28 +2870,6 @@
    ],
    "club_labels": {
     "ponte-preta": "Ponte Preta"
-   }
-  },
-  {
-   "id": "16af1343000f1bb7",
-   "title": "Com Bertinato e mais quatro, Palmeiras inicia a pré-temporada na Academia de Futebol",
-   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras iniciou a preparação para a temporada de 2027 na tarde desta segunda-feira, com a reapresentação de cinco jogadores na Academia de Futebol. O goleiro Bruno…",
-   "image": "https://s2-ge.glbimg.com/yMq3YqVeOThs9IjqNOoXBINHs88=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/E/TTTBxhR6ATPpBckuTd8w/ftm-0351.jpg-1536x864.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/28/com-bertinato-e-mais-quatro-palmeiras-inicia-a-pre-temporada-na-academia-de-futebol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:05:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino",
-    "central": "Central"
    }
   },
   {
