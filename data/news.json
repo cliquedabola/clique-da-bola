@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T20:32:15.114197Z",
+ "generated_at": "2026-12-29T20:37:14.618895Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "74df1f2d4d9ddfa8",
+   "title": "Rio Branco-ES revela lista de jogadores relacionados para Copinha",
+   "summary": "Rio Branco-ES 6 x 0 Pinheiros | Gols | Quartas de Final | Campeonato Capixaba Sub-20 2026 O Rio Branco-ES revelou, nesta terça-feira, a lista oficial do elenco que vai disputar a Copa SP de Futebol Júnior 2027. Ao todo foram relacionados 20 jogadores pelo…",
+   "image": "https://s2-ge.glbimg.com/Rl-4J7fPupftAX-lj7zh425OfUE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/8/y5YrhATayWFEaz5idvRQ/luan-1-.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/29/rio-branco-es-revela-lista-de-jogadores-relacionados-para-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:30:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
   {
    "id": "1d04b2b6f61d4031",
    "title": "Conheça Carlos Ricelli, técnico que vai comandar o CSA na Copa SP",
@@ -2835,33 +2855,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro",
     "tombense": "Tombense"
-   }
-  },
-  {
-   "id": "121f5e664984269d",
-   "title": "Retrospectiva 2026: 3ª final seguida no Estadual e frustração na Série D marcam ano do Sousa",
-   "summary": "Botafogo-PB 0 x 0 Sousa | Campeonato Paraibano 2026 | 2° jogo da final A temporada 2026 foi marcada por altos e baixos no Sousa. O Dinossauro, mais uma vez, chegou à decisão do Campeonato Paraibano, mas perdeu a hegemonia estadual para o Botafogo-PB. Nas…",
-   "image": "https://s2-ge.glbimg.com/l2RaP1ftjsq8xhJBDOct6rdm6ME=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/g/r0SHy6T06mHBHJ16yaxw/sousa-campeao-recopa-paraibana-2026.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/29/retrospectiva-2026-3a-final-seguida-no-estadual-e-frustracao-na-serie-d-marcam-ano-do-sousa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:04:26Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "sousa",
-    "altos"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "sousa": "Sousa",
-    "altos": "Altos"
    }
   },
   {
