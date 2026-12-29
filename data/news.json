@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T16:07:14.251783Z",
+ "generated_at": "2026-12-29T16:12:16.822104Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "10e0f237c7c2aa0b",
+   "title": "Vitor Bueno se despede do Remo para disputar a Série A",
+   "summary": "Show de Anitta cria impasse em estreia do Remo no Parazão O meio-campista Vitor Bueno usou as redes sociais para se despedir do Remo após o encerramento do contrato com o clube. A publicação foi feita na manhã desta terça-feira, dia 29. Remo altera cronograma…",
+   "image": "https://s2-ge.glbimg.com/c-BKvw-birrPnnRm5XKLsy_6TgI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/N/V1mocnRgmS7m1namaFsw/whatsapp-image-2026-08-25-at-17.55.49.jpeg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/vitor-bueno-se-despede-do-remo-para-disputar-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:04:15Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
   {
    "id": "f09a8f042b0711f8",
    "title": "Flamengo x Americano: vendas de ingressos começam nos pontos físicos",
@@ -311,8 +331,8 @@
   },
   {
    "id": "deb2f16723c4c64f",
-   "title": "Vasco obtém certidão negativa de débitos junto à Receita Federal",
-   "summary": "O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos junto à Receita Federal. O documento comprova que o clube está em dia com seus tributos federais e não tem pendências financeiras com a União. A conquista da CND, além de aumentar a…",
+   "title": "Vasco obtém Certidão Negativa de Débitos junto à Receita Federal",
+   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" O Vasco informou nesta terça-feira que obteve a Certidão Negativa de Débitos (CND) junto à Receita Federal. O documento comprova que o clube está em dia com seus tributos…",
    "image": "https://s2-ge.glbimg.com/ZCeKYE5MjvfvgbG4ig76txk0K_Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/K/GIck0lSkGzHbh23lXO9g/pedrinho.png",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/vasco-obtem-certidao-negativa-de-debitos-junto-a-receita-federal.ghtml",
    "source": "GE (Globo Esporte)",
@@ -401,7 +421,7 @@
   {
    "id": "c8c282460ff560ae",
    "title": "Rescisão de Vinícius com o Náutico é publicada no BID, e atacante fica livre no mercado",
-   "summary": "Técnico Bruno PIvetti comenta saída de Vinícius do Náutico A rescisão de contrato do atacante Vinícius com o Náutico foi publicada no Boletim Informativo Diário (BID) da CBF nesta terça-feira. Com isso, o jogador de 35 anos está oficialmente livre no mercado…",
+   "summary": "Técnico Bruno PIvetti comenta saída de Vinícius do Náutico A rescisão de contrato do atacante Vinícius com o Náutico foi publicada no Boletim Informativo Diário (BID) da CBF nesta terça-feira. Com isso, o jogador de 33 anos está oficialmente livre no mercado…",
    "image": "https://s2-ge.glbimg.com/GJgfcb-HNWKY5zXoRuzmUth4re0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/N/BWBvNQTDupep7q1MQ2nQ/captura-de-tela-2026-12-29-123412.png",
    "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/29/rescisao-de-vinicius-com-o-nautico-e-publicada-no-bid-e-atacante-fica-livre-no-mercado.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2868,24 +2888,6 @@
    ],
    "club_labels": {
     "america-mg": "América-MG"
-   }
-  },
-  {
-   "id": "ed7e7b42729e2121",
-   "title": "Atlético-MG atualiza situações de Dudu e Scarpa após reapresentação",
-   "summary": "Os dois jogadores não se apresentaram junto dos demais atletas nesta segunda-feira (28/12), na Cidade do Galo",
-   "image": "https://images.metroimg.com/2025/09/15163944/atletico-scarpa.jpg",
-   "link": "https://www.metropoles.com/esportes/atletico-mg-atualiza-situacoes-de-dudu-e-scarpa-apos-reapresentacao",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T20:45:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
