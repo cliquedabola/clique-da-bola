@@ -1,9 +1,81 @@
 {
- "generated_at": "2026-12-29T16:42:14.734453Z",
+ "generated_at": "2026-12-29T16:47:15.763180Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "300daada0f25e4ea",
+   "title": "Ricardinho reflete sobre corte da seleção em 2007 e afirma não guardar ressentimento de Bernardinho",
+   "summary": "Na gramática, o diminutivo é usado para indicar tamanho reduzido ou baixa intensidade através, por exemplo, de terminações como \"inho\". Isso é a teoria, mas dificilmente algum torcedor brasileiro encaixa tal definição na dupla Bernardinho e Ricardinho. Dois…",
+   "image": "https://s2-ge.glbimg.com/cVTkipRuFri2ZBHL7Dk7ob1YD3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/U/nXmgCmQHANS94X4uL4Bg/captura-de-tela-2026-11-25-193004.png",
+   "link": "https://ge.globo.com/volei/noticia/2026/12/29/ricardinho-reflete-sobre-corte-da-selecao-em-2007-e-afirma-nao-guardar-ressentimento-de-bernardinho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:44:33Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "7e16120f39d59411",
+   "title": "Campeonato Potiguar 2027 é lançado com parceria entre FNF e Arena das Dunas",
+   "summary": "Presidente da Arena das Dunas destaca parceria com o Campeonato Potiguar 2027 O Campeonato Potiguar de 2027 foi lançado oficialmente na manhã desta terça-feira, em evento realizado no auditório da Arena das Dunas, em Natal. Na oportunidade, foi oficializada a…",
+   "image": "https://s2-ge.glbimg.com/9jp1e7fZnGUXIf_37YxaMROlrb8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/c/4TPiYTSROeeFAR5gEg0Q/arena-4.jpeg",
+   "link": "https://ge.globo.com/rn/futebol/campeonato-potiguar/noticia/2026/12/29/campeonato-potiguar-2027-e-lancado-com-parceria-entre-fnf-e-arena-das-dunas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:43:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "49276684f0d82ae9",
+   "title": "Fim de uma era! Ceará se despede de goleiro e ídolo Richard após nove anos",
+   "summary": "Fim de ciclo! Ceará se despede de goleiro Richard O Ceará se despediu do goleiro e ídolo Richard na tarde desta terça (29), por meio das redes sociais. O jogador está de saída para o Vitória após o fim do contrato com o arqueiro, previsto para o fim de…",
+   "image": "https://s2-ge.glbimg.com/XitkJhLGsmF9LYlkzBoHB8dY8Wg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/o/8/kIPf5ZRfiLusgnwkCFWQ/whatsapp-image-2024-04-06-at-19.34.04.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/fim-de-uma-era-ceara-se-despede-de-goleiro-e-idolo-richard-apos-nove-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:43:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "ceara"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "17ca340513d6b769",
+   "title": "Artur se despede do São Paulo: \"Muito orgulho de ter feito parte dessa caminhada\"",
+   "summary": "Renata Mendonça sobre o São Paulo: \"Montou elencos ruins gastando muito nos últimos anos\" O atacante Artur se despediu do São Paulo nesta terça-feira. Em seu perfil no Instagram, o jogador, que voltará ao Botafogo, agradeceu ao clube pela temporada e disse…",
+   "image": "https://s2-ge.glbimg.com/bwolcq9A0w85c5ZPUd4Fyo57x4o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/S/nVADHdQNeZfKT9uuj0sQ/rib4539.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/de-saida-artur-se-despede-do-sao-paulo-muito-orgulho-de-ter-feito-parte-dessa-caminhada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:40:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "botafogo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "794e26ac940d7fb7",
    "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
@@ -2802,88 +2874,6 @@
    "club_labels": {
     "sampaio-correa": "Sampaio Corrêa",
     "anapolis": "Anápolis"
-   }
-  },
-  {
-   "id": "376588e8614c1ed8",
-   "title": "CSA divulga elenco com 20 jogadores para a disputa da Copa São Paulo",
-   "summary": "O CSA divulgou nesta segunda-feira a relação de jogadores que vão disputar a Copa São Paulo de Futebol Júnior de 2027. Ao todo, 20 atletas foram relacionados pelo técnico Carlos Ricelli (ex-Zumbi e CRB sub-17) para a disputa da principal competição de base do…",
-   "image": "https://s2-ge.glbimg.com/rU5cKXnWlVC5MQoJNnA7JJSFwoM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/O/0VvDntSGGjcZPhvG6klA/whatsapp-image-2026-11-11-at-17.15.40.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/28/csa-divulga-elenco-com-20-jogadores-para-a-disputa-da-copa-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:03:08Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "crb",
-    "csa"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "crb": "CRB",
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "29cf65f8c6211309",
-   "title": "Fluminense assina contrato com novo patrocinador para o uniforme",
-   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense acertou, nos últimos dias, com um novo patrocinador. Será o Grupo Gazin, que volta a patrocinar o time carioca após quatro anos e estampará a parte superior das costas da camisa, além de…",
-   "image": "https://s2-ge.glbimg.com/v9HefjVU12EsRYcKnXAF20r4SEk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/Q/l6rydiSfayHYAiwvO1ug/whatsapp-image-2026-12-28-at-19.22.02.jpeg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/28/fluminense-assina-contrato-com-novo-patrocinador-para-o-uniforme.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:29:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "15c9ebf70eeb273d",
-   "title": "Inter confirma saída de preparador físico uma semana depois da contratação",
-   "summary": "Vice-presidente do Inter confirma saída de preparador físico Uma semana depois da contratação do preparador físico Fábio Mahseredjian, o Inter anunciou a saída do profissional. O fato foi confirmado nesta segunda-feira pelo vice-presidente de futebol da…",
-   "image": "https://s2-ge.glbimg.com/WkY9uszwRXzeuu-xic1pWKZ48cQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/b/x/N18ug2SgWlU42ptBqF9Q/orlando-city-x-flamengo-exploria-stadium-27-01-2024-marcelocortes-nws4993a-.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/28/inter-confirma-saida-de-preparador-fisico-uma-semana-depois-da-contratacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:25:30Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "6af60daf5ad50a88",
-   "title": "Gabigol no Santos: entenda os moldes de acordo com o Cruzeiro",
-   "summary": "Santos topa pagar 100% do salário de Gabigol em novo empréstimo Cruzeiro e Santos alinharam um novo acordo para a permanência de Gabigol na Vila Belmiro até, pelo menos, dezembro de 2027. É que o novo contrato a ser redigido terá cláusula de obrigatoriedade…",
-   "image": "https://s2-ge.glbimg.com/nVRofZHLzlxq4QJc5mp5ezEqbfM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/k/Lf4U5gRDOQNl9FMJTRGQ/2026-10-03t003135z-168149794-up1ema301gm10-rtrmadp-3-soccer-brazil-sao-san.jpg",
-   "link": "https://ge.globo.com/mg/futebol/noticia/2026/12/28/gabigol-no-santos-entenda-os-moldes-de-acordo-com-o-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T21:21:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
