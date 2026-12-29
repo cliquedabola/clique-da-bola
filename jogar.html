@@ -252,6 +252,17 @@ function loadPlayer(){
   if(player && (!player.id || !player.username)) player = null;
 }
 function savePlayer(p){ player = p; try { localStorage.setItem(STORE_KEY, JSON.stringify(p)); } catch(e){} }
+function seenKey(id){ return String(id||"").replace(/^(quiz|dna):/, ""); }
+function localSeen(mode){
+  try { return JSON.parse(localStorage.getItem("cliqueQuizSeen:" + player.id + ":" + mode) || "[]"); } catch(e){ return []; }
+}
+function markLocalSeen(mode, ids){
+  try {
+    var cur = localSeen(mode);
+    ids.forEach(function(id){ var k = seenKey(id); var i = cur.indexOf(k); if(i !== -1) cur.splice(i,1); cur.push(k); });
+    localStorage.setItem("cliqueQuizSeen:" + player.id + ":" + mode, JSON.stringify(cur.slice(-3000)));
+  } catch(e){}
+}
 function teamInfo(name){
   if(!bank) return null;
   for(var i=0;i<bank.teams.length;i++) if(bank.teams[i].name === name) return bank.teams[i];
@@ -347,9 +358,12 @@ function setMode(mode){
 
 function pickQuestions(mode, seen){
   var qs = bank.questions;
+  var seenOrder = {};
+  seen.forEach(function(id, i){ seenOrder[seenKey(id)] = i; });
   function unseenFirst(pool, idOf){
     var fresh = [], old = [];
-    shuffle(pool).forEach(function(q){ (seen.indexOf(idOf(q)) === -1 ? fresh : old).push(q); });
+    shuffle(pool).forEach(function(q){ (seenOrder[seenKey(idOf(q))] === undefined ? fresh : old).push(q); });
+    old.sort(function(a,b){ return seenOrder[seenKey(idOf(a))] - seenOrder[seenKey(idOf(b))]; });
     return fresh.concat(old);
   }
   if(mode === "dna"){
@@ -392,9 +406,11 @@ function startGame(){
   if(mode === "dna" && info && !info.dnaReady) mode = "quiz";
   var btn = $("startBtn"); btn.disabled = true; btn.textContent = "Preparando…";
   setError("homeError","");
-  api("/rpc/seen_questions", { method:"POST", body:{ p_player: player.id, p_mode: mode } }).then(function(seen){
+  api("/rpc/seen_questions", { method:"POST", body:{ p_player: player.id, p_mode: mode } }).catch(function(){ return []; }).then(function(seen){
     btn.disabled = false; setMode(gameMode);
-    var questions = pickQuestions(mode, Array.isArray(seen) ? seen : []);
+    var merged = localSeen(mode).concat(Array.isArray(seen) ? seen : []);
+    var questions = pickQuestions(mode, merged);
+    if(questions) markLocalSeen(mode, questions.map(function(q){ return mode === "dna" ? q.ids.dna : q.ids.quiz; }));
     if(!questions || questions.length !== 10){ setError("homeError","Não consegui montar a partida agora. Tente de novo."); return; }
     game = { mode:mode, questions:questions, idx:0, score:0, hits:0, streak:0, answered:false, startedAt:0, saved:false };
     show("gameCard");
