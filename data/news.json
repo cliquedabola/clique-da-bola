@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:07:24.560092Z",
+ "generated_at": "2026-12-29T13:12:33.511893Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,6 +22,28 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "d8147a17fab97e99",
+   "title": "Juventude anuncia a contratação de Vítor Bueno; confira detalhes",
+   "summary": "Juventude encaminha contratação de lateral do Vitória O Juventude anunciou na manhã desta terça-feira a contratação de Vitor Bueno. O meia, que disputou o Brasileirão pelo Remo, assinou com o clube gaúcho até o fim de 2027. Aos 49 min do 2º tempo - gol de…",
+   "image": "https://s2-ge.glbimg.com/ZnR0S0JooF0Hy1c8NZDsbJxEq84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/9/JeCbYgSxKTaZETfffLcA/qnku4ytc8qvxiauwlixtliqmbtxq4ivz2ud524zc.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/29/juventude-anuncia-a-contratacao-de-vitor-bueno-confira-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:04:48Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "juventude"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "juventude": "Juventude"
    }
   },
   {
@@ -2774,26 +2796,6 @@
    }
   },
   {
-   "id": "b9925fc94d682ff9",
-   "title": "Lagarto anuncia trio de novos reforços para a temporada 2027",
-   "summary": "O Lagarto segue sua montagem de elenco para a temporada 2027, e confirmou no último domingo (27) três novos reforços. Tratam-se dos zagueiros Henrique Medeiros e Fernando, e do meia Luiz Fernando. FSF detalha tabela das cinco primeiras rodadas do Sergipano…",
-   "image": "https://s2-ge.glbimg.com/300P2U9UFf3yS3aiIIRmQiONwIQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/V/i4G6AWQLK9fuFROXxYsA/henrique.jpg",
-   "link": "https://ge.globo.com/se/futebol/times/lagarto/noticia/2026/12/28/lagarto-anuncia-trio-de-novos-reforcos-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:03:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "lagarto"
-   ],
-   "club_labels": {
-    "lagarto": "Lagarto"
-   }
-  },
-  {
    "id": "9f8b5d420c4a36aa",
    "title": "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia",
    "summary": "",
@@ -2867,8 +2869,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-29T13:07:24.560092Z"
+   }
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -2884,8 +2885,7 @@
     "mercado"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T13:07:24.560092Z"
+   "club_labels": {}
   },
   {
    "id": "2d689df458a386e6",
@@ -2901,8 +2901,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-29T13:07:24.560092Z"
+   "club_labels": {}
   },
   {
    "id": "569fbd25a1899cf8",
@@ -2922,8 +2921,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T13:07:24.560092Z"
+   }
   },
   {
    "id": "a6d24a28f019ed14",
