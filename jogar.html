@@ -369,7 +369,7 @@ function pickQuestions(mode, seen){
   if(mode === "dna"){
     var info = teamInfo(player.team);
     var mine = qs.filter(function(q){ return q.teamKey === info.key; });
-    var quotas = { facil:4, media:4, dificil:2 }, out = [];
+    var quotas = { facil:2, media:4, dificil:4 }, out = [];
     ["facil","media","dificil"].forEach(function(d){
       var pool = unseenFirst(mine.filter(function(q){ return q.difficulty === d; }), function(q){ return q.ids.dna; });
       out = out.concat(pool.slice(0, quotas[d]));
@@ -381,7 +381,7 @@ function pickQuestions(mode, seen){
   var selQs = qs.filter(function(q){ return q.teamKey === "selecao-brasileira"; });
   for(var attempt=0; attempt<300; attempt++){
     var usedTeams = {}, picked = [], ok = true;
-    var quotas2 = [["facil",3],["media",3],["dificil",2]];
+    var quotas2 = [["facil",2],["media",4],["dificil",2]];
     for(var qi=0; qi<quotas2.length && ok; qi++){
       var d = quotas2[qi][0], n = quotas2[qi][1];
       var pool = unseenFirst(teamQs.filter(function(q){ return q.difficulty === d; }), function(q){ return q.ids.quiz; });
@@ -393,7 +393,7 @@ function pickQuestions(mode, seen){
       if(got < n) ok = false;
     }
     if(!ok) continue;
-    var selF = unseenFirst(selQs.filter(function(q){ return q.difficulty === "facil"; }), function(q){ return q.ids.quiz; });
+    var selF = unseenFirst(selQs.filter(function(q){ return q.difficulty === "media"; }), function(q){ return q.ids.quiz; });
     var selM = unseenFirst(selQs.filter(function(q){ return q.difficulty === "media"; }), function(q){ return q.ids.quiz; });
     if(selF.length && selM.length) return shuffle(picked.concat([selF[0], selM[0]]));
   }
