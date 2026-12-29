@@ -1,9 +1,151 @@
 {
- "generated_at": "2026-12-29T21:07:15.027536Z",
+ "generated_at": "2026-12-29T21:12:17.079224Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b56b1d16f0fff419",
+   "title": "Abel Ferreira, do Palmeiras, recebe homenagem de clube que o revelou em Portugal: \"Um de nós\"",
+   "summary": "Abel Ferreira é homenageado pelo FC Penafiel, de Portugal Abel Ferreira foi homenageado pelo FC Penafiel, clube da segunda divisão da liga portuguesa, nesta terça-feira. O técnico do Palmeiras esteve no Estádio Municipal 25 de Abril e recebeu uma camisa do…",
+   "image": "https://s2-ge.glbimg.com/SZDDv0eDOaKBbK2J81vyQR6OBOs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/0/7E8onIRDWiLuIQfugyBQ/saveclip.app-972794380-18683848738018998-1274511250434473336-n.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/abel-ferreira-recebe-homenagem-de-clube-que-o-revelou-em-portugal-um-de-nos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:09:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "77878291e74a635f",
+   "title": "Vitória anuncia que não vai renovar com sete jogadores para 2027",
+   "summary": "Traição? Ex-Vitória, Wagner Leonardo acerta com o Bahia Em reformulação para a próxima temporada, o Vitória anunciou, na tarde desta terça-feira, que não vai renovar o contrato de sete jogadores do elenco principal para 2027. São eles: Yuri Reis, Darlan…",
+   "image": "https://s2-ge.glbimg.com/iELdI_vOq559Ps3SYSyu6PT5ol0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/t/QhJvTdSRCFBw18RdLcaA/55658471988-9c3bdadb4a-3k.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/29/vitoria-anuncia-que-nao-vai-renovar-com-sete-jogadores-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:09:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "770bf31673f777d0",
+   "title": "Cuiabá recebe R$ 570 mil do Vitória por negociação de Matheus Silva",
+   "summary": "O Cuiabá recebeu R$ 570 mil do Vitória pela transferência do lateral-direito Matheus Silva. O pagamento foi realizado na segunda-feira (28), último dia do prazo estabelecido pela Agência Nacional de Regulação e Sustentabilidade do Futebol (ANRESF). A…",
+   "image": "https://s2-ge.glbimg.com/Y3r8XJNJmn4jZA_IDfI06B8P5mw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/N/eAzAcTSequLTBwDGiGIw/img-0147.jpg.jpeg",
+   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/29/cuiaba-recebe-r-570-mil-do-vitoria-por-negociacao-de-matheus-silva.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:08:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "cuiaba": "Cuiabá"
+   }
+  },
+  {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:07:44Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "aec20733c1d742ed",
+   "title": "Botafogo negocia a contratação de Túlio Eduardo, atacante da Chapecoense",
+   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, aponta sonhos no futebol O Botafogo negocia a contratação do atacante Túlio Eduardo, da Chapecoense. O clube busca um novo nome para o ataque em meio à reformulação do elenco - nesta segunda-feira, o clube informou que…",
+   "image": "https://s2-ge.glbimg.com/cwqqzsWqepue5SeNjj-1PFddLDc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/i/KgRiwxTgORWlYQNHdrOg/whatsapp-image-2026-11-21-at-22.19.26-1-.jpeg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/botafogo-negocia-a-contratacao-de-tulio-eduardo-atacante-da-chapecoense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:05:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "chapecoense": "Chapecoense"
+   }
+  },
+  {
+   "id": "a3ba5954b3180bc0",
+   "title": "Após acesso no rival, Igor Cariús chega ao Goiás tentando repetir a dose",
+   "summary": "Goiás apresenta Igor Cariús, lateral ex-Vila Nova e Atlético-GO Igor Cariús foi apresentado pelo Goiás nesta terça-feira, apenas poucas semanas após conquistar o acesso à Série A com o Vila Nova. Agora defendendo o Verdão, o lateral espera repetir a dose em…",
+   "image": "https://s2-ge.glbimg.com/CRDzQ8wflc7Xg7TjSAgcIgpas2M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/c/x5LTpCR2OTT41VgnL0Lg/16-1-.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/apos-acesso-no-rival-igor-carius-chega-ao-goias-tentando-repetir-a-dose.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:05:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "atletico-go",
+    "goias",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "atletico-go": "Atlético-GO",
+    "goias": "Goiás",
+    "vila-nova": "Vila Nova"
+   }
+  },
+  {
+   "id": "789936164d413f0b",
+   "title": "Ex-clube de técnico do Atlético-MG demonstra interesse em Fausto Vera; veja detalhes",
+   "summary": "Atlético-MG acerta empréstimo de Fausto Vera ao River Plate Com a obrigação de retornar ao Atlético-MG, após o River Plate não exercer a compra dos direitos econômicos, Fausto Vera atraiu olhares de outro gigante da Argentina: o Independiente. O clube de…",
+   "image": "https://s2-ge.glbimg.com/rR_0mdjy0LuOPnEBasSL8eQpZ20=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/A/A/EYkJAQSzuUr5xl6nlI1g/agif25091416150910.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/ex-clube-de-tecnico-do-atletico-mg-demonstra-interesse-em-fausto-vera-veja-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T21:03:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "d4b5fe87b72d5246",
    "title": "Neymar é pai de 5 filhos com 3 mulheres diferentes; conheça",
@@ -135,22 +277,6 @@
     "cuiaba": "Cuiabá",
     "crb": "CRB"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:38:31Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "bb2df8a4cf58866a",
@@ -2720,124 +2846,6 @@
    ],
    "club_labels": {
     "moto-club": "Moto Club"
-   }
-  },
-  {
-   "id": "5727088568b1b885",
-   "title": "Mercado da Bola 2027",
-   "summary": "Mercado da Bola 2027 Acompanhe as negociações dos times brasileiros para a próxima temporada VAI E VEM DO MERCADO: veja tudo o que rolou no seu clube até agora. Palmeiras monitora reforços estrangeiros para 2027. Inter encaminha acerto com zagueiro…",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:13:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "02f211b8959c963a",
-   "title": "Retrospectiva Amazonas 2026: crise financeira, saídas e luta para permanecer na Série C marcam o ano da Onça",
-   "summary": "Amazonas conquista título de campeão do 1º turno do Barezão Assim como em 2025, o Amazonas teve uma temporada de altos e baixos em 2026. O ano começou com motivos para o torcedor acreditar em uma campanha de recuperação, mas terminou marcado por uma profunda…",
-   "image": "https://s2-ge.glbimg.com/PB7C1U-47Do2RWJY733sGqVEzo8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/A/rQOSSATuObfNNAmiHVQA/whatsapp-image-2026-08-29-at-16.27.23.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/29/retrospectiva-amazonas-2026-crise-financeira-saidas-e-luta-para-permanecer-na-serie-c-marcam-o-ano-da-onca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:10:50Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "amazonas",
-    "altos"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas",
-    "altos": "Altos"
-   }
-  },
-  {
-   "id": "56281dff6417e871",
-   "title": "Rodrigo Ramos comenta visita de Pimentinha no CT do Sampaio na semana do Samará: \"Bateu saudade\"",
-   "summary": "A presença de Pimentinha no CT do Sampaio Corrêa movimentou os bastidores do clube e levantou especulações sobre um possível retorno do atacante à Bolívia Querida para a temporada 2027. Atualmente no Maranhão Atlético Clube, rival do Tricolor, o jogador…",
-   "image": "https://s2-ge.glbimg.com/uGTUDmpFIlxmg7gaf3RHZLkfxko=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/H/EtVjdSRUKyDsMLoB1iyQ/whatsapp-image-2026-12-29-at-09.58.19.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/29/rodrigo-ramos-comenta-visita-de-pimentinha-no-ct-do-sampaio-na-semana-do-samara-bateu-saudade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:08:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sampaio-correa",
-    "maranhao"
-   ],
-   "club_labels": {
-    "sampaio-correa": "Sampaio Corrêa",
-    "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "d8147a17fab97e99",
-   "title": "Juventude anuncia a contratação de Vitor Bueno; confira detalhes",
-   "summary": "Juventude encaminha contratação de lateral do Vitória O Juventude anunciou na manhã desta terça-feira a contratação de Vitor Bueno. O meia, que disputou o Brasileirão pelo Remo, assinou com o clube gaúcho até o fim de 2027. Aos 49 min do 2º tempo - gol de…",
-   "image": "https://s2-ge.glbimg.com/ZnR0S0JooF0Hy1c8NZDsbJxEq84=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/9/JeCbYgSxKTaZETfffLcA/qnku4ytc8qvxiauwlixtliqmbtxq4ivz2ud524zc.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/29/juventude-anuncia-a-contratacao-de-vitor-bueno-confira-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:04:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "juventude"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "f9dc94c11b6e5cb3",
-   "title": "São Raimundo enfrenta a Seleção de Belterra em último amistoso de 2026",
-   "summary": "São Raimundo se prepara para a disputa do Parazão 2027 Ascom/São Raimundo O São Raimundo já tem data e adversário para encerrar a agenda de testes de 2026. Na próxima quinta-feira (31 de dezembro), às 16h, o Pantera enfrenta a Seleção de Belterra, no Estádio…",
-   "image": "https://s2-ge.glbimg.com/uP-pAFAMR9HesatYYmkqv2wwwUI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/z/p8Dt9zS1CRiq5zlEB8PQ/whatsapp-image-2026-12-26-at-21.23.59.jpeg",
-   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/campeonato-paraense/noticia/2026/12/29/sao-raimundo-enfrenta-a-selecao-de-belterra-em-ultimo-amistoso-de-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:02:09Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "8f5d1c83e6456988",
-   "title": "Fluminense terá que administrar estrangeiros com nova regra e retorno de emprestados",
-   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense trabalha a montagem do elenco para a temporada 2027, e uma das questões a ser resolvida será a quantidade de estrangeiros. Com os retornos de Lezcano e Lavega, que estavam emprestados em…",
-   "image": "https://s2-ge.glbimg.com/chAasIAlTQj_JXSRzkpJ5vLd3-k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/a/7aY6hBTN2FLUQfgHB4Kg/65.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/fluminense-tera-que-administrar-estrangeiros-com-nova-regra-e-retorno-de-emprestados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T13:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
