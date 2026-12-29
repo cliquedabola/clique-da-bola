@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-29T19:17:33.194514Z",
+ "generated_at": "2026-12-29T19:22:17.904203Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "46e7e04334f28e33",
+   "title": "Ninguém ganha ou perde campeonatos na montagem dos elencos",
+   "summary": "Avaí apresenta reforços para a temporada A montagem dos elencos para uma temporada costuma ser o momento de maior ansiedade para o torcedor de futebol. Saber que aquele jogador que ele não simpatizava foi embora, pesquisar na internet os desconhecidos que…",
+   "image": "https://s2-ge.glbimg.com/fuu3Hz3_lChrw6XxVifrR4iq5Uk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/Q/AK5CysRMqHBVtggvTojw/55731429122-759b567edf-k-1-.jpg",
+   "link": "https://ge.globo.com/sc/blogs/chico-lins-na-rede/post/2026/12/29/ninguem-ganha-ou-perde-campeonatos-na-montagem-dos-elencos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T19:18:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "avai"
+   ],
+   "club_labels": {
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "c39f3b27294de1ca",
    "title": "Supercopa: 43.538 ingressos já foram vendidos para Flamengo x Palmeiras",
@@ -2858,25 +2876,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T19:17:33.194514Z"
   },
   {
    "id": "d445ca48cd64218d",
