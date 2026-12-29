@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T13:47:14.910507Z",
+ "generated_at": "2026-12-29T13:52:17.232055Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dd763f6aab6e2008",
+   "title": "Enquete ge: mais de 52% dizem que Sampaio vai ganhar o MAC no Samará",
+   "summary": "O clássico Samará entre Sampaio Corrêa e Maranhão Atlético Clube promete movimentar o futebol maranhense nesta quarta-feira. Em enquete realizada pelo ge, o Sampaio apareceu na frente na preferência dos torcedores, com 52,38% dos votos. O MAC recebeu 28,57%…",
+   "image": "https://s2-ge.glbimg.com/DNSopeu6g_x-CwU4HskvrTB3Igg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/5/8982iwRbC1NCv2ppIF4g/classico-no-nhozinho-santos.png",
+   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/29/enquete-ge-mais-de-52percent-dizem-que-sampaio-vai-ganhar-o-mac-no-samara.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:47:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sampaio-correa",
+    "maranhao"
+   ],
+   "club_labels": {
+    "sampaio-correa": "Sampaio Corrêa",
+    "maranhao": "Maranhao"
+   }
+  },
   {
    "id": "e11a8d34eb1f5a97",
    "title": "Lautaro diz que seu gol contra a Inglaterra será lembrado como o de Maradona em 1986",
@@ -2891,28 +2911,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "d041efce1c4bc14a",
-   "title": "Santos tem princípio de acordo com Cruzeiro por novo empréstimo de Gabigol; veja os detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0906%2Fr1712452_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17682578/santos-tem-principio-de-acordo-com-cruzeiro-por-novo-emprestimo-de-gabigol-veja-os-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:08:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
