@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-29T14:22:30.200943Z",
+ "generated_at": "2026-12-29T14:27:14.639471Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e0f2e5ca7338c78",
+   "title": "Com estádio em obras, Sporting tem mais duas opções para sediar jogos",
+   "summary": "Investidor sueco diz que se inspira no modelo Bodø/Glimt para gerenciar o Sporting em AL O Sporting tenta atender a uma série de exigências da Diretoria de Competições da Federação Alagoana de Futebol (FAF) para o gramado, para as instalações das equipes…",
+   "image": "https://s2-ge.glbimg.com/X5faj6Z1KOPCjnRw5iDKKSSdS1s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/92/38/14503892",
+   "link": "https://ge.globo.com/al/futebol/times/sporting-al/noticia/2026/12/29/com-estadio-em-obras-sporting-tem-mais-duas-opcoes-para-sediar-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:22:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sporting-al"
+   ],
+   "club_labels": {
+    "sporting-al": "Sporting-AL"
+   },
+   "og_tried_at": "2026-12-29T14:27:14.639471Z"
+  },
   {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
@@ -81,6 +100,28 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "d0e02b4a39614b3f",
+   "title": "Lucas Freitas, do Vasco, desperta interesse do Ludogorets, da Bulgária",
+   "summary": "Vasco 3 x 1 Cruzeiro | Melhores momentos | 25ª rodada | Brasileirão 2026 O Ludogorets, da Búlgaria, tem interesse na contratação de Lucas Freitas, zagueiro do Vasco. O jogador de 25 anos recebeu sondagens do clube búlgaro, que sinalizou com uma proposta de…",
+   "image": "https://s2-ge.glbimg.com/hbQeOhVxQl5x-nZbJkgsCFrks5U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/Q/aOX5etRTqnlmPK3YSk6Q/dur-8454.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/29/lucas-freitas-do-vasco-desperta-interesse-do-ludogorets-da-bulgaria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T14:21:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "vasco"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "9e8dcb07e1c29dfc",
@@ -2884,43 +2925,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T14:22:30.200943Z"
   },
   {
    "id": "a6d24a28f019ed14",
