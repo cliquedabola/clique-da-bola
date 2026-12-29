@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-29T00:22:15.822838Z",
+ "generated_at": "2026-12-29T00:27:15.126759Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4c4e207bc23ae471",
+   "title": "Fora do Náutico, Paulo Sérgio dispara contra gestão de Bruno Becker: \"Enganador, omisso e covarde\"",
+   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O atacante Paulo Sérgio, que deixou o Náutico após três temporadas, fez duras críticas à gestão do presidente Bruno Becker em uma publicação nas redes sociais, nesta segunda-feira. Sem citar…",
+   "image": "https://s2-ge.glbimg.com/DWbrmjyYZONiLZNhCYGc1-uH0kQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/J/AoIqTQSU6GbO9Geq4sfA/paulosergio.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/28/fora-do-nautico-paulo-sergio-dispara-contra-gestao-de-bruno-becker-enganador-omisso-e-covarde.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T00:22:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "69df46c947672f97",
+   "title": "Cruzeiro propõe obrigação de compra ao Santos e pode receber “bolada” por Gabigol",
+   "summary": "Negociações entre os clubes pelo atacante avançou nas últimas horas; Raposa incluiu obrigação de compra de 5 milhões de euros após cumprimento de metas",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Mexi-e1798500039743.jpeg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/cruzeiro-propoe-obrigacao-de-compra-ao-santos-e-pode-receber-bolada-por-gabigol/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T00:02:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "cb1f14cab5484021",
    "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
@@ -129,7 +167,7 @@
   {
    "id": "73194400d010dea8",
    "title": "Morre Ana Gabriela Amato, esposa do atacante Julián Quiñones, da Seleção Mexicana",
-   "summary": "Al-Qadisiyah FC confirma falecimento da esposa do jogador colombiano naturalizado mexicano e envia condolências ao atleta",
+   "summary": "Al-Qadisiyah FC confirma falecimento da esposa do jogador colombiano naturalizado mexicano e envia condolências ao atleta; ela tinha 28 anos",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cristiano-ronaldo-al-nassr-e1798049044428.jpeg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/morre-ana-gabriela-amato-esposa-do-atacante-julian-quinones-da-selecao-mexicana/",
    "source": "CNN Brasil",
@@ -2890,49 +2928,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "8492d2e69aa5ae42",
-   "title": "Sport fica próximo de acerto com zagueiro João Paulo, que também recebeu proposta do Santa Cruz",
-   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O Sport está próximo de acertar a contratação do zagueiro João Paulo, de 29 anos, que defendeu a Chapecoense nas últimas duas temporadas. O jogador também esteve na mira do Santa Cruz, chegou a receber…",
-   "image": "https://s2-ge.glbimg.com/Dh37uuI0X5_ixoGJ7hC5RxbS0eg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Z/t/2YTB0qRWWnIBw2kvyUbg/whatsapp-image-2025-10-31-at-13.12.26.jpeg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-fica-proximo-de-acerto-com-zagueiro-joao-paulo-que-tambem-recebeu-proposta-do-santa-cruz.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:18:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport",
-    "chapecoense"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T00:02:31.379177Z"
   },
   {
    "id": "a6d24a28f019ed14",
