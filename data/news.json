@@ -1,9 +1,54 @@
 {
- "generated_at": "2026-12-29T17:42:18.680699Z",
+ "generated_at": "2026-12-29T17:47:32.251118Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "adbfb676aadc12ba",
+   "title": "QFC recebe Cruzeiro-PB em amistoso e inaugura ampliação de estádio",
+   "summary": "QFC, João Paulo Oliveira Raphael Oliveira O QFC enfrenta o Cruzeiro-PB nesta quarta-feira, às 16h, no último teste antes da estreia no Campeonato Potiguar 2027. O confronto será realizado no Estádio Francisco Ribeiro, o \"Ninho das Águias\", em Parnamirim, com…",
+   "image": "https://s2-ge.glbimg.com/6GV2id8dTbT4I0Pqf3raRqgvbng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/F/JvZMq3RM2DHgPGkMCNKw/qfc1.jpeg",
+   "link": "https://ge.globo.com/rn/futebol/times/qfc/noticia/2026/12/29/qfc-recebe-cruzeiro-pb-em-amistoso-e-inaugura-ampliacao-de-estadio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:43:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "qfc",
+    "cruzeiro-pb"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "qfc": "Qfc",
+    "cruzeiro-pb": "Cruzeiro-PB"
+   }
+  },
+  {
+   "id": "f33983685902f890",
+   "title": "Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
+   "summary": "Avaí apresenta reforços para a temporada Primeiro reforço anunciado pelo Avaí para a temporada 2027, o goleiro Thiago Rodrigues foi apresentado oficialmente ao lado do lateral-direito Gabriel Souza. O ex-Vasco destacou a chegada da SAF e do executivo de…",
+   "image": "https://s2-ge.glbimg.com/g33VvmBtOIxp7fbA0o_CimyOiQs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/C/wuNeXBTeykRHmBKB1bbg/55734078195-9fa7d1b99e-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/29/ex-vasco-e-apresentado-no-avai-e-projeta-serie-c-criar-essa-identidade-de-time-chato.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:41:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "vasco",
+    "avai"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
@@ -1246,7 +1291,7 @@
    "id": "6c1d0b1a2100ae41",
    "title": "Jhon Jhon aproveita férias no Espírito Santo após primeira temporada no Zenit",
    "summary": "Jhon Jhon troca frio da Rússia pelo calor brasileiro e tira férias no ES Depois de conquistar o Campeonato Brasileiro com o Palmeiras, fazer uma grande temporada pelo Red Bull Bragantino e iniciar a trajetória no futebol internacional, Jhon Jhon está de volta…",
-   "image": "https://s2-ge.glbimg.com/IKYbB5pytHsMed9hU-hKHuH1AEo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/5/FrBbB4RHOHwKYrJGmAJg/1567921-spict.jpg",
+   "image": "https://s2-ge.glbimg.com/rxZA0KImix5Mao_WiFn8Vh0ZF9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/A/0bACKXSwayVAJiLONrrg/1565871-spict.jpg",
    "link": "https://ge.globo.com/es/futebol/noticia/2026/12/29/jhon-jhon-aproveita-ferias-no-espirito-santo-apos-primeira-temporada-no-zenit.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2813,51 +2858,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "1cdd35540251243b",
-   "title": "Sport encaminha venda de atacante Barletta para o Houston Dynamo, da MLS",
-   "summary": "Barletta renova com o Sport e fala sobre sua paixão por heróis O Sport encaminhou a venda do atacante Chrystian Barletta ao Houston Dynamo*, que disputa a Major League Soccer (MLS), liga dos Estados Unidos. O jogador chegou a ser sondado pelo São Paulo, mas…",
-   "image": "https://s2-ge.glbimg.com/bhEMFvYTMhxS9ppgYBvxkRQVU6k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/A/ZBxBuwTPeu7brbmKlKOQ/agif26091917223445.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/28/sport-encaminha-venda-de-atacante-barletta-para-o-houston-fc-da-mls.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:22:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "caacb99cca791974",
-   "title": "Fábio Alemão é apresentado no Goiás e destaca objetivo de colocar o clube de novo na Série A",
-   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O zagueiro Fábio Alemão, primeiro reforço contratado pelo Goiás para 2027, foi apresentado nesta segunda-feira e destacou o principal objetivo: colocar o clube novamente na Série A.…",
-   "image": "https://s2-ge.glbimg.com/6LECCoRpdhHhvVMGxyMO0HGvSJ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/f/zWRMBTTrKFfA1HW2SsZg/03.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/fabio-alemao-e-apresentado-no-goias-e-destaca-objetivo-de-colocar-o-clube-de-novo-na-serie-a.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:18:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "goias",
-    "central"
-   ],
-   "club_labels": {
-    "goias": "Goiás",
-    "central": "Central"
-   }
   },
   {
    "id": "d445ca48cd64218d",
