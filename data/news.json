@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-29T17:47:32.251118Z",
+ "generated_at": "2026-12-29T17:52:18.885284Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4ab7457d0f3d8c63",
+   "title": "Sergipana Eliatriz Almeida é convocada para comissão da seleção feminina de beach soccer",
+   "summary": "A sergipana Eliatriz Almeida foi convocada mais uma vez para a comissão técnica da Seleção Brasileira feminina de beach soccer. A nova lista foi divulgada na última segunda-feira (28) pela Confederação Brasileira de Futebol (CBF). Eliatriz Almeida na seleção…",
+   "image": "https://s2-ge.glbimg.com/yzlKmOoyCLWB_bcQPoDckE4W9Gc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/I/o5ajFnT1mJPlOUeQNnjA/eliatriz.jpg",
+   "link": "https://ge.globo.com/se/noticia/2026/12/29/sergipana-eliatriz-almeida-e-convocada-para-comissao-da-selecao-feminina-de-beach-soccer.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:48:51Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "28ec2264e0296c2d",
+   "title": "Vila Nova acerta com lateral-direito Ewerthon, que estava no Atlético-GO",
+   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Vila Nova acertou a contratação do lateral-direito Ewerthon, que tem 26 anos e estava no rival Atlético-GO. O jogador deve ser anunciado oficialmente no início de janeiro, pois o vínculo…",
+   "image": "https://s2-ge.glbimg.com/MI5T7m0Hc4eykE0xWS1Uh4iAPxI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/A/uOuaJSTkAs039biNokmw/55298369268-aee09dc4a0-k.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/29/vila-nova-acerta-com-lateral-direito-ewerthon-que-estava-no-atletico-go.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:45:13Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-go",
+    "vila-nova",
+    "central"
+   ],
+   "club_labels": {
+    "atletico-go": "Atlético-GO",
+    "vila-nova": "Vila Nova",
+    "central": "Central"
+   }
+  },
   {
    "id": "adbfb676aadc12ba",
    "title": "QFC recebe Cruzeiro-PB em amistoso e inaugura ampliação de estádio",
@@ -2820,44 +2860,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "ac540a6e46a12d8f",
-   "title": "Botafogo acerta contratação do lateral Benedetti; veja valores e tempo de contrato",
-   "summary": "Veja gol de Benedetti contra o Flamengo na Libertadores de 2025 O Botafogo acertou a contratação do lateral-esquerdo Gastón Benedetti, do Estudiantes, da Argentina. Na tarde desta segunda-feira, as partes trocaram minutas do contrato a ser assinado. O Peñarol…",
-   "image": "https://s2-ge.glbimg.com/wtRG9aTlGeMmpg8FaAZF30MkJLM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/o/w/9AFYBAR0GTsZfErcp7eQ/afp-20250926-76tu6a3-v1-highres-fbllibertadoresestudiantesflamengo.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/28/botafogo-acerta-contratacao-do-lateral-benedetti-veja-valores-e-tempo-de-contrato.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:23:41Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "botafogo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "73194400d010dea8",
-   "title": "Morre Ana Gabriela Amato, esposa do atacante Julián Quiñones, da Seleção Mexicana",
-   "summary": "Al-Qadisiyah FC confirma falecimento da esposa do jogador colombiano naturalizado mexicano e envia condolências ao atleta; ela tinha 28 anos",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/cristiano-ronaldo-al-nassr-e1798049044428.jpeg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/morre-ana-gabriela-amato-esposa-do-atacante-julian-quinones-da-selecao-mexicana/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-28T23:22:59Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
