@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T20:27:15.083628Z",
+ "generated_at": "2026-12-29T20:32:15.114197Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1d04b2b6f61d4031",
+   "title": "Conheça Carlos Ricelli, técnico que vai comandar o CSA na Copa SP",
+   "summary": "Técnico Carlos Ricelli fala sobre início de trabalho na base do CSA O CSA anunciou Carlos Ricelli como novo técnico da equipe sub-20, após a saída de Rommel Vieira, integrado à comissão técnica profissional do clube. Confira aqui a tabela da Copinha…",
+   "image": "https://s2-ge.glbimg.com/eHHwIbfffoMR1rbRMVXSjRnM8lg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/M/knwKs1RASJqJNu8Eef7Q/captura-de-tela-2026-12-29-171321.png",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/29/conheca-carlos-ricelli-tecnico-que-vai-comandar-o-csa-na-copa-sp.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:29:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
   {
    "id": "a2959d0fb0293a40",
    "title": "Atlético Santa Rita anuncia Guilherme Leite como primeiro reforço para 2027",
@@ -2842,29 +2862,6 @@
     "botafogo-pb": "Botafogo-PB",
     "sousa": "Sousa",
     "altos": "Altos"
-   }
-  },
-  {
-   "id": "49d055832558c957",
-   "title": "Enderson fala sobre desafio do Novorizontino de evitar queda na Série A: “Vamos lutar contra”",
-   "summary": "Trocas entre Mirassol e Novorizontino geram polêmica, mas são comuns na região Na primeira entrevista coletiva desde o título da Série B do Campeonato Brasileiro, o técnico Enderson Moreira projetou os desafios da Furia Novorizontino para 2027. Depois de uma…",
-   "image": "https://s2-ge.glbimg.com/Mr6I4MbBle77MRMCIbVoWb1sAgM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/O/rR1l81TEWr3HMYpaynhw/1.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/29/enderson-fala-sobre-desafio-do-novorizontino-de-evitar-queda-na-serie-a-vamos-lutar-contra.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:02:01Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "novorizontino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "novorizontino": "Novorizontino",
-    "mirassol": "Mirassol"
    }
   },
   {
