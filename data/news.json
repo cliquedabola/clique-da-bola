@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T12:22:16.380778Z",
+ "generated_at": "2026-12-29T12:27:16.274647Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "830b66c8ab3a3d5c",
+   "title": "Ex-Palmeiras, goleiro de quase dois metros reforça o Maringá; conheça",
+   "summary": "Maringá FC projeta aumentar receita em R$ 15 milhões em 2027 O Maringá terá um goleiro de quase dois metros no elenco para a temporada de 2027. O clube anunciou a contratação de Mateus Oliveira, o Mateusão, de 24 anos e 1,99m de altura, que estava no Alverca…",
+   "image": "https://s2-ge.glbimg.com/Trb_mw2IafVhvE3Ul4iLOv4y5mI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/g/n/wjQ0zNQ5eM8Ak6gs1ckA/51843690990-c343a8c8a8-h.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/maringa/noticia/2026/12/29/ex-palmeiras-goleiro-de-quase-dois-metros-reforca-o-maringa-conheca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T12:20:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "maringa"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "maringa": "Maringá"
+   }
+  },
   {
    "id": "001a29471cb550f0",
    "title": "Ex-Flamengo e Corinthians, técnico Vítor Pereira é alvo de clube inglês",
@@ -2906,24 +2926,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2137a09ebf7a7ef1",
-   "title": "Último almoço do ano? Rodinei comete gafe nas redes e é zoado por Coutinho no Santos; vídeo",
-   "summary": "Rodinei, do Santos, brinca sobre post que citava \"último almoço do ano\" Um story de Rodinei no Instagram virou piada no elenco do Santos. De férias, o lateral publicou foto de uma refeição no último domingo dizendo ser “o último almoço do ano”, os seguidores…",
-   "image": "https://s2-ge.glbimg.com/J8T3sZZ8Swi1SURAj_hRowAHKQA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/A/4wPq1xQZmT8EoZDqyRUQ/whatsapp-image-2026-12-28-at-13.35.32.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/28/ultimo-almoco-do-ano-rodinei-comete-gafe-nas-redes-e-e-zoado-por-coutinho-no-santos-video.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T17:35:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "d445ca48cd64218d",
