@@ -1,9 +1,55 @@
 {
- "generated_at": "2026-12-29T17:32:29.613975Z",
+ "generated_at": "2026-12-29T17:37:15.534163Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b1ee30447eb88912",
+   "title": "São Paulo x Quixadá - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre São Paulo x Quixadá: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/04-01-2027/sao-paulo-quixada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:32:58Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+  },
+  {
+   "id": "b07691a4bba1fa5b",
+   "title": "Santos x Itabaiana - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Santos x Itabaiana: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/santos-itabaiana.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:31:37Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "santos",
+    "itabaiana"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "santos": "Santos",
+    "itabaiana": "Itabaiana"
+   },
+   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+  },
   {
    "id": "4b180bcaf2769c37",
    "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
@@ -24,6 +70,56 @@
    "club_labels": {
     "botafogo": "Botafogo"
    }
+  },
+  {
+   "id": "bfc68ea319324fba",
+   "title": "Botafogo x Capivariano - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Botafogo x Capivariano: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/botafogo-capivariano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:29:58Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "capivariano"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "capivariano": "Capivariano"
+   },
+   "og_tried_at": "2026-12-29T17:37:15.534163Z"
+  },
+  {
+   "id": "815ea9c52e8857ef",
+   "title": "Atlético-MG x Ponte Preta - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Atlético-MG x Ponte Preta: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/atletico-mg-ponte-preta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T17:28:39Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "atletico-mg",
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "atletico-mg": "Atlético-MG",
+    "ponte-preta": "Ponte Preta"
+   },
+   "og_tried_at": "2026-12-29T17:37:15.534163Z"
   },
   {
    "id": "2eb7293761734af1",
@@ -2775,101 +2871,6 @@
     "bragantino": "Bragantino",
     "sport": "Sport",
     "sport-sinop": "Sport Sinop"
-   }
-  },
-  {
-   "id": "16d9fdfc7e307d67",
-   "title": "Cristiano Bassoli avalia empate do Moto Club com o Luminense e destaca necessidade de ajustes para o Estadual",
-   "summary": "Moto Club e Luminense fazem amistoso na reta final rumo ao Maranhense O Moto Club empatou em 0 a 0 com o Luminense em seu segundo amistoso de pré-temporada. O confronto serviu para o técnico Cristiano Bassoli avaliar o desempenho da equipe motense diante de…",
-   "image": "https://s2-ge.glbimg.com/2PGz6VpbNOHSwEAj9VDY41d5M-0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/3/zJ24CwQdiZAXAInkhXGQ/na-area-o-professor-cristiano-bassoli-esta-na-ilha-para-avaliar-os-atletas-da-equipe-sub-23-do-p.jpg",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/28/cristiano-bassoli-avalia-empate-do-moto-club-com-o-luminense-e-destaca-necessidade-de-ajustes-para-o-estadual.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:03:39Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "moto-club",
-    "luminense"
-   ],
-   "club_labels": {
-    "moto-club": "Moto Club",
-    "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "2f328be10d732a97",
-   "title": "Resumo da Central: acordo de Santos e Cruzeiro por Gabigol, e Dudu e Scarpa fora do Atlético-MG",
-   "summary": "Detalhes da situação de Gabigol. Fica no Santos ou volta pro Cruzeiro? O mercado da bola está tímido, mas teve movimentações importantes nesta segunda-feira. Gabigol está próximo de permanecer no Santos por mais uma temporada, enquanto o Grêmio oficializou a…",
-   "image": "https://s2-ge.glbimg.com/Qp3CQelxOoIUPmosU4rA0lqC8Pc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/Y/BH8ZSHSYKwPbzzXKWwUQ/55616338279-8e8e07bf59-o.jpg",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/28/resumo-da-central-acordo-de-santos-e-cruzeiro-por-gabigol-e-dudu-e-scarpa-fora-do-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T23:01:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "gremio",
-    "atletico-mg",
-    "cruzeiro",
-    "central"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "gremio": "Grêmio",
-    "atletico-mg": "Atlético-MG",
-    "cruzeiro": "Cruzeiro",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "9cfafe0038c7b246",
-   "title": "De volta à Série A, Juventude anuncia contratação de Edenílson, ex-Botafogo",
-   "summary": "O clube do interior do Rio Grande do Sul subiu para a elite do Brasileirão após terminar na vice-liderança da Série B em 2026",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-31-1.jpg",
-   "link": "https://www.metropoles.com/esportes/de-volta-a-serie-a-juventude-anuncia-contratacao-de-edenilson-ex-botafogo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T22:34:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "botafogo",
-    "juventude"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "5d0ea3c6f1d73e34",
-   "title": "Atlético-GO fecha com o zagueiro Gustavo Marins, revelado pelo Grêmio",
-   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Atlético-GO fechou nesta segunda-feira a contratação do zagueiro Gustavo Marins. O jogador tem 24 anos e foi revelado nas categorias de base do Grêmio. Nos últimos anos, porém, Gustavo…",
-   "image": "https://s2-ge.glbimg.com/_VE8BbQk4Dl1MuBpxv8qSaiCtdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/o/eBGCKIQzArauM5aagCGg/gm.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/28/atletico-go-fecha-com-o-zagueiro-gustavo-marins-revelado-pelo-gremio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:33:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "atletico-go",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "atletico-go": "Atlético-GO",
-    "central": "Central"
    }
   },
   {
