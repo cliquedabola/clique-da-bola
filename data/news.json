@@ -1,9 +1,71 @@
 {
- "generated_at": "2026-12-28T23:57:14.413050Z",
+ "generated_at": "2026-12-29T00:02:31.379177Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cb1f14cab5484021",
+   "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões e terá meta mínima após 'ok' por novo empréstimo; veja detalhes",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725275_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683676/clausula-para-santos-comprar-gabigol-sera-trinta-milhoes-tera-meta-minima-apos-ok-novo-emprestimo-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T00:02:31.528268Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-29T00:02:31.379177Z"
+  },
+  {
+   "id": "da5f4c5ad6aac3a5",
+   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
+   "summary": "Centroavante retornou para a sua segunda passagem pelo Glorioso",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T00:02:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "e6111eacf3285baa",
+   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T00:02:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "26fffe5d4f4290d0",
    "title": "Perto do Grêmio, Melk obtém liminar para rescindir contrato com o Ceará",
@@ -124,48 +186,6 @@
     "goias": "Goiás",
     "central": "Central"
    }
-  },
-  {
-   "id": "e6111eacf3285baa",
-   "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1765012_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683319/botafogo-negocia-lateral-argentino-vice-para-palmeiras-libertadores-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T23:12:24.510811Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "libertadores"
-   ],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "da5f4c5ad6aac3a5",
-   "title": "Tiquinho diz que sempre priorizou o Botafogo e admite surpresa com saída: 'Queria subir com o clube'",
-   "summary": "Centroavante retornou para a sua segunda passagem pelo Glorioso",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702955_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17683647/tiquinho-diz-que-sempre-priorizou-botafogo-admite-surpresa-com-saida-queria-subir-com-clube",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T23:12:24.510292Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-28T23:12:24.226030Z"
   },
   {
    "id": "f00db5576477104c",
@@ -2894,40 +2914,25 @@
    }
   },
   {
-   "id": "d80dbc0958c198a5",
-   "title": "Treze perde Tatá para temporada 2027 e avalia reposição no meio-campo",
-   "summary": "Treze apresenta reforço para 2027 O Treze perdeu para a temporada de 2027 um dos remanescentes do título da Copa Paraíba. O meia Tatá chegou a um acordo com o clube e teve o seu contrato rescindido. O ge apurou que a diretoria se reunirá com o técnico Adriano…",
-   "image": "https://s2-ge.glbimg.com/2Nxe1DhrXNXog5U6LUIMePwdLK0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/P/BNVytJRbmaBnVX4AnZ2A/atletico-pb-x-treze-copa-paraiba-2026-tata-1-.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/28/treze-perde-tata-para-temporada-2027-e-avalia-reposicao-no-meio-campo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:13:55Z",
+   "id": "569fbd25a1899cf8",
+   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-28T13:55:25Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "treze"
+    "flamengo",
+    "cruzeiro"
    ],
    "club_labels": {
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "7abf82f61c3ac3f8",
-   "title": "América-SP apresenta uniformes para 2027; veja fotos",
-   "summary": "Após acesso, América perde para o Independente e fica com o vice na Bezinha O América-SP apresentou seus novos uniformes para a temporada 2027. Além de dois conjuntos para os jogadores de linha, são dois também para os goleiros. O uniforme principal é o…",
-   "image": "https://s2-ge.glbimg.com/B4BBkSZxHNy3jp-M-mmDI64pxyU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/L/Q8FFdNSDWka69ssmGOPA/whatsapp-image-2026-12-28-at-10.26.14.jpeg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/america-sp/noticia/2026/12/28/america-sp-apresenta-uniformes-para-2027-veja-fotos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T15:06:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-sp"
-   ],
-   "club_labels": {
-    "america-sp": "America-SP"
-   }
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-29T00:02:31.379177Z"
   },
   {
    "id": "a6d24a28f019ed14",
