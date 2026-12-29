@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-29T15:07:18.069761Z",
+ "generated_at": "2026-12-29T15:12:16.677333Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "22503a9b081f1534",
+   "title": "O futebol brasileiro começa a cair na real?",
+   "summary": "Gabigol, André e Adson agitam Central do Mercado; confira! Uso uma interrogação no título porque, em se tratando de futebol brasileiro, seria otimismo tratar como afirmação. Mas repare neste finzinho de ano, uma época geralmente barulhenta em contratações: é…",
+   "image": "https://s2-ge.glbimg.com/8Ek_j6q5yA-7_VCUJEvdoXac3xk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/S/dmhCwcQU6QiKMVYme9UA/max-7600-jpg-517b90ae36.jpeg",
+   "link": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/12/29/o-futebol-brasileiro-comeca-a-cair-na-real.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T15:06:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
   {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
@@ -40,8 +58,7 @@
    ],
    "club_labels": {
     "atletico-mg": "Atlético-MG"
-   },
-   "og_tried_at": "2026-12-29T15:07:18.069761Z"
+   }
   },
   {
    "id": "f1dd0bd9dac7903c",
@@ -2887,28 +2904,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "258984fdb3f0bfae",
-   "title": "Vitória supera rival e fica perto de Samuel Xavier, do Fluminense",
-   "summary": "Lateral-direito deve desembarcar em Salvador para ser o novo reforço do Vitória",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764293_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/fluminense/artigo/_/id/17677513/vitoria-supera-botafogo-e-encaminha-samuel-xavier-do-fluminense",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T18:34:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "fluminense",
-    "vitoria"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vitoria": "Vitória"
    }
   },
   {
