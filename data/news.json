@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T16:52:16.566785Z",
+ "generated_at": "2026-12-29T16:57:13.239083Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0f93ce0652005a3c",
+   "title": "Com Benedetti, Botafogo se antecipa a possível saída de Alex Telles em 2027",
+   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, conta como foi o primeiro gol pelo profissional O Botafogo acertou, nesta segunda-feira, a contratação do lateral Gastón Benedetti. O reforço vindo do Estudiantes, da Argentina, chegará ao clube carioca por empréstimo…",
+   "image": "https://s2-ge.glbimg.com/pgGTYHFfwL4cYjWWiHdcMqxetpI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/4/t1BmyARTeZy6hoVAXOsA/dur-1122.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/com-benedetti-botafogo-se-antecipa-a-possivel-saida-de-alex-telles-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T16:52:17Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "300daada0f25e4ea",
    "title": "Ricardinho reflete sobre corte da seleção em 2007 e afirma não guardar ressentimento de Bernardinho",
@@ -2852,28 +2872,6 @@
     "palmeiras": "Palmeiras",
     "bragantino": "Bragantino",
     "central": "Central"
-   }
-  },
-  {
-   "id": "6aaa921f860798d1",
-   "title": "Sampaio perde zagueiro Wesley Barbosa para o Anápolis e volta ao mercado em busca de reforços",
-   "summary": "Atacante nascido em Porto Franco se destaca na pré-temporada do Sampaio O zagueiro Wesley Barbosa não faz mais parte do elenco do Sampaio Corrêa para a temporada 2027. Contratado como uma das opções para o setor defensivo do Tricolor, o jogador aceitou uma…",
-   "image": "https://s2-ge.glbimg.com/F410F2CQMp-cHfoYMuR-K0SzoZI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/A/ukUoKTRLGxd8MTWXjpsg/captura-de-tela-2026-12-28-184559.png",
-   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/28/sampaio-perde-zagueiro-wesley-barbosa-para-o-anapolis-e-volta-ao-mercado-em-busca-de-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T22:03:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sampaio-correa",
-    "anapolis"
-   ],
-   "club_labels": {
-    "sampaio-correa": "Sampaio Corrêa",
-    "anapolis": "Anápolis"
    }
   },
   {
