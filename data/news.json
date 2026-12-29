@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:27:14.639471Z",
+ "generated_at": "2026-12-29T14:32:16.001084Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,8 +20,7 @@
    ],
    "club_labels": {
     "sporting-al": "Sporting-AL"
-   },
-   "og_tried_at": "2026-12-29T14:27:14.639471Z"
+   }
   },
   {
    "id": "209224e66f8a7e17",
