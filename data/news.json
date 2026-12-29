@@ -1,9 +1,75 @@
 {
- "generated_at": "2026-12-29T10:57:16.091092Z",
+ "generated_at": "2026-12-29T11:02:16.956075Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7b9cbd34c9a4170d",
+   "title": "Presidente do Juventude revela proposta do exterior por meia Raí Silva",
+   "summary": "Juventude conhece tabela base da Série A 2027 Em meio à busca por reforços, o Juventude lida com investidas a atletas valorizados durante a Série B. Caso do meia Raí Silva. O presidente Fábio Pizzamiglio revelou que há proposta do exterior pelo jogador de 24…",
+   "image": "https://s2-ge.glbimg.com/HPDRZOzTp2cXqLVLpJQMAk6XxXU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/f/jblZvNQ2WPKDLn5V2w1Q/agif26111418330287.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/29/presidente-do-juventude-revela-proposta-do-exterior-por-meia-rai-silva.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "juventude"
+   ],
+   "club_labels": {
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "350f21cfa3f61b48",
+   "title": "Tainá Maranhão recebe propostas, mas prioriza disputa da Copa do Mundo antes de deixar o Palmeiras",
+   "summary": "Kate Tapia se despede do Palmeiras: \"Saio de cabeça erguida\" Destaque do Palmeiras e do futebol brasileiro, Tainá Maranhão já tem um planejamento definido para os próximos passos da carreira: deixar o futebol nacional somente após a disputa da Copa do Mundo…",
+   "image": "https://s2-ge.glbimg.com/LHweaWphH_K4SExumOWzT8ChTpc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/a/GzwWZhRpaSwjs5ARFYrg/rib2791.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/taina-maranhao-recebe-propostas-mas-prioriza-disputa-da-copa-do-mundo-antes-de-deixar-o-palmeiras.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "maranhao"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "maranhao": "Maranhao"
+   }
+  },
+  {
+   "id": "e3463b7ac1fb431f",
+   "title": "Alvo do Santos, Jacy é o zagueiro que mais desarmou no Brasileirão",
+   "summary": "Central do Mercado repercute a tentativa do Santos contratar Jacy, do Coritiba Desejado pelo Santos, Jacy tem números que justificam o interesse do clube. Pelo Coritiba, ele foi o zagueiro que mais desarmou no último Brasileirão e se destacou pela…",
+   "image": "https://s2-ge.glbimg.com/Tw3NzsnuLoHWtwWmhPTPyjKPtDs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/y/6e4cd5RlqdADjtPwgKew/jacyy.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/alvo-do-santos-jacy-e-o-zagueiro-que-mais-desarmou-no-brasileirao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T11:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "santos",
+    "coritiba",
+    "central"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "coritiba": "Coritiba",
+    "central": "Central"
+   }
+  },
   {
    "id": "cfd0e17ae1137819",
    "title": "De Wagner Leonardo a primo de Messi... Veja lista de vira-casacas de Bahia e Vitória",
@@ -2843,58 +2909,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:29:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
