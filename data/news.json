@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-29T18:17:15.689779Z",
+ "generated_at": "2026-12-29T18:22:17.773501Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0c17119ca43fd4f9",
+   "title": "Portuguesa aguarda regularização para anunciar reforços antes do Paulistão",
+   "summary": "Central do Mercado: Santos perto de Gabigol e Volpi fora do Braga A Portuguesa segue a preparação para a temporada de 2027. O técnico Márcio Zanardi já tem boa parte do elenco à disposição para a disputa do Campeonato Paulista, que começa no próximo dia 9 de…",
+   "image": "https://s2-ge.glbimg.com/GB1vubBF0PDmYMZ2kwRfqWye0Qc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/3/2JeAbYRBCc4JDw8oXdFg/55699445174-f72436b96c-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/portuguesa/noticia/2026/12/29/portuguesa-aguarda-regularizacao-para-anunciar-reforcos-antes-do-paulistao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T18:18:59Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "central"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "central": "Central"
+   }
+  },
   {
    "id": "be2d78d9f2265fcd",
    "title": "Coritiba x Botafogo-SP - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -28,8 +51,7 @@
     "botafogo": "Botafogo",
     "coritiba": "Coritiba",
     "botafogo-sp": "Botafogo-SP"
-   },
-   "og_tried_at": "2026-12-29T18:17:15.689779Z"
+   }
   },
   {
    "id": "d2484e95f7905732",
@@ -2854,26 +2876,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "28fc989aa28bd39b",
-   "title": "Oeirense acerta a contratação do volante Cremosinho, ex-Parnahyba e Campinense, para 2027",
-   "summary": "ge revela mapa de técnicos do futebol piauiense em 2027 Oeirense acertou a contratação do volante Cremosinho, de 21 anos, para a disputa do Campeonato Piauiense de 2027. O jogador chega ao Cachorro Louco após passagens por Parnahyba e Campinense na temporada…",
-   "image": "https://s2-ge.glbimg.com/w-AHDwiEnm3gfvVLS__QTzgF6bk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/j/nAIo54TqAKqASVAxPldw/whatsapp-image-2026-05-03-at-17.45.36-3-.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/28/oeirense-acerta-a-contratacao-do-volante-cremosinho-ex-parnahyba-e-campinense-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T02:21:47Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "campinense"
-   ],
-   "club_labels": {
-    "campinense": "Campinense"
    }
   },
   {
