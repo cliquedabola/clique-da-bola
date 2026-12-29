@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T20:37:14.618895Z",
+ "generated_at": "2026-12-29T20:42:17.922571Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bb2df8a4cf58866a",
+   "title": "Retrospectiva 2026: Itabaiana cai para a Série D em ano de desempenhos ruins e pouca força em casa",
+   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) Quando 2026 começou, o torcedor do Itabaiana tinha motivos para estar confiante. Afinal, após a permanência apoteótica na Série C no ano anterior, o clube vinha para a segunda temporada na…",
+   "image": "https://s2-ge.glbimg.com/GgBlvv_mmHaqMnoOgnfLReitzIg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/A/BVG2xkRWmY1XvuVqcNSQ/ita-1-.jpeg",
+   "link": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/29/retrospectiva-2026-itabaiana-cai-para-a-serie-d-em-ano-de-desempenhos-ruins-e-pouca-forca-em-casa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:36:57Z",
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "itabaiana"
+   ],
+   "club_labels": {
+    "itabaiana": "Itabaiana"
+   }
+  },
   {
    "id": "74df1f2d4d9ddfa8",
    "title": "Rio Branco-ES revela lista de jogadores relacionados para Copinha",
@@ -2833,28 +2853,6 @@
     "cruzeiro": "Cruzeiro",
     "treze": "Treze",
     "cruzeiro-pb": "Cruzeiro-PB"
-   }
-  },
-  {
-   "id": "c63bd71616ba2ef6",
-   "title": "Tombense anuncia retorno de Pedro Oliveira, destaque do Mineiro 2026",
-   "summary": "Esporte: veja os gols de Tombense 1 x 2 Cruzeiro pelo Campeonato Mineiro O Tombense já tem camisa 10 para 2027. E o nome é um velho conhecido do torcedor. Pedro Oliveira foi confirmado e está de volta ao Gavião Carcará. O jogador foi destaque no Campeonato…",
-   "image": "https://s2-ge.glbimg.com/GLHlUyRqS1qV-RAsonWGQbbZrp4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/m/8ztZgtSf2e7H7nCZ7TGA/whatsapp-image-2026-02-18-at-11.01.55-2-.jpeg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/tombense/noticia/2026/12/29/tombense-anuncia-retorno-de-pedro-oliveira-destaque-do-mineiro-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:07:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "tombense"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "tombense": "Tombense"
    }
   },
   {
