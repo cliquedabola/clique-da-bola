@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-29T05:02:14.848309Z",
+ "generated_at": "2026-12-29T05:07:25.571748Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "35eed04ca476d4a2",
+   "title": "Supercopa Rei reunirá jogadores que disputaram Copa do Mundo 2026; veja",
+   "summary": "A bola rola no dia 24 de janeiro, na Arena Mané Garrincha, em Brasília, pelo título da Supercopa do Brasil",
+   "image": "https://images.metroimg.com/2026/12/flaco-lopez-arrascaeta-palmeiras-flamengo.jpg",
+   "link": "https://www.metropoles.com/esportes/supercopa-rei-reunira-jogadores-que-disputaram-copa-do-mundo-2026-veja",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-29T05:00:31Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "dc6ea4e794581538",
    "title": "Times do G-12 e da Série A vão buscar reforços no CRB",
@@ -2891,24 +2907,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "d76b9c5f8bf37577",
-   "title": "Grêmio anuncia João Klauss; veja lances do atacante no LA Galaxy, da MLS",
-   "summary": "O atacante, que estava no LA Galaxy, dos Estados Unidos, foi anunciado nesta segunda-feira (28/12). Ele assinou contrato até o fim de 2028",
-   "image": "https://images.metroimg.com/2026/12/joao-klauss-gremio.jpg",
-   "link": "https://www.metropoles.com/esportes/gremio-anuncia-joao-klauss-veja-lances-do-atacante-no-la-galaxy-da-mls",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-28T15:30:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
    }
   },
   {
