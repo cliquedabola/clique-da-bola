@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-29T13:42:15.221758Z",
+ "generated_at": "2026-12-29T13:47:14.910507Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e11a8d34eb1f5a97",
+   "title": "Lautaro diz que seu gol contra a Inglaterra será lembrado como o de Maradona em 1986",
+   "summary": "Aos 46 min do 2º tempo - gol de cabeça de Lautaro Martínez da Argentina contra a Inglaterra A dramática virada da Argentina por 2 a 1 diante da Inglaterra, pela semifinal da Copa do Mundo 2026, foi um dos grandes jogos do Mundial. O gol da vitória argentina…",
+   "image": "https://s2-ge.glbimg.com/CGbo1ShstRNRRmetnq85T_WG42c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/z/67k1pzQuSV1JV6VNIv6A/2026-07-15t205712z-2017465351-up1em7f1m7bgj-rtrmadp-3-soccer-worldcup-eng-arg.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/29/lautaro-diz-que-gol-contra-a-inglaterra-sera-lembrado-como-o-de-maradona-em-1986.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T13:41:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "990a22a7812650f6",
    "title": "Mozart se diz pronto para Série A e fala sobre volta ao Mirassol: “Sabia que era uma história inacabada”",
@@ -2895,26 +2913,6 @@
    "club_labels": {
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "a99200a3fcc71199",
-   "title": "Retrô - Santa Cruz-AC: ano dourado com seis títulos e calendário nacional inédito para 2027",
-   "summary": "Santa Cruz-AC vence Rio Branco-AC e fatura título inédito do Campeonato Acreano O ano de 2026 entrou definitivamente para a história do Santa Cruz-AC. Em apenas seu segundo ano no futebol profissional, o clube consolidou-se como a maior força do futebol…",
-   "image": "https://s2-ge.glbimg.com/UqKlC8VxnfWcJsPhfjzcH61jZ04=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/n/YqZfnATSqHc8W4pm3BoA/whatsapp-image-2026-03-21-at-23.11.29.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/times/santa-cruz-ac/noticia/2026/12/28/retro-santa-cruz-ac-ano-dourado-com-seis-titulos-e-calendario-nacional-inedito-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-28T18:05:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santa-cruz-ac",
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "santa-cruz-ac": "Santa Cruz-AC",
-    "rio-branco-ac": "Rio Branco-AC"
    }
   },
   {
