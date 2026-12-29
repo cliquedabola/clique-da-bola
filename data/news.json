@@ -1,9 +1,55 @@
 {
- "generated_at": "2026-12-29T20:07:34.176495Z",
+ "generated_at": "2026-12-29T20:12:20.261197Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "da75d6b79cc90b4a",
+   "title": "Goiás renova com zagueiro Luiz Felipe por mais um ano",
+   "summary": "Goiás apresenta Igor Cariús, lateral ex-Vila Nova e Atlético-GO O Goiás renovou por mais uma temporada com o zagueiro Luiz Felipe. O jogador de 33 anos assinou com o Verdão até o fim de 2027 e vai permanecer no clube. Em 2026, ele disputou 38 partidas com a…",
+   "image": "https://s2-ge.glbimg.com/Wg12sW6w7ufiRlSbEmaelCFdHRU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/E/RP9eHcRPmLNQCiRdxy2w/luiz-felipe.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/goias-renova-com-zagueiro-luiz-felipe-por-mais-um-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:07:06Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "atletico-go",
+    "goias",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "atletico-go": "Atlético-GO",
+    "goias": "Goiás",
+    "vila-nova": "Vila Nova"
+   }
+  },
+  {
+   "id": "7a92ab7d2fe67058",
+   "title": "Atlético-PI tem retorno do goleiro Geaze e define programação para viagem para Copa do Brasil",
+   "summary": "Atlético-PI intensifica treinos antes de jogo contra Capitão Poço, na Copa do Brasil O Atlético-PI contou com o retorno do goleiro Geaze aos treinamentos durante mais uma atividade realizada no Centro de Treinamento do clube, em Teresina. O jogador se…",
+   "image": "https://s2-ge.glbimg.com/VJAlHhv0QsRwpttyW5tBJoW6mxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/I/aj8l6EQfAsFfNbJZRmiw/colagem-1798574380578.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/29/atletico-pi-tem-retorno-do-goleiro-geaze-e-define-programacao-para-viagem-para-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:06:28Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
   {
    "id": "0d03d5f99966ef1b",
    "title": "Sousa ainda busca um zagueiro experiente para fechar elenco de olho no Paraibano 2027",
@@ -2823,42 +2869,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
