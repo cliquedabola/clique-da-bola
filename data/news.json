@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-29T12:02:16.329389Z",
+ "generated_at": "2026-12-29T12:07:16.434707Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "20b737da6394041b",
+   "title": "Copinha 2027: União-TO divulga relacionados para o torneio",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O União-TO divulgou a lista com 19 jogadores relacionados para a Copa São Paulo de Futebol Júnior de 2027 nesta segunda-feira (28). Parte da delegação embarca nesta terça-feira (29), e o restante…",
+   "image": "https://s2-ge.glbimg.com/LHOsNTfAj_A0dvm0Cps6adV2geo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/R/v3BJJcSxSdXZD39mxiRA/img-1052.jpg-1-.jpeg",
+   "link": "https://ge.globo.com/to/futebol/times/uniao-araguainense/noticia/2026/12/29/copinha-2027-uniao-to-divulga-relacionados-para-o-torneio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T12:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "uniao-araguainense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "uniao-araguainense": "Uniao Araguainense"
+   }
+  },
   {
    "id": "72325d3043ed877a",
    "title": "Cruzeiro-PB anuncia a contratação de zagueiro campeão paraibano pelo Treze em 2023",
@@ -2905,22 +2927,6 @@
    "module": "mercado",
    "categories": [
     "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2d689df458a386e6",
-   "title": "🎙️ Paulo Cobos | O ranking que mostra um erro grave de Ancelotti e futuro assustador para ele na Seleção",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1228%2Fr1764913_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17682558/opiniao-ranking-mostra-erro-grave-ancelotti-futuro-assustador-para-ele-selecao",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T16:24:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
