@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-29T20:17:17.943760Z",
+ "generated_at": "2026-12-29T20:22:17.515890Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1f94d23f79ac196e",
+   "title": "Riquelme se apresenta à Seleção no início de janeiro e fica fora do começo da temporada do Fluminense",
+   "summary": "Riquelme, do Fluminense, treina durante as férias O atacante Riquelme Felipe será desfalque para o Fluminense no início de 2027. O jogador de 19 anos foi convocado para a seleção brasileira sub-20 e participará no Sul-Americano da categoria, que acontecerá em…",
+   "image": "https://s2-ge.glbimg.com/emhGEuK286jEDyeEd2jeF3-lTdQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/Q/6qXGjCRACO4tuBmkkLAA/amistoso-brasil-2x0-peru-em-belem-sub-20-13112026.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/riquelme-se-apresenta-a-selecao-no-inicio-de-janeiro-e-fica-fora-do-comeco-da-temporada-do-fluminense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T20:14:20Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "de12adaf45ff35a5",
    "title": "Transmissão do Campeonato Acreano 2027",
@@ -2847,28 +2867,6 @@
    ],
    "club_labels": {
     "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "350f21cfa3f61b48",
-   "title": "Tainá Maranhão recebe propostas, mas prioriza disputa da Copa do Mundo antes de deixar o Palmeiras",
-   "summary": "Kate Tapia se despede do Palmeiras: \"Saio de cabeça erguida\" Destaque do Palmeiras e do futebol brasileiro, Tainá Maranhão já tem um planejamento definido para os próximos passos da carreira: deixar o futebol nacional somente após a disputa da Copa do Mundo…",
-   "image": "https://s2-ge.glbimg.com/LHweaWphH_K4SExumOWzT8ChTpc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/a/GzwWZhRpaSwjs5ARFYrg/rib2791.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/taina-maranhao-recebe-propostas-mas-prioriza-disputa-da-copa-do-mundo-antes-de-deixar-o-palmeiras.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T11:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "maranhao"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "maranhao": "Maranhao"
    }
   },
   {
