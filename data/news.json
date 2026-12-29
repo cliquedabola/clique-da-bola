@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-29T10:02:16.111662Z",
+ "generated_at": "2026-12-29T10:07:15.353544Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cfd0e17ae1137819",
+   "title": "De Wagner Leonardo a primo de Messi... Veja lista de vira-casacas de Bahia e Vitória",
+   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 No futebol baiano, trocar o azul, vermelho e branco pelo vermelho e preto — ou fazer o caminho inverso — nunca é apenas uma mudança de camisa. Ao longo das décadas, alguns jogadores…",
+   "image": "https://s2-ge.glbimg.com/b4gu97aWrkmQO6dpWfKrQ_tpXfU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/I/C/p1pEwJRO6q7EjJqGxXiQ/osni.webp",
+   "link": "https://ge.globo.com/ba/noticia/2026/12/29/de-wagner-leonardo-a-maxi-biancucchi-veja-lista-de-vira-casacas-de-bahia-e-vitoria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T10:01:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "4d0107b0d1e56add",
    "title": "Bernabei fica no Inter? Sem voltar aos treinos, lateral tem futuro incerto e aguarda ofertas",
@@ -2876,26 +2898,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   }
   },
   {
    "id": "a6d24a28f019ed14",
