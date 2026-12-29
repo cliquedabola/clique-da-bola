@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:52:16.176751Z",
+ "generated_at": "2026-12-29T00:57:16.105244Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,6 +22,24 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "3ee2bccb543cd47f",
+   "title": "Atlético-MG se pronuncia sobre situações de Dudu e Scarpa, ausências em reapresentação",
+   "summary": "Meio-campista e atacante estão fora dos planos do técnico Eduardo Domínguez, o \"Barba\", e devem deixar a Cidade do Galo na próxima janela de transferências",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/dudu_scarpa_atletico-e1798467378783.avif?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/atletico-mg-se-pronuncia-sobre-situacoes-de-dudu-e-scarpa-ausencias-em-reapresentacao/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-29T00:38:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
    }
   },
   {
@@ -2909,27 +2927,6 @@
    "club_labels": {
     "espirito-santo": "Espirito Santo"
    }
-  },
-  {
-   "id": "569fbd25a1899cf8",
-   "title": "Jake Paul, Iniesta e até premiação com Flamengo e Cruzeiro: como são os eventos em Dubai que reúnem astros do esporte",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764255_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17676949/futebol-jake-paul-iniesta-courtois-evento-dubai-esportes-fim-ano-reune-astros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-28T13:55:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-29T00:47:20.019097Z"
   },
   {
    "id": "a6d24a28f019ed14",
