@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:32:15.956102Z",
+ "generated_at": "2026-12-30T20:37:23.464664Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T20:27:28.776530Z",
+   "published_at": "2026-12-30T20:37:23.656261Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -30,7 +30,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T20:27:28.776098Z",
+   "published_at": "2026-12-30T20:37:23.655524Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -48,7 +48,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T20:27:28.773342Z",
+   "published_at": "2026-12-30T20:37:23.651013Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -66,7 +66,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T20:27:28.772856Z",
+   "published_at": "2026-12-30T20:37:23.650184Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -74,8 +74,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "10bc1f52c0ebd34d",
@@ -85,7 +84,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T20:27:28.771160Z",
+   "published_at": "2026-12-30T20:37:23.647527Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -93,6 +92,44 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "f88ac581b1f6aa39",
+   "title": "CSA vence o América de Propriá no último amistoso do ano; veja o gol",
+   "summary": "Sergio Bareiro marca de pênalti para o CSA contra o América-SE O CSA venceu o amistoso desta quarta-feira contra o América de Propriá-SE. No Estádio Eduardo Gonçalves, em São Luís do Quitunde, o Azulão venceu com um gol de pênalti, marcado pelo centroavante…",
+   "image": "https://s2-ge.glbimg.com/FdWfoowhH8Kb2VhIO1bPPJRHHeY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/b/FS4B7BSuAJ0hzfDgiZqw/whatsapp-image-2026-12-30-at-16.16.18.jpeg",
+   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/30/csa-vence-o-america-de-propria-no-ultimo-amistoso-do-ano-veja-o-gol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:31:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "1132e91a20444ced",
+   "title": "Millán sonha com título no Fluminense e elege Fla-Flu como clássico favorito",
+   "summary": "Millán, do Fluminense, diz que sonha com título no Brasil De férias, o zagueiro Millán falou sobre seus sonhos vestindo a camisa do Fluminense e destacou um clássico carioca na sua galeria, junto com Nacional x Peñarol, no Uruguai: o Fla-Flu. Em entrevista na…",
+   "image": "https://s2-ge.glbimg.com/hWll6KyG-pmHnD5ku1dqe2WCbe4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/U/GQtAiORo2fuBI4TW14EA/55516982999-855ac8a274-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/30/millan-sonha-com-titulo-no-fluminense-e-elege-fla-flu-como-classico-favorito.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:28:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "fluminense": "Fluminense"
    }
   },
   {
@@ -2373,42 +2410,6 @@
    }
   },
   {
-   "id": "d3d36f1ddb1f4ed9",
-   "title": "Clubes europeus lamentam morte do goleiro Diógenes, do Santos",
-   "summary": "Jogador do Peixe faleceu, aos 25 anos, nesta quarta-feira (30) após acidente com lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/GettyImages-2281117628-e1781206653281.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/clubes-europeus-lamentam-morte-do-goleiro-diogenes-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T14:25:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "1fcb2aa21c3c2f3f",
-   "title": "Clubes europeus lamentam a morte do goleiro Diógenes, do Santos",
-   "summary": "Jogador do Peixe faleceu, aos 25 anos, nesta quarta-feira (30) após acidente com lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/GettyImages-2281117628-e1781206653281.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/clubes-europeus-lamentam-a-morte-do-goleiro-diogenes-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T14:25:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "bc7d1751c2b83160",
    "title": "Clubes e CBF lamentam morte do goleiro Diógenes",
    "summary": "O Santos publicou uma nota em que lamentou a morte do goleiro Diógenes Vinicius da Silva , 25. O clube decretou luto oficial de três dias após o corpo do atleta ter sido encontrado na manhã desta quarta-feira (30) em Armação dos Búzios , na Região dos Lagos…",
@@ -2550,8 +2551,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "8e022ac5d50185a3",
@@ -2569,8 +2569,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "535ee77611eeaec6",
@@ -2588,8 +2587,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "100617656be96655",
@@ -2609,8 +2607,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "3ff51dd46d29d312",
@@ -2632,8 +2629,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "58359e1663e3f954",
@@ -2655,8 +2651,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "dbb1fe1a876f05a5",
@@ -2676,8 +2671,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "be90c549b7d6dc1d",
@@ -2697,8 +2691,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "d943389853bb8241",
@@ -2720,8 +2713,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "18754f2b89fa00bf",
@@ -2743,8 +2735,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   }
   },
   {
    "id": "f1672725e0b46c53",
@@ -2776,8 +2767,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
