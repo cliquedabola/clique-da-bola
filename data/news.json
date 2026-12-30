@@ -1,9 +1,201 @@
 {
- "generated_at": "2026-12-30T13:22:17.437626Z",
+ "generated_at": "2026-12-30T13:27:28.251812Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8a149b8ed9717bda",
+   "title": "Quem é Diógenes, goleiro do Santos que morreu após acidente de lancha em Búzios",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765488_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687220/quem-diogenes-vinicius-goleiro-santos-morreu-acidente-lancha-buzios-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.432209Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "ab64878cad5691e9",
+   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.431769Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "592615bcb14193fa",
+   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.431328Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "8950814d1fa5c3eb",
+   "title": "Santos se manifesta após confirmação de morte de Diógenes, decreta luto e põe dependências à disposição para o velório",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765435_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686406/santos-se-manifesta-apos-confirmacao-de-morte-de-diogenes-decreta-luto-e-poe-dependencias-a-disposicao-para-o-velorio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.430788Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "2de11c7424f9ca44",
+   "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.430285Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "7bd03d954d55b947",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T13:27:28.428591Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "92c729ee01b0a2d5",
+   "title": "Jogo entre Íbis e Maguary tem data e horário alterados pela FPF",
+   "summary": "A partida entre Íbis e Maguary, válida pela primeira rodada do Campeonato Pernambucano 2027, teve o dia e horário mudados pela Federação Pernambucana de Futebol (FPF-PE). As alterações atendem um pedido do Náutico, proprietário do estádio dos Aflitos, antigo…",
+   "image": "https://s2-ge.glbimg.com/s6wHojPlh4apxmWhNxHPFZigZ-s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/t/6tgwoTSIaJ3BfbApVggQ/55520595961-624055c475-k.jpg",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/campeonato-pernambucano/noticia/2026/12/30/jogo-entre-ibis-e-maguary-tem-data-e-horario-alterados-pela-fpf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:26:26Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "nautico",
+    "maguary"
+   ],
+   "club_labels": {
+    "nautico": "Náutico",
+    "maguary": "Maguary"
+   }
+  },
+  {
+   "id": "f92c50fe5c67b149",
+   "title": "Conmebol manifesta pesar pela morte de Diógenes, goleiro do Santos",
+   "summary": "Doígenes disputaria a Libertadores pela primeira vez. Goleiro do Santos morreu em Búzios, após acidente de lancha",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santosfc.jpg",
+   "link": "https://www.metropoles.com/esportes/conmebol-manifesta-pesar-pela-morte-de-diogenes-goleiro-do-santos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T13:24:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "87ed6b09ac31c0e6",
+   "title": "Goleiro do Santos: Atlético-PI lamenta morte de Diógenes e familiares após tragédia em Búzios",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O Atlético-PI publicou uma nota de pesar pela morte do goleiro Diógenes Vinicius, de 25 anos, do Santos, vítima de um acidente de lancha ocorrido na última terça-feira, em Armação dos Búzios, no Rio…",
+   "image": "https://s2-ge.glbimg.com/HgoCjfjSnDZWvz2hfKHizlBx_70=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/L/x75JHIRQqwDKijvcSNAw/colagem-1798636896798.jpg",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/goleiro-do-santos-atletico-pi-lamenta-morte-de-diogenes-e-familiares-apos-tragedia-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:23:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-pi": "Atlético-PI"
+   }
+  },
+  {
+   "id": "bc7d1751c2b83160",
+   "title": "Clubes e CBF lamentam morte do goleiro Diógenes",
+   "summary": "O Santos publicou uma nota em que lamentou a morte do goleiro Diógenes Vinicius da Silva , 25. O corpo do atleta foi encontrado na manhã desta quarta-feira (30) em Armação dos Búzios , na Região dos Lagos do Rio. Leia mais (12/30/2026 - 10h23)",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986189606b34bf507701e_1798618960_3x2_xl.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T13:23:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
   {
    "id": "c6208708ebc0844c",
    "title": "Conselho Deliberativo do Ceará reprova orçamento de 2027, com projeção de receita de R$ 94,3 milhões",
@@ -328,24 +520,6 @@
    "club_labels": {
     "independencia": "Independencia",
     "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "2de11c7424f9ca44",
-   "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T12:25:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2324,490 +2498,178 @@
    }
   },
   {
-   "id": "dd8dcf15198f000d",
-   "title": "Estádio Paulo Coelho passa por melhorias para receber jogos do Petrolina no Pernambucano",
-   "summary": "Pedro Manta celebra classificação do Petrolina no Pernambucano O Estádio Municipal Paulo de Souza Coelho vem passando por melhorias para receber os jogos do Petrolina Social Futebol Clube no Campeonato Pernambucano 2027. As intervenções são executadas pela…",
-   "image": "https://s2-ge.glbimg.com/AQq1L5PhvkuudfuDyHF1tCcGOGM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/y/KaO2CARO2AO6kahZT97Q/estadio-paulo-coelho-5-.jpeg",
-   "link": "https://ge.globo.com/pe/petrolina-regiao/futebol/times/petrolina/noticia/2026/12/29/estadio-paulo-coelho-passa-por-melhorias-para-receber-jogos-do-petrolina-no-pernambucano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:39:42Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "petrolina"
-   ],
-   "club_labels": {
-    "petrolina": "Petrolina"
-   }
-  },
-  {
-   "id": "0bd7d87531c9e86a",
-   "title": "Botafogo-SP vence Noroeste em jogo-treino preparatório para o Paulista",
-   "summary": "Botafogo-SP inicia preparação para 2027 O Botafogo-SP venceu o Noroeste por 2 a 1 na tarde desta terça-feira no terceiro jogo-treino da pré-temporada para 2027. Os gols da vitória foram marcados por Gabriel Inocêncio e Hygor. Marlyson fez para o time de Bauru…",
-   "image": "https://s2-ge.glbimg.com/5rtG6zLHAx_SiNerPE9FEzyW7kk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/V/EMDMQ4SLasQBvdjEuL6w/55732627793-a1595e60c7-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/noticia/2026/12/29/botafogo-sp-vence-noroeste-em-jogo-treino-preparatorio-para-o-paulista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:30:19Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "vitoria",
-    "botafogo-sp",
-    "noroeste"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vitoria": "Vitória",
-    "botafogo-sp": "Botafogo-SP",
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "468f2ac87d827249",
-   "title": "Avaí faz jogo-treino contra o sub-20 do Grêmio nesta quarta-feira",
-   "summary": "Avaí apresenta reforços para a temporada O Avaí recebe o sub-20 do Grêmio nesta quarta-feira, em jogo-treino preparatório para o Campeonato Catarinense de 2027. O adversário será a equipe que representará o Tricolor nas primeiras rodadas do Campeonato Gaúcho.…",
-   "image": "https://s2-ge.glbimg.com/8TZRFiyx8uTFweS9lkNyE-q92Lo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/S/Ynwy8cTAis1Sdhh3BllA/55732821112-d04077c496-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/29/avai-faz-jogo-treino-contra-o-sub-20-do-gremio-nesta-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:23:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "gremio",
-    "avai"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "cb16c15ae25df648",
-   "title": "Volante decide deixar o Guarani dias depois de renovar contrato",
-   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C Dias depois de acertar a renovação contratual com o Guarani, o volante Igor Pereira decidiu deixar o Brinco de Ouro. Com uma proposta da Ferroviária, ele solicitou…",
-   "image": "https://s2-ge.glbimg.com/uDStBw4atW6Mp9ajBf3GLbdQruQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/w2wDc2QxWQmOZ0wcCcdA/igor-pereira.png",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/29/volante-decide-deixar-o-guarani-dias-depois-de-renovar-contrato.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:16:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "guarani",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "guarani": "Guarani",
-    "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "2a1a22aa6e497baf",
-   "title": "De saída do Internacional, Rochet acerta com Inter Miami, da MLS",
-   "summary": "Central do Mercado: Rochet fora, Bruno Gomes de saída e Tadeu chegando no Inter O goleiro Sergio Rochet, de saída do Internacional, jogará no Inter Miami em 2027. O ge confirmou que o jogador de 33 anos atuará na equipe de Lionel Messi na Major League Soccer…",
-   "image": "https://s2-ge.glbimg.com/Nfs2k8ySyJV7oOtXxhITPVE0094=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/2/LZ83esTOCj9ONAWLD0KA/gettyimages-2283503710.jpg",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/29/rochet-ex-internacional-acerta-com-inter-miami-da-mls.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:15:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
-   "id": "53ccab8087ebcc1d",
-   "title": "Atlético-PI: veja entrevistas do técnico Jerson Testoni, do volante Norton e do atacante Vitor Jacaré",
+   "id": "535ee77611eeaec6",
+   "title": "Artur Victor se despede do São Paulo nas redes",
    "summary": "",
-   "image": "https://s2-ge.glbimg.com/mqnQFDpV0V08YKY3u5ceri6skhY=/s01.video.glbimg.com/deo/vi/62/09/15370962",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/playlist/atletico-pi-veja-entrevistas-do-tecnico-jerson-testoni-do-volante-norton-e-do-atacante-vitor-jacare.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:15:01Z",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "atletico-pi"
+    "sao-paulo"
    ],
    "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
-   "id": "f84697152870024d",
-   "title": "Corinthians libera André para viajar à Itália e fazer exames pelo Napoli",
-   "summary": "Indefinições no ataque do time do Corinthians preocupam torcida A diretoria do Corinthians liberou o volante André, nesta terça-feira, para viajar à Itália e realizar exames médicos pelo Napoli. Caso seja aprovado, o jogador de 20 anos assinará contrato…",
-   "image": "https://s2-ge.glbimg.com/J6V98HG-3dcy9waOulw67ckRQk0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/B/45scQWTYSHeWAbaxVo0A/whatsapp-image-2026-05-30-at-20.42.08.jpeg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/corinthians-libera-andre-para-viajar-a-italia-e-realizar-exames-pelo-napoli.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:13:13Z",
-   "module": "ultimas",
-   "categories": [],
+   "id": "100617656be96655",
+   "title": "Vasco encaminha a renovação com Pedro Emanuel",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "3ff51dd46d29d312",
+   "title": "São Paulo? Barletta tem acordo com outro clube",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
     "corinthians"
    ],
    "club_labels": {
+    "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
-   "id": "b56b1d16f0fff419",
-   "title": "Abel Ferreira, do Palmeiras, recebe homenagem de clube que o revelou em Portugal: \"Um de nós\"",
-   "summary": "Abel Ferreira é homenageado pelo FC Penafiel, de Portugal Abel Ferreira foi homenageado pelo FC Penafiel, clube da segunda divisão da liga portuguesa, nesta terça-feira. O técnico do Palmeiras esteve no Estádio Municipal 25 de Abril e recebeu uma camisa do…",
-   "image": "https://s2-ge.glbimg.com/SZDDv0eDOaKBbK2J81vyQR6OBOs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/0/7E8onIRDWiLuIQfugyBQ/saveclip.app-972794380-18683848738018998-1274511250434473336-n.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/abel-ferreira-recebe-homenagem-de-clube-que-o-revelou-em-portugal-um-de-nos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:09:53Z",
-   "module": "ultimas",
-   "categories": [],
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "palmeiras"
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
-   "id": "77878291e74a635f",
-   "title": "Vitória anuncia que não vai renovar com sete jogadores e chega a 11 saídas para 2027",
-   "summary": "Traição? Ex-Vitória, Wagner Leonardo acerta com o Bahia Em reformulação para a próxima temporada, o Vitória anunciou, na tarde desta terça-feira, que não vai renovar o contrato de sete jogadores do elenco principal para 2027. São eles: Yuri Reis, Darlan…",
-   "image": "https://s2-ge.glbimg.com/iELdI_vOq559Ps3SYSyu6PT5ol0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/t/QhJvTdSRCFBw18RdLcaA/55658471988-9c3bdadb4a-3k.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/29/vitoria-anuncia-que-nao-vai-renovar-com-sete-jogadores-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:09:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "770bf31673f777d0",
-   "title": "Cuiabá recebe R$ 570 mil do Vitória por negociação de Matheus Silva",
-   "summary": "Lorenzo, do Cuiabá, segue como um alvo para o Cruzeiro O Cuiabá recebeu R$ 570 mil do Vitória pela transferência do lateral-direito Matheus Silva. O pagamento foi realizado na segunda-feira (28), último dia do prazo estabelecido pela Agência Nacional de…",
-   "image": "https://s2-ge.glbimg.com/Y3r8XJNJmn4jZA_IDfI06B8P5mw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/N/eAzAcTSequLTBwDGiGIw/img-0147.jpg.jpeg",
-   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/29/cuiaba-recebe-r-570-mil-do-vitoria-por-negociacao-de-matheus-silva.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:08:59Z",
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "cruzeiro",
-    "vitoria",
-    "cuiaba"
+    "sao-paulo"
    ],
    "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "vitoria": "Vitória",
-    "cuiaba": "Cuiabá"
-   }
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
-   "id": "aec20733c1d742ed",
-   "title": "Botafogo negocia a contratação de Túlio Eduardo, atacante da Chapecoense",
-   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, aponta sonhos no futebol O Botafogo negocia a contratação do atacante Túlio Eduardo, da Chapecoense. O clube busca um novo nome para o ataque em meio à reformulação do elenco - nesta segunda-feira, o clube informou que…",
-   "image": "https://s2-ge.glbimg.com/cwqqzsWqepue5SeNjj-1PFddLDc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/i/KgRiwxTgORWlYQNHdrOg/whatsapp-image-2026-11-21-at-22.19.26-1-.jpeg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/botafogo-negocia-a-contratacao-de-tulio-eduardo-atacante-da-chapecoense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:05:18Z",
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "botafogo",
-    "chapecoense"
+    "flamengo",
+    "gremio"
    ],
    "club_labels": {
-    "botafogo": "Botafogo",
-    "chapecoense": "Chapecoense"
-   }
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
-   "id": "a3ba5954b3180bc0",
-   "title": "Após acesso no rival, Igor Cariús chega ao Goiás tentando repetir a dose",
-   "summary": "Goiás apresenta Igor Cariús, lateral ex-Vila Nova e Atlético-GO Igor Cariús foi apresentado pelo Goiás nesta terça-feira, apenas poucas semanas após conquistar o acesso à Série A com o Vila Nova. Agora defendendo o Verdão, o lateral espera repetir a dose em…",
-   "image": "https://s2-ge.glbimg.com/CRDzQ8wflc7Xg7TjSAgcIgpas2M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/c/x5LTpCR2OTT41VgnL0Lg/16-1-.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/apos-acesso-no-rival-igor-carius-chega-ao-goias-tentando-repetir-a-dose.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:05:14Z",
-   "module": "ultimas",
-   "categories": [],
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "palmeiras",
-    "atletico-go",
-    "goias",
-    "vila-nova"
+    "cruzeiro"
    ],
    "club_labels": {
     "palmeiras": "Palmeiras",
-    "atletico-go": "Atlético-GO",
-    "goias": "Goiás",
-    "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "789936164d413f0b",
-   "title": "Ex-clube de técnico do Atlético-MG demonstra interesse em Fausto Vera; veja detalhes",
-   "summary": "Atlético-MG acerta empréstimo de Fausto Vera ao River Plate Com a obrigação de retornar ao Atlético-MG, após o River Plate não exercer a compra dos direitos econômicos, Fausto Vera atraiu olhares de outro gigante da Argentina: o Independiente. O clube de…",
-   "image": "https://s2-ge.glbimg.com/rR_0mdjy0LuOPnEBasSL8eQpZ20=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/A/A/EYkJAQSzuUr5xl6nlI1g/agif25091416150910.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/29/ex-clube-de-tecnico-do-atletico-mg-demonstra-interesse-em-fausto-vera-veja-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T21:03:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "d4b5fe87b72d5246",
-   "title": "Neymar é pai de 5 filhos com 3 mulheres diferentes; conheça",
-   "summary": "Filha caçula e quinta herdeira, Mariah Biancardi da Silva, nasceu nesta terça-feira (29), em São Paulo",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Mavie.jpeg.png?w=608",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-e-pai-de-5-filhos-com-3-mulheres-diferentes-conheca/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T21:02:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "31b79bb031effff4",
-   "title": "Retrospectiva 2026: A4 turbulenta, renúncias e SAF marcam ano do Comercial",
-   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial O ano de 2026 do Comercial resumiu o choque entre um presente turbulento e a busca por um recomeço. Dentro de campo, o Leão do Norte conviveu com a ameaça do terceiro rebaixamento consecutivo no…",
-   "image": "https://s2-ge.glbimg.com/FOWRndquoMe-qcKU8XNUy9RG9_w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/F/5Qhk69TXGJrUSEEvs8Vg/whatsapp-image-2026-09-30-at-20.26.46.jpeg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/29/retrospectiva-2026-a4-turbulenta-renuncias-e-saf-marcam-ano-do-comercial.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:56:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "comercial-sp"
-   ],
-   "club_labels": {
-    "comercial-sp": "Comercial-SP"
-   }
-  },
-  {
-   "id": "a151e484dc2b72bc",
-   "title": "Corinthians: técnico da base diz que pode ceder atletas ao elenco principal",
-   "summary": "Os jogadores do elenco Sub-20 irão disputar a Copinha 2027, que terá início neste sábado (2/1)",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-34-1.jpg",
-   "link": "https://www.metropoles.com/esportes/corinthians-tecnico-da-base-diz-que-pode-ceder-atletas-ao-elenco-principal",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T20:52:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "6cb2e551cd112ed3",
-   "title": "Quem foram os campeões do futebol de MS em 2026? Relembre as campanhas",
-   "summary": "Operário vence, conquista o bi e chega ao 14° título estadual A temporada de 2026 do futebol sul-mato-grossense terminou em dezembro com o título do Naviraiense na Copa MS. O campeão do Sul-Mato-Grossense masculino foi o Operário-MS e o Pantanal ficou com o…",
-   "image": "https://s2-ge.glbimg.com/wB95F---obgK6l6UxpuPIGPTyL0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/n/sLA2F9QIiNvKCRQzRigg/pantanal-x-operario.jpg",
-   "link": "https://ge.globo.com/ms/futebol/noticia/2026/12/29/quem-foram-os-campeoes-do-futebol-de-ms-em-2026-relembre-as-campanhas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:52:34Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "naviraiense"
-   ],
-   "club_labels": {
-    "naviraiense": "Naviraiense"
-   }
-  },
-  {
-   "id": "8c43eb61177636d8",
-   "title": "Santa Cruz notifica empresa e cobra suspensão de cobranças de planos de sócio para 2027",
-   "summary": "Santa Cruz paga parte dos atrasados aos funcionários do clube O Santa Cruz notificou formalmente a FutebolCard e cobrou a suspensão imediata da comercialização de planos de sócio-torcedor referentes à temporada de 2027. Em nota oficial divulgada nesta…",
-   "image": "https://s2-ge.glbimg.com/XyAErpH4_4JNfehv2g5Z-MB8jHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/z/c3czS9Sw22UgpvBNXIjg/agif26010814473013.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/29/santa-cruz-notifica-empresa-e-cobra-suspensao-de-cobrancas-de-planos-de-socio-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:52:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santa-cruz"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz"
-   }
-  },
-  {
-   "id": "54e116fff86ef95b",
-   "title": "SAF conclui processo para assumir a Inter de Limeira e inicia anúncios do elenco para 2027",
-   "summary": "Plano SAF: Enrico Ambrogini conta detalhes do projeto da Inter de Limeira ) A Inter de Limeira anunciou na tarde desta terça-feira (29) que os últimos documentos para a constituição da SAF (Sociedade Anônima do Futebol) do clube foram assinados na noite de…",
-   "image": "https://s2-ge.glbimg.com/O2NvBjsgatqjpNrMQwZjzGs96D0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/t/P/vznq94SRem67ItlDVVrg/2019-03-10t183204z-1881434714-rc19896f6570-rtrmadp-3-soccer-spain-rev-mad.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/12/29/saf-conclui-processo-para-assumir-a-inter-de-limeira-e-inicia-anuncios-do-elenco-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:43:07Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "inter-de-limeira"
-   ],
-   "club_labels": {
-    "inter-de-limeira": "Inter de Limeira"
-   }
-  },
-  {
-   "id": "7b0f81b4ababf55b",
-   "title": "Geovane se despede do CRB e retorna ao futebol ucraniano",
-   "summary": "Geovane faz o terceiro do CRB e aumenta a vantagem sobre o Cuiabá O meia Geovane vai retornar ao futebol ucraniano. Vinculado ao Epitsentr, da Ucrânia, até junho de 2027, o jogador encerra sua passagem pelo CRB e tem reapresentação prevista até a segunda…",
-   "image": "https://s2-ge.glbimg.com/vOkhFKMKsujASt0DkWgxN8YVv2w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/A/Cmr7G9Tvm8kHwtzKVcHQ/55043677402-c778824049-k.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/29/geovane-se-despede-do-crb-e-retorna-ao-futebol-ucraniano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:41:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cuiaba",
-    "crb"
-   ],
-   "club_labels": {
-    "cuiaba": "Cuiabá",
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "bb2df8a4cf58866a",
-   "title": "Retrospectiva 2026: Itabaiana cai para a Série D em ano de desempenhos ruins e pouca força em casa",
-   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) Quando 2026 começou, o torcedor do Itabaiana tinha motivos para estar confiante. Afinal, após a permanência apoteótica na Série C no ano anterior, o clube vinha para a segunda temporada na…",
-   "image": "https://s2-ge.glbimg.com/GgBlvv_mmHaqMnoOgnfLReitzIg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/A/BVG2xkRWmY1XvuVqcNSQ/ita-1-.jpeg",
-   "link": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/29/retrospectiva-2026-itabaiana-cai-para-a-serie-d-em-ano-de-desempenhos-ruins-e-pouca-forca-em-casa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:36:57Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "itabaiana"
-   ],
-   "club_labels": {
-    "itabaiana": "Itabaiana"
-   }
-  },
-  {
-   "id": "74df1f2d4d9ddfa8",
-   "title": "Rio Branco-ES revela lista de jogadores relacionados para Copinha",
-   "summary": "Rio Branco-ES 6 x 0 Pinheiros | Gols | Quartas de Final | Campeonato Capixaba Sub-20 2026 O Rio Branco-ES revelou, nesta terça-feira, a lista oficial do elenco que vai disputar a Copa SP de Futebol Júnior 2027. Ao todo foram relacionados 20 jogadores pelo…",
-   "image": "https://s2-ge.glbimg.com/Rl-4J7fPupftAX-lj7zh425OfUE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/8/y5YrhATayWFEaz5idvRQ/luan-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/29/rio-branco-es-revela-lista-de-jogadores-relacionados-para-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:30:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "1d04b2b6f61d4031",
-   "title": "Conheça Carlos Ricelli, técnico que vai comandar o CSA na Copa SP",
-   "summary": "Técnico Carlos Ricelli fala sobre início de trabalho na base do CSA O CSA anunciou Carlos Ricelli como novo técnico da equipe sub-20, após a saída de Rommel Vieira, integrado à comissão técnica profissional do clube. Confira aqui a tabela da Copinha…",
-   "image": "https://s2-ge.glbimg.com/eHHwIbfffoMR1rbRMVXSjRnM8lg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/M/knwKs1RASJqJNu8Eef7Q/captura-de-tela-2026-12-29-171321.png",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/29/conheca-carlos-ricelli-tecnico-que-vai-comandar-o-csa-na-copa-sp.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:29:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "a2959d0fb0293a40",
-   "title": "Atlético Santa Rita anuncia Guilherme Leite como primeiro reforço para 2027",
-   "summary": "Atlético Santa Rita ou Itapororoca FC? O Atlético Santa Rita confirmou o primeiro jogador para compor o elenco que disputará o Campeonato Paraibano 2027. O lateral-esquerdo Guilherme Leite foi anunciado pelo clube nesta terça-feira (29) e chega para reforçar…",
-   "image": "https://s2-ge.glbimg.com/bVa5LbMnj-7s3Xet1BA2xDd3Bdg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/f/C74O1VTgqYjzbTbMzxbQ/saveclip.app-476664529-18486866437033914-3649730030330347835-n.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2026/12/29/atletico-santa-rita-anuncia-guilherme-leite-primeiro-reforco-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:19:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-santa-rita"
-   ],
-   "club_labels": {
-    "atletico-santa-rita": "Atletico Santa Rita"
-   }
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
    "id": "f1672725e0b46c53",
@@ -2824,6 +2686,146 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "4b180bcaf2769c37",
+   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:31:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:02:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
+  },
+  {
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T13:27:28.251812Z"
   },
   {
    "id": "d445ca48cd64218d",
