@@ -1,9 +1,192 @@
 {
- "generated_at": "2026-12-30T20:22:17.644730Z",
+ "generated_at": "2026-12-30T20:27:28.614840Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "592615bcb14193fa",
+   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:27:28.776530Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "ab64878cad5691e9",
+   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:27:28.776098Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "7bd03d954d55b947",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:27:28.773342Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:27:28.772856Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "10bc1f52c0ebd34d",
+   "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765571_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:27:28.771160Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "5dd199a1c24124dc",
+   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:22:17Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "d5f4b6c9731512c5",
+   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:22:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "525cd6732d323c4e",
+   "title": "Entenda como o Cruzeiro pode ampliar fatia de Arroyo e ganhar mais em futura venda",
+   "summary": "Gelado! Arroyo cobra pênalti de cavadinha e ganha aplausos O Cruzeiro tem uma carta na manga no mercado relacionado ao atacante Keny Arroyo. Um dos mais valorizados no elenco de Artur Jorge, o atacante tem recebido sondagens do futebol europeu, mas nenhuma…",
+   "image": "https://s2-ge.glbimg.com/mB_ubhpixPYa6ySQg0Jtl8YFQ4g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/Z/5bsGKqRsGtMFc4SCdJ9Q/55635536753-82ff410fd5-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/30/entenda-como-o-cruzeiro-pode-ampliar-fatia-de-arroyo-e-ganhar-mais-em-futura-venda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:21:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "bcb45939a834f40e",
    "title": "Avaí anuncia a contratação do goleiro Kauã Moroso, ex-Criciúma",
@@ -66,8 +249,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T20:22:17.644730Z"
+   }
   },
   {
    "id": "1a926a2c968a67a2",
@@ -228,42 +410,6 @@
    }
   },
   {
-   "id": "10bc1f52c0ebd34d",
-   "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765571_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:04:42Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "7bd03d954d55b947",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:04:42Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "fe24c53d1d328755",
    "title": "Remo anuncia contratação do meia-atacante Marcinho, ex-Chapecoense",
    "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo O Remo anunciou nesta quarta-feira, dia 30, a contratação do meia-atacante Marcinho, de 31 anos. O jogador é um velho conhecido da torcida, já que defendeu o clube em 2016. Ele estava há quatro…",
@@ -294,42 +440,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T20:02:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "ab64878cad5691e9",
-   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:01:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "592615bcb14193fa",
-   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:01:06Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -396,80 +506,6 @@
    ],
    "club_labels": {
     "araguaina": "Araguaina"
-   }
-  },
-  {
-   "id": "d5f4b6c9731512c5",
-   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:57:28.816858Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "5dd199a1c24124dc",
-   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:57:28.816384Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:57:28.815519Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:57:28.815046Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2373,268 +2409,6 @@
    }
   },
   {
-   "id": "b36f763d5961cc53",
-   "title": "Jogadores do Santos lamentam morte de Diógenes nas redes sociais",
-   "summary": "O goleiro do Santos, Diógenes, teve a morte confirmada nesta quarta-feira (30/12) após os bombeiros encontrarem o corpo do jogador",
-   "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
-   "link": "https://www.metropoles.com/esportes/jogadores-do-santos-lamentam-morte-de-diogenes-nas-redes-sociais",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T14:13:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "ea29d20cb93f0e74",
-   "title": "Palmeiras presta apoio a irmão de Diógenes, atleta do clube que estava em lancha que se acidentou",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O Palmeiras informou que presta suporte a Isaac, irmão de Diógenes, e goleiro do Sub-17 do clube. O jovem de 17 anos estava em uma das embarcações envolvidas no acidente em Búzios…",
-   "image": "https://s2-ge.glbimg.com/tKHUQlAyWx78ZFZvWgB9ORpODfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/Q/TAkqKQTayr28vfX6kziw/saveclip.app-946875550-18101932256654092-2649754176512230593-n-copia.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/30/palmeiras-presta-apoio-a-irmao-de-diogenes-atleta-do-clube-que-estava-em-lancha-que-se-acidentou.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:13:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "e48e0ccd3836bcee",
-   "title": "Kanu é aprovado em exames médicos no São Paulo e vai assinar contrato de dois anos",
-   "summary": "Veja gol de Kanu pelo Bahia no Brasileirão O zagueiro Kanu foi aprovado em exames médicos e deve ser anunciado pelo São Paulo. Porém, o clube só deve oficializar esta e outras contratações após o dia 1º de janeiro, quando Marcelo Portugal Gouvêa assume a…",
-   "image": "https://s2-ge.glbimg.com/ZbI9IyJAN2pxpHJQXdtlVD3XLZA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/E/3mFOVBRuADHQzFEUUmNA/55610121678-27e83fd9da-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/30/kanu-e-aprovado-em-exames-medicos-no-sao-paulo-e-vai-assinar-contrato-de-dois-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:08:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "f46e5203102c1844",
-   "title": "Gabriel Brazão, goleiro do Santos, lamenta morte do companheiro Diógenes: \"Fará muita falta\"",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Goleiro do Santos, Gabriel Brazão lamentou a morte do companheiro Diógenes, vítima de um acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O goleiro de 25 anos…",
-   "image": "https://s2-ge.glbimg.com/xu1megTW7e-9w_E5y_MIcmtoTpU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/6/BqnKrxR5yGUznS5OtvqA/saveclip.app-671759316-18058092500687635-5579166816994118930-n.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/gabriel-brazao-do-santos-lamenta-morte-do-companheiro-diogenes-fara-muita-falta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:08:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "983de0ed88cc257a",
-   "title": "Avaí lamenta morte do goleiro Diógenes, que passou no clube antes de transferência para o Santos",
-   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O Avaí lamentou, na manhã desta quarta-feira, a morte de Diógenes, goleiro do Santos que passou pelas categorias de base do clube catarinense em 2020. O jogador, de 25 anos, foi uma das quatro…",
-   "image": "https://s2-ge.glbimg.com/3bnK2eUMMmmcLSQ-Mqxq_Ia52Xs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/l/7Y2W6cS42rGAIvPguz9w/49363763201-69e6bb1f0f-h.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/30/avai-lamenta-morte-do-goleiro-diogenes-que-passou-no-clube-antes-de-transferencia-para-o-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:07:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "avai"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "542d32177d32cc75",
-   "title": "Ingressos da Copinha 2027 serão retirados via aplicativo oficial; saiba como funciona",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A Federação Paulista de Futebol (FPF) informou nesta quarta-feira que os ingressos para os jogos da Copa São Paulo de Futebol Júnior de 2027 serão retirados por meio do aplicativo oficial da…",
-   "image": "https://s2-ge.glbimg.com/sKl2jY9aiVDEtETaPEPaqAYG_cs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/O/ofc07NQtehe1cbyDklEg/taca-copinha.jpeg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/ingressos-da-copinha-2027-serao-retirados-via-aplicativo-oficial-saiba-como-funciona.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:04:35Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "a7ac6c9e575636ea",
-   "title": "CBF e Conmebol lamentam falecimento do goleiro Diógenes, do Santos",
-   "summary": "Entidade nacional e presidente da federação continental declararam luto pela tragédia com o jogador que morreu aos 25 anos",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/GOLEIRO-SANTOS-vitimas-FOTOS.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/cbf-e-conmebol-lamentam-falecimento-do-goleiro-diogenes-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T13:58:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "e93850545a376568",
-   "title": "Antes de tragédia, Diógenes comemorou temporada de oportunidades no Santos",
-   "summary": "Goleiro ganhou espaço no time titular em 2026, mas faleceu nesta quarta-feira (30/12), após acidente em Búzios (RJ)",
-   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
-   "link": "https://www.metropoles.com/esportes/antes-de-tragedia-diogenes-comemorou-temporada-de-oportunidades-no-santos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T13:57:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "47dbafaf31c4967b",
-   "title": "MAC anuncia saída de Pimentinha horas antes do clássico contra o Sampaio",
-   "summary": "O Maranhão Atlético Clube anunciou, na manhã desta quarta-feira (30), o desligamento do atacante Pimentinha. A decisão foi divulgada poucas horas antes do clássico amistoso contra o Sampaio, marcado para as 16h, no estádio Nhozinho Santos. Pimentinha não faz…",
-   "image": "https://s2-ge.glbimg.com/uGTUDmpFIlxmg7gaf3RHZLkfxko=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/H/EtVjdSRUKyDsMLoB1iyQ/whatsapp-image-2026-12-29-at-09.58.19.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/times/maranhao/noticia/2026/12/30/mac-anuncia-saida-de-pimentinha-horas-antes-do-classico-contra-o-sampaio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:57:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "maranhao"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "cf2f388981ea4794",
-   "title": "Clubes cearenses lamentam morte de Diógenes, goleiro do Santos, e de seus familiares",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Ceará, Fortaleza e Floresta lamentaram, por meio das redes sociais, a morte do goleiro Diógenes, do Santos, e de seus familiares após um acidente de lancha em Búzios, no Rio de…",
-   "image": "https://s2-ge.glbimg.com/hPDrmyDQgxI55v78-lkgA3o4_JU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/u/DAdPMdTBSYxFZ1orUEow/rib0143.jpg",
-   "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/30/clubes-cearenses-lamentam-morte-de-diogenes-goleiro-do-santos-e-de-seus-familiares.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:53:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "fortaleza",
-    "ceara"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "fortaleza": "Fortaleza",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "809c306307080455",
-   "title": "Pedro Morisco, Mycael e clubes do Paraná se solidarizam após morte de Diógenes, goleiro do Santos",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Maringá, Operário-PR, Londrina, Paranavaí, Azuriz e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um…",
-   "image": "https://s2-ge.glbimg.com/MSmPAVPT2QXlhXI5fKKUUi22Kdc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/X/MeREJZSsKwqFAY6sNH6Q/colagem-1798638504501.jpg",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/30/pedro-morisco-mycael-e-clubes-do-parana-se-solidarizam-apos-morte-de-diogenes-goleiro-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:53:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "athletico-pr",
-    "coritiba",
-    "operario-pr",
-    "londrina",
-    "maringa",
-    "parana-clube"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "athletico-pr": "Athletico-PR",
-    "coritiba": "Coritiba",
-    "operario-pr": "Operário-PR",
-    "londrina": "Londrina",
-    "maringa": "Maringá",
-    "parana-clube": "Parana Clube"
-   }
-  },
-  {
-   "id": "feb005ff1c641ebc",
-   "title": "Neymar e Gabigol lamentam morte de Diógenes, companheiro de clube no Santos",
-   "summary": "Goleiro do Peixe faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Diogenes-e1798638390985.jpeg?w=634",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-e-gabigol-lamentam-morte-de-diogenes-companheiro-de-clube-no-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T13:53:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fc4ab44a20439c6c",
-   "title": "Copinha 2027: veja como reservar ingressos para jogos em Itaquaquecetuba e Mogi",
-   "summary": "União Mogi entra na reta final da prepração para Copinha 2027 A Copinha abre o calendário do futebol no Alto Tietê em 2027, com jogos em Itaquaquecetuba e Mogi das Cruzes, que será a primeira a receber os confrontos a partir do próximo domingo (3). Na…",
-   "image": "https://s2-ge.glbimg.com/xey8sadlXEGsk9L7EhwIEzz2YFQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/C/BDqCLzT7CzEHgOLDsNrQ/tacacopinha2026.png",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/copinha-2027-veja-como-reservar-ingressos-para-jogos-em-itaquaquecetuba-e-mogi.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:51:14Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "bc7d1751c2b83160",
    "title": "Clubes e CBF lamentam morte do goleiro Diógenes",
    "summary": "O Santos publicou uma nota em que lamentou a morte do goleiro Diógenes Vinicius da Silva , 25. O clube decretou luto oficial de três dias após o corpo do atleta ter sido encontrado na manhã desta quarta-feira (30) em Armação dos Búzios , na Região dos Lagos…",
@@ -2759,6 +2533,220 @@
    "club_labels": {}
   },
   {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "535ee77611eeaec6",
+   "title": "Artur Victor se despede do São Paulo nas redes",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "100617656be96655",
+   "title": "Vasco encaminha a renovação com Pedro Emanuel",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "3ff51dd46d29d312",
+   "title": "São Paulo? Barletta tem acordo com outro clube",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
+  },
+  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2773,6 +2761,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T20:27:28.614840Z"
   },
   {
    "id": "d445ca48cd64218d",
