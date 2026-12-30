@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:57:13.851255Z",
+ "generated_at": "2026-12-30T16:02:16.631251Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -130,6 +130,26 @@
     "santos": "Santos"
    },
    "og_tried_at": "2026-12-30T15:52:25.512279Z"
+  },
+  {
+   "id": "8b51ae5da715c80c",
+   "title": "Diógenes foi campeão na base do Inter e chamou atenção de D'Alessandro e Sobis",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Uma das vítimas do acidente de lancha em Búzios, Diógenes teve passagem pela base do Inter. O goleiro defendeu o clube entre 2016 e 2019, conquistou os títulos gaúchos sub-17 e…",
+   "image": "https://s2-ge.glbimg.com/jZf-cEvXbx4pplkQwytpsulv5gk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/Q/rBAw6DQuq3aojhraVtJA/colagem-1798640793805.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/30/diogenes-foi-campeao-na-base-do-inter-e-chamou-atencao-de-dalessandro-e-sobis.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:53:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "internacional"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "internacional": "Internacional"
+   }
   },
   {
    "id": "79044b257d5ec951",
@@ -2788,23 +2808,6 @@
     "santos": "Santos",
     "botafogo": "Botafogo"
    },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
    "og_tried_at": "2026-12-30T15:52:25.512279Z"
   },
   {
