@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:47:29.818708Z",
+ "generated_at": "2026-12-30T16:52:16.134874Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -17,6 +17,42 @@
    "categories": [
     "libertadores"
    ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "7b44a5ea98aaf4dc",
+   "title": "Velório de Diógenes será na Vila Belmiro, casa do Santos, nesta quinta-feira",
+   "summary": "O velório do goleiro Diógenes e da família será na Vila Belmiro O corpo do goleiro Diógenes será velado nesta quinta-feira, dia 31, na Vila Belmiro, casa do Santos. A cerimônia será realizada no Salão de Mármore do clube, restrita apenas a familiares e…",
+   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-sera-na-vila-belmiro-casa-do-santos-nesta-quinta-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:44:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "ad8c30c2ba4cb228",
+   "title": "Empresário diz que Diógenes não sabia nadar e se jogou para salvar bebê: \"Ato de desespero e amor\"",
+   "summary": "O empresário do goleiro Diógenes, do Santos, que faleceu na última terça-feira em acidente em Búzios, confirmou que o jogador não sabia nadar. O agente deu detalhes do acontecimento, de acordo com o que ouviu de pessoas que estavam no passeio. Segundo ele…",
+   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/empresario-diz-que-diogenes-nao-sabia-nadar-e-se-jogou-para-salvar-bebe-ato-de-desespero-e-amor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:42:31Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "santos"
    ],
@@ -199,7 +235,7 @@
   {
    "id": "0bd7eb98585f117f",
    "title": "Bombeiros relatam ajuda da família em resgate de Diógenes e explicam estratégia que encontrou corpo",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O goleiro Diógenes, do Santos, foi encontrado a cerca de 15 metros de profundidade e a 150 metros de distância da costa, informou o Corpo de Bombeiros nesta tarde. Ele foi uma das…",
+   "summary": "Diógenes foi encontrado a 15 metros de profundidade e a 150m da costa, relatam Bombeiros O goleiro Diógenes, do Santos, foi encontrado a cerca de 15 metros de profundidade e a 150 metros de distância da costa, informou o Corpo de Bombeiros nesta tarde. Ele…",
    "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-foi-encontrado-a-15-metros-de-profundidade-e-a-150m-da-costa-diz-bombeiros.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2749,48 +2785,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-30T16:47:29.818708Z"
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T16:47:29.818708Z"
   },
   {
    "id": "d445ca48cd64218d",
