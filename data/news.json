@@ -1,27 +1,9 @@
 {
- "generated_at": "2026-12-30T12:07:29.077473Z",
+ "generated_at": "2026-12-30T12:12:27.830999Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
-  {
-   "id": "75f7e54bb30f97e1",
-   "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1025%2Fr1735745_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T12:07:29.254666Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
   {
    "id": "2de11c7424f9ca44",
    "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
@@ -30,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T12:07:29.253836Z",
+   "published_at": "2026-12-30T12:25:58Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -48,7 +30,25 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686551/diogenes-desaparecido-o-que-se-sabe-sobre-acidente-que-envolveu-goleiro-santos-tres-vitimas-fatais-buzios",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T12:07:29.251247Z",
+   "published_at": "2026-12-30T12:25:57Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "75f7e54bb30f97e1",
+   "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1025%2Fr1735745_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T12:25:57Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -74,8 +74,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   }
   },
   {
    "id": "aa03fcfa3881294f",
@@ -2764,8 +2763,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   "club_labels": {}
   },
   {
    "id": "794e26ac940d7fb7",
@@ -2789,8 +2787,7 @@
     "palmeiras": "Palmeiras",
     "santos": "Santos",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   }
   },
   {
    "id": "8a0dc2be0b176b16",
@@ -2806,8 +2803,7 @@
     "mercado"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   "club_labels": {}
   },
   {
    "id": "209224e66f8a7e17",
@@ -2825,8 +2821,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   }
   },
   {
    "id": "171e48bda230eae6",
@@ -2848,8 +2843,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   }
   },
   {
    "id": "fb0b99d7edb4d337",
@@ -2865,8 +2859,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T12:07:29.077473Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
