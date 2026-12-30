@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-30T18:07:14.136634Z",
+ "generated_at": "2026-12-30T18:12:15.858866Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0af04391aff5c588",
+   "title": "CSA x América de Propriá",
+   "summary": "CSA x América de Propriá Acompanhe em tempo real o amistoso em São Luís do Quitunde",
+   "image": "https://s2-ge.glbimg.com/WnzEuez44JQQEyeDJhzJiFBkya8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/PrrBPnT6eWHLheuyCLlg/whatsapp-image-2026-12-30-at-13.24.06.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:03:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "c3f64494f86402a1",
+   "title": "Confira a tabela da Portuguesa Santista na primeira fase do Paulista A2 de 2027",
+   "summary": "Portuguesa Santista se apresenta no Estádio Ulrico Mursa e se prepara para 2027 A Federação Paulista de Futebol (FPF) divulgou a tabela detalhada da primeira fase do Campeonato Paulista da Série A2 de 2027, com datas, horários e locais das partidas. A…",
+   "image": "https://s2-ge.glbimg.com/RPwQh_S4NjJCcA_HiFWzchhM9js=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/t/J/RoLg9zTqKUAcB13opvig/fotos-ulrico-mursa-12-1-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/portuguesa-santista/noticia/2026/12/30/confira-a-tabela-da-portuguesa-santista-na-primeira-fase-do-paulista-a2-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:03:30Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santos",
+    "portuguesa-santista"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "portuguesa-santista": "Portuguesa Santista"
+   }
+  },
   {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
@@ -18,8 +58,7 @@
     "brasileirao-a"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:07:14.136634Z"
+   "club_labels": {}
   },
   {
    "id": "4c9e935a745c5c68",
@@ -103,24 +142,6 @@
     "vitoria": "Vitória",
     "porto-vitoria": "Porto Vitoria",
     "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "0af04391aff5c588",
-   "title": "CSA x América de Propriá",
-   "summary": "CSA x América de Propriá Acompanhe em tempo real o amistoso em São Luiz do Quitunde",
-   "image": "https://s2-ge.glbimg.com/0kGRfPsY_U02n0jSMGzxqF4j-64=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/L/p/FUZ5KSSoWB7tQxZ6FviA/preview-share-2x.png",
-   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T17:47:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
    }
   },
   {
@@ -2755,23 +2776,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:02:31.383777Z"
   },
   {
    "id": "d445ca48cd64218d",
