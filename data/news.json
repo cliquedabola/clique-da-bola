@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-30T18:42:19.501655Z",
+ "generated_at": "2026-12-30T18:47:15.796103Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "53acc1f13fbd2f51",
+   "title": "Athletico-PR x Azuriz - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Athletico-PR x Azuriz: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/05-01-2027/atletico-pr-azuriz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:43:24Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   },
+   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+  },
+  {
+   "id": "f6b60645625a06ac",
+   "title": "Coritiba x Cianorte - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Coritiba x Cianorte: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/04-01-2027/coritiba-cianorte.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:41:28Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   },
+   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+  },
   {
    "id": "444a7547f8d84a79",
    "title": "Corinthians: Duda Sampaio vira maior venda do futebol feminino brasileiro",
@@ -25,6 +67,23 @@
    }
   },
   {
+   "id": "f4dcec6fb886daf9",
+   "title": "Paraná x Paranavaí - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Paraná x Paranavaí: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/03-01-2027/parana-paranavai.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:40:32Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+  },
+  {
    "id": "01a95c1ef87dd9a7",
    "title": "São Joseense x FC Cascavel - Campeonato Paranaense 2027 - globoesporte.com",
    "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre São Joseense x FC Cascavel: escalação, informações sobre o jogo, fotos e muito mais",
@@ -38,8 +97,7 @@
     "estaduais"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:42:19.501655Z"
+   "club_labels": {}
   },
   {
    "id": "944d73e88cdd9869",
@@ -2618,66 +2676,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "d1146ccb5ddcbc7b",
-   "title": "Time do Rio Branco-ES na Copinha 2027 terá média de idade de 17 anos",
-   "summary": "Rio Branco-ES 6 x 0 Pinheiros | Gols | Quartas de Final | Campeonato Capixaba Sub-20 2026 Em sua terceira participação consecutiva na Copa SP de Futebol Júnior, todas já sob a gestão da SAF, o Rio Branco-ES terá um elenco marcado pela juventude. Para a edição…",
-   "image": "https://s2-ge.glbimg.com/Rl-4J7fPupftAX-lj7zh425OfUE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/8/y5YrhATayWFEaz5idvRQ/luan-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/30/time-do-rio-branco-es-na-copinha-2027-tera-media-de-idade-de-17-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T10:00:01Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "juventude",
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "juventude": "Juventude",
-    "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "d11b6398f109c07e",
-   "title": "Irmão de Diógenes, goleiro do Palmeiras estava em acidente e passa bem",
-   "summary": "Diógenes desapareceu após acidente de lancha em Búzios, no Rio de Janeiro. Acidente vitimou a mãe e o filho do goleiro do Santos",
-   "image": "https://images.metroimg.com/2026/12/isaac-soares-palmeiras-irmao-diogenes.jpg",
-   "link": "https://www.metropoles.com/esportes/irmao-de-diogenes-goleiro-do-palmeiras-estava-em-acidente-e-passa-bem",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T09:48:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "b56c2962ce25d5bb",
-   "title": "Buscas por Diógenes são retomadas em Búzios nesta quarta-feira",
-   "summary": "Veja a lancha em que estava Diógenes, familiares e amigos As equipes de resgate retomaram nesta quarta-feira (30) as buscas pelo goleiro Diógenes, do Santos, desaparecido após um acidente marítimo em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro.…",
-   "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/buscas-por-diogenes-sao-retomadas-em-buzios-nesta-quarta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T09:04:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
