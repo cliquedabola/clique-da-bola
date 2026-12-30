@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:42:29.366521Z",
+ "generated_at": "2026-12-30T22:47:14.852907Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -160,8 +160,8 @@
   {
    "id": "6f23a48474bb76ff",
    "title": "Vasco divulga lista de inscritos para a Copinha de 2027; veja relacionados",
-   "summary": "O Vasco divulgou nesta quarta-feira a lista de relacionados para a Copinha de 2027. O clube relacionou 30 atletas para a competição, em que o clube estreia já no dia 3 de janeiro. A sede do Vasco na primeira fase será Mogi das Cruzes. O clube está no Grupo 21…",
-   "image": "https://s2-ge.glbimg.com/ts-uo0hGHrNdwSerC4eGMdgNG8Y=/1280x0/filters:format(jpeg)/https://s01.video.glbimg.com/x720/15370664.jpg",
+   "summary": "Lucas Andrade, do Vasco, brilha em pênalti contra o Flamengo O Vasco divulgou nesta quarta-feira a lista de relacionados para a Copinha de 2027. O clube relacionou 30 atletas para a competição, em que o clube estreia já no dia 3 de janeiro. A sede do Vasco na…",
+   "image": "https://s2-ge.glbimg.com/YBntS33xgt06Mv4sSndYXEAwUPA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/X/Mwu29CS8CpxcVgl9zpaQ/hae-75xwoaecjrf.jpg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/vasco-divulga-lista-de-inscritos-para-a-copinha-de-2027-veja-relacionados.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -171,12 +171,13 @@
     "copinha"
    ],
    "clubs": [
+    "flamengo",
     "vasco"
    ],
    "club_labels": {
+    "flamengo": "Flamengo",
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "3e42da3e767936e9",
@@ -2413,6 +2414,24 @@
    }
   },
   {
+   "id": "640a80bff99d11cf",
+   "title": "Irmã de Neymar se solidariza com esposa do goleiro Diógenes: “Você não está sozinha”",
+   "summary": "Mensagem de Rafaella Santos nos stories reflete sobre a dor da perda e a apoia após Maria Clara Coutinho perder marido e filho em tragédia",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/irma-de-neymar-se-solidariza-com-esposa-do-goleiro-diogenes-voce-nao-esta-sozinha/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T16:59:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "79044b257d5ec951",
    "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
    "summary": "",
@@ -2800,23 +2819,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
   },
   {
    "id": "d445ca48cd64218d",
