@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:02:15.100870Z",
+ "generated_at": "2026-12-30T06:07:28.799987Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2819,8 +2819,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T05:52:27.521433Z"
+   }
   },
   {
    "id": "171e48bda230eae6",
@@ -2842,8 +2841,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T05:52:27.521433Z"
+   }
   },
   {
    "id": "fb0b99d7edb4d337",
@@ -2859,8 +2857,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T05:52:27.521433Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
