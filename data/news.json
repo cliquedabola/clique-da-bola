@@ -1,9 +1,312 @@
 {
- "generated_at": "2026-12-30T07:07:13.750754Z",
+ "generated_at": "2026-12-30T07:12:17.191394Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3c81d2a572a2093f",
+   "title": "Entenda como Scarpa foi de principal reforço a fora dos planos no Atlético-MG",
+   "summary": "Scarpa e Dudu não se apresentam para a pré-temporada do Atlético-MG Gustavo Scarpa passou por três anos agitados no Atlético-MG, indo de números positivos em campo até fechar a temporada com a menor minutagem em sua passagem pelo clube. Com o contrato até…",
+   "image": "https://s2-ge.glbimg.com/OG5_J9N-DUvgKx9lGZk5OWWqlW4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/B/9wHCa6Rl6jknNA6wcg7g/55091295371-c3a5781737-o.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/entenda-como-scarpa-foi-de-principal-reforco-a-fora-dos-planos-no-atletico-mg.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "81b0bb102436d904",
+   "title": "Entenda como será a programação do Fluminense para o início de 2027",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense terá pouco mais de duas semanas de preparação para a estreia na temporada 2027. A reapresentação do elenco está marcada para o próximo domingo, dia 2 de janeiro, mas o elenco principal só…",
+   "image": "https://s2-ge.glbimg.com/SbDG7FszPTqSdDdHgDvlgBMRm9M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/u/fBrz3yQtu2ypAF4lFagQ/thiago-silvaaa-teste.jfif",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/30/entenda-como-sera-a-programacao-do-fluminense-para-o-inicio-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "712469f3729a0e5e",
+   "title": "Retrospectiva 2026: Kaká é o artilheiro do futebol paraibano; veja os goleadores das competições",
+   "summary": "Kaká marca golaço de vôleio pelo Atlético Santa Rita na semifinal da Segundona O ano de 2026 foi inesquecível para o atacante Kaká, que passou por Atlético Santa Rita e Nacional de Patos. Foram 19 gols marcados, 17 pelo Atlético na 2ª divisão do Campeonato…",
+   "image": "https://s2-ge.glbimg.com/_uWD1K_oLsTqGjEx2VClv2cz8-o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/L/PSShmFTkSdnsKV982zjQ/kaka-celebra-primeiro-gol-com-a-camisa-do-nacional-de-patos.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/30/retrospectiva-2026-kaka-e-o-artilheiro-do-futebol-paraibano-veja-os-goleadores-das-competicoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-santa-rita",
+    "nacional-de-patos"
+   ],
+   "club_labels": {
+    "atletico-santa-rita": "Atletico Santa Rita",
+    "nacional-de-patos": "Nacional de Patos"
+   }
+  },
+  {
+   "id": "94bc6997231d4a6f",
+   "title": "Wenderson é eleito o melhor do Náutico em 2026; Hélio e Guilherme lideram decepções",
+   "summary": "Ronald troca o Santa Cruz pelo Náutico e busca novas conquistas O volante Wenderson foi eleito pelos torcedores do Náutico como o melhor jogador do clube em 2026. Em enquete realizada pelo ge, o atleta recebeu 43,51% dos votos, superando outros quatro…",
+   "image": "https://s2-ge.glbimg.com/Hr4_XHLbnM0xsjI8N0pV41kX4F0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/O/Zl3xorTTAY2jx0ULpSpQ/agif2605101705076.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/30/wenderson-e-eleito-o-melhor-do-nautico-em-2026-helio-e-guilherme-lideram-decepcoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "44b1d48a6e274890",
+   "title": "Papa e Plata vão trabalhar pela primeira vez juntos no Flamengo após \"desencontros\" na carreira",
+   "summary": "Aos 27 min do 2º tempo - gol de cabeça de Plata do Flamengo contra o Bahia Novo técnico do Flamengo para 2027, Joaquín Papa por enquanto só falou com os jogadores do elenco por telefone. Mas a partir de semana que vem ele vai ter a chance de trabalhar com…",
+   "image": "https://s2-ge.glbimg.com/il9l96oMWX0tRrrvMMpeX6qV-Zo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/v/SBiROPTMi5lhJ2OZjUNw/whatsapp-image-2026-12-30-at-01.13.45.jpeg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/papa-e-plata-vao-trabalhar-pela-primeira-vez-juntos-no-flamengo-apos-desencontros-na-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo",
+    "bahia"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "81f81ce243f077f2",
+   "title": "Eurico é eleito o melhor jogador do Santa Cruz em 2026; Régis lidera decepções",
+   "summary": "Sávio, reforço do Santa Cruz, projeta temporada 2027 O zagueiro Eurico foi eleito pelos torcedores do Santa Cruz como o melhor jogador do clube em 2026. Em enquete realizada pelo ge, o atleta recebeu 34,98% dos votos, superando Pedro Favela, segundo colocado…",
+   "image": "https://s2-ge.glbimg.com/KppkwET_EznoCFh-IrySQ2pdcho=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/d/FgKsp3SY63Tw1u2rx4gg/agif26022315032717.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/30/eurico-e-eleito-o-melhor-jogador-do-santa-cruz-em-2026-regis-lidera-decepcoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "a164aa134d0b6ecc",
+   "title": "Palmeiras avalia futuro de 14 jogadores que atingem idade limite da base depois da Copinha",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O Palmeiras tem 14 jogadores que vão atingir a idade limite das categorias de base após a disputa da Copa São Paulo de Futebol Júnior de 2027. Com isso, o técnico Abel…",
+   "image": "https://s2-ge.glbimg.com/wIr-YoPG1SyCeZ0Zm7G-9I_-oFs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/D/eGYs5YR4qP36pKyQjw0g/whatsapp-image-2026-11-22-at-17.01.57-1-.jpeg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/30/palmeiras-avalia-futuro-de-14-jogadores-que-atingem-idade-limite-da-base-depois-da-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "palmeiras",
+    "sao-paulo",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "sao-paulo": "São Paulo",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "ce73f726eb6945ee",
+   "title": "Como o scout do Corinthians ajuda Ricardinho a planejar elenco de 2027 em meio aos transfer bans",
+   "summary": "Ricardinho inicia trabalho no Corinthians; veja como foi! Mesmo impedido de registrar reforços por causa de dois transfer bans impostos pela Fifa, o departamento de análise de mercado do Corinthians, o scout, segue trabalhando diariamente com o executivo de…",
+   "image": "https://s2-ge.glbimg.com/zJKES7XlDV0cgfcp0EyQ_wmbx9Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/J/AZnv6ARZWY2tQdAmdrhg/251594.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/como-o-scout-do-corinthians-ajuda-ricardinho-a-planejar-elenco-de-2027-em-meio-aos-transfer-bans.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "158d91e60e3533ef",
+   "title": "Adson de saída: entenda por que destaque da Sul-Americana está fora dos planos do Vasco",
+   "summary": "\"Não lembro de ver um time tão apavorado\", diz Bruno Murito sobre Vasco x Boca no Maracanã Adson está de saída do Vasco e deve reforçar o São Paulo na temporada de 2027. O atacante estava fora dos planos da direção vascaína e da comissão técnica de Pedro…",
+   "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/adson-de-saida-entenda-por-que-destaque-da-sul-americana-esta-fora-dos-planos-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "sul-americana",
+   "categories": [
+    "sul-americana"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "2bbbfd963289808f",
+   "title": "Pré-temporada 2027: confira os últimos amistosos do ano das equipes paraibanas nesta quarta",
+   "summary": "Times paraibanos realizam jogos amistosos Nesta quarta-feira (30), seis times que disputarão o Campeonato Paraibano 2027 realizarão seus últimos testes da pré-temporada em 2026. Botafogo-PB, Campinense, Cruzeiro-PB, Serra Branca, Sousa e Treze entram em campo…",
+   "image": "https://s2-ge.glbimg.com/dyQiR25g1LxBkBcIf1O49aLJN4o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/i/vJfzTsQKAGhAZVGrmCnA/villa.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/campeonato-paraibano/noticia/2026/12/30/pre-temporada-2027-confira-os-ultimos-amistosos-do-ano-das-equipes-paraibanas-nesta-quarta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "botafogo",
+    "botafogo-pb",
+    "treze",
+    "campinense",
+    "cruzeiro-pb",
+    "serra-branca",
+    "sousa"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze",
+    "campinense": "Campinense",
+    "cruzeiro-pb": "Cruzeiro-PB",
+    "serra-branca": "Serra Branca",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "25ff4ef28c8864fd",
+   "title": "Cruzeiro aposta em \"reforços caseiros\" de R$ 100 milhões e deixa ataque em último plano na janela",
+   "summary": "Quem levou a melhor no acordo por Gabigol: Cruzeiro ou Santos? Assim como boa parte dos clubes brasileiros, o Cruzeiro caminha a passos lentos na chegada de jogadores para 2027. Os esforços atuais estão concentrados no setor defensivo, e o ataque surge em…",
+   "image": "https://s2-ge.glbimg.com/58OEtOOvWgRUNck7y9xSymywmE4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/P/1oeJBpQBOUsTdlz07JVA/55609252596-a879b81d68-o.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/30/cruzeiro-aposta-em-reforcos-caseiros-de-r-100-milhoes-e-deixa-ataque-em-ultimo-plano-na-janela.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "1deb53ce773874e3",
+   "title": "Vendedor de salgados, Série D e reforço do Botafogo: como foi a ascensão de Túlio Eduardo",
+   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo fechou, na noite desta terça-feira, a contratação do atacante Túlio Eduardo da Chapecoense. O jogador chegará ao Botafogo em mais um capítulo de uma ascensão…",
+   "image": "https://s2-ge.glbimg.com/osOpsoh3QxGRct735I7kbjTuRIs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/E/CZuqDcSty86yhG7v7oSA/tulio-eduardo-e-esposa-vendendo-salgados.png",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/vendedor-de-salgados-serie-d-e-reforco-do-botafogo-como-foi-a-ascensao-de-tulio-eduardo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-d"
+   ],
+   "clubs": [
+    "botafogo",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "chapecoense": "Chapecoense"
+   }
+  },
+  {
+   "id": "ed30e88cd3804ccd",
+   "title": "Lucas deve ficar livre no mercado enquanto negocia renovação com o São Paulo",
+   "summary": "Bruno Giufrida explica negociação do São Paulo para renovar com Lucas Moura O atacante Lucas deve ficar sem contrato e livre para fechar com qualquer outro clube enquanto negocia com o São Paulo. A prioridade do camisa 7, porém, é permanecer no clube. + Siga…",
+   "image": "https://s2-ge.glbimg.com/GX1CJ2BY2vMlOMZ6BSMroml7O8o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/p/qmKOr8SyAaPwGgoBPR9Q/rib5385.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/30/lucas-deve-ficar-livre-no-mercado-enquanto-negocia-renovacao-com-o-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "5cc195992b448dee",
+   "title": "Retrospectiva 2026: entre crise e redenção, Fortaleza atinge metas e carimba retorno à Série A",
+   "summary": "Vojvoda chora após acesso no Fortaleza Em ano de reconstrução e desconfiança da torcida, após a queda dolorosa de divisão, o Fortaleza atingiu todas as metas, com direito a título estadual e o principal objetivo conquistado em 2026: o retorno à Série A do…",
+   "image": "https://s2-ge.glbimg.com/cbqZowwSzaYgrcRDgskbzyXyTQ4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/u/cSOdUqTpWi3F68PBy1PQ/img-0345-1-easy-resize.com.jpg",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/30/retrospectiva-2026-entre-crise-e-redencao-fortaleza-atinge-metas-e-carimba-retorno-a-serie-a.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T07:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
   {
    "id": "48d5e3d3cc9cd9e6",
    "title": "ASA recebe nesta quarta o Guarany-SE em Arapiraca",
@@ -2550,75 +2853,6 @@
    "club_labels": {}
   },
   {
-   "id": "28ec2264e0296c2d",
-   "title": "Vila Nova acerta com lateral-direito Ewerthon, que estava no Atlético-GO",
-   "summary": "Central do Mercado: veja as últimas movimentações dos times goianos O Vila Nova acertou a contratação do lateral-direito Ewerthon, que tem 26 anos e estava no rival Atlético-GO. O jogador deve ser anunciado oficialmente no início de janeiro, pois o vínculo…",
-   "image": "https://s2-ge.glbimg.com/MI5T7m0Hc4eykE0xWS1Uh4iAPxI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/A/uOuaJSTkAs039biNokmw/55298369268-aee09dc4a0-k.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/29/vila-nova-acerta-com-lateral-direito-ewerthon-que-estava-no-atletico-go.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:45:13Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-go",
-    "vila-nova",
-    "central"
-   ],
-   "club_labels": {
-    "atletico-go": "Atlético-GO",
-    "vila-nova": "Vila Nova",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "adbfb676aadc12ba",
-   "title": "QFC recebe Cruzeiro-PB em amistoso e inaugura ampliação de estádio",
-   "summary": "QFC, João Paulo Oliveira Raphael Oliveira O QFC enfrenta o Cruzeiro-PB nesta quarta-feira, às 16h, no último teste antes da estreia no Campeonato Potiguar 2027. O confronto será realizado no Estádio Francisco Ribeiro, o \"Ninho das Águias\", em Parnamirim, com…",
-   "image": "https://s2-ge.glbimg.com/6GV2id8dTbT4I0Pqf3raRqgvbng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/F/JvZMq3RM2DHgPGkMCNKw/qfc1.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/times/qfc/noticia/2026/12/29/qfc-recebe-cruzeiro-pb-em-amistoso-e-inaugura-ampliacao-de-estadio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:43:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "cruzeiro",
-    "qfc",
-    "cruzeiro-pb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "qfc": "Qfc",
-    "cruzeiro-pb": "Cruzeiro-PB"
-   }
-  },
-  {
-   "id": "f33983685902f890",
-   "title": "Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
-   "summary": "Avaí apresenta reforços para a temporada Primeiro reforço anunciado pelo Avaí para a temporada 2027, o goleiro Thiago Rodrigues foi apresentado oficialmente ao lado do lateral-direito Gabriel Souza. O ex-Vasco destacou a chegada da SAF e do executivo de…",
-   "image": "https://s2-ge.glbimg.com/g33VvmBtOIxp7fbA0o_CimyOiQs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/C/wuNeXBTeykRHmBKB1bbg/55734078195-9fa7d1b99e-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/29/ex-vasco-e-apresentado-no-avai-e-projeta-serie-c-criar-essa-identidade-de-time-chato.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:41:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "vasco",
-    "avai"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "avai": "Avaí"
-   }
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2630,231 +2864,6 @@
    "module": "selecao",
    "categories": [
     "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "b1ee30447eb88912",
-   "title": "São Paulo x Quixadá - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre São Paulo x Quixadá: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/04-01-2027/sao-paulo-quixada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:32:58Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "b07691a4bba1fa5b",
-   "title": "Santos x Itabaiana - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Santos x Itabaiana: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/santos-itabaiana.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:31:37Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "santos",
-    "itabaiana"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "santos": "Santos",
-    "itabaiana": "Itabaiana"
-   }
-  },
-  {
-   "id": "4b180bcaf2769c37",
-   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:31:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "bfc68ea319324fba",
-   "title": "Botafogo x Capivariano - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Botafogo x Capivariano: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/botafogo-capivariano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:29:58Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "capivariano"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "capivariano": "Capivariano"
-   }
-  },
-  {
-   "id": "815ea9c52e8857ef",
-   "title": "Atlético-MG x Ponte Preta - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Atlético-MG x Ponte Preta: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/atletico-mg-ponte-preta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:28:39Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "atletico-mg",
-    "ponte-preta"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "atletico-mg": "Atlético-MG",
-    "ponte-preta": "Ponte Preta"
-   }
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "209224e66f8a7e17",
-   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:02:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "171e48bda230eae6",
-   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "fb0b99d7edb4d337",
-   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:54:36Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
    ],
    "clubs": [],
    "club_labels": {}
