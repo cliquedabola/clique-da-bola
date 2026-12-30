@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-30T15:32:16.650561Z",
+ "generated_at": "2026-12-30T15:37:15.717559Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2aefacdca88d2bb2",
+   "title": "Diógenes estreou no profissional em jogo do Santos na Série B; vídeo",
+   "summary": "Ituano 0 x 2 Santos | Melhores momentos da estreia de Diógenes no profissional A curta carreira profissional do goleiro Diógenes, abreviada por um acidente de lancha nesta terça-feira, começou em um jogo do Santos na Série B do Brasileiro de 2024. Aos 23 anos…",
+   "image": "https://s2-ge.glbimg.com/5VeYOxPTLGv7Q1gFwKGgKIKn-5o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/E/kKwUZBTrytZMBuIKiNzA/54101546418-718af14cf1-k-1-.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/30/diogenes-estreou-no-profissional-em-jogo-do-santos-na-serie-b-video.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:32:28Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "santos",
+    "ituano"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "ituano": "Ituano"
+   }
+  },
+  {
+   "id": "a74f173e2fac6ccc",
+   "title": "Guarani apresenta mais três reforços, e Júnior Todinho cita volta para casa",
+   "summary": "Coletiva de apresentação de Ruan Teixeira, Júnior Todinho e Gustavo Fagundes, no Guarani O Guarani apresentou, nesta quarta-feira (30), mais três reforços para a temporada de 2027. Entre os nomes está o atacante Júnior Todinho, que inicia sua terceira…",
+   "image": "https://s2-ge.glbimg.com/zUoDOEL10wKKzvYjpgAYq03ignA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/E/h7u6tXSBuPt1mIhkRDtA/whatsapp-image-2026-12-30-at-11.12.56.jpeg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/30/guarani-apresenta-mais-tres-reforcos-e-junior-todinho-cita-volta-para-casa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:32:10Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "guarani"
+   ],
+   "club_labels": {
+    "guarani": "Guarani"
+   }
+  },
   {
    "id": "b310d0ef0f48819c",
    "title": "Corinthians anuncia saída de Duda Sampaio; meia defenderá clube norte-americano",
@@ -2727,52 +2769,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
    },
    "og_tried_at": "2026-12-30T14:47:28.199376Z"
   },
