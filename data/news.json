@@ -1,9 +1,84 @@
 {
- "generated_at": "2026-12-30T18:47:15.796103Z",
+ "generated_at": "2026-12-30T18:52:16.653274Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a8e6e3d397823dd8",
+   "title": "Paraná x Novo Hamburgo - Copa do Brasil 2027 - globoesporte.com",
+   "summary": "Copa do Brasil 2027 no globoesporte.com - acompanhe tudo sobre Paraná x Novo Hamburgo: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/copa-do-brasil/jogo/06-01-2027/parana-novo-hamburgo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:50:26Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+  },
+  {
+   "id": "f3d22d07338e96de",
+   "title": "Operário-PR x Maringá - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Operário-PR x Maringá: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/06-01-2027/operario-pr-maringa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:46:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "operario-pr",
+    "maringa"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "maringa": "Maringá"
+   },
+   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+  },
+  {
+   "id": "69e89f828616e8b3",
+   "title": "Rafael Lacerda faz escadinha até a Série A e não esquece Amazonas: \"Mudou minha vida\"",
+   "summary": "Amazonas anuncia a volta do técnico Rafael Lacerda A elite do futebol brasileiro conheceu, nesta temporada, um dos treinadores mais jovens da Série A. Aos 42 anos, Rafael Lacerda alcançou um dos principais objetivos da carreira e chegou à Primeira Divisão…",
+   "image": "https://s2-ge.glbimg.com/SjofsX5SfPA41nUcBC7g9pe-Xx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/6/H9H8jVTZayi7BASgSaSQ/55648582057-49f453fda7-k.jpg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/rafael-lacerda-faz-escadinha-ate-a-serie-a-e-nao-esquece-amazonas-mudou-minha-vida.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:45:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "d7369fbff91c9759",
+   "title": "Foz do Iguaçu x Londrina - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Foz do Iguaçu x Londrina: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/06-01-2027/fozdoiguacu-londrina.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:45:16Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "londrina"
+   ],
+   "club_labels": {
+    "londrina": "Londrina"
+   },
+   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+  },
   {
    "id": "53acc1f13fbd2f51",
    "title": "Athletico-PR x Azuriz - Campeonato Paranaense 2027 - globoesporte.com",
@@ -22,8 +97,7 @@
    ],
    "club_labels": {
     "athletico-pr": "Athletico-PR"
-   },
-   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+   }
   },
   {
    "id": "f6b60645625a06ac",
@@ -43,8 +117,7 @@
    ],
    "club_labels": {
     "coritiba": "Coritiba"
-   },
-   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+   }
   },
   {
    "id": "444a7547f8d84a79",
@@ -80,8 +153,7 @@
     "estaduais"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:47:15.796103Z"
+   "club_labels": {}
   },
   {
    "id": "01a95c1ef87dd9a7",
@@ -2579,80 +2651,6 @@
     "santos"
    ],
    "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "13de9c26c8aed2b8",
-   "title": "Jardineiro do Leicester? Saiba como o Coritiba mantém gramado do Couto com \"padrão europeu\"",
-   "summary": "Assista à reportagem sobre o gramado do Couto Pereira A temporada de 2026 do Coritiba foi marcada por elogios ao gramado do Couto Pereira, principalmente nas redes sociais. O clube chegou a brincar com o meme do \"jardineiro de Leicester\", o inglês John…",
-   "image": "https://s2-ge.glbimg.com/eeFarKRrhE7RGeo7wkZPGmSFUPQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/x/pS9uZBS6AUxjnJWRzeUA/hnxbtrgxcaao9-f.jpeg",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/30/jardineiro-do-leicester-saiba-como-o-coritiba-mantem-gramado-do-couto-com-padrao-europeu.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T11:33:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "8b1c8c66376d419b",
-   "title": "Barletta é eleito o melhor jogador do Sport em 2026; Roger Silva lidera decepções",
-   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O atacante Chrystian Barletta foi eleito pelos torcedores do Sport como o melhor jogador do clube em 2026. Em enquete realizada pelo ge, o atleta recebeu expressivos 89,33% dos votos, superando com ampla…",
-   "image": "https://s2-ge.glbimg.com/0-oCTC-qwaETPCX5A-JnqvDBLhY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/F/p3WX0fSMCjhJLpOfjCgg/barle.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/30/barletta-e-eleito-o-melhor-jogador-do-sport-em-2026-roger-silva-lidera-decepcoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T11:19:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "7fd66ba9b69519f2",
-   "title": "Alvo do Krasnodar, Carrascal afirma que segue no Flamengo: \"Até agora, sim\"",
-   "summary": "Carrascal chegou ao Flamengo em agosto de 2025, após passagem pelo Dínamo Moscou. Atleta deseja permanecer no clube carioca",
-   "image": "https://images.metroimg.com/2026/12/carrascal-flamengo.jpg",
-   "link": "https://www.metropoles.com/esportes/alvo-do-krasnodar-carrascal-afirma-que-segue-no-flamengo-ate-agora-sim",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T11:10:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d505895c14196a00",
-   "title": "Joia 2027: versátil, Pepê Fermino amadurece e fica perto da estreia no profissional do Santos",
-   "summary": "Aos 7 min do 2º tempo - gol de Pepê Fermino, do Santos, contra o São Paulo O Santos espera muito de Pepê Fermino em 2027. O meio-campista mais versátil da base do Peixe antecipou as férias para estar à disposição na Copa São Paulo e também no Paulistão…",
-   "image": "https://s2-ge.glbimg.com/EvWtSLEd8R5h1YGlN7p68VkjkZE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/1/gxTkBvQku5pAjIlRh76Q/snapgram.io-yqp17mee8qhj.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/joia-2027-versatil-pepe-fermino-amadurece-e-fica-perto-da-estreia-no-profissional-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T11:00:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "santos"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
     "santos": "Santos"
    }
   },
