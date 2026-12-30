@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-30T18:17:15.355264Z",
+ "generated_at": "2026-12-30T18:22:18.184058Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5c475c1a1c66eb39",
+   "title": "Eduardo Baptista avalia pré-temporada em Castanhal e projeta amistoso do Remo no Baenão",
+   "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo O técnico Eduardo Baptista encerrou o período de quatro dias de treinos do Remo em Castanhal, a cerca de 70 quilômetros de Belém. De volta à capital, o elenco realiza o último trabalho de…",
+   "image": "https://s2-ge.glbimg.com/EGx3QRXmeNLvnFZQOkfBLZvZCVg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/a/9zz6TSQKyAI1Iu9AqSow/55734535730-c253873999-k.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/eduardo-baptista-avalia-pre-temporada-em-castanhal-e-projeta-amistoso-do-remo-no-baenao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:18:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo",
+    "castanhal"
+   ],
+   "club_labels": {
+    "remo": "Remo",
+    "castanhal": "Castanhal"
+   }
+  },
+  {
+   "id": "de12adaf45ff35a5",
+   "title": "Transmissão do Campeonato Acreano 2027",
+   "summary": "Transmissão do Campeonato Acreano 2027",
+   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
+   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:14:58Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "0af04391aff5c588",
    "title": "CSA x América de Propriá",
@@ -1170,22 +1206,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "de12adaf45ff35a5",
-   "title": "Transmissão do Campeonato Acreano 2027",
-   "summary": "Transmissão do Campeonato Acreano 2027",
-   "image": "https://s2-ge.glbimg.com/9a1MWiTgAPYN_RtjjHxKQaZl7YM=/s.glbimg.com/es/ge/f/original/2019/01/15/estaduais-acre.jpg",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/ao-vivo/transmissao-do-campeonato-acreano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:31:44Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "753cf36eaa50577e",
@@ -2737,28 +2757,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
