@@ -1,9 +1,107 @@
 {
- "generated_at": "2026-12-30T14:12:17.605236Z",
+ "generated_at": "2026-12-30T14:17:14.517750Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b36f763d5961cc53",
+   "title": "Jogadores do Santos lamentam morte de Diógenes nas redes sociais",
+   "summary": "O goleiro do Santos, Diógenes, teve a morte confirmada nesta quarta-feira (30/12) após os bombeiros encontrarem o corpo do jogador",
+   "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
+   "link": "https://www.metropoles.com/esportes/jogadores-do-santos-lamentam-morte-de-diogenes-nas-redes-sociais",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T14:13:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "ea29d20cb93f0e74",
+   "title": "Palmeiras presta apoio a irmão de Diógenes, atleta do clube que estava em lancha que se acidentou",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O Palmeiras informou que presta suporte a Isaac, irmão de Diógenes, e goleiro do Sub-17 do clube. O jovem de 17 anos estava em uma das embarcações envolvidas no acidente em Búzios…",
+   "image": "https://s2-ge.glbimg.com/tKHUQlAyWx78ZFZvWgB9ORpODfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/Q/TAkqKQTayr28vfX6kziw/saveclip.app-946875550-18101932256654092-2649754176512230593-n-copia.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/30/palmeiras-presta-apoio-a-irmao-de-diogenes-atleta-do-clube-que-estava-em-lancha-que-se-acidentou.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T14:13:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "e48e0ccd3836bcee",
+   "title": "Kanu é aprovado em exames médicos no São Paulo e vai assinar contrato de dois anos",
+   "summary": "Veja gol de Kanu pelo Bahia no Brasileirão O zagueiro Kanu foi aprovado em exames médicos e deve ser anunciado pelo São Paulo. Porém, o clube só deve oficializar esta e outras contratações após o dia 1º de janeiro, quando Marcelo Portugal Gouvêa assume a…",
+   "image": "https://s2-ge.glbimg.com/ZbI9IyJAN2pxpHJQXdtlVD3XLZA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/E/3mFOVBRuADHQzFEUUmNA/55610121678-27e83fd9da-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/30/kanu-e-aprovado-em-exames-medicos-no-sao-paulo-e-vai-assinar-contrato-de-dois-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T14:08:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "f46e5203102c1844",
+   "title": "Gabriel Brazão, goleiro do Santos, lamenta morte do companheiro Diógenes: \"Fará muita falta\"",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Goleiro do Santos, Gabriel Brazão lamentou a morte do companheiro Diógenes, vítima de um acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O goleiro de 25 anos…",
+   "image": "https://s2-ge.glbimg.com/WP2J8Hc5qh0QHvcCzjwRFH0vlgk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/3/jyzYaeTj2540BWU1GxGQ/captura-de-tela-2026-12-30-105827.png",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/gabriel-brazao-do-santos-lamenta-morte-do-companheiro-diogenes-fara-muita-falta.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T14:08:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "983de0ed88cc257a",
+   "title": "Avaí lamenta morte do goleiro Diógenes, que passou no clube antes de transferência para o Santos",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O Avaí lamentou, na manhã desta quarta-feira, a morte de Diógenes, goleiro do Santos que passou pelas categorias de base do clube catarinense em 2020. O jogador, de 25 anos, foi uma das quatro…",
+   "image": "https://s2-ge.glbimg.com/3bnK2eUMMmmcLSQ-Mqxq_Ia52Xs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/l/7Y2W6cS42rGAIvPguz9w/49363763201-69e6bb1f0f-h.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/30/avai-lamenta-morte-do-goleiro-diogenes-que-passou-no-clube-antes-de-transferencia-para-o-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T14:07:45Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "avai"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "avai": "Avaí"
+   }
+  },
   {
    "id": "542d32177d32cc75",
    "title": "Ingressos da Copinha 2027 serão retirados via aplicativo oficial; saiba como funciona",
@@ -107,7 +205,7 @@
   {
    "id": "809c306307080455",
    "title": "Pedro Morisco, Mycael e clubes do Paraná se solidarizam após morte de Diógenes, goleiro do Santos",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Operário-PR e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um acidente de lancha em Búzios, na Região…",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Operário-PR, Londrina, Paranavaí, Azuriz e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um acidente de…",
    "image": "https://s2-ge.glbimg.com/MSmPAVPT2QXlhXI5fKKUUi22Kdc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/X/MeREJZSsKwqFAY6sNH6Q/colagem-1798638504501.jpg",
    "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/30/pedro-morisco-mycael-e-clubes-do-parana-se-solidarizam-apos-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -120,6 +218,7 @@
     "athletico-pr",
     "coritiba",
     "operario-pr",
+    "londrina",
     "parana-clube"
    ],
    "club_labels": {
@@ -127,6 +226,7 @@
     "athletico-pr": "Athletico-PR",
     "coritiba": "Coritiba",
     "operario-pr": "Operário-PR",
+    "londrina": "Londrina",
     "parana-clube": "Parana Clube"
    }
   },
@@ -915,7 +1015,7 @@
   {
    "id": "d29a22667d0a0606",
    "title": "À CNN, empresário de Diógenes revela apoio de Neymar nas buscas ao goleiro do Santos",
-   "summary": "Jogador do Peixe faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
+   "summary": "Atleta está desaparecido após acidente com lancha em Búzios, no Rio de Janeiro",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/neymar_diogenes_santos-e1798595751771.png?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/a-cnn-empresario-de-diogenes-revela-apoio-de-neymar-nas-buscas-do-goleiro-do-santos/",
    "source": "CNN Brasil",
@@ -2683,108 +2783,6 @@
     "sao-paulo": "São Paulo",
     "crb": "CRB",
     "csa": "CSA"
-   }
-  },
-  {
-   "id": "70b3f37dba8113b8",
-   "title": "Presidente do Nacional-URU demonstra interesse em Lavega, do Fluminense",
-   "summary": "Aos 19 min do 2º tempo - gol de dentro da área de Lavega do Coritiba contra o Bahia O presidente do Nacional, do Uruguai, Flávio Perchman, revelou que fez consulta por Joaquín Lavega, do Fluminense. Em entrevista no Uruguai, ele afirmou que o jogador de 21…",
-   "image": "https://s2-ge.glbimg.com/LICnxCpMI7FWeXksvnRHI8aqD5Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/B/pJRU4XT9Oe4E9bg5SLaQ/agif26052521474044.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/presidente-do-nacional-uru-demonstra-interesse-em-lavega-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T22:29:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "bahia",
-    "coritiba"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "bahia": "Bahia",
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "fa895660c9f5c8eb",
-   "title": "Falcon anuncia três contratações e chega a 19 nomes para a temporada 2027",
-   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) Com o Campeonato Sergipano batendo na porta, o Falcon segue se reforçando e encorpando o seu elenco. Nesta terça-feira (29), o clube anunciou mais três reforços: o zagueiro Diego Clemente, e os…",
-   "image": "https://s2-ge.glbimg.com/6NPf4S_DhjoOmuM3vf4_C2eNMkc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/y/x/Lmg5llSdSckEwJLLWY3A/9c99fed3-6956-48cf-863c-71342343472c.jfif",
-   "link": "https://ge.globo.com/se/futebol/times/falcon/noticia/2026/12/29/falcon-anuncia-tres-contratacoes-e-chega-a-19-nomes-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T22:24:24Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "falcon"
-   ],
-   "club_labels": {
-    "falcon": "Falcon"
-   }
-  },
-  {
-   "id": "963ba19f5aa436e6",
-   "title": "Inter de Limeira: empresa de Roberto Carlos e Ronaldo conclui compra da SAF",
-   "summary": "O contrato foi assinado e divulgado pelo clube do interior de São Paulo nesta terça-feira (29/12)",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-1130215681.jpg",
-   "link": "https://www.metropoles.com/esportes/inter-de-limeira-empresa-de-roberto-carlos-e-ronaldo-conclui-compra-da-saf",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T22:20:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "inter-de-limeira"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "inter-de-limeira": "Inter de Limeira"
-   }
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
