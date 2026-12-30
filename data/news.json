@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-30T16:42:17.952582Z",
+ "generated_at": "2026-12-30T16:47:29.818708Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4e913bfa142da3d6",
+   "title": "Rival do Santos na Libertadores presta solidariedade após morte de Diógenes",
+   "summary": "O Everton de Viña del Mar será o rival do Santos na Pré-Libertadores. O clube chileno se pronunciou nas redes sociais",
+   "image": "https://images.metroimg.com/2026/12/gettyimages-2298648090.jpg",
+   "link": "https://www.metropoles.com/esportes/rival-do-santos-na-libertadores-presta-solidariedade-apos-morte-de-diogenes",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T16:46:50Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "d7811db55c4cdb82",
+   "title": "De históricas a nunca usadas: torcedor preserva história do Noroeste com mais de 200 camisas",
+   "summary": "Augusto fala de sua página sobre o Noroeste e mostra coleção Da primeira camisa, presente do tio em 2005, à mais recente, adquirida neste ano, Augusto Brasil reúne parte da história do Noroeste em uma coleção de nada menos que 213 uniformes. Conhecido como…",
+   "image": "https://s2-ge.glbimg.com/x2Ymq8mmzff1LGAeW2GltxUbxD8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/0/cISot9R5Wqa3KTz1PfbA/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/30/de-historicas-a-nunca-usadas-torcedor-preserva-historia-do-noroeste-com-mais-de-200-camisas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:38:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
+  {
+   "id": "aa75e8e6ada77cc4",
+   "title": "Paredão da Vila: em última partida pelo Santos, Diógenes não tomou gol e foi destaque",
+   "summary": "Jogador de 25 anos morreu após acidente com lancha em Búzios, no Rio de Janeiro",
+   "image": "https://img.youtube.com/vi/j6uYo-6rJ5c/sddefault.jpg",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/paredao-da-vila-em-ultima-partida-pelo-santos-diogenes-nao-tomou-gols-e-foi-destaque/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T16:34:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "a4a7abec86478bfb",
    "title": "Santos cuida de traslado e organiza velório de Diógenes em salão nobre da Vila Belmiro",
@@ -2411,108 +2467,6 @@
    }
   },
   {
-   "id": "207228f0654b0ff6",
-   "title": "Retrospectiva: novembro definiu campeão brasileiro e das copas continentais",
-   "summary": "Flamengo e Palmeiras levantaram as taças de duas competições, enquanto o Atlético-MG amargou mais um vice-campeonato",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-33-1.jpg",
-   "link": "https://www.metropoles.com/esportes/brasileirao-sul-americana-e-copa-libertadores-definem-campeoes-em-novembro",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T05:00:55Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras",
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras",
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "af5087128fb49b47",
-   "title": "Flamengo x Palmeiras: a rivalidade que virou o grande clássico do país",
-   "summary": "A bola rola no dia 24 de janeiro, na Arena Mané Garrincha, em Brasília, pelo título da Supercopa do Brasil",
-   "image": "https://images.metroimg.com/2026/12/flamengo-palmeiras-supercopa-brasil.jpg",
-   "link": "https://www.metropoles.com/esportes/flamengo-x-palmeiras-a-rivalidade-que-virou-o-grande-classico-do-pais",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T05:00:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "76100bd027b337fb",
-   "title": "CSA enfrenta o América de Propriá em amistoso no interior de Alagoas",
-   "summary": "O CSA testa sua nova equipe no amistoso desta quarta-feira contra o América de Propriá, às 15h15, em São Luiz do Quitunde. O técnico Felipe Surian não divulgou a escalação, mas a tendência é que ele mantenha a base dos jogos-treinos. Sérgio Bareiro em ação…",
-   "image": "https://s2-ge.glbimg.com/R8D9BC7Cqbsgr3brxP_3ybKKyZA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/D/0IeZGrTyGY8q28Ci6qCw/whatsapp-image-2026-12-23-at-12.24.36.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/30/csa-enfrenta-o-america-de-propria-em-amistoso-no-interior-de-alagoas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T04:43:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "91a7990ea50b5afd",
-   "title": "Retrospectiva 2026: Nacional-AM tem ano histórico com título estadual e acesso à Série C",
-   "summary": "Depois de anos tentando retomar o protagonismo no futebol amazonense e voltar a figurar entre os clubes competitivos do cenário nacional, o Nacional-AM encontrou em 2026 uma temporada capaz de mudar o rumo de sua história. O Leão da Vila Municipal encerrou um…",
-   "image": "https://s2-ge.glbimg.com/Gxwm1p6gzaT4zKos5fI9ealAoX0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/M/UVHbSiRduwjBmJUgheYQ/655886179-18569310997011419-3096314826734531895-n.jpg",
-   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/30/retrospectiva-2026-nacional-am-tem-ano-historico-com-titulo-estadual-e-acesso-a-serie-c.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T04:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro Diógenes está desaparecido",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T03:59:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "df49dfef584e0b82",
    "title": "Cade recomenda saída da LiveMode, dona da CazéTV, da venda do Brasileirão",
    "summary": "A Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) recomendou o afastamento da LiveMode, dona da CazéTV , das negociações pelos direitos de transmissão do Campeonato Brasileiro conduzidas pela FFU (Futebol Forte União). Leia mais…",
@@ -2762,8 +2716,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T16:17:16.887616Z"
+   }
   },
   {
    "id": "f1672725e0b46c53",
@@ -2795,8 +2748,49 @@
     "selecao"
    ],
    "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T16:47:29.818708Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
    "club_labels": {},
-   "og_tried_at": "2026-12-30T16:17:16.887616Z"
+   "og_tried_at": "2026-12-30T16:47:29.818708Z"
   },
   {
    "id": "d445ca48cd64218d",
