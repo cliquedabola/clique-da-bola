@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-29T23:57:23.565757Z",
+ "generated_at": "2026-12-30T00:02:16.461159Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "04b505d541bb5a6e",
+   "title": "Santa Cruz regulariza técnico Zé Ricardo e reforços para estreia no Pernambucano",
+   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz regularizou, nesta terça-feira, o técnico Zé Ricardo e reforços contratados para a temporada 2027. Os profissionais tiveram os nomes publicados no Boletim Informativo Diário (BID) da…",
+   "image": "https://s2-ge.glbimg.com/CQB5P90lWCu3HfR6IqrzJot2lNQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/j/eIsYGASdqSuLL7KQ9qEA/santa-cruz.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/29/santa-cruz-regulariza-tecnico-ze-ricardo-e-reforcos-para-estreia-no-pernambucano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:58:27Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "61b56dba70c14c54",
+   "title": "Amigo de Diógenes diz que piloto de lancha fugiu sem prestar socorro após acidente",
+   "summary": "Acidente entre duas lanchas deixa dois mortos e goleiro desaparecido em Búzios, no RJ Um homem que estava em uma das lanchas envolvidas em acidente com desaparecidos na Praia dos Ossos, em Armação de Búzios-RJ nesta terça-feira (29), diz que o piloto de uma…",
+   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/amigo-de-diogenes-diz-que-piloto-de-lancha-fugiu-sem-prestar-socorro-apos-acidente.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-29T23:57:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "39cb52802e8bfdda",
    "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
@@ -2821,44 +2860,6 @@
    ],
    "clubs": [],
    "club_labels": {},
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
-  },
-  {
-   "id": "f4eca38a1c82eb6c",
-   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
    "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
