@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-30T10:57:15.912793Z",
+ "generated_at": "2026-12-30T11:02:17.656832Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e57db307c2b6c14a",
+   "title": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
+   "summary": "O ano que antecede o da Copa do Mundo Feminina no Brasil foi histórico. A seleção brasileira colocou mais uma taça no armário, desta vez a primeira em um torneio da Federação Internacional de Futebol (Fifa). Já o cenário nacional teve novos protagonistas e um…",
+   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713283&o=rss",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2026-12-30T10:31:00Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "d1146ccb5ddcbc7b",
    "title": "Time do Rio Branco-ES na Copinha 2027 terá média de idade de 17 anos",
@@ -2846,28 +2868,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "171e48bda230eae6",
-   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
    }
   },
   {
