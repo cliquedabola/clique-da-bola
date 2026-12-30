@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-30T19:07:14.175852Z",
+ "generated_at": "2026-12-30T19:12:18.054441Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "265079b3424bdec3",
+   "title": "Artilheiro do sub-20 da Tuna, Gilvan decide amistoso do profissional e vibra com oportunidade",
+   "summary": "Pedro Henrique Chaves comandará a Tuna A Tuna Luso fechou o ano de 2026 com vitória. Em amistoso de pré-temporada realizado no Estádio do Borrachão, a Águia Guerreira venceu a Seleção de Anapu por 1 a 0. O único gol do jogo foi marcado pelo atacante Gilvan…",
+   "image": "https://s2-ge.glbimg.com/eoPy1206VeJwKnnDSIJJcRoPhvk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/U/oO3Em6QT2LCDNGla0UWw/colagem-1798655813295.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/tuna-luso/noticia/2026/12/30/artilheiro-do-sub-20-da-tuna-gilvan-decide-amistoso-do-profissional-e-vibra-com-oportunidade.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:08:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "tuna-luso"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "tuna-luso": "Tuna Luso"
+   }
+  },
+  {
+   "id": "2284cc8352966b0b",
+   "title": "Depoimentos à polícia contam detalhes de acidente que matou Diógenes e mais três; veja relatos",
+   "summary": "Alexandre Martins, prefeito de Búzios: \"As pessoas estavam na proa\" Antes do acidente envolvendo a família de Diógenes, goleiro do Santos, em Búzios, as condições do mar na cidade preocupavam um dos responsáveis pelo passeio realizado na terça-feira. A ponto…",
+   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/depoimentos-a-policia-contam-detalhes-de-acidente-que-matou-diogenes-e-mais-tres-veja-relatos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:02:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "b338a840a900d2a4",
    "title": "Karateca cearense Lorena Santos fecha ano com medalhas mundiais e mira evolução em 2027",
@@ -936,7 +974,7 @@
   },
   {
    "id": "a4a7abec86478bfb",
-   "title": "Santos cuida de traslado e organiza velório de Diógenes em salão nobre da Vila Belmiro",
+   "title": "Santos cuida de traslado e organiza velório de Diógenes em cemitério da cidade",
    "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Diógenes foi encontrado a 15 metros de profundidade e a cerca de 150 metros da costa, após 15 horas de busca do Corpo dos Bombeiros. O corpo do goleiro foi levado ao Instituto Médico…",
    "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/santos-cuida-de-traslado-e-organiza-velorio-de-diogenes-em-salao-nobre.ghtml",
@@ -2604,50 +2642,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "920f9a1cd7a9790a",
-   "title": "Moto Club entra na reta decisiva da pré-temporada com foco na estreia do Campeonato Maranhense",
-   "summary": "O Moto Club entrou na fase decisiva da pré-temporada. Depois do teste contra o Luminense, o técnico Cristiano Bassoli começa a definir o time titular e a direcionar o trabalho diário no CT Pereira dos Santos já com base nas informações do adversário da…",
-   "image": "https://s2-ge.glbimg.com/XWL0AR4xrrqDgwQODvlEyzWLPYE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/2/DChp9qQSWrXqNV9PYJog/ferrari.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2026/12/30/moto-club-entra-na-reta-decisiva-da-pre-temporada-com-foco-na-estreia-do-campeonato-maranhense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T12:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "santos",
-    "moto-club",
-    "luminense"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "moto-club": "Moto Club",
-    "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "9def61ac5b801868",
-   "title": "Marcelo Marelli vê Série A2 como a mais difícil dos últimos anos, mas confia em campanha do Marília",
-   "summary": "Marília anuncia atacante Silvano como 22º reforço para a temporada de 2027 O Marília quer voltar a brigar pelo acesso à elite do futebol paulista em 2027. Para isso, o primeiro desafio será superar uma Série A2 que, na avaliação do técnico Marcelo Marelli…",
-   "image": "https://s2-ge.glbimg.com/kTetbBu2c-U5XxncBREOmq6KMhI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/8/v2RZGrSCaNjnrmMBbXgA/whatsapp-image-2026-12-29-at-12.14.50.jpeg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/marilia/noticia/2026/12/30/marcelo-marelli-ve-serie-a2-como-a-mais-dificil-dos-ultimos-anos-mas-confia-em-campanha-do-marilia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T12:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "marilia"
-   ],
-   "club_labels": {
-    "marilia": "Marilia"
-   }
   },
   {
    "id": "e57db307c2b6c14a",
