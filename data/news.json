@@ -1,9 +1,82 @@
 {
- "generated_at": "2026-12-30T02:02:15.768136Z",
+ "generated_at": "2026-12-30T02:07:19.512646Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "75f7e54bb30f97e1",
+   "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1025%2Fr1735745_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T02:07:19.616082Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+  },
+  {
+   "id": "35b5a1439cc4a9e5",
+   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T02:07:19.615595Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T02:07:19.613894Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "b4fee7b2c72dc3d4",
+   "title": "Neymar se pronuncia sobre desaparecimento de Diógenes: “Aparece meu parceiro”",
+   "summary": "Goleiro do Santos está desaparecido após acidente com lanchas em Búzios-RJ",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/55687213331_67e90ef370_k-e1798586064577.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-se-pronuncia-sobre-desaparecimento-de-diogenes-aparece-meu-parceiro/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T01:56:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "5100f754bf450a3f",
    "title": "Neymar diz que Diógenes é forte e pede ao goleiro do Santos: \"Aparece, meu parceiro\"",
@@ -41,42 +114,6 @@
    }
   },
   {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T01:33:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "35b5a1439cc4a9e5",
-   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T01:33:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "1bb1d53fa6d8f6db",
    "title": "Irmão de Diógenes, da base do Palmeiras, estava em acidente de lancha e passa bem",
    "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios O goleiro Isaac Soares, de 17 anos, que integra as categorias de base do Palmeiras, estava envolvido no acidente de lancha registrado na tarde desta terça-feira (29), em Armação…",
@@ -99,7 +136,7 @@
   {
    "id": "b48c03f1c6a7f552",
    "title": "Mãe e filho de Diógenes morrem em acidente; goleiro segue desaparecido",
-   "summary": "Filho e mãe de goleiro do Santos estão entre vítimas de acidente de lancha em Búzios (RJ). Goleiro segue desaparecido",
+   "summary": "Miguel, filho de 11 meses de Diógenes, goleiro do Santos, completaria 1 ano no próximo dia 4 de janeiro",
    "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
    "link": "https://www.metropoles.com/esportes/mae-e-filho-de-diogenes-morrem-em-acidente-goleiro-esta-desaparecido",
    "source": "Metrópoles",
@@ -2683,62 +2720,6 @@
    "club_labels": {}
   },
   {
-   "id": "7e16120f39d59411",
-   "title": "Campeonato Potiguar 2027 é lançado com parceria entre FNF e Arena das Dunas",
-   "summary": "Presidente da Arena das Dunas destaca parceria com o Campeonato Potiguar 2027 O Campeonato Potiguar de 2027 foi lançado oficialmente na manhã desta terça-feira, em evento realizado no auditório da Arena das Dunas, em Natal. Na oportunidade, foi oficializada a…",
-   "image": "https://s2-ge.glbimg.com/9jp1e7fZnGUXIf_37YxaMROlrb8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/c/4TPiYTSROeeFAR5gEg0Q/arena-4.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/campeonato-potiguar/noticia/2026/12/29/campeonato-potiguar-2027-e-lancado-com-parceria-entre-fnf-e-arena-das-dunas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:43:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "49276684f0d82ae9",
-   "title": "Fim de uma era! Ceará se despede de goleiro e ídolo Richard após nove anos",
-   "summary": "Fim de ciclo! Ceará se despede de goleiro Richard O Ceará se despediu do goleiro e ídolo Richard na tarde desta terça (29), por meio das redes sociais. O jogador está de saída para o Vitória após o fim do contrato com o arqueiro, previsto para o fim de…",
-   "image": "https://s2-ge.glbimg.com/XitkJhLGsmF9LYlkzBoHB8dY8Wg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/o/8/kIPf5ZRfiLusgnwkCFWQ/whatsapp-image-2024-04-06-at-19.34.04.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/fim-de-uma-era-ceara-se-despede-de-goleiro-e-idolo-richard-apos-nove-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:43:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "ceara"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "17ca340513d6b769",
-   "title": "Artur se despede do São Paulo: \"Muito orgulho de ter feito parte dessa caminhada\"",
-   "summary": "Renata Mendonça sobre o São Paulo: \"Montou elencos ruins gastando muito nos últimos anos\" O atacante Artur se despediu do São Paulo nesta terça-feira. Em seu perfil no Instagram, o jogador, que voltará ao Botafogo, agradeceu ao clube pela temporada e disse…",
-   "image": "https://s2-ge.glbimg.com/bwolcq9A0w85c5ZPUd4Fyo57x4o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/S/nVADHdQNeZfKT9uuj0sQ/rib4539.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/29/de-saida-artur-se-despede-do-sao-paulo-muito-orgulho-de-ter-feito-parte-dessa-caminhada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:40:42Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "botafogo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
    "id": "794e26ac940d7fb7",
    "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
    "summary": "",
@@ -2774,40 +2755,6 @@
    "module": "mercado",
    "categories": [
     "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "5b91197064e837d4",
-   "title": "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: \"Tenho aprendido muito\"",
-   "summary": "\"Freitas tem muita chance de ser xodó da torcida do Flamengo\", diz Leno Joaquín Freitas precisou de pouco minutos para cair nas graças da torcida do Flamengo. Dá até para chamá-lo de xodó. Mas, os títulos conquistados em 2026 não foram suficientes. o. Em…",
-   "image": "https://s2-ge.glbimg.com/ihvDCNjx3z0rwLl3oI5lHAC7b7c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/7/4MapztSdO4vs0JK2496w/whatsapp-image-2026-09-13-at-20.14.32.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/29/freitas-revela-que-tenta-imitar-pedro-nos-treinos-do-flamengo-tenho-aprendido-muito.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:36:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "5be31ba57c978f0c",
-   "title": "Técnicos de Polônia e Suécia exaltam Seleção Brasileira, rival em amistosos",
-   "summary": "A Seleção Brasileira confirmou amistosos contra Polônia e Suécia na primeira Data Fifa de 2027",
-   "image": "https://images.metroimg.com/2026/12/graham-potter-selecao-brasileira.jpg",
-   "link": "https://www.metropoles.com/esportes/tecnicos-de-polonia-e-suecia-exaltam-selecao-brasileira-rival-em-amistosos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T16:32:19Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
@@ -2851,6 +2798,61 @@
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
    }
+  },
+  {
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+  },
+  {
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T02:07:19.512646Z"
   },
   {
    "id": "d445ca48cd64218d",
