@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:27:20.024207Z",
+ "generated_at": "2026-12-30T21:29:35.719922Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -39,8 +39,7 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-30T21:27:20.024207Z"
+   }
   },
   {
    "id": "e77b53f67264a716",
