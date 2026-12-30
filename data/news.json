@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-30T20:07:15.229503Z",
+ "generated_at": "2026-12-30T20:12:16.815289Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "63a594160cddf85f",
+   "title": "Vasco x Camaçariense - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Vasco x Camaçariense: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vasco-camacariense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:08:28Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-30T20:12:16.815289Z"
+  },
+  {
+   "id": "a96e2ba58dd91c3b",
+   "title": "Acabou o dinheiro",
+   "summary": "\"Acabou o dinheiro\". A frase foi dita por Marcio Braga, então dirigente do Flamengo , em 2009. Está atual. O cenário mostra que os clubes ricos e organizados terão dificuldades. Os outros tentarão apenas se manter de pé. Leia mais (12/30/2026 - 17h08)",
+   "image": "https://f.i.uol.com.br/fotografia/2026/09/16/17896125536aab52099c3b8_1789612553_3x2_xl.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/marcelo-bechler/2026/12/acabou-o-dinheiro.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T20:08:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2026-12-30T20:12:16.815289Z"
+  },
+  {
+   "id": "de2109b44e871a3a",
+   "title": "Amistosos: Manaus e Amazonas empatam e Princesa do Solimões vence o Fast",
+   "summary": "O ano de 2026 está no fim e os clubes do Amazonas estão em reta final de preparação para o Campeonato Amazonense de 2027. Nesta quarta-feira aconteceram dois amistosos. Manaus e Amazonas empataram, enquanto o Princesa do Solimões venceu o Fast. Manaus e…",
+   "image": "https://s2-ge.glbimg.com/tu39RKT2CKliU0wP9Jn0QqYWMpM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/j/gLBIr1QIuxuSnTWFPVBA/whatsapp-image-2026-12-30-at-14.47.16.jpeg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/amistosos-manaus-e-amazonas-empatam-e-princesa-do-solimoes-vence-o-fast.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:05:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fast"
+   ],
+   "club_labels": {
+    "fast": "Fast"
+   }
+  },
   {
    "id": "89153d114c26ada0",
    "title": "Direção do Sport confirma voltas de Gustavo Coutinho, Atencio e Matheus Alexandre para 2027",
@@ -175,7 +235,7 @@
   {
    "id": "6eb4ee7ce1d2c8ec",
    "title": "Com anúncios de Capital e Araguaína, Tocantinense 2027 chega a 85 jogadores confirmados",
-   "summary": "Vitinho retorna ao Capital FC para a temporada 2027 Reprodução/Redes sociais A menos de um mês do início do Campeonato Tocantinense de 2027, agendado para o dia 16 de janeiro, Capital FC e Araguaína movimentaram os bastidores do mercado da bola ao…",
+   "summary": "Campeonato Tocantinense Aarte ge A menos de um mês do início do Campeonato Tocantinense de 2027, agendado para o dia 16 de janeiro, Capital FC e Araguaína movimentaram os bastidores do mercado da bola ao oficializarem, de forma conjunta, mais 12 reforços. +…",
    "image": "https://s2-ge.glbimg.com/hqrUJu-P68gkCgklHf41wuHoghM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/U/owS6tSRK6aPApXWw7ihQ/copia-de-foto-e-montagem-vertical-81-.png",
    "link": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/12/30/com-anuncios-de-capital-e-araguaina-tocantinense-2027-chega-a-85-jogadores-confirmados.ghtml",
    "source": "GE (Globo Esporte)",
@@ -183,7 +243,8 @@
    "published_at": "2026-12-30T19:58:27Z",
    "module": "estaduais",
    "categories": [
-    "estaduais"
+    "estaduais",
+    "mercado"
    ],
    "clubs": [
     "araguaina"
@@ -2565,24 +2626,6 @@
    }
   },
   {
-   "id": "f92c50fe5c67b149",
-   "title": "Conmebol manifesta pesar pela morte de Diógenes, goleiro do Santos",
-   "summary": "Doígenes disputaria a Libertadores pela primeira vez. Goleiro do Santos morreu em Búzios, após acidente de lancha",
-   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santosfc.jpg",
-   "link": "https://www.metropoles.com/esportes/conmebol-manifesta-pesar-pela-morte-de-diogenes-goleiro-do-santos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T13:24:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "bc7d1751c2b83160",
    "title": "Clubes e CBF lamentam morte do goleiro Diógenes",
    "summary": "O Santos publicou uma nota em que lamentou a morte do goleiro Diógenes Vinicius da Silva , 25. O clube decretou luto oficial de três dias após o corpo do atleta ter sido encontrado na manhã desta quarta-feira (30) em Armação dos Búzios , na Região dos Lagos…",
@@ -2705,44 +2748,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "f1672725e0b46c53",
