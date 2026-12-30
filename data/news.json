@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-30T21:37:24.060156Z",
+ "generated_at": "2026-12-30T21:42:15.235608Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d2503b554aeab9ac",
+   "title": "Botafogo anuncia contratação de atacante Túlio Eduardo",
+   "summary": "Depois do volante Jair e do meia Peralta, o Botafogo anunciou a contratação do atacante Túlio Eduardo, de 22 anos. nesta quarta-feira. O clube carioca vai desembolsar a multa rescisória de R$ 8 milhões para contar com o jogador por quatro temporadas. Túlio…",
+   "image": "https://s2-ge.glbimg.com/q2gi2zIXrnaentbxeDZNWKjfjIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/L/u2FTNzTAaVGKqNujDXoA/55452758955-21cab031fc-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-contratacao-de-atacante-tulio-eduardo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:40:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "d95341eed0d08eca",
+   "title": "Fora de casa, Confiança bate o Penedense no último amistoso do ano",
+   "summary": "Confira as notícias do esporte sergipano O último amistoso do Confiança em 2026 terminou com vitória. Na tarde desta quarta-feira (30) o Dragão foi até o Estádio Alfredo Leahy, em Penedo (AL), e bateu o Penedense por 2 a 1. + Leia mais notícias do Confiança…",
+   "image": "https://s2-ge.glbimg.com/4Fd4CKaU3MSVZUNfa4GibG5NxMM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/A/8o3uV4TMWnWMENLAahuw/whatsapp-image-2026-12-30-at-18.01.22-1-1-.jpeg",
+   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2026/12/30/fora-de-casa-confianca-bate-o-penedense-no-ultimo-amistoso-do-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:39:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "confianca"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "confianca": "Confiança"
+   }
+  },
   {
    "id": "5c4258ea08c47af0",
    "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
@@ -20,6 +60,24 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "3700cafe9b9703a8",
+   "title": "Vasco x Madureira: venda presencial de ingressos para duelo em Manaus começa no dia 4",
+   "summary": "Além da compra on-line, a partir da próxima segunda-feira (4), o torcedor vascaíno também poderá comprar seu ingresso presencial para o duelo entre Vasco e Madureira, que ocorre no dia 13 de janeiro, às 21h30 (de Brasília), pelo Campeonato Carioca 2027, na…",
+   "image": "https://s2-ge.glbimg.com/3go_WFmJgUCSY_nrcB2DyvJ3GuI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/U/iplYCiQXySCIWWk1gB9g/55681102233-ffade6763b-h.jpg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/vasco-x-madureira-venda-presencial-de-ingressos-para-duelo-em-manaus-comeca-no-dia-4.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:35:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
    }
   },
   {
@@ -61,7 +119,7 @@
   {
    "id": "e77b53f67264a716",
    "title": "Esposa de Diógenes diz que grupo foi arremessado ao mar em Búzios e lancha só tinha um colete",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Esposa de Diógenes, Maria Clara Coutinho recebeu alta hospitalar após o acidente que matou o goleiro do Santos e se manifestou nas redes sociais por meio de sua assessoria…",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Esposa de Diógenes, Maria Clara Coutinho recebeu alta hospitalar após o acidente que matou o goleiro do Santos e se manifestou nas redes sociais via assessoria, detalhando a tragédia…",
    "image": "https://s2-ge.glbimg.com/1VoLcNMubFuCTQCVeArI0tucLTc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/XD7gLdTfCLYbNPfQEyqg/saveclip.app-787179168-18458920060139050-1541989436974012442-n.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/esposa-de-diogenes-diz-que-grupo-foi-arremessado-ao-mar-em-acidente-e-lancha-so-tinha-um-colete.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2715,50 +2773,6 @@
    }
   },
   {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2767,22 +2781,6 @@
    "source": "Agência Brasil — Esportes",
    "source_id": "agencia-brasil",
    "published_at": "2026-12-29T17:34:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
    "module": "selecao",
    "categories": [
     "selecao"
