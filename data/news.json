@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-30T13:47:15.306620Z",
+ "generated_at": "2026-12-30T13:52:16.508474Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "075aa7e3988457c0",
+   "title": "Fluminense encaminha venda de Riquelme ao Bragantino",
+   "summary": "Em atualização O Fluminense encaminhou a venda de Riquelme ao Bragantino. O clube do interior de São Paulo irá pagar 8 milhões de euros de forma parcelada por 80% dos direitos do jogador. Riquelme marca pelo Fluminense contra o Mirassol André Durão +…",
+   "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/30/fluminense-encaminha-venda-de-riquelme-ao-bragantino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:49:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "bragantino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "d7bf3ef3469a99ea",
+   "title": "Piloto de lancha preso após acidente em Búzios não tinha autorização para transportar passageiros, diz polícia",
+   "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios O piloto da lancha envolvida em um acidente nesta terça-feira (29) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro, não tinha autorização para transportar passageiros e já havia sido preso…",
+   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/piloto-de-lancha-preso-apos-acidente-em-buzios-nao-tinha-autorizacao-para-transportar-passageiros-diz-policia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:48:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "187952ac73de4d9c",
    "title": "Diógenes, mãe, filho e babá: quem são as quatro vítimas de acidente de lancha em Búzios",
@@ -2766,40 +2810,6 @@
     "palmeiras": "Palmeiras",
     "santos": "Santos",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "209224e66f8a7e17",
-   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:02:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
