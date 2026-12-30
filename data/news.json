@@ -1,13 +1,49 @@
 {
- "generated_at": "2026-12-30T12:52:16.320299Z",
+ "generated_at": "2026-12-30T12:57:13.003129Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "f362b109f9d0bdb4",
+   "title": "Clubes se solidarizam com morte de Diógenes, goleiro do Santos: \"Futebol brasileiro está de luto\"",
+   "summary": "Clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo foi encontrado na manhã desta quarta-feira. + Morre Diógenes…",
+   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/clubes-se-solidarizam-com-morte-de-diogenes-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T12:49:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "efb3193bb0abffb1",
+   "title": "Santos lamenta morte do goleiro Diógenes: \"Dor imensurável\"",
+   "summary": "Diógenes morreu em acidente de lancha em Búzios, no Rio de Janeiro. Corpo de goleiro do Santos foi encontrado nesta quarta-feira (30/12)",
+   "image": "https://images.metroimg.com/2026/12/diogenes-morte-santos.jpg",
+   "link": "https://www.metropoles.com/esportes/santos-lamenta-morte-do-goleiro-diogenes-dor-imensuravel",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "746dd1fa2f5e7e50",
    "title": "Neymar lamenta morte de Diógenes, goleiro do Santos",
-   "summary": "",
+   "summary": "Em atualização. Neymar lamentou nas redes sociais a notícia da morte de Diógenes, goleiro do Santos de 25 anos vítima de um acidente de lancha em Búzios, na Região dos Lagos do estado do Rio de Janeiro. O craque compartilhou a publicação de luto feita pelo…",
    "image": "https://s2-ge.glbimg.com/GY3H6CEoQk-RaMfvcxi5ZMdzR9g=/1003x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/D/kV3v1aQiAArBvwnzO8pg/captura-de-tela-2026-12-30-085849.png",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/neymar-lamenta-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -20,8 +56,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T12:52:16.320299Z"
+   }
   },
   {
    "id": "2063d3efb2eb785f",
@@ -62,7 +97,7 @@
   {
    "id": "570535983b2ef9ea",
    "title": "Saiba quem era Diógenes, goleiro do Santos morto em acidente de lancha",
-   "summary": "Além dele, outras três pessoas faleceram no ocorrido, Miguel, filho de 11 meses do atleta, Vilma Silva, mãe do jogador e a babá da criança",
+   "summary": "Além dele, outras três pessoas faleceram no ocorrido: Miguel, filho de 11 meses do atleta, Vilma Silva, mãe do jogador, e a babá da criança",
    "image": "https://images.metroimg.com/2026/12/design-sem-nome-13-2.jpg",
    "link": "https://www.metropoles.com/esportes/saiba-quem-e-diogenes-goleiro-do-santos-morto-em-acidente-de-lancha",
    "source": "Metrópoles",
@@ -98,7 +133,7 @@
   {
    "id": "a51ed8f58afe3b66",
    "title": "Imprensa internacional repercute morte de Diógenes, goleiro do Santos: \"Comoção no mundo do futebol\"",
-   "summary": "A morte do goleiro Diógenes Vinícius, jogador do Santos, repercutiu nos principais veículos europeus. O atleta de 25 anos morreu durante acidente de lancha em Búzios, no Rio de Janeiro. Ele havia desaparecido no mar na última terça-feira e foi encontrado pelo…",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos A morte do goleiro Diógenes Vinícius, jogador do Santos, repercutiu nos principais veículos estrangeiros. O atleta de 25 anos morreu durante acidente de lancha em Búzios, no Rio de Janeiro. Ele havia…",
    "image": "https://s2-ge.glbimg.com/YVufR243kXNQbR8p4fED9dXn-2M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/g/TAHeV5SAS0cZtPCSX13A/whatsapp-image-2026-12-30-at-09.39.49.jpeg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/imprensa-internacional-repercute-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1295,7 +1330,7 @@
   {
    "id": "5100f754bf450a3f",
    "title": "Neymar diz que Diógenes é forte e pede ao goleiro do Santos: \"Aparece, meu parceiro\"",
-   "summary": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ Neymar usou as redes sociais para manifestar seu apoio a Diógenes, seu companheiro no Santos. O goleiro está desaparecido depois de sofrer um acidente de lancha em Búzios. Em…",
+   "summary": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ Horas antes da confirmação da morte do goleiro Diógenes, Neymar havia usado as redes sociais para manifestar seu apoio ao companheiro no Santos. O goleiro esteve desaparecido…",
    "image": "https://s2-ge.glbimg.com/S5P5ZIlESMY70mugUrfU5lRs3tU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/v/0L0JqSQ5OwcsNupGGvaw/426295026-18414192886013843-2318338436334479662-n.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/neymar-diz-que-diogenes-e-forte-e-pede-para-goleiro-do-santos-aparece.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2788,44 +2823,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
   },
   {
    "id": "f1672725e0b46c53",
