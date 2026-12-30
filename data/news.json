@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-30T23:52:17.673719Z",
+ "generated_at": "2026-12-30T23:57:31.356710Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T23:57:31.565058Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T23:57:31.564229Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T23:57:31.356710Z"
+  },
   {
    "id": "96ede083c2bc899b",
    "title": "Santos vai arcar com salários de Diógenes até o fim do contrato",
@@ -263,42 +300,6 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-30T22:47:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "7bd03d954d55b947",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:46:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:46:21Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2387,70 +2388,6 @@
    }
   },
   {
-   "id": "9e5e82756fefbbcc",
-   "title": "Taubaté anuncia a contratação do zagueiro Bruno Azevedo para a disputa da Série A2",
-   "summary": "O Taubaté anunciou nesta quarta-feira, 30, a contratação do zagueiro Bruno Azevedo, de 28 anos, para a disputa do Campeonato Paulista da Série A2. Bruno Azevedo, reforço do Taubaté Arquivo pessoal Além de atuar como zagueiro, Bruno Azevedo ainda pode jogar…",
-   "image": "https://s2-ge.glbimg.com/HrG7Lpm7KJrR-7cjkSjRDjD1_zs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/q/LMvB6ERSavpVfVKeBV8A/whatsapp-image-2026-12-30-at-14.57.11.jpeg",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/taubate/noticia/2026/12/30/taubate-anuncia-a-contratacao-do-zagueiro-bruno-azevedo-para-a-disputa-da-serie-a2.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:22:40Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "taubate"
-   ],
-   "club_labels": {
-    "taubate": "Taubate"
-   }
-  },
-  {
-   "id": "47f90f2a40de17af",
-   "title": "Londrina anuncia Alexandre Pena, ex-Athletic, como reforço para 2027",
-   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina anunciou a contratação do meio-campista Alexandre Pena para a temporada 2027. Aos 21 anos, o jogador chega em definitivo ao Tubarão, com contrato até o fim de 2027, e fica à disposição para as…",
-   "image": "https://s2-ge.glbimg.com/SIxHH7LTOG8oY1DBxW90-b6is08=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/f/H8HQlYSuq0yVC3kS7NPQ/pena.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/30/londrina-anuncia-alexandre-pena-ex-athletic-como-reforco-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:21:19Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "nautico",
-    "londrina"
-   ],
-   "club_labels": {
-    "nautico": "Náutico",
-    "londrina": "Londrina"
-   }
-  },
-  {
-   "id": "4dad60ad70a3bdbe",
-   "title": "Governo e Consórcio Fla-Flu firmam novo acordo para aluguel do Maracanã para Copa 2027; veja valores",
-   "summary": "Sorteio da Copa do Mundo Feminina de 2027 revela os oito grupos do torneio O Governo do Estado do Rio de Janeiro e o Consórcio Fla-Flu fecharam com a Fifa novo acordo para o aluguel do Maracanã para a Copa do Mundo Feminina de 2027. O aditivo anterior, que…",
-   "image": "https://s2-ge.glbimg.com/RLtrTDJlFlAKgC_26Xuky2XKysg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/V/hBEF7zQW6cBXpJoCRX9A/55689402831-e6dec4a40e-k.jpg",
-   "link": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/30/governo-e-consorcio-fla-flu-firmam-novo-acordo-para-aluguel-do-maracana-para-copa-2027-veja-valores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:20:57Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "flamengo",
-    "fluminense"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "fluminense": "Fluminense"
-   }
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2520,6 +2457,24 @@
    "club_labels": {
     "santos": "Santos",
     "chapecoense": "Chapecoense"
+   }
+  },
+  {
+   "id": "7bd03d954d55b947",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
+   "summary": "Goleiro de 25 anos faleceu após acidente de lancha em Búzios (RJ)",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T15:14:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -2807,6 +2762,52 @@
    }
   },
   {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-30T23:57:31.356710Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-30T23:57:31.356710Z"
+  },
+  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2821,6 +2822,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T23:57:31.356710Z"
   },
   {
    "id": "d445ca48cd64218d",
@@ -2919,24 +2937,6 @@
    "source": "Folha de S.Paulo — Esporte",
    "source_id": "folha",
    "published_at": "2026-12-26T19:55:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "968361bcd57a13b0",
-   "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-   "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai. Os atletas do time paulista…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713459&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-26T19:04:00Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
