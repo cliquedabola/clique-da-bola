@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-30T20:42:16.086972Z",
+ "generated_at": "2026-12-30T20:47:14.314584Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b4837df58022f30c",
+   "title": "Santa Cruz de Natal empata com Botafogo-PB em último amistoso",
+   "summary": "Santa Cruz de Natal empata com Botafogo-PB em João Pessoa Santa Cruz FC O Santa Cruz de Natal empatou por 1 a 1 com o Botafogo-PB em amistoso disputado na tarde desta quarta-feira, no Centro de Treinamento da Maravilha do Contorno, em João Pessoa. Denilson…",
+   "image": "https://s2-ge.glbimg.com/xa8gSqpefwdv_x9_wbny_OZ_sG4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/B/AwLtcQTYCgmR9aEqnBvQ/belo-x-santa.jpeg",
+   "link": "https://ge.globo.com/rn/noticia/2026/12/30/santa-cruz-de-natal-empata-com-botafogo-pb-em-ultimo-amistoso.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:41:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "santa-cruz-rn"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "santa-cruz-rn": "Santa Cruz-RN"
+   }
+  },
+  {
+   "id": "c79028cd3d24c32b",
+   "title": "Sergipe vence amistoso de pré-temporada contra o Falcon no João Hora",
+   "summary": "Confira as notícias do esporte sergipano Em seu último amistoso de pré-temporada visando 2027, o Sergipe venceu pela primeira vez neste período de preparação. O Gipão bateu o Falcon por 2 a 0 no Estádio João Hora de Oliveira, na tarde desta quarta-feira (30).…",
+   "image": "https://s2-ge.glbimg.com/s39wV1W-NmgtKBnQWqhdZvm0gaE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/A/qq3xAbRteHwvGpnIxVxw/cssfalcon1-1-.jpg",
+   "link": "https://ge.globo.com/se/futebol/noticia/2026/12/30/sergipe-vence-amistoso-de-pre-temporada-contra-o-falcon-no-joao-hora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:41:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sergipe"
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe"
+   }
+  },
   {
    "id": "592615bcb14193fa",
    "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
@@ -2711,50 +2751,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
