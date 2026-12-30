@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T13:42:17.348621Z",
+ "generated_at": "2026-12-30T13:47:15.306620Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "187952ac73de4d9c",
+   "title": "Diógenes, mãe, filho e babá: quem são as quatro vítimas de acidente de lancha em Búzios",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos Quatro pessoas morreram em um acidente de lancha na última terça-feira (29), em Armação de Búzios, Rio de Janeiro. Diógenes Vinicius da Silva, goleiro do Santos, foi a última vítima identificada.…",
+   "image": "https://s2-ge.glbimg.com/f74C-H88MugJtRhKqEMOTRONqqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/n/HBLfy6Tm2skcKe6lSAUw/feliz-natal-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-mae-filho-e-baba-quem-sao-as-quatro-vitimas-de-acidente-de-lancha-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:40:18Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "8a149b8ed9717bda",
    "title": "Quem é Diógenes, goleiro do Santos que morreu após acidente de lancha em Búzios",
@@ -358,7 +376,7 @@
   },
   {
    "id": "f362b109f9d0bdb4",
-   "title": "CBF, presidente da Conmebol e clubes se solidarizam com morte de Diógenes, do Santos",
+   "title": "CBF, Conmebol e clubes se solidarizam com morte de Diógenes, do Santos: \"Futebol brasileiro está de luto\"",
    "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios A Confederação Brasileira de Futebol (CBF), o presidente da Conmebol e clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de…",
    "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/clubes-se-solidarizam-com-morte-de-diogenes-goleiro-do-santos.ghtml",
@@ -413,7 +431,7 @@
   {
    "id": "2063d3efb2eb785f",
    "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
-   "summary": "O corpo do goleiro Diógenes Vinicius dos Santos foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29). O Corpo de Bombeiros…",
+   "summary": "O corpo do goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29). O Corpo de…",
    "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss",
    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
    "source": "Agência Brasil — Esportes",
@@ -2782,28 +2800,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "171e48bda230eae6",
-   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
    }
   },
   {
