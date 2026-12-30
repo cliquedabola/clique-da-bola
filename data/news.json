@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T17:32:18.421068Z",
+ "generated_at": "2026-12-30T17:37:12.973336Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0361bdf8986a3fc9",
+   "title": "Ceará se despede de Richardson nas redes sociais",
+   "summary": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro Após se despedir do goleiro Richard e do zagueiro Luiz Otávio, o Ceará se despediu do volante Richardson nas redes sociais na tarde desta quarta-feira (30). O jogador encerra a…",
+   "image": "https://s2-ge.glbimg.com/Glut1XORkExNDjqyU7K8Ht8rMpE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/k/A/K7xVpHTVeLK2N4aqHZmA/whatsapp-image-2025-08-30-at-16.24.14.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/30/ceara-se-despede-de-richardson-nas-redes-sociais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:31:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
   {
    "id": "fa5d0c4e9688052e",
    "title": "Cruzeiro renova com goleira Camila, decisiva no título da Libertadores sobre o Corinthians",
@@ -30,8 +48,8 @@
   {
    "id": "2298e687c9a365dd",
    "title": "Delegado aponta negligência em morte de Diógenes e familiares: \"Não havia coletes suficientes\"",
-   "summary": "Delegado do caso Diógenes: \"Testemunhas afirmam que apenas 3 coletes foram jogados ao mar\" Responsável pela investigação do acidente que matou o goleiro Diógenes e outras três pessoas, o delegado Lauro Coelho Ferreira Neto afirmou que houve negligência e…",
-   "image": "https://s2-ge.glbimg.com/c1FEwBok-VVf40MnWFJ17yTLQBs=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/49/29/15372949",
+   "summary": "Delegado do caso Diógenes: \"Testemunhas afirmam que apenas 3 coletes foram jogados ao mar\" Responsável pela investigação do acidente que matou o goleiro Diógenes e outras três pessoas, nesta terça-feira, o delegado Lauro Coelho Ferreira Neto afirmou que houve…",
+   "image": "https://s2-ge.glbimg.com/Is6eZWb7vZTrXAfv8jCfu9YnC8g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/7/xeHAPxQ76mNFN0dPBebQ/whatsapp-image-2026-12-30-at-13.15.45.jpeg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/delegado-aponta-negligencia-em-morte-de-diogenes-e-familiares-nao-havia-coletes-suficientes.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2752,24 +2770,6 @@
    "categories": [
     "mercado"
    ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
    "clubs": [
     "palmeiras"
    ],
