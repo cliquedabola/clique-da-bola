@@ -1,9 +1,85 @@
 {
- "generated_at": "2026-12-30T18:32:16.690020Z",
+ "generated_at": "2026-12-30T18:37:15.428384Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0af04391aff5c588",
+   "title": "CSA 1 x 0 América de Propriá",
+   "summary": "CSA 1 x 0 América de Propriá Acompanhe em tempo real o amistoso em São Luís do Quitunde",
+   "image": "https://s2-ge.glbimg.com/WnzEuez44JQQEyeDJhzJiFBkya8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/PrrBPnT6eWHLheuyCLlg/whatsapp-image-2026-12-30-at-13.24.06.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:34:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "f4ffc6d10702b675",
+   "title": "Emocionado, Marco Antônio desabafa ao lembrar sobre saída conturbada do Náutico em 2025",
+   "summary": "Marco Antônio volta ao Náutico e relembra saída conturbada em 2025 O volante Marco Antônio chegou até se emocionar ao comentar, pela primeira vez publicamente, a saída conturbada do Náutico em 2025. De volta ao clube para a temporada 2027, o jogador foi…",
+   "image": "https://s2-ge.glbimg.com/ldYPBUs82ixigZTS2BqurSKfpCE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/i/a8Pk22Tdyix6031yPAFw/marco-antonio-helio-anjos.01-frame-1015.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/30/emocionado-marco-antonio-desabafa-ao-lembrar-sobre-saida-conturbada-do-nautico-em-2025.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:33:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "e796709d82a739c3",
+   "title": "Avaí vence o sub-20 do Grêmio em jogo-treino de pré-temporada",
+   "summary": "Avaí apresenta reforços para a temporada O Avaí venceu o sub-20 do Grêmio por 3 a 2 em jogo-treino realizado na manhã desta quarta-feira, na Ressacada, em Florianópolis. A atividade faz parte da preparação da equipe comandada por Bernardo Franco para a…",
+   "image": "https://s2-ge.glbimg.com/Od-DbsS2crVxxno3IsEhasVkMqo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/P/q3ku87S1uMDWgtS7s3AQ/55735459459-554d323b85-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/30/avai-vence-o-sub-20-do-gremio-em-jogo-treino-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:33:29Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "avai"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "avai": "Avaí"
+   }
+  },
+  {
+   "id": "71834b8dcb1aad5c",
+   "title": "Ferroviária vence último jogo-treino preparatório para 2027",
+   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária venceu o Capivariano por 1 a 0 na tarde desta quarta-feira, em Capivari (SP), no último jogo-treino preparatório para 2027. Foi o quarto jogo-treino da equipe…",
+   "image": "https://s2-ge.glbimg.com/gAoGoUZkqDaog5pSB736poO2aAo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/p/h3DB9SSyiPVW6MLE3Sfw/958296967-1737883581088443-4804522002198749205-n.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/30/ferroviaria-vence-ultimo-jogo-treino-preparatorio-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:29:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "capivariano"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "capivariano": "Capivariano"
+   }
+  },
   {
    "id": "b08b103dc7fb197d",
    "title": "Em homenagem a Diógenes e familiares, Santos coloca bandeira a meio-mastro",
@@ -25,7 +101,7 @@
   {
    "id": "4b8361dd03fffd10",
    "title": "Com quatro gols de João Neto, CRB vence jogo-treino no Ninho do Galo",
-   "summary": "O CRB realizou o primeiro jogo-treino da pré-temporada. Na manhã desta quarta-feira, o Galo venceu a equipe sub-20, que se prepara para a Copa São Paulo, por 4 a 0, com destaque para o atacante João Neto, autor dos quatro gols, sendo dois em cada tempo. CRB…",
+   "summary": "CRB segue preparação na pré-temporada 2027 O CRB realizou o primeiro jogo-treino da pré-temporada. Na manhã desta quarta-feira, o Galo venceu a equipe sub-20, que se prepara para a Copa São Paulo, por 4 a 0, com destaque para o atacante João Neto, autor dos…",
    "image": "https://s2-ge.glbimg.com/nr4b1kmh8gY3jzBriLNg94HZSdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/R/8ZJwHeTm2KpZEF0AGAIA/55735329049-4eda8a68ad-k.jpg",
    "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/com-quatro-gols-de-joao-neto-crb-vence-jogo-treino-no-ninho-do-galo.ghtml",
    "source": "GE (Globo Esporte)",
@@ -40,24 +116,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "0af04391aff5c588",
-   "title": "CSA 0 x 0 América de Propriá",
-   "summary": "CSA 0 x 0 América de Propriá Acompanhe em tempo real o amistoso em São Luís do Quitunde",
-   "image": "https://s2-ge.glbimg.com/WnzEuez44JQQEyeDJhzJiFBkya8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/PrrBPnT6eWHLheuyCLlg/whatsapp-image-2026-12-30-at-13.24.06.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:24:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
    }
   },
   {
@@ -2697,62 +2755,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
