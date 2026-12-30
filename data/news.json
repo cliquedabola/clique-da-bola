@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:47:15.135605Z",
+ "generated_at": "2026-12-30T23:52:17.673719Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -329,7 +329,7 @@
   {
    "id": "6f23a48474bb76ff",
    "title": "Vasco divulga lista de inscritos para a Copinha de 2027; veja relacionados",
-   "summary": "Lucas Andrade, do Vasco, brilha em pênalti contra o Flamengo O Vasco divulgou nesta quarta-feira a lista de relacionados para a Copinha de 2027. O clube relacionou 30 atletas para a competição, em que o clube estreia já no dia 3 de janeiro. A sede do Vasco na…",
+   "summary": "Vasco divulga os jogadores relacionados para a Copinha; veja os nomes O Vasco divulgou nesta quarta-feira a lista de relacionados para a Copinha de 2027. O clube relacionou 30 atletas para a competição, em que o clube estreia já no dia 3 de janeiro. A sede do…",
    "image": "https://s2-ge.glbimg.com/YBntS33xgt06Mv4sSndYXEAwUPA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/X/Mwu29CS8CpxcVgl9zpaQ/hae-75xwoaecjrf.jpg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/vasco-divulga-lista-de-inscritos-para-a-copinha-de-2027-veja-relacionados.ghtml",
    "source": "GE (Globo Esporte)",
@@ -340,11 +340,9 @@
     "copinha"
    ],
    "clubs": [
-    "flamengo",
     "vasco"
    ],
    "club_labels": {
-    "flamengo": "Flamengo",
     "vasco": "Vasco"
    }
   },
