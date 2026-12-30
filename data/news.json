@@ -1,9 +1,63 @@
 {
- "generated_at": "2026-12-30T03:12:16.817862Z",
+ "generated_at": "2026-12-30T03:17:23.429082Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "75f7e54bb30f97e1",
+   "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1025%2Fr1735745_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T03:17:23.635682Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "2de11c7424f9ca44",
+   "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T03:17:23.635169Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T03:17:23.633447Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "db0d5a64e5751116",
    "title": "Ex-Flamengo e Santos, Geuvânio mira acesso à Série B: \"Tem que pensar grande\"",
@@ -57,61 +111,6 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-30T03:00:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "75f7e54bb30f97e1",
-   "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1025%2Fr1735745_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T02:47:25.892428Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2de11c7424f9ca44",
-   "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T02:47:25.891910Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T02:47:25.704207Z"
-  },
-  {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T02:47:25.890223Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
