@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-30T19:47:15.753072Z",
+ "generated_at": "2026-12-30T19:52:15.416366Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ab7afa54340bc47c",
+   "title": "Diógenes atuou como zagueiro antes de se tornar goleiro na base do Santos",
+   "summary": "Em entrevista ao Santos em janeiro de 2022, o arqueiro contou sobre a mudança de posição e a chegada ao Santos",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
+   "link": "https://www.metropoles.com/esportes/diogenes-atuou-como-zagueiro-antes-de-se-tornar-goleiro-na-base-do-santos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T19:49:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "a96e720b45c58b92",
+   "title": "Familiar que estava em uma das lanchas em Búzios se despede de Diógenes",
+   "summary": "O goleiro do Santos foi uma das quatro vítimas de um acidente fatal que ocorreu na última terça-feira (29/12)",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-24-1.jpg",
+   "link": "https://www.metropoles.com/esportes/familiar-que-estava-em-uma-das-lanchas-em-buzios-se-despede-de-diogenes",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T19:43:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "094152179bea9d93",
    "title": "Em ascensão, técnico sai da Série D para Série A em cinco anos e busca se firmar na elite",
@@ -2711,50 +2747,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T19:27:29.511154Z"
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T19:27:29.511154Z"
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
    },
    "og_tried_at": "2026-12-30T19:27:29.511154Z"
   },
