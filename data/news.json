@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-30T22:52:27.807722Z",
+ "generated_at": "2026-12-30T22:57:17.922108Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e73287404953c6ad",
+   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T22:57:18.120730Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "143917be08f59c38",
    "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
@@ -38,30 +62,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "e73287404953c6ad",
-   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:52:28.055113Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
@@ -105,7 +105,7 @@
   {
    "id": "8fe8868a07f5cc0c",
    "title": "Velório de Diógenes e familiares será nesta sexta-feira, em Santos",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O velório do goleiro Diógenes e dois de seus familiares será nesta sexta-feira, 1º de janeiro, no Memorial Necrópole Ecumênica, em Santos. A cerimônia será exclusiva para familiares e amigos, sem a presença de…",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O velório do goleiro Diógenes, de sua mãe, Vilma Faria SIlva, e de seu filho, Miguel Vinicius, será nesta sexta-feira, 1º de janeiro, no Memorial Necrópole Ecumênica, em Santos, das 10h às 14h (de Brasília). A…",
    "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-e-familiares-sera-nesta-sexta-feira-em-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -624,7 +624,7 @@
   },
   {
    "id": "dc5821c7fb5ffae8",
-   "title": "Panamenho Carlos Hernádez é apresentado pelo CRB",
+   "title": "Panamenho Carlos Hernández é apresentado pelo CRB",
    "summary": "Nesta quarta-feira, o atacante Carlos Hernández, de 21 anos, foi apresentado oficialmente pelo CRB. Ele lembrou sua passagem pelo ex-clube, Veraguas United, do Panamá, e falou sobre a expectativa para entrar em campo aqui no Brasil. — Cheguei ao Veraguas com…",
    "image": "https://s2-ge.glbimg.com/NRUT2IFiPUTIZNXjZLMwxPJV5aE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/N/rzKmb1Suqywn5dyY5EJA/55734271757-a1446a35a3-k.jpg",
    "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/panamenho-carlos-hernadez-e-apresentado-pelo-crb.ghtml",
@@ -2808,8 +2808,7 @@
     "selecao"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T22:52:27.807722Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
