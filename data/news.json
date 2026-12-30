@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T23:32:18.189001Z",
+ "generated_at": "2026-12-30T23:37:15.679868Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c38ec23f1f8104fd",
+   "title": "Aderbal Lana avalia empate do Amazonas com o Manaus em jogo-treino: \"Fiquei muito satisfeito\"",
+   "summary": "Lana é a solução do Amazonas para o Barezão O técnico Aderbal Lana aprovou o desempenho do Amazonas no primeiro teste da pré-temporada. A Onça-pintada empatou em 3 a 3 com o Manaus, nesta quarta-feira (30), em jogo-treino realizado no CT do Gavião, na capital…",
+   "image": "https://s2-ge.glbimg.com/5Agy1eYNMs7HBWTpWXiEkhgMdhU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/V/Q/wb5eATQSKFRl4t6gEH0w/whatsapp-image-2025-10-29-at-14.07.32.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/30/aderbal-lana-avalia-empate-do-amazonas-com-o-manaus-em-jogo-treino-fiquei-muito-satisfeito.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T23:28:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "amazonas"
+   ],
+   "club_labels": {
+    "amazonas": "Amazonas"
+   }
+  },
   {
    "id": "e73287404953c6ad",
    "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
@@ -2792,29 +2810,6 @@
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
    }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T23:12:26.817423Z"
   },
   {
    "id": "f1672725e0b46c53",
