@@ -1,14 +1,32 @@
 {
- "generated_at": "2026-12-30T12:57:13.003129Z",
+ "generated_at": "2026-12-30T13:02:19.171345Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "6a56b5b5ad1821c7",
+   "title": "Primo de Richarlison e sucessor de Phillipe Gabriel no Sub-20: conheça Lucas Andrade, goleiro do Vasco",
+   "summary": "Goleiro do Vasco, Lucas Andrade celebra título inédito do clube: \"Emoção muito grande\" Lucas Andrade é o nome da nova promessa do Vasco para proteger o gol do clube no Sub-20. Depois de três anos de Phillipe Gabriel na categoria, como um dos principais…",
+   "image": "https://s2-ge.glbimg.com/YlSyH5CEflUfn0RvgQv_jWAQNfI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/9/3BGlFwQ0WeMMaAsB0AJw/saveclip.app-893731849-18012010929002571-11884427478048632-n.jpg.jpeg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/primo-de-richarlison-e-sucessor-de-phillipe-gabriel-no-sub-20-conheca-lucas-andrade-goleiro-do-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
    "id": "f362b109f9d0bdb4",
-   "title": "Clubes se solidarizam com morte de Diógenes, goleiro do Santos: \"Futebol brasileiro está de luto\"",
-   "summary": "Clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo foi encontrado na manhã desta quarta-feira. + Morre Diógenes…",
-   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "title": "Clubes e presidente da Conmebol se solidarizam com morte de Diógenes, do Santos: \"Futebol brasileiro está de luto\"",
+   "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios Clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo foi…",
+   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/clubes-se-solidarizam-com-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -43,8 +61,8 @@
   {
    "id": "746dd1fa2f5e7e50",
    "title": "Neymar lamenta morte de Diógenes, goleiro do Santos",
-   "summary": "Em atualização. Neymar lamentou nas redes sociais a notícia da morte de Diógenes, goleiro do Santos de 25 anos vítima de um acidente de lancha em Búzios, na Região dos Lagos do estado do Rio de Janeiro. O craque compartilhou a publicação de luto feita pelo…",
-   "image": "https://s2-ge.glbimg.com/GY3H6CEoQk-RaMfvcxi5ZMdzR9g=/1003x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/D/kV3v1aQiAArBvwnzO8pg/captura-de-tela-2026-12-30-085849.png",
+   "summary": "Santos decreta luto pela morte do goleiro Diógenes Neymar lamentou nas redes sociais a notícia da morte de Diógenes, goleiro do Santos de 25 anos vítima de um acidente de lancha em Búzios, na Região dos Lagos do estado do Rio de Janeiro. O craque compartilhou…",
+   "image": "https://s2-ge.glbimg.com/X_1-C5h65hbSjEL4n-PeIS61IJw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/z/ATkyoQQD2AG9qogf1V4Q/neymar.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/neymar-lamenta-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -113,6 +131,24 @@
    }
   },
   {
+   "id": "35223e80618af60d",
+   "title": "Relembre carreira de Diógenes, goleiro do Santos que morreu aos 25 anos",
+   "summary": "Jogador do Peixe faleceu após acidente com lancha em Búzios, no Rio de Janeiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes-santos-1-e1798586222766.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/relembre-carreira-de-diogenes-goleiro-do-santos-que-morreu-aos-25-anos/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T12:40:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "1f12f651144c09e8",
    "title": "Santos presta homenagem a Diógenes, morto em acidente de lancha: \"Dor imensurável\"",
    "summary": "O Santos prestou homenagens ao goleiro Diógenes, morto em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo do goleiro foi encontrado na manhã desta quarta-feira. O clube decretou luto de três dias e citou \"dor imensurável\". + Morre…",
@@ -134,7 +170,7 @@
    "id": "a51ed8f58afe3b66",
    "title": "Imprensa internacional repercute morte de Diógenes, goleiro do Santos: \"Comoção no mundo do futebol\"",
    "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos A morte do goleiro Diógenes Vinícius, jogador do Santos, repercutiu nos principais veículos estrangeiros. O atleta de 25 anos morreu durante acidente de lancha em Búzios, no Rio de Janeiro. Ele havia…",
-   "image": "https://s2-ge.glbimg.com/YVufR243kXNQbR8p4fED9dXn-2M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/g/TAHeV5SAS0cZtPCSX13A/whatsapp-image-2026-12-30-at-09.39.49.jpeg",
+   "image": "https://s2-ge.glbimg.com/rv61M3abwvHygAQj0v3JgR6g_R0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/7/1qm6RgROONLjqaKBQl2g/whatsapp-image-2026-12-30-at-09.55.47.jpeg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/imprensa-internacional-repercute-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -678,8 +714,8 @@
   },
   {
    "id": "13c490f861bc7047",
-   "title": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
-   "summary": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios A mãe do goleiro do Santos Diógenes Vinicius da Silva, o filho de 11 meses do jogador e a babá da família morreram em um acidente envolvendo lanchas nesta…",
+   "title": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá também morrem em acidente com lancha em Búzios",
+   "summary": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios A mãe do goleiro do Santos Diógenes Vinicius da Silva, o filho de 11 meses do jogador e a babá da família também morreram em um acidente envolvendo lanchas…",
    "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/mae-do-goleiro-diogenes-filho-de-11-meses-do-jogador-e-baba-morrem-em-acidente-com-lancha-em-buzios.ghtml",
    "source": "GE (Globo Esporte)",
@@ -696,8 +732,8 @@
   },
   {
    "id": "6cc195f199383358",
-   "title": "Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana",
-   "summary": "O goleiro Diógenes, do Santos , segue desaparecido após o acidente marítimo que resultou na morte de sua mãe, de seu filho e da babá da criança em Armação dos Búzios (RJ), nesta terça-feira (29). Até as 2h desta quarta (30), as buscas prosseguiam com o apoio…",
+   "title": "Morto em passeio de lancha, goleiro do Santos tem sonhos interrompidos",
+   "summary": "Diógenes Vinicius da Silva, 25, vivia um grande momento. Havia se tornado o goleiro titular do Santos , após longa espera, e curtia os primeiros meses de paternidade. Tudo ruiu em um passeio de lancha, na última terça-feira (29), em Armação dos Búzios , no…",
    "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986189606b34bf507701e_1798618960_3x2_xl.jpg",
    "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/pai-de-primeira-viagem-diogenes-goleiro-do-santos-desaparecido-faz-26-anos-na-proxima-semana.shtml",
    "source": "Folha de S.Paulo — Esporte",
@@ -1765,8 +1801,8 @@
   },
   {
    "id": "f372051df4452fa0",
-   "title": "Quem é Diógenes, goleiro do Santos desaparecido em acidente com lanchas",
-   "summary": "Atleta ganhou espaço no Peixe no segundo semestre de 2026 após lesão de Gabriel Brazão",
+   "title": "Quem foi Diógenes, goleiro do Santos morto em acidente com lancha",
+   "summary": "Corpo foi encontrado pelos Bombeiros na manhã desta quarta-feira (30); mãe do atleta, filho de 11 meses e babá também morreram em acidente",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/21259_E7C59C6BD8CAA801-2.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/quem-e-diogenes-goleiro-do-santos-desaparecido-em-acidente-com-lanchas/",
    "source": "CNN Brasil",
@@ -2788,41 +2824,6 @@
    "club_labels": {
     "atletico-pi": "Atlético-PI"
    }
-  },
-  {
-   "id": "0d03d5f99966ef1b",
-   "title": "Sousa ainda busca um zagueiro experiente para fechar elenco de olho no Paraibano 2027",
-   "summary": "Sousa de olho em 2027 De olho no Campeonato Paraibano 2027, o Sousa ainda está no mercado em busca de reforços. Com o elenco praticamente fechado, o presidente Aldeone Abrantes confirmou que ainda está tentando a contratação de um zagueiro experiente para…",
-   "image": "https://s2-ge.glbimg.com/zEiCVZ2G_ihKpBn57IqwbjPnRRU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/c/q6RzeIRNOMe0IQHeFzGA/vlcsnap-2026-11-24-11h59m22s667.png",
-   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/29/sousa-ainda-busca-um-zagueiro-experiente-para-fechar-elenco-de-olho-no-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "sousa"
-   ],
-   "club_labels": {
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "d3634084e1fcb0e6",
-   "title": "Samba e retrospectiva marcam último Churrasquinho do GE de 2026",
-   "summary": "O Churrasquinho do GE contou com a parceria da Aurora. Crédito: Divulgação Ao todo, foram 20 encontros para viver o futebol brasileiro da melhor maneira possível: com torcidas unidas, desafios divertidos, muitos lances em campo e, principalmente, os sabores…",
-   "image": "https://s2-ge.glbimg.com/zDAXgywjln2K8WKWI2AhcA37SI8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/q/frRpy8Rtm6WkwxJjKBaw/foto-1.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/especial-publicitario/aurora-alimentos-dicas-de-churrasco/noticia/2026/12/29/samba-e-retrospectiva-marcam-ultimo-churrasquinho-do-ge-de-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T19:54:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "f1672725e0b46c53",
