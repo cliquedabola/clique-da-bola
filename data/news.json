@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-30T03:57:15.178873Z",
+ "generated_at": "2026-12-30T04:02:17.235399Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "91a7990ea50b5afd",
+   "title": "Retrospectiva 2026: Nacional-AM tem ano histórico com título estadual e acesso à Série C",
+   "summary": "Depois de anos tentando retomar o protagonismo no futebol amazonense e voltar a figurar entre os clubes competitivos do cenário nacional, o Nacional-AM encontrou em 2026 uma temporada capaz de mudar o rumo de sua história. O Leão da Vila Municipal encerrou um…",
+   "image": "https://s2-ge.glbimg.com/Gxwm1p6gzaT4zKos5fI9ealAoX0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/M/UVHbSiRduwjBmJUgheYQ/655886179-18569310997011419-3096314826734531895-n.jpg",
+   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/30/retrospectiva-2026-nacional-am-tem-ano-historico-com-titulo-estadual-e-acesso-a-serie-c.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T04:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
   {
    "id": "211f6710b2bcf550",
    "title": "Prefeito de Búzios atualiza buscas por Diógenes e confirma apoio de helicóptero e drones",
@@ -2835,24 +2856,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "209224e66f8a7e17",
-   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:02:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "d445ca48cd64218d",
