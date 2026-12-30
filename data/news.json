@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-30T00:07:13.414481Z",
+ "generated_at": "2026-12-30T00:12:17.246655Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "52c0d3b305f1716a",
+   "title": "Sampaio e Maranhão fazem clássico amistoso de olho na temporada de 2027",
+   "summary": "Sampaio e MAC fazem o clássico Samará amanhã, às 16h, no Nhozinho Santos Sampaio Corrêa e Maranhão se enfrentam em amistoso de pré-temporada nesta quarta-feira (30), às 16h, no estádio Nhozinho Santos, em São Luís. O confronto será uma oportunidade para os…",
+   "image": "https://s2-ge.glbimg.com/-cg39tkVhQw7bzlddY24lhTA_YQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/u/AT39FpTBi2ymOjwPcfTg/whatsapp-image-2026-12-03-at-10.29.27.jpeg",
+   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/29/sampaio-e-maranhao-fazem-classico-amistoso-de-olho-na-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T00:07:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "sampaio-correa",
+    "maranhao"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "sampaio-correa": "Sampaio Corrêa",
+    "maranhao": "Maranhao"
+   }
+  },
+  {
+   "id": "df49dfef584e0b82",
+   "title": "Cade recomenda saída da LiveMode, dona da CazéTV, da venda do Brasileirão",
+   "summary": "A Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) recomendou o afastamento da LiveMode, dona da CazéTV , das negociações pelos direitos de transmissão do Campeonato Brasileiro conduzidas pela FFU (Futebol Forte União). Leia mais…",
+   "image": "https://f.i.uol.com.br/fotografia/2026/07/07/17834570666a4d652a03ef7_1783457066_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/cade-recomenda-saida-da-livemode-dona-da-cazetv-da-venda-do-brasileirao.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T00:06:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T00:12:17.246655Z"
+  },
   {
    "id": "71633b8c2e35b68c",
    "title": "Benedetti se reapresenta para pré-temporada do Palmeiras após problema com voo",
@@ -50,7 +89,7 @@
   {
    "id": "61b56dba70c14c54",
    "title": "Amigo de Diógenes diz que piloto de lancha fugiu sem prestar socorro após acidente",
-   "summary": "Acidente entre duas lanchas deixa dois mortos e goleiro desaparecido em Búzios, no RJ Um homem que estava em uma das lanchas envolvidas em acidente com desaparecidos na Praia dos Ossos, em Armação de Búzios-RJ nesta terça-feira (29), diz que o piloto de uma…",
+   "summary": "Amigo de Diógenes diz que piloto de lancha fugiu do local sem prestar socorro Um homem que estava em uma das lanchas envolvidas em acidente com desaparecidos na Praia dos Ossos, em Armação de Búzios-RJ nesta terça-feira (29), diz que o piloto de uma das…",
    "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/amigo-de-diogenes-diz-que-piloto-de-lancha-fugiu-sem-prestar-socorro-apos-acidente.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2824,48 +2863,6 @@
    "club_labels": {
     "remo": "Remo"
    }
-  },
-  {
-   "id": "209224e66f8a7e17",
-   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:02:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
-  },
-  {
-   "id": "171e48bda230eae6",
-   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
    "id": "d445ca48cd64218d",
