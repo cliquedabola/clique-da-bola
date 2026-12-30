@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:22:26.939743Z",
+ "generated_at": "2026-12-30T00:27:16.414522Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,6 +20,24 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "331ebb7732f3aaaf",
+   "title": "Faculdade em Petrolina abre seletiva para bolsas de estudo destinadas a atletas e paratletas",
+   "summary": "APA Petrolina brilha no Campeonato Brasileiro Paralímpico Uma faculdade particular de Petrolina está com inscrições abertas para a seletiva esportiva 2027, que oferece bolsas de estudo para atletas e paratletas interessados em ingressar em cursos de graduação…",
+   "image": "https://s2-ge.glbimg.com/Q4ABbzwcTOGBkD7mEZnu1yxTuhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/B/B/a4rqBqRieozXyGw609TQ/basqmasc-am-2025.09.19-1687-.jpg",
+   "link": "https://ge.globo.com/pe/petrolina-regiao/noticia/2026/12/29/faculdade-em-petrolina-abre-seletiva-para-bolsas-de-estudo-destinadas-a-atletas-e-paratletas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T00:20:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "petrolina"
+   ],
+   "club_labels": {
+    "petrolina": "Petrolina"
    }
   },
   {
@@ -2831,25 +2849,6 @@
    "summary": "",
    "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T03:11:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T00:22:26.939743Z"
-  },
-  {
-   "id": "bfe914df50760f30",
-   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-29T03:11:26Z",
