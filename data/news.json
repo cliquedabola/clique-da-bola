@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T13:17:15.771163Z",
+ "generated_at": "2026-12-30T13:22:17.437626Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c6208708ebc0844c",
+   "title": "Conselho Deliberativo do Ceará reprova orçamento de 2027, com projeção de receita de R$ 94,3 milhões",
+   "summary": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro O Conselho Deliberativo do Ceará se reuniu na noite de terça-feira (29) e reprovou o orçamento do clube para 2027, elaborado pelo presidente da diretoria executiva, João Paulo Silva.…",
+   "image": "https://s2-ge.glbimg.com/5su27_YR2KNmFhmujv1-mwvlO_E=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/v/XG3g5pTxuKfJWw6LaH2g/imgg9368-749-1-.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/30/conselho-deliberativo-do-ceara-reprova-orcamento-de-2027-com-projecao-de-receita-de-r-943-milhoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:17:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara"
+   ],
+   "club_labels": {
+    "ceara": "Ceará"
+   }
+  },
   {
    "id": "da47c020cda1873f",
    "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente com lancha em Búzios, no Rio de Janeiro",
@@ -277,7 +295,7 @@
   {
    "id": "150a4fc4c710f668",
    "title": "Diógenes jogou no Inter, chegou ao Santos no sub-20 e virou titular em 2026",
-   "summary": "Corpo é localizado no mar em Búzios durante buscas por jogador Diógenes Vinícius O goleiro Diógenes, encontrado morto nesta quarta-feira após um acidente entre duas lanchas na Praia dos Ossos, em Búzios, tinha virado titular do Santos em 2026. O jogador…",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O goleiro Diógenes, encontrado morto nesta quarta-feira após um acidente entre duas lanchas na Praia dos Ossos, em Búzios, tinha virado titular do Santos em 2026. O jogador chegou ao clube em 2020 e…",
    "image": "https://s2-ge.glbimg.com/V-L-bkWOT3CTE1cIRt0_IRPvBIA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/b/5/xKGOdtROqeepCFFglA1g/54776806595-ee74832d99-c.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-jogou-no-inter-chegou-ao-santos-no-sub-20-e-virou-titular-em-2026.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1366,7 +1384,7 @@
   {
    "id": "518694eb95c3605e",
    "title": "Diógenes: o que se sabe sobre o acidente de lancha e as buscas pelo goleiro do Santos",
-   "summary": "Prefeito comenta o que pode ter acontecido com lancha que estava o goleiro Diógenes O goleiro Diógenes, do Santos, está desaparecido desde a tarde desta terça-feira (29), quando uma lancha virou em Búzios, na Região dos Lagos do Rio de Janeiro. A mãe, o filho…",
+   "summary": "Prefeito comenta o que pode ter acontecido com lancha que estava o goleiro Diógenes O ou, foi encontrado morto nesta quarta-feira em Armação de Búzios, Rio de Janeiro. Ele havia desaparecido no mar após um acidente de lancha na última terça-feira (29). O…",
    "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-o-que-se-sabe-sobre-o-acidente-de-lancha-e-as-buscas-pelo-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2789,28 +2807,6 @@
    ],
    "club_labels": {
     "atletico-santa-rita": "Atletico Santa Rita"
-   }
-  },
-  {
-   "id": "f458b61245b5975b",
-   "title": "Campeão mundial pelo São Paulo, Thiago Ribeiro chega a clube do AM e fala sobre estreia: \"Quero fazer gols\"",
-   "summary": "Planejamento Fast: equipe retorna para a primeira divisão do Barezão após quatro temporada O Campeonato Amazonense de 2027 terá um nome de peso em campo. Campeão mundial pelo São Paulo, multicampeão por grandes clubes do futebol brasileiro e artilheiro da…",
-   "image": "https://s2-ge.glbimg.com/x0DwCoYq_CTFN-DmhOtSXM-YV4c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/6/rd6rpiRsuROTzcHAepEg/gemini-generated-image-6dc0d51975117e2a.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/fast/noticia/2026/12/29/campeao-mundial-pelo-sao-paulo-thiago-ribeiro-chega-a-clube-do-am-e-fala-sobre-estreia-quero-fazer-gols.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:18:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fast"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fast": "Fast"
    }
   },
   {
