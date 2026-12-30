@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T14:57:14.186589Z",
+ "generated_at": "2026-12-30T15:02:17.443212Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b4359193253becff",
+   "title": "Investigação indica que bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
+   "summary": "Advogado do marinheiro comenta acidente que ocasionou a morte do goleiro Diógenes A Polícia Civil do Rio de Janeiro investiga se o bebê do goleiro Diógenes, do Santos, caiu no mar durante o acidente com lanchas em Búzios e se as demais vítimas se atiraram na…",
+   "image": "https://s2-ge.glbimg.com/f74C-H88MugJtRhKqEMOTRONqqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/n/HBLfy6Tm2skcKe6lSAUw/feliz-natal-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T14:58:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "2e91ae8f2ca4076e",
    "title": "Irmão de Diógenes lamenta morte de familiares após acidente com lancha em Búzios",
@@ -2779,25 +2797,6 @@
    ],
    "clubs": [],
    "club_labels": {},
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "209224e66f8a7e17",
-   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T15:02:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
    "og_tried_at": "2026-12-30T14:47:28.199376Z"
   },
   {
