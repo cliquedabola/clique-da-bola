@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-30T19:37:15.556799Z",
+ "generated_at": "2026-12-30T19:42:17.673067Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a44ba4ae16e76b5c",
+   "title": "Trâmites de liberação atrasam, e velório de Diógenes e familiares muda de data e local",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O Santos informou que o velório do goleiro Diógenes e dois de seus familiares, previsto inicialmente para esta quinta-feira (31) na Vila Belmiro, acontecerá no dia 1 ou 2 de janeiro, em outro local. As mudanças…",
+   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/tramites-de-liberacao-atrasam-e-velorio-de-diogenes-e-familiares-muda-de-data-e-local.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:35:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "931f6ceceea66842",
+   "title": "Náutico confirma contratação do atacante Kleiton Pego, ex-Paysandu, para 2027",
+   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico oficializou a contratação do atacante Kleiton Pego para a temporada 2027. O jogador de 27 anos, como já havia sido antecipado, chega por empréstimo da Tombense e assinou contrato com o Timbu…",
+   "image": "https://s2-ge.glbimg.com/ZY6Yd0gUAe3Bmq5hgBWk9Wc7h5M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/G/1Ee16JTTeC9OgtzmQ6JA/55735273513-c9cf354d3d-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/30/nautico-confirma-contratacao-do-atacante-kleiton-pego-ex-paysandu-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:33:57Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "paysandu",
+    "nautico",
+    "tombense"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu",
+    "nautico": "Náutico",
+    "tombense": "Tombense"
+   }
+  },
   {
    "id": "4f76302f00d3b6af",
    "title": "América-RN lança feirão para atrair novos sócios e renovar planos para 2027",
@@ -2717,50 +2759,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T19:27:29.511154Z"
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T19:27:29.511154Z"
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    },
    "og_tried_at": "2026-12-30T19:27:29.511154Z"
   },
