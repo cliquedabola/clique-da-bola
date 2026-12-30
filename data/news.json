@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:57:17.922108Z",
+ "generated_at": "2026-12-30T23:02:17.025780Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -55,6 +55,24 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T22:56:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "7db46fa85cc95d20",
+   "title": "Clubes do Amazonas e FAF homenageiam goleiro do Santos morto em acidente de lancha",
+   "summary": "Clubes de futebol do Amazonas e a Federação Amazonense de Futebol (FAF) prestaram homenagens ao goleiro Diógenes Vinicius da Silva, do Santos, morto aos 25 anos em um acidente de lancha em Armação dos Búzios, no Rio de Janeiro. As manifestações foram…",
+   "image": "https://s2-ge.glbimg.com/Hdzyiomv8H5K-kqpYkqfyi_NeAM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/C/vaXGQSQtAi2tNhtiDsvQ/colagem-1798671170268.jpg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/clubes-do-amazonas-e-faf-homenageiam-goleiro-do-santos-morto-em-acidente-de-lancha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T22:54:21Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -1491,8 +1509,8 @@
   },
   {
    "id": "ea96139768e900d0",
-   "title": "Bahia renova contrato do volante argentino Lautaro López",
-   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 O Bahia acertou a renovação do empréstimo do volante Laurato López até o fim de 2027. Contratado em setembro de 2026, o argentino de 21 anos ainda não estreou pelo clube. Siga o ge…",
+   "title": "Bahia decide não renovar contrato do volante argentino Lautaro López",
+   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 O volante Lautaro López não vai continuar no Bahia em 2027. Inicialmente, o clube baiano tinha definido a continuidade do jogador de 21 anos, mas mudou de ideia nas últimas horas. Com…",
    "image": "https://s2-ge.glbimg.com/qbyPlnoXC9PaiXf7FnMS02BUluM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/k/AMV2CSRMGfawINFYB3gg/55650296307-fab56fcefb-k.jpg",
    "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/30/bahia-renova-contrato-do-volante-argentino-lautaro-lopez.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2787,22 +2805,6 @@
    "source": "Agência Brasil — Esportes",
    "source_id": "agencia-brasil",
    "published_at": "2026-12-29T17:34:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
    "module": "selecao",
    "categories": [
     "selecao"
