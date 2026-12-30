@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:22:33.329614Z",
+ "generated_at": "2026-12-30T01:27:27.667715Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -31,6 +31,44 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T01:33:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "1bb1d53fa6d8f6db",
+   "title": "Irmão de Diógenes, da base do Palmeiras, estava em acidente de lancha e passa bem",
+   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios O goleiro Isaac Soares, de 17 anos, que integra as categorias de base do Palmeiras, estava envolvido no acidente de lancha registrado na tarde desta terça-feira (29), em Armação…",
+   "image": "https://s2-ge.glbimg.com/tKHUQlAyWx78ZFZvWgB9ORpODfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/Q/TAkqKQTayr28vfX6kziw/saveclip.app-946875550-18101932256654092-2649754176512230593-n-copia.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/irmao-de-diogenes-da-base-do-palmeiras-estava-em-acidente-de-lancha-e-passa-bem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T01:22:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "b48c03f1c6a7f552",
+   "title": "Mãe e filho de Diógenes morrem em acidente; goleiro está desaparecido",
+   "summary": "Filho e mãe de goleiro do Santos estão entre vítimas de acidente de lancha em Búzios (RJ). Goleiro segue desaparecido",
+   "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
+   "link": "https://www.metropoles.com/esportes/mae-e-filho-de-diogenes-morrem-em-acidente-goleiro-esta-desaparecido",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T01:21:43Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2719,51 +2757,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c2cc07a0f6dc9648",
-   "title": "Eduardo Souza projeta Noroeste na briga por classificação no Paulistão: “Este ano será diferente”",
-   "summary": "Novo técnico do Noroeste, Eduardo Souza fala sobre expectativas para a temporada Em reta final de montagem do elenco para a disputa do Campeonato Paulista de 2027, o técnico Eduardo Souza demonstrou confiança no grupo do Noroeste e projetou uma campanha…",
-   "image": "https://s2-ge.glbimg.com/LuBD1Yv2ZLeQJq84Rvg95zmL3So=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/j/jdgY0QTEygS18UFI5mgA/1.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/29/eduardo-souza-projeta-noroeste-na-briga-por-classificacao-no-paulistao-este-ano-sera-diferente.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:30:06Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "confianca",
-    "noroeste"
-   ],
-   "club_labels": {
-    "confianca": "Confiança",
-    "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "d39d1c70ded9bbd8",
-   "title": "Noroeste acerta a contratação do goleiro Gustavo, ex-América-MG",
-   "summary": "Noroeste anuncia retorno do atacante Fabrício Daniel para o Paulistão 2027 O Noroeste acertou a contratação do goleiro Gustavo, de 33 anos, para a disputa do Campeonato Paulista de 2027. O jogador defendeu o América-MG nas últimas duas temporadas, somando 50…",
-   "image": "https://s2-ge.glbimg.com/eFbC0VYnZLIbt8KouH0Dbt-mscE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/V/HdNz3fQMifTjYjiW9Bbg/55421610496-19c9aadac4-k.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2026/12/29/noroeste-acerta-a-contratacao-do-goleiro-gustavo-ex-america-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:26:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "america-mg",
-    "noroeste"
-   ],
-   "club_labels": {
-    "america-mg": "América-MG",
-    "noroeste": "Noroeste"
-   }
   },
   {
    "id": "209224e66f8a7e17",
