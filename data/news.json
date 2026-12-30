@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T03:02:16.801649Z",
+ "generated_at": "2026-12-30T03:07:13.964294Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "518694eb95c3605e",
+   "title": "Diógenes: o que se sabe sobre o acidente de lancha e as buscas pelo goleiro do Santos",
+   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios O goleiro Diógenes, do Santos, está desaparecido desde a tarde desta terça-feira (29), quando uma lancha virou em Búzios, na Região dos Lagos do Rio de Janeiro. A mãe, o filho…",
+   "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-o-que-se-sabe-sobre-o-acidente-de-lancha-e-as-buscas-pelo-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T03:00:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "75f7e54bb30f97e1",
    "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
@@ -50,24 +68,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T02:47:25.890223Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "c1e1db1b04984ed4",
-   "title": "Diógenes: o que se sabe sobre o acidente de lancha e as buscas pelo goleiro do Santos",
-   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios O goleiro Diógenes, do Santos, está desaparecido desde a tarde desta terça-feira (29), quando uma lancha virou em Búzios, na Região dos Lagos do Rio de Janeiro. A mãe, o filho…",
-   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/diogenes-o-que-se-sabe-sobre-o-acidente-de-lancha-e-as-buscas-pelo-goleiro-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T02:46:20Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
