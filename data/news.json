@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-30T08:27:14.228910Z",
+ "generated_at": "2026-12-30T08:32:17.445344Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6cc195f199383358",
+   "title": "Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana",
+   "summary": "O goleiro Diógenes, do Santos , segue desaparecido após o acidente marítimo que resultou na morte de sua mãe, de seu filho e da babá da criança em Armação dos Búzios (RJ), nesta terça-feira (29). Até as 2h desta quarta (30), as buscas prosseguiam com o apoio…",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986189606b34bf507701e_1798618960_3x2_xl.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/pai-de-primeira-viagem-diogenes-goleiro-do-santos-desaparecido-faz-26-anos-na-proxima-semana.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T08:29:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T08:32:17.445344Z"
+  },
   {
    "id": "6f5f56728c13a323",
    "title": "Imagens mostram barco com Diógenes inclinando antes de tragédia em Búzios; veja",
@@ -2841,22 +2860,6 @@
     "santos": "Santos",
     "botafogo": "Botafogo"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
