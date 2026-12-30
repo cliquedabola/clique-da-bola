@@ -1,9 +1,39 @@
 {
- "generated_at": "2026-12-30T23:02:17.025780Z",
+ "generated_at": "2026-12-30T23:07:14.279919Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "691c289ea8e7e238",
+   "title": "Resumo da Central: Botafogo anuncia três, Grêmio fecha com Melk e Carrascal fala sobre futuro no Fla",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O mercado da bola segue com suas movimentações, mesmo nos últimos dias de 2026. O Botafogo foi o destaque, com três reforços anunciados nesta quarta-feira: o meia Mateo Peralta…",
+   "image": "https://s2-ge.glbimg.com/u9PUHdUMDBtLv_aP8bdEM6GWIMY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/l/g1pJljQiKtgmYJ625fjg/whatsapp-image-2026-09-13-at-20.22.00.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/30/resumo-da-central-botafogo-anuncia-tres-gremio-fecha-com-melk-e-carrascal-fala-sobre-futuro-no-fla.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T23:00:18Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio",
+    "botafogo",
+    "fluminense",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio",
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
   {
    "id": "e73287404953c6ad",
    "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
@@ -2772,28 +2802,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
