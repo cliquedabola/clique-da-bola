@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-30T15:27:15.259651Z",
+ "generated_at": "2026-12-30T15:32:16.650561Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b310d0ef0f48819c",
+   "title": "Corinthians anuncia saída de Duda Sampaio; meia defenderá clube norte-americano",
+   "summary": "O Corinthians anunciou nesta quarta-feira a saída da meio-campista Duda Sampaio. + Siga o canal ge Corinthians no WhatsApp A jogadora tem negociação encaminhada com o Kansas City, dos Estados Unidos. O clube norte-americano prepara o anúncio oficial para as…",
+   "image": "https://s2-ge.glbimg.com/TwgZswceCcuHxI5RUpV5Rszv1lQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/h/iPn1whRJeLEfH2VdAkxw/8ff1053f95349d0c77bda77816746eee12666a34.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/corinthians-anuncia-saida-de-duda-sampaio-meia-defendera-clube-norte-americano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:31:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "4f8cbde19bed0c14",
+   "title": "Clubes paraenses lamentam morte de goleiro do Santos",
+   "summary": "Assista aos destaques do esporte paraense no JL1 desta terça-feira, 29 de dezembro de 2026 Após a confirmação da morte do goleiro Diógenes, do Santos, os clubes paraenses lamentaram a partida do atleta de apenas 25 anos. Remo, Paysandu, Águia de Marabá…",
+   "image": "https://s2-ge.glbimg.com/LH6NBC8fPeeV6cnKbo-YlzsmQb4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/F/bdRTGYRUWCUXh3n3IAHQ/55539452185-643b419992-o.jpg",
+   "link": "https://ge.globo.com/pa/futebol/noticia/2026/12/30/clubes-paraenses-lamentam-morte-de-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:31:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "paysandu",
+    "aguia-de-maraba"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "paysandu": "Paysandu",
+    "aguia-de-maraba": "Aguia de Maraba"
+   }
+  },
+  {
+   "id": "b4edf47ab42eff8b",
+   "title": "Inter anuncia demissão de CEO do clube",
+   "summary": "Vice-presidente do Inter confirma saída de preparador físico O Inter oficializou nesta quarta-feira a demissão de Giovane Zanardo, que ocupava o cargo de CEO do clube. O profissional já havia sido desligado na semana passada. Junto do executivo, também deixa…",
+   "image": "https://s2-ge.glbimg.com/z_B4AZcubwbPJwLfsiJy4iand_U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/I/l/noPB63RSqgkcuh7epd4w/0e40b6a5-65fb-4b98-9cad-68c328fbb862.jfif",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/30/inter-anuncia-demissao-de-ceo-do-clube.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:23:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "767c90bcf31c39cb",
    "title": "Torino, United e Chapecoense: relembre acidentes fatais no futebol",
@@ -2713,71 +2773,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
    },
    "og_tried_at": "2026-12-30T14:47:28.199376Z"
   },
