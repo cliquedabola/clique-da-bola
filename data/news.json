@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T00:17:14.221592Z",
+ "generated_at": "2026-12-30T00:22:26.939743Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T00:22:27.118821Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "52c0d3b305f1716a",
    "title": "Sampaio e Maranhão fazem clássico amistoso de olho na temporada de 2027",
@@ -102,25 +120,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:57:23.748292Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
    "id": "4abb63464c980e83",
@@ -2768,100 +2767,101 @@
    "club_labels": {}
   },
   {
-   "id": "46a36b435f207842",
-   "title": "Melk tem rescisão com o Ceará publicada no BID e está livre para acertar com novo clube",
-   "summary": "Central do Mercado: meia Melk, do Ceará, deve ser o novo reforço do Grêmio Melk, até então meia do Ceará, teve sua rescisão contratual com o clube alvinegro registrada no Boletim Informativo Diário (BID) da CBF na tarde desta terça-feira (29) e está livre…",
-   "image": "https://s2-ge.glbimg.com/NG_Xfc4eZ4F4mOcQLIN3LDMbX3A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/i/Q6qxuqRmaZ3vpMVWCJPA/img-8370.jpg-1-.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/melk-tem-rescisao-com-o-ceara-publicada-no-bid-e-esta-livre-para-acertar-com-novo-clube.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:10:58Z",
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:02:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T00:22:26.939743Z"
+  },
+  {
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [
-    "gremio",
-    "ceara",
-    "central"
+    "palmeiras",
+    "corinthians"
    ],
    "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará",
-    "central": "Central"
-   }
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T00:22:26.939743Z"
   },
   {
-   "id": "5af7e6cc5ce7ef7b",
-   "title": "Seleção Brasileira anuncia amistosos contra Polônia e Suécia em 2027",
-   "summary": "Duelos contra Polônia e Suécia acontecerão em março de 2027, durante a primeira Data Fifa do próximo ano",
-   "image": "https://images.metroimg.com/2026/11/selecao-brasileira-x-singapura-amistoso.jpg",
-   "link": "https://www.metropoles.com/esportes/selecao-brasileira-anuncia-amistosos-contra-polonia-e-suecia-em-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T16:10:34Z",
-   "module": "selecao",
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
    "categories": [
-    "selecao"
+    "libertadores"
    ],
    "clubs": [],
-   "club_labels": {}
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T00:22:26.939743Z"
   },
   {
-   "id": "31f1c22711f42f01",
-   "title": "Seleção brasileira fará amistosos contra Polônia e Suécia em março de 2027",
-   "summary": "Alex, Fábio e.. Romário? Os 11+ injustiçados na Seleção Brasileira A seleção brasileira já tem definido os seus dois primeiros compromissos em 2027. Na Data Fifa de março, que acontece entre os dias 22 e 30, o time comandado por Carlo Ancelotti fará amistosos…",
-   "image": "https://s2-ge.glbimg.com/q6rvOlUdAeJbAtxqicxaGtiHvck=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/f/IizJ3EQ4e7M0svAW0uMQ/2026-11-17t100954z-1691400676-up1embh0s8hgo-rtrmadp-3-soccer-mizuhocup-sgp-bra.jpg",
-   "link": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/29/selecao-brasileira-vai-disputar-amistosos-contra-polonia-e-suecia-em-marco-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:09:47Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "a523ab1e2a9fac43",
-   "title": "Palmeiras renova contrato de goleiro por mais 6 meses e aguarda mais uma ampliação de vínculo",
-   "summary": "Acordo com Bruno Bertinato, de 28 anos, foi estendido até junho de 2027",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/Brasil-5-e1795024828260.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-renova-contrato-de-goleiro-por-mais-6-meses-e-aguarda-mais-uma-ampliacao-de-vinculo/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T16:04:56Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "id": "f4eca38a1c82eb6c",
+   "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível'",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688366_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683386/corinthians-presidente-demitiria-memphis-depay-escudo-pegando-fogo-em-clipe-inadmissivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "palmeiras"
+    "corinthians"
    ],
    "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T00:22:26.939743Z"
   },
   {
-   "id": "10e0f237c7c2aa0b",
-   "title": "Vitor Bueno se despede do Remo para disputar a Série A",
-   "summary": "Show de Anitta cria impasse em estreia do Remo no Parazão O meio-campista Vitor Bueno usou as redes sociais para se despedir do Remo após o encerramento do contrato com o clube. A publicação foi feita na manhã desta terça-feira, dia 29. Remo altera cronograma…",
-   "image": "https://s2-ge.glbimg.com/c-BKvw-birrPnnRm5XKLsy_6TgI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/N/V1mocnRgmS7m1namaFsw/whatsapp-image-2026-08-25-at-17.55.49.jpeg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/29/vitor-bueno-se-despede-do-remo-para-disputar-serie-a.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:04:15Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "remo"
+    "corinthians"
    ],
    "club_labels": {
-    "remo": "Remo"
-   }
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T00:22:26.939743Z"
   },
   {
    "id": "d445ca48cd64218d",
