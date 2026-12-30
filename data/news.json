@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-30T13:07:21.353379Z",
+ "generated_at": "2026-12-30T13:12:16.340554Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bca2eda495ef7604",
+   "title": "Clubes e atletas lamentam a morte de Diógenes, goleiro do Santos",
+   "summary": "O corpo de Diógenes foi encontrado na manhã desta quarta-feira (30/12), horas após acidente de lancha em Búzios (RJ)",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santosfc.jpg",
+   "link": "https://www.metropoles.com/esportes/clubes-e-atletas-lamentam-a-morte-de-diogenes-goleiro-do-santos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T13:07:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "3994fd7a47513f13",
+   "title": "Nas redes sociais, Neymar lamenta morte de Diógenes, goleiro do Santos",
+   "summary": "O goleiro Diógenes teve a sua morte confirmada na manhã desta quarta-feira (30/12), após acidente de lancha em Búzios, no Rio de Janeiro",
+   "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
+   "link": "https://www.metropoles.com/esportes/nas-redes-sociais-neymar-lamenta-morte-de-diogenes-goleiro-do-santos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T13:04:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "6a56b5b5ad1821c7",
    "title": "Primo de Richarlison e sucessor de Phillipe Gabriel no Sub-20: conheça Lucas Andrade, goleiro do Vasco",
@@ -24,8 +60,8 @@
   },
   {
    "id": "f362b109f9d0bdb4",
-   "title": "Clubes e presidente da Conmebol se solidarizam com morte de Diógenes, do Santos: \"Futebol brasileiro está de luto\"",
-   "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios Clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo foi…",
+   "title": "CBF, presidente da Conmebol e clubes se solidarizam com morte de Diógenes, do Santos",
+   "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios A Confederação Brasileira de Futebol (CBF), o presidente da Conmebol e clubes do futebol brasileiro se solidarizaram com a morte de Diógenes, goleiro do Santos. O jogador de 25 anos morreu em acidente de…",
    "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/clubes-se-solidarizam-com-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2777,52 +2813,6 @@
    ],
    "club_labels": {
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "da75d6b79cc90b4a",
-   "title": "Goiás renova com zagueiro Luiz Felipe por mais um ano",
-   "summary": "Goiás apresenta Igor Cariús, lateral ex-Vila Nova e Atlético-GO O Goiás renovou por mais uma temporada com o zagueiro Luiz Felipe. O jogador de 33 anos assinou com o Verdão até o fim de 2027 e vai permanecer no clube. Em 2026, ele disputou 38 partidas com a…",
-   "image": "https://s2-ge.glbimg.com/hgWfvXP-srNa-nANctqekU4xeX8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/T/DEIKmHTFaDcfF6Xq9T4Q/luiz-felipe.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/goias-renova-com-zagueiro-luiz-felipe-por-mais-um-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:07:06Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "atletico-go",
-    "goias",
-    "vila-nova"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "atletico-go": "Atlético-GO",
-    "goias": "Goiás",
-    "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "7a92ab7d2fe67058",
-   "title": "Atlético-PI tem retorno do goleiro Geaze e define programação para viagem para Copa do Brasil",
-   "summary": "Atlético-PI intensifica treinos antes de jogo contra Capitão Poço, na Copa do Brasil O Atlético-PI contou com o retorno do goleiro Geaze aos treinamentos durante mais uma atividade realizada no Centro de Treinamento do clube, em Teresina. O jogador se…",
-   "image": "https://s2-ge.glbimg.com/VJAlHhv0QsRwpttyW5tBJoW6mxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/I/aj8l6EQfAsFfNbJZRmiw/colagem-1798574380578.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/29/atletico-pi-tem-retorno-do-goleiro-geaze-e-define-programacao-para-viagem-para-copa-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:06:28Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
    }
   },
   {
