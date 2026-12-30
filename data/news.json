@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:42:16.214947Z",
+ "generated_at": "2026-12-30T02:47:25.704207Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,26 +12,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686480/neymar-manda-mensagem-de-apoio-apos-desaparecimento-diogenes-goleiro-santos-aparece-meu-parceiro-voce-e-forte",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T02:07:19.616082Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T02:07:19.512646Z"
-  },
-  {
-   "id": "35b5a1439cc4a9e5",
-   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T02:07:19.615595Z",
+   "published_at": "2026-12-30T02:47:25.892428Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -42,6 +23,25 @@
    }
   },
   {
+   "id": "2de11c7424f9ca44",
+   "title": "Mãe de Diógenes, filho de goleiro e babá têm mortes confirmadas",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686508/delegado-confirma-mortes-mae-diogenes-filho-goleiro-baba-diz-jogador-santos-segue-desaparecido-buscas-continuam",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T02:47:25.891910Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T02:47:25.704207Z"
+  },
+  {
    "id": "39cb52802e8bfdda",
    "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
    "summary": "",
@@ -49,7 +49,43 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T02:07:19.613894Z",
+   "published_at": "2026-12-30T02:47:25.890223Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "c1e1db1b04984ed4",
+   "title": "Diógenes: o que se sabe sobre o acidente de lancha e as buscas pelo goleiro do Santos",
+   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios O goleiro Diógenes, do Santos, está desaparecido desde a tarde desta terça-feira (29), quando uma lancha virou em Búzios, na Região dos Lagos do Rio de Janeiro. A mãe, o filho…",
+   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/diogenes-o-que-se-sabe-sobre-o-acidente-de-lancha-e-as-buscas-pelo-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T02:46:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "35b5a1439cc4a9e5",
+   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T02:07:19.615595Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2684,42 +2720,6 @@
    }
   },
   {
-   "id": "0f93ce0652005a3c",
-   "title": "Com Benedetti, Botafogo se antecipa a possível saída de Alex Telles em 2027",
-   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, conta como foi o primeiro gol pelo profissional O Botafogo acertou, nesta segunda-feira, a contratação do lateral Gastón Benedetti. O reforço vindo do Estudiantes, da Argentina, chegará ao clube carioca por empréstimo…",
-   "image": "https://s2-ge.glbimg.com/pgGTYHFfwL4cYjWWiHdcMqxetpI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/4/t1BmyARTeZy6hoVAXOsA/dur-1122.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/com-benedetti-botafogo-se-antecipa-a-possivel-saida-de-alex-telles-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:52:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "300daada0f25e4ea",
-   "title": "Ricardinho reflete sobre corte da seleção em 2007 e afirma não guardar ressentimento de Bernardinho",
-   "summary": "Há 20 anos, Brasil conquistava o bicampeonato Mundial de Vôlei Na gramática, o diminutivo é usado para indicar tamanho reduzido ou baixa intensidade através, por exemplo, de terminações como \"inho\". Isso é a teoria, mas dificilmente algum torcedor brasileiro…",
-   "image": "https://s2-ge.glbimg.com/cVTkipRuFri2ZBHL7Dk7ob1YD3U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/U/nXmgCmQHANS94X4uL4Bg/captura-de-tela-2026-11-25-193004.png",
-   "link": "https://ge.globo.com/volei/noticia/2026/12/29/ricardinho-reflete-sobre-corte-da-selecao-em-2007-e-afirma-nao-guardar-ressentimento-de-bernardinho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:44:33Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "794e26ac940d7fb7",
    "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
    "summary": "",
@@ -2813,8 +2813,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+   "club_labels": {}
   },
   {
    "id": "f4eca38a1c82eb6c",
@@ -2832,8 +2831,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+   }
   },
   {
    "id": "bfe914df50760f30",
@@ -2851,8 +2849,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T02:07:19.512646Z"
+   }
   },
   {
    "id": "d445ca48cd64218d",
