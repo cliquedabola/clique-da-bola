@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-30T16:57:13.504629Z",
+ "generated_at": "2026-12-30T17:02:15.517525Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "28e48d94d4262ac6",
+   "title": "Clubes baianos lamentam morte de Diógenes, goleiro do Santos, e de seus familiares",
+   "summary": "Diógenes virou titular e teve melhor momento da carreira em 2026 Bahia e Vitória lamentaram a morte do goleiro Diógenes, do Santos, e de seus familiares, em acidente de lancha em Búzios, no Rio de Janeiro, na última terça-feira. Siga o ge Vitória nos Canais…",
+   "image": "https://s2-ge.glbimg.com/ugo-33ShMpvE-tUfZiG0i9vB57c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/Z/TMp3RPRneJliky5g1KBg/whatsapp-image-2026-12-30-at-13.46.23.jpeg",
+   "link": "https://ge.globo.com/ba/noticia/2026/12/30/clubes-baianos-lamentam-morte-de-diogenes-goleiro-do-santos-e-de-seus-familiares.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:57:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "bahia",
+    "vitoria"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "bahia": "Bahia",
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "e0c838e8b6c4f7be",
    "title": "Tombense solicita que jogo contra Cruzeiro pelo Mineiro passe do Almeidão para o Ipatingão",
@@ -2752,28 +2774,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
