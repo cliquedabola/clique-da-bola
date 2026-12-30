@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T13:12:16.340554Z",
+ "generated_at": "2026-12-30T13:17:15.771163Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "da47c020cda1873f",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente com lancha em Búzios, no Rio de Janeiro",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O goleiro Diógenes Vinícius, jogador do Santos, de 25 anos, foi encontrado morto nesta quarta-feira em Armação de Búzios, Rio de Janeiro. Ele havia desaparecido no mar após um acidente de lancha na…",
+   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/morre-diogenes-vinicius-goleiro-do-santos-apos-acidente-com-lancha-em-buzios-no-rio-de-janeiro-1.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:12:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "bca2eda495ef7604",
    "title": "Clubes e atletas lamentam a morte de Diógenes, goleiro do Santos",
@@ -24,13 +42,31 @@
   },
   {
    "id": "3994fd7a47513f13",
-   "title": "Nas redes sociais, Neymar lamenta morte de Diógenes, goleiro do Santos",
+   "title": "Companheiros de Santos, Neymar lamenta morte do goleiro Diógenes",
    "summary": "O goleiro Diógenes teve a sua morte confirmada na manhã desta quarta-feira (30/12), após acidente de lancha em Búzios, no Rio de Janeiro",
    "image": "https://images.metroimg.com/2026/12/diogenes-santos-desaparecido.jpg",
    "link": "https://www.metropoles.com/esportes/nas-redes-sociais-neymar-lamenta-morte-de-diogenes-goleiro-do-santos",
    "source": "Metrópoles",
    "source_id": "metropoles",
    "published_at": "2026-12-30T13:04:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "075c0c82a1169cd0",
+   "title": "Santos lamenta morte do goleiro Diógenes e decreta luto oficial de três dias",
+   "summary": "Atleta santista faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_goleiro_santos-e1798634371549.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-lamenta-morte-do-goleiro-diogenes-e-decreta-luto-oficial-de-tres-dias/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T13:00:24Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -274,24 +310,6 @@
    "club_labels": {
     "independencia": "Independencia",
     "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "096f502f698d4536",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente com lancha em Búzios, no Rio de Janeiro",
-   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O goleiro Diógenes Vinícius, jogador do Santos, de 25 anos, foi encontrado morto nesta quarta-feira em Armação de Búzios, Rio de Janeiro. Ele havia desaparecido no mar após um acidente de lancha na…",
-   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/morre-diogenes-vinicius-goleiro-do-santos-apos-acidente-com-lancha-em-buzios-no-rio-de-janeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T12:27:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2793,26 +2811,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "fast": "Fast"
-   }
-  },
-  {
-   "id": "1f94d23f79ac196e",
-   "title": "Riquelme se apresenta à Seleção no início de janeiro e fica fora do começo da temporada do Fluminense",
-   "summary": "Riquelme, do Fluminense, treina durante as férias O atacante Riquelme Felipe será desfalque para o Fluminense no início de 2027. O jogador de 19 anos foi convocado para a seleção brasileira sub-20 e participará no Sul-Americano da categoria, que acontecerá em…",
-   "image": "https://s2-ge.glbimg.com/emhGEuK286jEDyeEd2jeF3-lTdQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/Q/6qXGjCRACO4tuBmkkLAA/amistoso-brasil-2x0-peru-em-belem-sub-20-13112026.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/29/riquelme-se-apresenta-a-selecao-no-inicio-de-janeiro-e-fica-fora-do-comeco-da-temporada-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T20:14:20Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
    }
   },
   {
