@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T16:17:16.887616Z",
+ "generated_at": "2026-12-30T16:22:16.927575Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "66a530c33fc5bb7a",
+   "title": "Corpo de Diógenes chega ao IML de Cabo Frio, que reúne as quatro vítimas do acidente em Búzios",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O corpo do goleiro Diógenes Vinicius da Silva, do Santos, de 25 anos, chegou às 13h15 desta quarta-feira (30) ao Instituto Médico Legal (IML) de Cabo Frio, na Região dos Lagos do Rio…",
+   "image": "https://s2-ge.glbimg.com/Is6eZWb7vZTrXAfv8jCfu9YnC8g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/7/xeHAPxQ76mNFN0dPBebQ/whatsapp-image-2026-12-30-at-13.15.45.jpeg",
+   "link": "https://ge.globo.com/rj/serra-lagos-norte/noticia/2026/12/30/corpo-de-diogenes-chega-ao-iml-de-cabo-frio-que-reune-as-quatro-vitimas-do-acidente-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:21:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "15ea5d7ef6349280",
    "title": "'É isso que você quer pra sua vida?': Muniz lembra conselho de Filipe Luís que o fez repensar carreira no Flamengo",
@@ -106,8 +124,8 @@
   },
   {
    "id": "0bd7eb98585f117f",
-   "title": "Diógenes foi encontrado a 15 metros de profundidade e a 150m da costa, diz Bombeiros",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O goleiro Diógenes, do Santos, foi encontrado a cerca de 15 metros de profundidade e a 150 metros da costa, informou o Corpo de Bombeiros nesta tarde. Ele foi uma das quatro vítimas…",
+   "title": "Bombeiros relatam contribuição da família e estratégia que encontrou corpo de Diógenes",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O goleiro Diógenes, do Santos, foi encontrado a cerca de 15 metros de profundidade e a 150 metros de distância da costa, informou o Corpo de Bombeiros nesta tarde. Ele foi uma das…",
    "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-foi-encontrado-a-15-metros-de-profundidade-e-a-150m-da-costa-diz-bombeiros.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2785,23 +2803,6 @@
     "santos": "Santos",
     "botafogo": "Botafogo"
    },
-   "og_tried_at": "2026-12-30T16:17:16.887616Z"
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
    "og_tried_at": "2026-12-30T16:17:16.887616Z"
   },
   {
