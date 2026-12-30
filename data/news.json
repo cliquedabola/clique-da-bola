@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-30T11:47:17.059396Z",
+ "generated_at": "2026-12-30T11:52:18.143995Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b9a47e8075f9a4a0",
+   "title": "Prefeito de Búzios diz que colete usado por Diógenes em fotos foi encontrado em barco",
+   "summary": "Veja imagens de salvamento do acidente de lancha em Búzios envolvendo o goleiro Diógenes Prefeito de Búzios, na Região dos Lagos do Rio de Janeiro, Alexandre Martins (Republicanos) afirmou nesta quarta-feira que o colete salva-vidas que Diógenes utilizava em…",
+   "image": "https://s2-ge.glbimg.com/0c0D1IyLgXw2OMlP4RbGqy2gZ4s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/64/13/15371364",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/prefeito-de-buzios-diz-que-colete-usado-por-diogenes-em-fotos-foi-encontrado-em-barco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T11:45:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T11:52:18.143995Z"
+  },
+  {
+   "id": "67b2227d38141e99",
+   "title": "Delegado confirma morte de mãe, babá e filho do goleiro Diógenes e explica prisão de marinheiro",
+   "summary": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios O delegado Lauro Coelho Ferreira Neto, responsável pela investigação do acidente de lancha em Búzios, no Rio de Janeiro, envolvendo o goleiro Diógenes, do…",
+   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/delegado-confirma-morte-de-mae-baba-e-filho-do-goleiro-diogenes-e-explica-prisao-de-marinheiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T11:45:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "75f7e54bb30f97e1",
    "title": "Neymar manda mensagem de apoio após desaparecimento de Diógenes, goleiro do Santos: 'Aparece, meu parceiro, você é forte'",
@@ -2835,46 +2872,6 @@
    "club_labels": {
     "santos": "Santos"
    },
-   "og_tried_at": "2026-12-30T11:42:32.144090Z"
-  },
-  {
-   "id": "171e48bda230eae6",
-   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:59:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "corinthians"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T11:42:32.144090Z"
-  },
-  {
-   "id": "fb0b99d7edb4d337",
-   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:54:36Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [],
-   "club_labels": {},
    "og_tried_at": "2026-12-30T11:42:32.144090Z"
   },
   {
