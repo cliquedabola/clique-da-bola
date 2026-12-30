@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-30T19:42:17.673067Z",
+ "generated_at": "2026-12-30T19:47:15.753072Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "094152179bea9d93",
+   "title": "Em ascensão, técnico sai da Série D para Série A em cinco anos e busca se firmar na elite",
+   "summary": "Amazonas anuncia a volta do técnico Rafael Lacerda A elite do futebol brasileiro conheceu, nesta temporada, um dos treinadores mais jovens da Série A. Aos 42 anos, Rafael Lacerda alcançou um dos principais objetivos da carreira e chegou à Primeira Divisão…",
+   "image": "https://s2-ge.glbimg.com/LnoNJa0e-4YZh_Mm5q6PrZRtbms=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/4/9/QCl7I7RbegLmcBMnCAiA/whatsapp-image-2024-11-15-at-19.52.01.jpeg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/rafael-lacerda-faz-escadinha-ate-a-serie-a-e-nao-esquece-amazonas-mudou-minha-vida-1.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:42:39Z",
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "a44ba4ae16e76b5c",
    "title": "Trâmites de liberação atrasam, e velório de Diógenes e familiares muda de data e local",
@@ -537,22 +553,6 @@
     "operario-pr": "Operário-PR",
     "maringa": "Maringá"
    }
-  },
-  {
-   "id": "69e89f828616e8b3",
-   "title": "Em ascensão, técnico sai da Série D para Série A em cinco anos e busca se firmar na elite",
-   "summary": "Amazonas anuncia a volta do técnico Rafael Lacerda A elite do futebol brasileiro conheceu, nesta temporada, um dos treinadores mais jovens da Série A. Aos 42 anos, Rafael Lacerda alcançou um dos principais objetivos da carreira e chegou à Primeira Divisão…",
-   "image": "https://s2-ge.glbimg.com/SjofsX5SfPA41nUcBC7g9pe-Xx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/6/H9H8jVTZayi7BASgSaSQ/55648582057-49f453fda7-k.jpg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/rafael-lacerda-faz-escadinha-ate-a-serie-a-e-nao-esquece-amazonas-mudou-minha-vida.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:45:19Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d7369fbff91c9759",
@@ -1451,27 +1451,23 @@
   {
    "id": "b3b7dc59c8da7939",
    "title": "Juventude perde jogo-treino contra o Hercílio Luz em primeiro teste para a temporada",
-   "summary": "Central do Mercado: Juventude anuncia a contratação de Edenilson e Vitor Bueno Em preparativo para a temporada 2027, o Juventude disputou jogo-treino na manhã desta quarta-feira, contra o Hercílio Luz, no CFAC, em Caxias do Sul. Foi o primeiro teste da…",
+   "summary": "Maurício Barbieri avalia pré-temporada do Juventude Em preparativo para a temporada 2027, o Juventude disputou jogo-treino na manhã desta quarta-feira, contra o Hercílio Luz, no CFAC, em Caxias do Sul. Foi o primeiro teste da pré-temporada alviverde e teve a…",
    "image": "https://s2-ge.glbimg.com/JeSR94VzWnGbpK0fHTSxwhskBhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/0/M8NCZyQPeKiuxvx8GJUg/whatsapp-image-2026-12-30-at-11.59.52.jpeg",
    "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/30/juventude-perde-jogo-treino-contra-o-hercilio-luz-em-primeiro-teste-para-a-temporada.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-30T16:09:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "juventude",
     "hercilio-luz",
-    "caxias",
-    "central"
+    "caxias"
    ],
    "club_labels": {
     "juventude": "Juventude",
     "hercilio-luz": "Hercílio Luz",
-    "caxias": "Caxias",
-    "central": "Central"
+    "caxias": "Caxias"
    }
   },
   {
