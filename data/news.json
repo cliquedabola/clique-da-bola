@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-30T01:17:26.847684Z",
+ "generated_at": "2026-12-30T01:22:33.329614Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
-   "id": "35b5a1439cc4a9e5",
-   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
    "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T01:17:26.931959Z",
+   "published_at": "2026-12-30T01:33:32Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -23,14 +23,14 @@
    }
   },
   {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "id": "35b5a1439cc4a9e5",
+   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
    "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T01:17:26.930255Z",
+   "published_at": "2026-12-30T01:33:32Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -638,7 +638,7 @@
   {
    "id": "a8f3cd86e83a488e",
    "title": "Botafogo acerta a contratação de Túlio Eduardo, atacante da Chapecoense",
-   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, conta gostos e trajetória no futebol O Botafogo fechou, na noite desta terça-feira, a contratação do atacante Túlio Eduardo, da Chapecoense. O clube carioca pagou a multa rescisória de R$ 8 milhões para contar com o…",
+   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, conta gostos e trajetória no futebol O Botafogo fechou, na noite desta terça-feira, a contratação do atacante Túlio Eduardo, da Chapecoense. O clube carioca vai desembolsar a multa rescisória de R$ 8 milhões para contar…",
    "image": "https://s2-ge.glbimg.com/q2gi2zIXrnaentbxeDZNWKjfjIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/L/u2FTNzTAaVGKqNujDXoA/55452758955-21cab031fc-k.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/botafogo-acerta-a-contratacao-de-tulio-eduardo-atacante-da-chapecoense.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2855,8 +2855,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T01:17:26.847684Z"
+   }
   },
   {
    "id": "d445ca48cd64218d",
