@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-30T01:12:16.976848Z",
+ "generated_at": "2026-12-30T01:17:26.847684Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "35b5a1439cc4a9e5",
+   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T01:17:26.931959Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "39cb52802e8bfdda",
+   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T01:17:26.930255Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "370ddb91a27725b6",
    "title": "Leonardo Jardim agradece à torcida do Flamengo: \"Ajudaram a ganhar nossos títulos\"",
@@ -20,43 +56,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "35b5a1439cc4a9e5",
-   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T00:42:28.381191Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T00:42:28.188943Z"
-  },
-  {
-   "id": "39cb52802e8bfdda",
-   "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765419_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T00:42:28.378687Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2767,24 +2766,6 @@
    }
   },
   {
-   "id": "86a86d03ef68eee0",
-   "title": "Krovinovic, do Grêmio, desperta interesse de clube da Rússia, diz site",
-   "summary": "João Klauss, novo reforço do Grêmio, retorna ao clube após 10 anos O meia Filip Krovinovic, do Grêmio, está na mira do Krasnodar, da Rússia, segundo informou o site croata Germanijak. O clube gaúcho, no entanto, ainda não foi procurado formalmente. + Alô…",
-   "image": "https://s2-ge.glbimg.com/oRXntaqBs7G3tohu83ZTKJ6YyoU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/0/YuVUTmTCKJzHZvDE9X3g/55507110348-b3cc837396-o.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/29/krovinovic-do-gremio-desperta-interesse-de-clube-da-russia-diz-site.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:17:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
    "summary": "",
@@ -2857,6 +2838,25 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T01:17:26.847684Z"
   },
   {
    "id": "d445ca48cd64218d",
