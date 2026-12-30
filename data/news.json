@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T09:02:30.313734Z",
+ "generated_at": "2026-12-30T09:07:29.058450Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b56c2962ce25d5bb",
+   "title": "Buscas por Diógenes são retomadas em Búzios nesta quarta-feira",
+   "summary": "Veja imagens de salvamento do acidente de lancha em Búzios envolvendo o goleiro Diógenes As equipes de resgate retomaram nesta quarta-feira (30) as buscas pelo goleiro Diógenes, do Santos, desaparecido após um acidente marítimo em Armação dos Búzios, na…",
+   "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/buscas-por-diogenes-sao-retomadas-em-buzios-nesta-quarta-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T09:04:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "3a3e675123663f9f",
    "title": "Retrospectiva 2026: Bragantino vive ano sem sufoco e mantém vaga em competição internacional",
@@ -2530,24 +2548,6 @@
    }
   },
   {
-   "id": "8fed6321ae2e6cd1",
-   "title": "Nasce Mariah Biancardi da Silva, quinta filha de Neymar Jr",
-   "summary": "Bebê é a terceira filha do jogador com a influenciadora Bruna Biancardi; ele ainda é pai de Davi Lucca, Helena, Mavie e Mel",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Neymar-e-familia-em-fotos-de-Natal.webp?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/nasce-mariah-biancardi-da-silva-quinta-filha-de-neymar-jr/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T19:13:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "535ee77611eeaec6",
    "title": "Artur Victor se despede do São Paulo nas redes",
    "summary": "",
@@ -2804,8 +2804,7 @@
     "mercado"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+   "club_labels": {}
   },
   {
    "id": "209224e66f8a7e17",
@@ -2823,8 +2822,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+   }
   },
   {
    "id": "171e48bda230eae6",
@@ -2846,8 +2844,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+   }
   },
   {
    "id": "fb0b99d7edb4d337",
@@ -2863,8 +2860,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
