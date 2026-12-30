@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:57:26.699997Z",
+ "generated_at": "2026-12-30T22:02:17.952077Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -114,6 +114,32 @@
     "santos": "Santos"
    },
    "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "de33052729927a8e",
+   "title": "Sub-20 do Grêmio perde jogo-treino para o Avaí em preparação para o Gauchão",
+   "summary": "Central do Mercado: Grêmio se aproxima de Melk e recebe sondagem por croata Em preparação para o Gauchão 2027, a equipe sub-20 do Grêmio disputou jogo-treino com o time principal do Avaí nesta quarta-feira, no CT do Leão da Ilha, em Florianópolis, e perdeu…",
+   "image": "https://s2-ge.glbimg.com/H0MmKoGE9tQ8yX7E8ZczxZZ85Gs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/s/qksh3IT0qxzqsC03FnHA/068bj000011spmlqae-1000295620.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/sub-20-do-gremio-perde-jogo-treino-para-o-avai-em-preparacao-para-o-gauchao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:55:43Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "gremio",
+    "sport",
+    "avai",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "sport": "Sport",
+    "avai": "Avaí",
+    "central": "Central"
+   }
   },
   {
    "id": "5c4258ea08c47af0",
@@ -2386,6 +2412,24 @@
    }
   },
   {
+   "id": "aa75e8e6ada77cc4",
+   "title": "Paredão da Vila: em última partida pelo Santos, Diógenes não tomou gol e foi destaque",
+   "summary": "Jogador de 25 anos morreu após acidente com lancha em Búzios, no Rio de Janeiro",
+   "image": "https://img.youtube.com/vi/j6uYo-6rJ5c/sddefault.jpg",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/paredao-da-vila-em-ultima-partida-pelo-santos-diogenes-nao-tomou-gols-e-foi-destaque/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T16:34:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "79044b257d5ec951",
    "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
    "summary": "",
@@ -2735,29 +2779,6 @@
    "og_tried_at": "2026-12-30T21:57:26.699997Z"
   },
   {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T21:57:26.699997Z"
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2772,23 +2793,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T21:57:26.699997Z"
   },
   {
    "id": "d445ca48cd64218d",
