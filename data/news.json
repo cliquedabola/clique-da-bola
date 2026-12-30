@@ -1,9 +1,72 @@
 {
- "generated_at": "2026-12-30T17:17:17.033545Z",
+ "generated_at": "2026-12-30T17:22:18.762098Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2298e687c9a365dd",
+   "title": "Delegado aponta negligência em morte de Diógenes e familiares: \"Não havia coletes suficientes\"",
+   "summary": "Delegado do caso Diógenes: \"Testemunhas afirmam que apenas 3 coletes foram jogados ao mar\" Responsável pela investigação do acidente que matou o goleiro Diógenes e outras três pessoas, o delegado Lauro Coelho Ferreira Neto afirmou que houve negligência e…",
+   "image": "https://s2-ge.glbimg.com/c1FEwBok-VVf40MnWFJ17yTLQBs=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/49/29/15372949",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/delegado-aponta-negligencia-em-morte-de-diogenes-e-familiares-nao-havia-coletes-suficientes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:19:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T17:22:18.762098Z"
+  },
+  {
+   "id": "b0eed411f7ff0046",
+   "title": "Quem deve ser o novo camisa 9 do Botafogo? Vote nos cotados após saída de Tiquinho Soares",
+   "summary": "Joia 2027: Lucas Emanuel, do Botafogo, aponta sonhos no futebol A temporada 2027 ainda não começou, mas o Botafogo já sabe que terá o reinício de uma disputa por vaga no elenco. O posto de centroavante titular, assim como a camisa de número 9, está vago após…",
+   "image": "https://s2-ge.glbimg.com/GLzx-ViUZwOiAy80UyKErQrMof0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/b/TfswxBSISjh8ZXXHQWAA/55670593649-a064a0acd8-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/quem-deve-ser-o-novo-camisa-9-do-botafogo-vote-nos-cotados-apos-saida-de-tiquinho-soares.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:15:41Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "e8d009f310f646ba",
+   "title": "Retrospectiva 2026: Atlético-PI, Piauí, River-PI e Flamengo-PI fazem campanhas históricas no ano",
+   "summary": "Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol…",
+   "image": "https://s2-ge.glbimg.com/4p9lSqko9Vq5tLXN0n57-ng4Tps=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/R/jz04zASOe4N0TfufFlsA/colagem-1798649978625.jpg",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/retrospectiva-2026-atletico-pi-piaui-river-pi-e-flamengo-pi-fazem-campanhas-historicas-no-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:11:37Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "atletico-pi",
+    "flamengo-pi",
+    "river-pi"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "atletico-pi": "Atlético-PI",
+    "flamengo-pi": "Flamengo-PI",
+    "river-pi": "River-PI"
+   }
+  },
   {
    "id": "37753684240c8afb",
    "title": "Santa Cruz oficializa contratação do volante João Vitor, ex-Londrina",
@@ -167,7 +230,7 @@
   {
    "id": "a4a7abec86478bfb",
    "title": "Santos cuida de traslado e organiza velório de Diógenes em salão nobre da Vila Belmiro",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O Santos está cuidando do traslado do corpo de Diógenes e das outras três vítimas fatais do acidente de lancha, ocorrido em Armação de Búzios, na última terça-feira (29). O velório…",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Diógenes foi encontrado a 15 metros de profundidade e a cerca de 150 metros da costa, após 15 horas de busca do Corpo dos Bombeiros. O corpo do goleiro foi levado ao Instituto Médico…",
    "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/santos-cuida-de-traslado-e-organiza-velorio-de-diogenes-em-salao-nobre.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2714,68 +2777,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   }
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
