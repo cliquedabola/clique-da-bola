@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-30T17:37:12.973336Z",
+ "generated_at": "2026-12-30T17:42:17.842778Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5f4fdd26547ea5b9",
+   "title": "Lagarto anuncia jogadores com passagens pelo futebol sergipano para o clube em 2027",
+   "summary": "Confira as notícias do esporte sergipano Mais um trio de reforços para a temporada 2027 foi confirmado pelo Lagarto. Nesta quarta-feira (30) o clube anunciou três novas contratações, todas elas com passagens prévias pelo futebol sergipano. + Leia mais…",
+   "image": "https://s2-ge.glbimg.com/tHataLAiFhu_RmRLSPGm9eZKa_8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/w/P/hniNh9RKAsmsLaukF4pg/whatsapp-image-2023-04-20-at-11.28.18.jpeg",
+   "link": "https://ge.globo.com/se/futebol/times/lagarto/noticia/2026/12/30/lagarto-anuncia-jogadores-com-passagens-pelo-futebol-sergipano-para-o-clube-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:37:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "lagarto"
+   ],
+   "club_labels": {
+    "lagarto": "Lagarto"
+   }
+  },
   {
    "id": "0361bdf8986a3fc9",
    "title": "Ceará se despede de Richardson nas redes sociais",
@@ -20,6 +41,24 @@
    ],
    "club_labels": {
     "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "81e2ab8474b26efc",
+   "title": "Morte de Diógenes: irmão do goleiro, Isaac Soares lamenta perda de familiares",
+   "summary": "Atleta do Santos, mãe e filho de 11 meses foram vítimas de acidente de lancha em Armação de Búzios, no litoral do Rio de Janeiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Isaac-Soares.jpg?w=582",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/morte-de-diogenes-irmao-do-goleiro-isaac-soares-lamenta-perda-de-familiares/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T17:31:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -2692,24 +2731,6 @@
    }
   },
   {
-   "id": "48d5e3d3cc9cd9e6",
-   "title": "ASA recebe nesta quarta o Guarany-SE em Arapiraca",
-   "summary": "O ASA faz o último amistoso do ano na noite desta quarta-feira, às 19h30, no Etstádio Coaracy da Mata Fonseca. Ainda em fase de montagem do novo time, o técnico Itamar Schülle avalia os jogadores no duelo com o Guarany-SE, em Arapiraca. Segundo a diretoria, o…",
-   "image": "https://s2-ge.glbimg.com/PIrOSbBJadTsns-Rmii2BklmwaI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/z/AdStQwQcS24FmAgIrZbw/963146971-1348442067408422-3803607765156436673-n.png",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/30/asa-recebe-nesta-quarta-o-guarany-se-em-arapiraca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T05:07:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "asa"
-   ],
-   "club_labels": {
-    "asa": "ASA"
-   }
-  },
-  {
    "id": "df49dfef584e0b82",
    "title": "Cade recomenda saída da LiveMode, dona da CazéTV, da venda do Brasileirão",
    "summary": "A Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) recomendou o afastamento da LiveMode, dona da CazéTV , das negociações pelos direitos de transmissão do Campeonato Brasileiro conduzidas pela FFU (Futebol Forte União). Leia mais…",
@@ -2756,26 +2777,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "f1672725e0b46c53",
