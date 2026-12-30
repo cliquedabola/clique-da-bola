@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:47:14.852907Z",
+ "generated_at": "2026-12-30T22:52:27.807722Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -41,6 +41,30 @@
    }
   },
   {
+   "id": "e73287404953c6ad",
+   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T22:52:28.055113Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
    "id": "d5f4b6c9731512c5",
    "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
    "summary": "",
@@ -71,6 +95,24 @@
    "categories": [
     "selecao"
    ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "8fe8868a07f5cc0c",
+   "title": "Velório de Diógenes e familiares será nesta sexta-feira, em Santos",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O velório do goleiro Diógenes e dois de seus familiares será nesta sexta-feira, 1º de janeiro, no Memorial Necrópole Ecumênica, em Santos. A cerimônia será exclusiva para familiares e amigos, sem a presença de…",
+   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-e-familiares-sera-nesta-sexta-feira-em-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T22:47:56Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "santos"
    ],
@@ -113,31 +155,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "e73287404953c6ad",
-   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:42:29.559288Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
   },
   {
    "id": "b481ea7db129f585",
@@ -2378,24 +2395,6 @@
    }
   },
   {
-   "id": "ac8434fa9af889bd",
-   "title": "Presidente da Fifa presta homenagem a Diógenes, goleiro do Santos: \"Perda devastadora\"",
-   "summary": "O velório do goleiro Diógenes e da família será na Vila Belmiro O presidente da Fifa, Gianni Infantino, publicou na tarde desta quarta-feira uma mensagem de solidariedade e pesar pela morte de Diógenes, goleiro do Santos. O jogador se envolveu num acidente de…",
-   "image": "https://s2-ge.glbimg.com/tDYVbpNngD0pS95IbgIe5TdRRlo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/y/SlhwIrQ1qDLcmSSvKueQ/screenshot-16.png",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/presidente-da-fifa-presta-homenagem-a-diogenes-goleiro-do-santos-perda-devastadora.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T17:57:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "81e2ab8474b26efc",
    "title": "Morte de Diógenes: irmão do goleiro, Isaac Soares lamenta perda de familiares",
    "summary": "Atleta do Santos, mãe e filho de 11 meses foram vítimas de acidente de lancha em Armação de Búzios, no litoral do Rio de Janeiro",
@@ -2404,24 +2403,6 @@
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2026-12-30T17:31:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "640a80bff99d11cf",
-   "title": "Irmã de Neymar se solidariza com esposa do goleiro Diógenes: “Você não está sozinha”",
-   "summary": "Mensagem de Rafaella Santos nos stories reflete sobre a dor da perda e a apoia após Maria Clara Coutinho perder marido e filho em tragédia",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/irma-de-neymar-se-solidariza-com-esposa-do-goleiro-diogenes-voce-nao-esta-sozinha/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T16:59:59Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2667,8 +2648,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "3ff51dd46d29d312",
@@ -2690,8 +2670,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "58359e1663e3f954",
@@ -2713,8 +2692,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "dbb1fe1a876f05a5",
@@ -2734,8 +2712,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "be90c549b7d6dc1d",
@@ -2755,8 +2732,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "d943389853bb8241",
@@ -2778,8 +2754,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "18754f2b89fa00bf",
@@ -2801,8 +2776,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T22:42:29.366521Z"
+   }
   },
   {
    "id": "f1672725e0b46c53",
@@ -2819,6 +2793,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T22:52:27.807722Z"
   },
   {
    "id": "d445ca48cd64218d",
