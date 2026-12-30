@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-30T21:47:14.353167Z",
+ "generated_at": "2026-12-30T21:52:15.452627Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "94fbb9434504adaa",
+   "title": "Em negócio por Júnior Santos, Atlético-MG acerta permanência de zagueiro na base",
+   "summary": "Júnior Santos: 28 jogos, 2 gols, e 2 assistências pelo Atlético O Atlético-MG fez mais um movimento na negociação que envolve o empréstimo do atacante Júnior Santos ao Juventude. Como vai arcar com a maior parte do salário do jogador, o clube acertou a…",
+   "image": "https://s2-ge.glbimg.com/pGuxF25fjmR3P0b8xq-oGNafl5s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/p/b2znjpT3WquAN8mQrOBw/55678768963-62c1f5b9b6-k-1-.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/em-negocio-por-junior-santos-atletico-mg-acerta-permanencia-de-zagueiro-na-base.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:46:50Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "atletico-mg",
+    "juventude"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG",
+    "juventude": "Juventude"
+   }
+  },
   {
    "id": "0cf9a94f06cd20bc",
    "title": "Ferroviária anuncia saída de seis jogadoras; veja lista",
@@ -254,7 +278,7 @@
    "id": "6f78f7e81d04373f",
    "title": "Atlético-PI e River-PI empata em 1 a 1 em último amistoso antes de compromissos para 2027",
    "summary": "Atlético-PI viaja domingo para pegar o Capitão Poço, terça-feira (05), no Pará O Atlético-PI empatou por 1 a 1 com o River-PI nesta quarta-feira, no Centro de Treinamento do CAP, em Teresina, no último amistoso da pré-temporada para 2027. Rafael Goiano abriu…",
-   "image": "https://s2-ge.glbimg.com/QkBoU5WhINTscIwJFaPkQHB6DZ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/m/CFg5IrStqXoa0Lvg3D8Q/samu1604.jpg",
+   "image": "https://s2-ge.glbimg.com/FmdLtORJu6EOME8JtNm9JSUf8_c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/m/recAqoTO6SDLct1d3bLg/samu2935.jpg.jpeg",
    "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/atletico-pi-empata-em-1-a-1-com-river-pi-em-ultimo-amistoso-antes-da-estreia-na-copa-do-brasil-2027.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2744,28 +2768,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
    }
   },
   {
