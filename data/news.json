@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-30T15:17:16.454572Z",
+ "generated_at": "2026-12-30T15:21:42.390809Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "767c90bcf31c39cb",
+   "title": "Torino, United e Chapecoense: relembre acidentes fatais no futebol",
+   "summary": "A morte do goleiro Diógenes Vinicius da Silva, 25, do Santos , após um acidente com uma lancha em Armação dos Búzios , na Região dos Lagos do Rio, reacende a lembrança de tragédias que marcaram a história do futebol. Leia mais (12/30/2026 - 12h19)",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986189606b34bf507701e_1798618960_3x2_xl.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/torino-united-e-chapecoense-relembre-acidentes-fatais-no-futebol.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T15:19:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "chapecoense": "Chapecoense"
+   },
+   "og_tried_at": "2026-12-30T15:21:42.390809Z"
+  },
+  {
+   "id": "49855dde5d78ea48",
+   "title": "Independente aposta em ex-Vasco e anuncia 28 jogadores para a temporada 2027",
+   "summary": "Marquinhos do Sul, de 32 anos, revelado pelo Vasco é um dos reforços do Carcará Redes sociais/Independente AP O Independente anunciou 28 jogadores para a temporada 2027. Entre os nomes divulgados pelo clube está o atacante Marquinhos do Sul, de 32 anos…",
+   "image": "https://s2-ge.glbimg.com/08IpaIFvjwBCHIh9zTW8lxdetbc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/T/YnH69cSxyRP20fLWAI6A/whatsapp-image-2026-12-30-at-12.08.18.jpeg",
+   "link": "https://ge.globo.com/ap/noticia/2026/12/30/independente-aposta-em-ex-vasco-e-anuncia-28-jogadores-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:13:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "883e8a3290eac45f",
    "title": "River Plate aposta em desejo de Montoro em retornar à Argentina por acerto com Botafogo",
@@ -86,7 +125,7 @@
   },
   {
    "id": "e013ecaf2a351826",
-   "title": "Esposa de Diógenes recebe alta hospitalar após acidente que causou a morte do goleiro do Santos",
+   "title": "Esposa de Diógenes recebe alta hospitalar após acidente que causou morte do goleiro do Santos",
    "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Esposa de Diógenes, Maria Clara Coutinho recebeu alta hospitalar após o acidente que matou o goleiro do Santos. O corpo de Diógenes, de 25 anos, foi encontrado nesta quarta-feira em…",
    "image": "https://s2-ge.glbimg.com/1VoLcNMubFuCTQCVeArI0tucLTc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/XD7gLdTfCLYbNPfQEyqg/saveclip.app-787179168-18458920060139050-1541989436974012442-n.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/esposa-de-diogenes-recebe-alta-hospitalar-apos-acidente-que-causou-morte-do-goleiro-do-santos.ghtml",
@@ -482,7 +521,7 @@
   {
    "id": "809c306307080455",
    "title": "Pedro Morisco, Mycael e clubes do Paraná se solidarizam após morte de Diógenes, goleiro do Santos",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Operário-PR, Londrina, Paranavaí, Azuriz e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um acidente de…",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Maringá, Operário-PR, Londrina, Paranavaí, Azuriz e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um…",
    "image": "https://s2-ge.glbimg.com/MSmPAVPT2QXlhXI5fKKUUi22Kdc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/X/MeREJZSsKwqFAY6sNH6Q/colagem-1798638504501.jpg",
    "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/30/pedro-morisco-mycael-e-clubes-do-parana-se-solidarizam-apos-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -496,6 +535,7 @@
     "coritiba",
     "operario-pr",
     "londrina",
+    "maringa",
     "parana-clube"
    ],
    "club_labels": {
@@ -504,6 +544,7 @@
     "coritiba": "Coritiba",
     "operario-pr": "Operário-PR",
     "londrina": "Londrina",
+    "maringa": "Maringá",
     "parana-clube": "Parana Clube"
    }
   },
@@ -2759,45 +2800,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "4b180bcaf2769c37",
-   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:31:11Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
   },
   {
    "id": "d445ca48cd64218d",
