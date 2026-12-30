@@ -1,9 +1,97 @@
 {
- "generated_at": "2026-12-30T13:57:14.545403Z",
+ "generated_at": "2026-12-30T14:02:16.992466Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e93850545a376568",
+   "title": "Antes de tragédia, Diógenes comemorou temporada de oportunidades no Santos",
+   "summary": "Goleiro ganhou espaço no time titular em 2026, mas faleceu nesta quarta-feira (30/12), após acidente em Búzios (RJ)",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
+   "link": "https://www.metropoles.com/esportes/antes-de-tragedia-diogenes-comemorou-temporada-de-oportunidades-no-santos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T13:57:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "47dbafaf31c4967b",
+   "title": "MAC anuncia saída de Pimentinha horas antes do clássico contra o Sampaio",
+   "summary": "O Maranhão Atlético Clube anunciou, na manhã desta quarta-feira (30), o desligamento do atacante Pimentinha. A decisão foi divulgada poucas horas antes do clássico amistoso contra o Sampaio, marcado para as 16h, no estádio Nhozinho Santos. Pimentinha não faz…",
+   "image": "https://s2-ge.glbimg.com/uGTUDmpFIlxmg7gaf3RHZLkfxko=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/H/EtVjdSRUKyDsMLoB1iyQ/whatsapp-image-2026-12-29-at-09.58.19.jpeg",
+   "link": "https://ge.globo.com/ma/futebol/times/maranhao/noticia/2026/12/30/mac-anuncia-saida-de-pimentinha-horas-antes-do-classico-contra-o-sampaio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:57:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "maranhao"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "maranhao": "Maranhao"
+   }
+  },
+  {
+   "id": "cf2f388981ea4794",
+   "title": "Clubes cearenses lamentam morte de Diógenes, goleiro do Santos, e de seus familiares",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Ceará, Fortaleza e Floresta lamentaram, por meio das redes sociais, a morte do goleiro Diógenes, do Santos, e de seus familiares após um acidente de lancha em Búzios, no Rio de…",
+   "image": "https://s2-ge.glbimg.com/hPDrmyDQgxI55v78-lkgA3o4_JU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/u/DAdPMdTBSYxFZ1orUEow/rib0143.jpg",
+   "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/30/clubes-cearenses-lamentam-morte-de-diogenes-goleiro-do-santos-e-de-seus-familiares.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:53:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "fortaleza",
+    "ceara"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "fortaleza": "Fortaleza",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "809c306307080455",
+   "title": "Pedro Morisco, Mycael e clubes do Paraná se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Coritiba, Athletico, Paraná Clube, Operário-PR e Foz do Iguaçu manifestaram solidariedade após a morte de Diógenes, goleiro do Santos, em um acidente de lancha em Búzios, na Região…",
+   "image": "https://s2-ge.glbimg.com/MSmPAVPT2QXlhXI5fKKUUi22Kdc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/X/MeREJZSsKwqFAY6sNH6Q/colagem-1798638504501.jpg",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/30/pedro-morisco-mycael-e-clubes-do-parana-se-solidarizam-apos-morte-de-diogenes-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T13:53:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "athletico-pr",
+    "coritiba",
+    "operario-pr",
+    "parana-clube"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "athletico-pr": "Athletico-PR",
+    "coritiba": "Coritiba",
+    "operario-pr": "Operário-PR",
+    "parana-clube": "Parana Clube"
+   }
+  },
   {
    "id": "feb005ff1c641ebc",
    "title": "Neymar e Gabigol lamentam morte de Diógenes, companheiro de clube no Santos",
@@ -41,7 +129,7 @@
   {
    "id": "075aa7e3988457c0",
    "title": "Fluminense encaminha venda de Riquelme ao Bragantino",
-   "summary": "Em atualização O Fluminense encaminhou a venda de Riquelme ao Bragantino. O clube do interior de São Paulo irá pagar 8 milhões de euros (R$ 48,19 milhões na cotação atual) de forma parcelada por 80% dos direitos do jogador. Os tricolores ainda mantém 20% de…",
+   "summary": "Aos 45 min do 2º tempo - gol de dentro da área de Riquelme do Fluminense contra o Mirassol O Fluminense encaminhou a venda de Riquelme ao Bragantino. O clube do interior de São Paulo irá pagar 8 milhões de euros (R$ 48,19 milhões na cotação atual) de forma…",
    "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
    "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/30/fluminense-encaminha-venda-de-riquelme-ao-bragantino.ghtml",
    "source": "GE (Globo Esporte)",
@@ -54,12 +142,14 @@
    "clubs": [
     "sao-paulo",
     "fluminense",
-    "bragantino"
+    "bragantino",
+    "mirassol"
    ],
    "club_labels": {
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense",
-    "bragantino": "Bragantino"
+    "bragantino": "Bragantino",
+    "mirassol": "Mirassol"
    }
   },
   {
@@ -2701,90 +2791,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
