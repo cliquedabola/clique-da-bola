@@ -1,9 +1,74 @@
 {
- "generated_at": "2026-12-30T20:17:19.792959Z",
+ "generated_at": "2026-12-30T20:22:17.644730Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bcb45939a834f40e",
+   "title": "Avaí anuncia a contratação do goleiro Kauã Moroso, ex-Criciúma",
+   "summary": "O Avaí anunciou nas redes sociais, nesta quarta-feira, a contratação do goleiro Kauã Moroso, de 22 anos, para a temporada de 2027. O acerto já havia sido antecipado pelo ge no dia 21 de dezembro. Kauã Moroso, goleiro do Criciúma irá vestir a camisa do Avaí em…",
+   "image": "https://s2-ge.glbimg.com/zSlk9k3aJ89yvJR8dhr8KtZaNiQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/w/PyTUKmRNaLl5I4mnCH0A/saveclip.app-655970709-18366142978200755-3939962845822518830-n.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/30/avai-anuncia-a-contratacao-do-goleiro-kaua-moroso-ex-criciuma.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:19:43Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "criciuma",
+    "avai"
+   ],
+   "club_labels": {
+    "criciuma": "Criciúma",
+    "avai": "Avaí"
+   }
+  },
+  {
+   "id": "da757fba6715ffe5",
+   "title": "Copinha 2027: Fluminense-PI confirma lista de atletas relacionados",
+   "summary": "Fluminense-PI viaja na sexta-feira (01) para disputar a Copinha O Fluminense-PI confirmou os atletas relacionados da equipe sub-20 que disputará a Copa São Paulo de Futebol Júnior de 2027. O Tricolor vai ter 22 jogadores disponíveis no elenco, que estreia no…",
+   "image": "https://s2-ge.glbimg.com/PI1xcOagp8Vr5phcjMzXlCMGiKc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/4/YqzOjXTheXrt4rpELQEQ/novo-projeto-3-.png",
+   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/copinha-2027-fluminense-pi-confirma-lista-de-atletas-relacionados.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:16:33Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "fluminense-pi"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "fluminense-pi": "Fluminense-PI"
+   }
+  },
+  {
+   "id": "631dfb088088da66",
+   "title": "Na Vila, santistas lamentam morte de Diógenes: 'Torcemos para que não fosse verdade'",
+   "summary": "O analista de RH Luiz Sanches, 25, parecia inquieto e abria raros sorrisos ao lado dos familiares na porta de entrada do Memorial das Conquistas, como é chamado o museu do Santos Futebol Clube localizado na Vila Belmiro. Leia mais (12/30/2026 - 17h15)",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/29/17985873176b3443b5e7443_1798587317_3x2_xl.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/na-vila-santistas-lamentam-morte-de-diogenes-torcemos-para-que-nao-fosse-verdade.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T20:15:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T20:22:17.644730Z"
+  },
   {
    "id": "1a926a2c968a67a2",
    "title": "União Mogi x Vasco - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -24,8 +89,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T20:17:19.792959Z"
+   }
   },
   {
    "id": "7518a34cb83cf969",
@@ -67,8 +131,7 @@
     "sao-paulo": "São Paulo",
     "vasco": "Vasco",
     "barra-sc": "Barra-SC"
-   },
-   "og_tried_at": "2026-12-30T20:17:19.792959Z"
+   }
   },
   {
    "id": "20cd51501af3ed61",
@@ -203,7 +266,7 @@
   {
    "id": "fe24c53d1d328755",
    "title": "Remo anuncia contratação do meia-atacante Marcinho, ex-Chapecoense",
-   "summary": "O Remo anunciou nesta quarta-feira, dia 30, a contratação do meia-atacante Marcinho, de 31 anos. O jogador é um velho conhecido da torcida, já que defendeu o clube em 2016. Ele estava há quatro temporadas na Chapecoense e assina contrato até dezembro de 2028.…",
+   "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo O Remo anunciou nesta quarta-feira, dia 30, a contratação do meia-atacante Marcinho, de 31 anos. O jogador é um velho conhecido da torcida, já que defendeu o clube em 2016. Ele estava há quatro…",
    "image": "https://s2-ge.glbimg.com/yTsN83JJtPZk5hA8h-HCqN_gmCA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Z/5B8KMKS2udLS0toKwDgw/marcinho-atacante-da-chapecoense.jpg",
    "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/remo-anuncia-contratacao-do-meia-atacante-marcinho-ex-chapecoense.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2570,70 +2633,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "075aa7e3988457c0",
-   "title": "Fluminense encaminha venda de Riquelme ao Bragantino",
-   "summary": "Aos 45 min do 2º tempo - gol de dentro da área de Riquelme do Fluminense contra o Mirassol O Fluminense encaminhou a venda de Riquelme ao Bragantino. O clube do interior de São Paulo irá pagar 8 milhões de euros (R$ 48,19 milhões na cotação atual) de forma…",
-   "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/30/fluminense-encaminha-venda-de-riquelme-ao-bragantino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:49:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "bragantino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "d7bf3ef3469a99ea",
-   "title": "Piloto de lancha preso após acidente em Búzios não tinha autorização para transportar passageiros, diz polícia",
-   "summary": "Corpo do goleiro Diógenes é encontrado no mar de Búzios O piloto da lancha envolvida em um acidente nesta terça-feira (29) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro, não tinha autorização para transportar passageiros e já havia sido preso…",
-   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/piloto-de-lancha-preso-apos-acidente-em-buzios-nao-tinha-autorizacao-para-transportar-passageiros-diz-policia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T13:48:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "4c0454d2cb3fa4a0",
-   "title": "Palmeiras lamenta morte de Diógenes e confirma que irmão do atleta, que atua na base do clube, também estava em lancha",
-   "summary": "Atleta da base alviverde, Isaac Soares estava em uma das embarcações e não sofreu ferimentos graves durante a tragédia",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_santos-e1798635397657.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-lamenta-morte-de-diogenes-e-confirma-que-irmao-do-atleta-que-atua-na-base-do-clube-tambem-estava-em-lancha/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T13:42:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos"
-   }
   },
   {
    "id": "bc7d1751c2b83160",
