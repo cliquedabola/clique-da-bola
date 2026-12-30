@@ -1,9 +1,91 @@
 {
- "generated_at": "2026-12-30T18:22:18.184058Z",
+ "generated_at": "2026-12-30T18:27:15.033527Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0af04391aff5c588",
+   "title": "CSA 0 x 0 América de Propriá",
+   "summary": "CSA 0 x 0 América de Propriá Acompanhe em tempo real o amistoso em São Luís do Quitunde",
+   "image": "https://s2-ge.glbimg.com/WnzEuez44JQQEyeDJhzJiFBkya8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/PrrBPnT6eWHLheuyCLlg/whatsapp-image-2026-12-30-at-13.24.06.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:24:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "9e5e82756fefbbcc",
+   "title": "Taubaté anuncia a contratação do zagueiro Bruno Azevedo para a disputa da Série A2",
+   "summary": "O Taubaté anunciou nesta quarta-feira, 30, a contratação do zagueiro Bruno Azevedo, de 28 anos, para a disputa do Campeonato Paulista da Série A2. Bruno Azevedo, reforço do Taubaté Arquivo pessoal Além de atuar como zagueiro, Bruno Azevedo ainda pode jogar…",
+   "image": "https://s2-ge.glbimg.com/HrG7Lpm7KJrR-7cjkSjRDjD1_zs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/q/LMvB6ERSavpVfVKeBV8A/whatsapp-image-2026-12-30-at-14.57.11.jpeg",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/taubate/noticia/2026/12/30/taubate-anuncia-a-contratacao-do-zagueiro-bruno-azevedo-para-a-disputa-da-serie-a2.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:22:40Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "taubate"
+   ],
+   "club_labels": {
+    "taubate": "Taubate"
+   }
+  },
+  {
+   "id": "47f90f2a40de17af",
+   "title": "Londrina anuncia Alexandre Pena, ex-Athletic, como reforço para 2027",
+   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina anunciou a contratação do meio-campista Alexandre Pena para a temporada 2027. Aos 21 anos, o jogador chega em definitivo ao Tubarão, com contrato até o fim de 2027, e fica à disposição para as…",
+   "image": "https://s2-ge.glbimg.com/SIxHH7LTOG8oY1DBxW90-b6is08=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/f/H8HQlYSuq0yVC3kS7NPQ/pena.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2026/12/30/londrina-anuncia-alexandre-pena-ex-athletic-como-reforco-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:21:19Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "nautico",
+    "londrina"
+   ],
+   "club_labels": {
+    "nautico": "Náutico",
+    "londrina": "Londrina"
+   }
+  },
+  {
+   "id": "4dad60ad70a3bdbe",
+   "title": "Governo e Consórcio Fla-Flu firmam novo acordo para aluguel do Maracanã para Copa 2027; veja valores",
+   "summary": "Sorteio da Copa do Mundo Feminina de 2027 revela os oito grupos do torneio O Governo do Estado do Rio de Janeiro e o Consórcio Fla-Flu fecharam com a Fifa novo acordo para o aluguel do Maracanã para a Copa do Mundo Feminina de 2027. O aditivo anterior, que…",
+   "image": "https://s2-ge.glbimg.com/RLtrTDJlFlAKgC_26Xuky2XKysg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/V/hBEF7zQW6cBXpJoCRX9A/55689402831-e6dec4a40e-k.jpg",
+   "link": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/30/governo-e-consorcio-fla-flu-firmam-novo-acordo-para-aluguel-do-maracana-para-copa-2027-veja-valores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:20:57Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "flamengo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "5c475c1a1c66eb39",
    "title": "Eduardo Baptista avalia pré-temporada em Castanhal e projeta amistoso do Remo no Baenão",
@@ -39,24 +121,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "0af04391aff5c588",
-   "title": "CSA x América de Propriá",
-   "summary": "CSA x América de Propriá Acompanhe em tempo real o amistoso em São Luís do Quitunde",
-   "image": "https://s2-ge.glbimg.com/WnzEuez44JQQEyeDJhzJiFBkya8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/1/PrrBPnT6eWHLheuyCLlg/whatsapp-image-2026-12-30-at-13.24.06.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/ao-vivo/o-dia-a-dia-do-csa-siga.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:03:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "csa"
-   ],
-   "club_labels": {
-    "csa": "CSA"
-   }
   },
   {
    "id": "c3f64494f86402a1",
@@ -2695,68 +2759,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
    }
   },
   {
