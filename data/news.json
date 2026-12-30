@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T04:47:28.480874Z",
+ "generated_at": "2026-12-30T04:52:24.970123Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "76100bd027b337fb",
+   "title": "CSA enfrenta o América de Propriá em amistoso no interior de Alagoas",
+   "summary": "O CSA testa sua nova equipe no amistoso desta quarta-feira contra o América de Propriá, às 15h15, em São Luiz do Quitunde. O técnico Felipe Surian não divulgou a escalação, mas a tendência é que ele mantenha a base dos jogos-treinos. Sérgio Bareiro em ação…",
+   "image": "https://s2-ge.glbimg.com/R8D9BC7Cqbsgr3brxP_3ybKKyZA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/D/0IeZGrTyGY8q28Ci6qCw/whatsapp-image-2026-12-23-at-12.24.36.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/30/csa-enfrenta-o-america-de-propria-em-amistoso-no-interior-de-alagoas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T04:43:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "csa"
+   ],
+   "club_labels": {
+    "csa": "CSA"
+   }
+  },
   {
    "id": "91a7990ea50b5afd",
    "title": "Retrospectiva 2026: Nacional-AM tem ano histórico com título estadual e acesso à Série C",
@@ -2741,27 +2759,6 @@
    }
   },
   {
-   "id": "dfd55a57fcd524eb",
-   "title": "Com retorno, Lagarto confirma mais três reforços para a disputa do Sergipano",
-   "summary": "Confira as notícias do esporte sergipano desta terça-feira (29) A menos de duas semanas do início do Campeonato Sergipano, o Lagarto vem anunciando mais reforços para o estadual. O clube confirmou na última segunda-feira (28) mais três jogadores visando a…",
-   "image": "https://s2-ge.glbimg.com/9QhL7WYZVM0eZjP_4RSFUCZHzRE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/6/PkQBAFTEiB7yLdktV6EQ/joshua-1-.jpg",
-   "link": "https://ge.globo.com/se/futebol/times/lagarto/noticia/2026/12/29/com-retorno-lagarto-confirma-mais-tres-reforcos-para-a-disputa-do-sergipano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:12:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "estaduais"
-   ],
-   "clubs": [
-    "lagarto"
-   ],
-   "club_labels": {
-    "lagarto": "Lagarto"
-   }
-  },
-  {
    "id": "794e26ac940d7fb7",
    "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
    "summary": "",
@@ -2817,8 +2814,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T04:47:28.480874Z"
+   }
   },
   {
    "id": "171e48bda230eae6",
@@ -2840,8 +2836,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T04:47:28.480874Z"
+   }
   },
   {
    "id": "fb0b99d7edb4d337",
@@ -2857,8 +2852,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T04:47:28.480874Z"
+   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
