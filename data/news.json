@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T08:22:16.268663Z",
+ "generated_at": "2026-12-30T08:27:14.228910Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
    "id": "6f5f56728c13a323",
-   "title": "Imagens mostram barco de Diógenes inclinando antes de tragédia em Búzios; veja",
-   "summary": "Novas imagens podem ajudar a esclarecer as circunstâncias do acidente marítimo que envolveu o goleiro Diógenes Vinicius, do Santos, familiares e amigos, em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. O vídeo, registrado pelas câmeras de…",
-   "image": "https://s2-ge.glbimg.com/0c0D1IyLgXw2OMlP4RbGqy2gZ4s=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/64/13/15371364",
+   "title": "Imagens mostram barco com Diógenes inclinando antes de tragédia em Búzios; veja",
+   "summary": "Veja imagens de salvamento do acidente de lancha em Búzios envolvendo o goleiro Diógenes Um registro feito por uma embarcação que acompanhava a movimentação no mar de Armação dos Búzios pode ajudar a esclarecer o acidente que envolveu o goleiro Diógenes, do…",
+   "image": "https://s2-ge.glbimg.com/ognVLESDibCTrr-uFr2B9Duvm50=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/J/QfYS5nRum0fZlgODAZiQ/snapgram.io-23lon4gvfr3c-ezgif.com-crop.gif",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/imagens-mostram-barco-de-diogenes-inclinando-antes-de-tragedia-em-buzios-veja.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -20,8 +20,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T08:22:16.268663Z"
+   }
   },
   {
    "id": "237967f5b317bf67",
