@@ -1,9 +1,46 @@
 {
- "generated_at": "2026-12-30T18:02:31.383777Z",
+ "generated_at": "2026-12-30T18:07:14.136634Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d167bdeaa146d345",
+   "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
+   "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
+   "image": "https://f.i.uol.com.br/fotografia/2026/05/04/177790870769f8bbe3bed20_1777908707_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/jogos-em-campos-sinteticos-batem-recorde-no-brasileiro-em-meio-a-criticas-de-atletas.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-30T18:02:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:07:14.136634Z"
+  },
+  {
+   "id": "4c9e935a745c5c68",
+   "title": "Com elenco completo, Atlético-AC intensifica treinos e aposta em jovens para surpreender no Acreano",
+   "summary": "Atlético-AC intensifica preparação e mira título do Campeonato Acreano O Atlético-AC segue em pré-temporada no CT Adauto Frota, o Frotão, no Segundo Distrito de Rio Branco, visando à estreia no Campeonato Acreano Série A de 2027. O Galo Carijó está na quarta…",
+   "image": "https://s2-ge.glbimg.com/Gg3iL3zBauwE8yZj24GBfhcepgQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/l/2Om0GBR3umPngswiAMTw/whatsapp-image-2026-12-18-at-11.32.23-2-.jpeg",
+   "link": "https://ge.globo.com/ac/futebol/times/atletico-ac/noticia/2026/12/30/com-elenco-completo-atletico-ac-intensifica-treinos-e-aposta-em-jovens-para-surpreender-no-acreano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "atletico-ac"
+   ],
+   "club_labels": {
+    "atletico-ac": "Atletico-AC"
+   }
+  },
   {
    "id": "ac8434fa9af889bd",
    "title": "Presidente da Fifa presta homenagem a Diógenes, goleiro do Santos: \"Perda devastadora\"",
@@ -2731,48 +2768,6 @@
    "module": "selecao",
    "categories": [
     "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:02:31.383777Z"
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-30T18:02:31.383777Z"
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
    ],
    "clubs": [],
    "club_labels": {},
