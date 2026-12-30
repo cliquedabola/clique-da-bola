@@ -1,9 +1,73 @@
 {
- "generated_at": "2026-12-30T21:07:17.051746Z",
+ "generated_at": "2026-12-30T21:12:13.810727Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f859c6d89afa7560",
+   "title": "Paysandu abre venda de ingressos para estreia em 2027 com entradas a partir de R$ 10",
+   "summary": "De volta ao Paysandu: Matheus Nogueira retorna após empréstimos para São Bernardo e Ceará O Paysandu iniciou, nesta quarta-feira, dia 30, a venda de ingressos para a estreia na temporada de 2027. Em 10 de janeiro, o Papão enfrenta o Capitão Poço, em partida…",
+   "image": "https://s2-ge.glbimg.com/vTS013yWNxiFOHiSg28L-mWclnU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/3/2dYwe4QieMobkSCiZiMA/1245935005.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/30/paysandu-abre-venda-de-ingressos-para-estreia-em-2027-com-entradas-a-partir-de-r-10.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:08:24Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "ceara",
+    "paysandu"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "paysandu": "Paysandu"
+   }
+  },
+  {
+   "id": "2bbe03798301ec39",
+   "title": "Flamengo-PI vence Teresina por 1 a 0 com gol de Pedro Paulo em amistoso antes do Piauiense",
+   "summary": "Fernando Tonet analisa vitória do Flamengo-PI em amistoso contra o Teresina O Flamengo-PI venceu o Teresina por 1 a 0 em amistoso realizado nesta quarta-feira, no setor de esportes da Universidade Federal do Piauí (UFPI), na zona Leste de Teresina. O gol da…",
+   "image": "https://s2-ge.glbimg.com/hDheaqdITrj2XVaz0jpmcRF_F80=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/h/NeBGmmRzK8M83HbLRKnQ/whatsapp-image-2026-12-30-at-17.39.11.jpeg",
+   "link": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/30/flamengo-pi-vence-teresina-por-1-a-0-com-gol-de-pedro-paulo-em-amistoso-antes-do-piauiense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:05:59Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "vitoria",
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "flamengo-pi": "Flamengo-PI"
+   }
+  },
+  {
+   "id": "2655a1826fe21f67",
+   "title": "Goleiro do Palmeiras homenageia o irmão Diógenes: \"Irei fazer de tudo para continuar o nosso sonho\"",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O goleiro do Palmeiras, Isaac Soares, usou as redes sociais nesta quinta-feira para lamentar a morte do irmão, Diógenes, e da mãe, Vilma Maria. Em uma publicação, o atleta de 17 anos fez um desabafo sobre a perda…",
+   "image": "https://s2-ge.glbimg.com/MLUBjjMgzaaoMrm_z9KlKM-QK7w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/w/73zTxTTqqdDbWAKzoeog/saveclip.app-603028671-18549368323013843-5798179124621330732-n.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/30/goleiro-do-palmeiras-homenageia-o-irmao-diogenes-irei-fazer-de-tudo-para-continuar-o-nosso-sonho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:02:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "santos"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos"
+   }
+  },
   {
    "id": "cecec910f5bac719",
    "title": "Bahia anuncia renovação de contrato com o goleiro Léo Vieira",
@@ -2582,24 +2646,6 @@
    }
   },
   {
-   "id": "753cf36eaa50577e",
-   "title": "Paralisação na Ponte Preta por falta de pagamentos chega ao terceiro dia seguido",
-   "summary": "Elenco da Ponte fica mais um dia sem treinar por falta de pagamento A paralisação do elenco da Ponte Preta em protesto à falta de pagamentos chegou ao terceiro dia nesta quarta-feira (30), quando vence mais um prazo dado pela diretoria para fazer o acerto. Os…",
-   "image": "https://s2-ge.glbimg.com/tkDFxwWDO7zRoYPvwzVzv8dj6kE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/v/FdrwuWRx2zzJXPv2i9MQ/treino.ponte.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/30/paralisacao-na-ponte-preta-por-falta-de-pagamentos-chega-ao-terceiro-dia-seguido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:26:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ponte-preta"
-   ],
-   "club_labels": {
-    "ponte-preta": "Ponte Preta"
-   }
-  },
-  {
    "id": "bc7d1751c2b83160",
    "title": "Clubes e CBF lamentam morte do goleiro Diógenes",
    "summary": "O Santos publicou uma nota em que lamentou a morte do goleiro Diógenes Vinicius da Silva , 25. O clube decretou luto oficial de três dias após o corpo do atleta ter sido encontrado na manhã desta quarta-feira (30) em Armação dos Búzios , na Região dos Lagos…",
@@ -2722,44 +2768,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "f1672725e0b46c53",
