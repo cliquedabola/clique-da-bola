@@ -1,13 +1,35 @@
 {
- "generated_at": "2026-12-30T00:02:16.461159Z",
+ "generated_at": "2026-12-30T00:07:13.414481Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "71633b8c2e35b68c",
+   "title": "Benedetti se reapresenta para pré-temporada do Palmeiras após problema com voo",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino O zagueiro Benedetti se reapresentou ao Palmeiras nesta tarde, na Academia de Futebol. O jogador era esperado na segunda-feira, mas teve o retorno adiado em um dia por…",
+   "image": "https://s2-ge.glbimg.com/o50KsC2bNhiYljlwKKeo-2aL5TU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/y/qpVtuHRe2I8Ad4093Rzg/ftm-0548.jpg-1536x1229.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/29/benedetti-se-reapresenta-para-pre-temporada-do-palmeiras-apos-problema-com-voo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T00:02:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
    "id": "04b505d541bb5a6e",
    "title": "Santa Cruz regulariza técnico Zé Ricardo e reforços para estreia no Pernambucano",
-   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz regularizou, nesta terça-feira, o técnico Zé Ricardo e reforços contratados para a temporada 2027. Os profissionais tiveram os nomes publicados no Boletim Informativo Diário (BID) da…",
+   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz regularizou, nesta terça-feira, o técnico Zé Ricardo e onze reforços contratados para a temporada 2027. Os profissionais tiveram os nomes publicados no Boletim Informativo Diário (BID) da…",
    "image": "https://s2-ge.glbimg.com/CQB5P90lWCu3HfR6IqrzJot2lNQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/j/eIsYGASdqSuLL7KQ9qEA/santa-cruz.jpg",
    "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/29/santa-cruz-regulariza-tecnico-ze-ricardo-e-reforcos-para-estreia-no-pernambucano.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2843,23 +2865,6 @@
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
    },
-   "og_tried_at": "2026-12-29T23:57:23.565757Z"
-  },
-  {
-   "id": "fb0b99d7edb4d337",
-   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T14:54:36Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [],
-   "club_labels": {},
    "og_tried_at": "2026-12-29T23:57:23.565757Z"
   },
   {
