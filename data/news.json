@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-30T20:02:15.663151Z",
+ "generated_at": "2026-12-30T20:07:15.229503Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "89153d114c26ada0",
+   "title": "Direção do Sport confirma voltas de Gustavo Coutinho, Atencio e Matheus Alexandre para 2027",
+   "summary": "Torcedores do Sport sentirão falta de Barletta? O atacante Gustavo Coutinho, o meia Rodrigo Atencio e o lateral-direito Matheus Alexandre estão confirmados no elenco do Sport para 2027 e têm reapresentação prevista para a primeira semana de janeiro, na Ilha…",
+   "image": "https://s2-ge.glbimg.com/U-lpCrBR1PABFdUES_7tBO6B3Fo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/n/FSTk9SSUmGKlsdmozkzw/matheusalexandre-7.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/30/direcao-do-sport-confirma-voltas-de-gustavo-coutinho-atencio-e-matheus-alexandre-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:05:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
   {
    "id": "10bc1f52c0ebd34d",
    "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
@@ -38,6 +56,28 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "fe24c53d1d328755",
+   "title": "Remo anuncia contratação do meia-atacante Marcinho, ex-Chapecoense",
+   "summary": "O Remo anunciou nesta quarta-feira, dia 30, a contratação do meia-atacante Marcinho, de 31 anos. O jogador é um velho conhecido da torcida, já que defendeu o clube em 2016. Ele estava há quatro temporadas na Chapecoense e assina contrato até dezembro de 2028.…",
+   "image": "https://s2-ge.glbimg.com/yTsN83JJtPZk5hA8h-HCqN_gmCA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Z/5B8KMKS2udLS0toKwDgw/marcinho-atacante-da-chapecoense.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/remo-anuncia-contratacao-do-meia-atacante-marcinho-ex-chapecoense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T20:04:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "remo"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "remo": "Remo"
    }
   },
   {
@@ -264,8 +304,7 @@
    ],
    "club_labels": {
     "maguary": "Maguary"
-   },
-   "og_tried_at": "2026-12-30T20:02:15.663151Z"
+   }
   },
   {
    "id": "e0afd616e617d9b0",
@@ -2704,45 +2743,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T19:57:28.594566Z"
   },
   {
    "id": "f1672725e0b46c53",
