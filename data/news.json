@@ -1,9 +1,64 @@
 {
- "generated_at": "2026-12-30T12:47:15.878375Z",
+ "generated_at": "2026-12-30T12:52:16.320299Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "746dd1fa2f5e7e50",
+   "title": "Neymar lamenta morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://s2-ge.glbimg.com/GY3H6CEoQk-RaMfvcxi5ZMdzR9g=/1003x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/D/kV3v1aQiAArBvwnzO8pg/captura-de-tela-2026-12-30-085849.png",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/neymar-lamenta-morte-de-diogenes-goleiro-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T12:47:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T12:52:16.320299Z"
+  },
+  {
+   "id": "2063d3efb2eb785f",
+   "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
+   "summary": "O corpo do goleiro Diógenes Vinicius dos Santos foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no mar de Búzios, onde ocorreu um acidente envolvendo duas lanchas na terça-feira (29). O Corpo de Bombeiros…",
+   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713796&o=rss",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2026-12-30T12:47:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "733d60e23087cbd4",
+   "title": "Neymar disponibiliza helicóptero e avião para ajudar em buscas do goleiro Diógenes, do Santos",
+   "summary": "Empresário do goleiro Diógenes fala sobre acidente O atacante Neymar, do Santos, disponibilizou o seu helicóptero para ajudar nas buscas do goleiro Diógenes, que se envolveu num acidente de lancha em Armação dos Búzios, no Rio de Janeiro. + Siga o canal ge…",
+   "image": "https://s2-ge.glbimg.com/S5P5ZIlESMY70mugUrfU5lRs3tU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/v/0L0JqSQ5OwcsNupGGvaw/426295026-18414192886013843-2318338436334479662-n.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/neymar-disponibiliza-helicoptero-e-aviao-para-ajudar-em-buscas-do-goleiro-diogenes-do-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T12:44:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "570535983b2ef9ea",
    "title": "Saiba quem era Diógenes, goleiro do Santos morto em acidente de lancha",
@@ -24,8 +79,8 @@
   },
   {
    "id": "1f12f651144c09e8",
-   "title": "Santos presta homenagem a Diógenes, morto em acidente: \"Dor imensurável\"",
-   "summary": "O Santos prestou homenagens ao goleiro Diógenes, morto em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O goleiro alvinegro foi uma das quatro vítimas fatais confirmadas. O clube decretou luto de três dias e citou \"dor imensurável\".…",
+   "title": "Santos presta homenagem a Diógenes, morto em acidente de lancha: \"Dor imensurável\"",
+   "summary": "O Santos prestou homenagens ao goleiro Diógenes, morto em acidente de lancha em Búzios, na Região dos Lagos do Rio de Janeiro. O corpo do goleiro foi encontrado na manhã desta quarta-feira. O clube decretou luto de três dias e citou \"dor imensurável\". + Morre…",
    "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/santos-presta-homenagem-a-diogenes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -42,8 +97,8 @@
   },
   {
    "id": "a51ed8f58afe3b66",
-   "title": "Imprensa internacional repercute morte de Diógenes, goleiro do Santos",
-   "summary": "A morte do goleiro Diógenes Vinícius, jogador do Santos, repercutiu nos principais veículos europeus. O atleta de 25 anos morreu durante passeio de lancha em Búzios, no Rio de Janeiro. Ele havia desaparecido no mar na última terça-feira e foi encontrado pelo…",
+   "title": "Imprensa internacional repercute morte de Diógenes, goleiro do Santos: \"Comoção no mundo do futebol\"",
+   "summary": "A morte do goleiro Diógenes Vinícius, jogador do Santos, repercutiu nos principais veículos europeus. O atleta de 25 anos morreu durante acidente de lancha em Búzios, no Rio de Janeiro. Ele havia desaparecido no mar na última terça-feira e foi encontrado pelo…",
    "image": "https://s2-ge.glbimg.com/YVufR243kXNQbR8p4fED9dXn-2M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/g/TAHeV5SAS0cZtPCSX13A/whatsapp-image-2026-12-30-at-09.39.49.jpeg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/imprensa-internacional-repercute-morte-de-diogenes-goleiro-do-santos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -207,7 +262,7 @@
   {
    "id": "2893a469770b38ff",
    "title": "Marinha também abre investigação para apurar acidente com lancha envolvendo Diógenes",
-   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios A Marinha do Brasil já tem investigação aberta para apurar as circunstâncias do acidente de lancha que deixou três pessoas mortas na última terça-feira (29), em Armação de…",
+   "summary": "Goleiro Diógenes, do Santos, está desaparecido após acidente com lancha em Búzios A Marinha do Brasil já tem investigação aberta para apurar as circunstâncias do acidente de lancha que deixou quatro pessoas mortas na última terça-feira (29), em Armação de…",
    "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/marinha-tambem-abre-investigacao-para-apurar-acidente-com-lancha-envolvendo-diogenes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1432,7 +1487,7 @@
    "id": "61b56dba70c14c54",
    "title": "Amigo de Diógenes diz que piloto de lancha fugiu sem prestar socorro após acidente",
    "summary": "Amigo de Diógenes diz que piloto de lancha fugiu do local sem prestar socorro Um homem que estava em uma das lanchas envolvidas em acidente com desaparecidos na Praia dos Ossos, em Armação de Búzios-RJ nesta terça-feira (29), diz que o piloto de uma das…",
-   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "image": "https://s2-ge.glbimg.com/Hw-1TzB0E_04XRUZy0kyODrfwfc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/2/B8SvtmRlKOcLB62ynkng/26-12-info-acidente-de-diogenes.png",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/29/amigo-de-diogenes-diz-que-piloto-de-lancha-fugiu-sem-prestar-socorro-apos-acidente.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2770,70 +2825,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
