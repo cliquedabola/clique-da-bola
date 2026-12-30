@@ -1,9 +1,66 @@
 {
- "generated_at": "2026-12-30T18:37:15.428384Z",
+ "generated_at": "2026-12-30T18:42:19.501655Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "444a7547f8d84a79",
+   "title": "Corinthians: Duda Sampaio vira maior venda do futebol feminino brasileiro",
+   "summary": "Segundo o clube, a transferência foi por 80% dos direitos da atleta pelo valor de 1,05 milhão de euros (cerca de R$ 6,3 milhões)",
+   "image": "https://images.metroimg.com/2026/12/duda-sampaio-corinthians.jpg",
+   "link": "https://www.metropoles.com/esportes/corinthians-duda-sampaio-vira-maior-venda-do-futebol-feminino-brasileiro",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T18:40:34Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "01a95c1ef87dd9a7",
+   "title": "São Joseense x FC Cascavel - Campeonato Paranaense 2027 - globoesporte.com",
+   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre São Joseense x FC Cascavel: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/03-01-2027/independente-pr-fccascavel.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:39:25Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:42:19.501655Z"
+  },
+  {
+   "id": "944d73e88cdd9869",
+   "title": "Sem Mercado e Alan Patrick, Inter faz último treino do ano",
+   "summary": "Central do Mercado: Rochet deixa o Inter e clube notifica outros jogadores O Inter realizou o último treino de 2026 nesta quarta-feira, antes do recesso para o réveillon. Gabriel Mercado e Alan Patrick foram desfalques, enquanto Maripán, Bernabei, Villagra…",
+   "image": "https://s2-ge.glbimg.com/8828dFZ5PX7edeeTty_hwqQ_xGg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/B/YcGDduS8aPXQhUBB91fQ/rfd-6940-19e009e6ac.jpeg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/30/sem-mercado-e-alan-patrick-inter-faz-ultimo-treino-do-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T18:35:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "central": "Central"
+   }
+  },
   {
    "id": "0af04391aff5c588",
    "title": "CSA 1 x 0 América de Propriá",
@@ -2624,54 +2681,6 @@
    }
   },
   {
-   "id": "3a3e675123663f9f",
-   "title": "Retrospectiva 2026: Bragantino vive ano sem sufoco e mantém vaga em competição internacional",
-   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Depois de viver momentos de aflição no fim das temporadas de 2024 e 2025, com risco de rebaixamento no Brasileirão, o Red Bull Bragantino teve um ano mais tranquilo em…",
-   "image": "https://s2-ge.glbimg.com/or3Im1UaFjldfaT9DjvfWYnMBYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/O/YNhA6lQliPWPYH9FZT6w/55687126479-22211fb1f9-o.jpg",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/30/retrospectiva-2026-bragantino-vive-ano-sem-sufoco-e-mantem-vaga-em-competicao-internacional.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T09:00:00Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "palmeiras",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "bd287c65c2f18571",
-   "title": "De sensação na 1ª fase à queda nos pênaltis: relembre a campanha do Athletic na Copinha 2026",
-   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O Athletic conta os dias para a estreia na Copa São Paulo de Futebol Júnior 2027. A equipe pega o anfitrião América-SP neste sábado, 2 de janeiro, a partir das 12h45 no Estádio Benedito…",
-   "image": "https://s2-ge.glbimg.com/pDOJBPsocok83N6sGNT_QQNCAO0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/I/O31eMjS1qvJTvyyjLqZw/whatsapp-image-2026-01-03-at-23.23.38.jpeg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/30/de-sensacao-na-1a-fase-a-queda-nos-penaltis-relembre-a-campanha-do-athletic-na-copinha-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T09:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "athletic-club",
-    "america-sp"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "athletic-club": "Athletic Club",
-    "america-sp": "America-SP"
-   }
-  },
-  {
    "id": "6cc195f199383358",
    "title": "Morto em passeio de lancha, goleiro do Santos tem sonhos interrompidos",
    "summary": "Diógenes Vinicius da Silva, 25, vivia um grande momento. Havia se tornado o goleiro titular do Santos , após longa espera, e curtia os primeiros meses de paternidade. Tudo ruiu em um passeio de lancha, na última terça-feira (29), em Armação dos Búzios , no…",
@@ -2736,26 +2745,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "f1672725e0b46c53",
