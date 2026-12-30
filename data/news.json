@@ -1,9 +1,28 @@
 {
- "generated_at": "2026-12-30T00:37:15.034848Z",
+ "generated_at": "2026-12-30T00:42:28.188943Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "35b5a1439cc4a9e5",
+   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T00:42:28.381191Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T00:42:28.188943Z"
+  },
   {
    "id": "39cb52802e8bfdda",
    "title": "Goleiro do Santos, Diógenes fica desaparecido após acidente de lancha durante as férias",
@@ -12,7 +31,7 @@
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686108/goleiro-santos-diogenes-desaparecido-apos-acidente-de-lancha-durante-ferias",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2026-12-30T00:22:27.118821Z",
+   "published_at": "2026-12-30T00:42:28.378687Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2748,43 +2767,6 @@
    }
   },
   {
-   "id": "abea81d963583064",
-   "title": "EC Macapá divulga lista de 20 convocados para a Copinha 2027",
-   "summary": "Macapá é o atual vice-campeão amapaense sub-20 Rosivaldo Nascimento - Giro do Esporte AP O Esporte Clube Macapá divulgou a lista dos 20 jogadores convocados para a disputa da Copa São Paulo de Futebol Júnior 2027. Sob o comando do técnico português Miguel…",
-   "image": "https://s2-ge.glbimg.com/s_CLpo_u1wRoR_u4nOwp0s_ppLo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/5/YAuQzgS8eTXETHoRP5XQ/852949465-1096899943088851-5663975153071078101-n.jfif",
-   "link": "https://ge.globo.com/ap/noticia/2026/12/29/ec-macapa-divulga-lista-de-20-convocados-para-a-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T16:16:40Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "selecao"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "134b8ca420298fb7",
-   "title": "Seleção Brasileira vai enfrentar Polônia e Suécia em março de 2027",
-   "summary": "CBF confirmou os compromissos do time comandado por Carlo Ancelotti na próxima Data Fifa",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1e7-1f1f7.png",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/selecao-brasileira-vai-enfrentar-polonia-e-suecia-em-marco-de-2027/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-29T16:13:31Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "209224e66f8a7e17",
    "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
    "summary": "",
@@ -2800,8 +2782,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T00:22:26.939743Z"
+   }
   },
   {
    "id": "171e48bda230eae6",
@@ -2823,8 +2804,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T00:22:26.939743Z"
+   }
   },
   {
    "id": "fb0b99d7edb4d337",
@@ -2840,8 +2820,7 @@
     "libertadores"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T00:22:26.939743Z"
+   "club_labels": {}
   },
   {
    "id": "f4eca38a1c82eb6c",
@@ -2859,8 +2838,26 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "bfe914df50760f30",
+   "title": "Caso Yuri Alberto pode parar na Fifa? Presidente do Corinthians explica",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2022%2F0624%2Fr1028656_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17683388/zenit-pode-acionar-corinthians-fifa-yuri-alberto-questao-que-nao-preocupa-armando-mendonca",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T03:11:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    },
-   "og_tried_at": "2026-12-30T00:22:26.939743Z"
+   "og_tried_at": "2026-12-30T00:42:28.188943Z"
   },
   {
    "id": "d445ca48cd64218d",
