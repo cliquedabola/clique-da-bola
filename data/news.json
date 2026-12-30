@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:37:15.717559Z",
+ "generated_at": "2026-12-30T15:42:19.159912Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -29,7 +29,7 @@
   {
    "id": "a74f173e2fac6ccc",
    "title": "Guarani apresenta mais três reforços, e Júnior Todinho cita volta para casa",
-   "summary": "Coletiva de apresentação de Ruan Teixeira, Júnior Todinho e Gustavo Fagundes, no Guarani O Guarani apresentou, nesta quarta-feira (30), mais três reforços para a temporada de 2027. Entre os nomes está o atacante Júnior Todinho, que inicia sua terceira…",
+   "summary": "Coletiva de apresentação de Ruan Teixeira, Júnior Todinho e Gustavo Fagundes no Guarani O Guarani apresentou, nesta quarta-feira (30), mais três reforços para a temporada de 2027. Entre os nomes está o atacante Júnior Todinho, que inicia sua terceira passagem…",
    "image": "https://s2-ge.glbimg.com/zUoDOEL10wKKzvYjpgAYq03ignA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/E/h7u6tXSBuPt1mIhkRDtA/whatsapp-image-2026-12-30-at-11.12.56.jpeg",
    "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/30/guarani-apresenta-mais-tres-reforcos-e-junior-todinho-cita-volta-para-casa.ghtml",
    "source": "GE (Globo Esporte)",
@@ -48,7 +48,7 @@
   },
   {
    "id": "b310d0ef0f48819c",
-   "title": "Corinthians anuncia saída de Duda Sampaio; meia defenderá clube norte-americano",
+   "title": "Corinthians anuncia saída de Duda Sampaio por valor recorde; meia defenderá clube dos EUA",
    "summary": "O Corinthians anunciou nesta quarta-feira a saída da meio-campista Duda Sampaio. + Siga o canal ge Corinthians no WhatsApp A jogadora tem negociação encaminhada com o Kansas City, dos Estados Unidos. O clube norte-americano prepara o anúncio oficial para as…",
    "image": "https://s2-ge.glbimg.com/TwgZswceCcuHxI5RUpV5Rszv1lQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/h/iPn1whRJeLEfH2VdAkxw/8ff1053f95349d0c77bda77816746eee12666a34.jpg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/corinthians-anuncia-saida-de-duda-sampaio-meia-defendera-clube-norte-americano.ghtml",
@@ -2241,7 +2241,7 @@
   {
    "id": "1c7d36da43d9ae59",
    "title": "“Não há negociação”: empresário revela impasse entre Milan e Real Madrid por Endrick",
-   "summary": "Futuro de Endrick é pauta dentro da CBF O Milan segue interessado na contratação de Endrick e já teria apresentado propostas importantes para comprar o atacante em definitivo. No entanto, a negociação esbarra na resistência do Real Madrid. Em entrevista à Sky…",
+   "summary": "Central do mercado repercute esforço do Milan por Endrick; Mourinho é entrave O Milan segue interessado na contratação de Endrick e já teria apresentado propostas importantes para comprar o atacante em definitivo. No entanto, a negociação esbarra na…",
    "image": "https://s2-ge.glbimg.com/gg-Zm-vyB8woeUUZdYUl0iQSkeA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/K/RRGoTDTc6JRtqxiP3DEQ/endrick.jpg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/nao-ha-negociacao-empresario-revela-impasse-entre-milan-e-real-madrid-por-endrick.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2251,8 +2251,12 @@
    "categories": [
     "mercado"
    ],
-   "clubs": [],
-   "club_labels": {}
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
   },
   {
    "id": "db0d5a64e5751116",
