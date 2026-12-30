@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-30T17:57:15.242830Z",
+ "generated_at": "2026-12-30T18:02:31.383777Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ac8434fa9af889bd",
+   "title": "Presidente da Fifa presta homenagem a Diógenes, goleiro do Santos: \"Perda devastadora\"",
+   "summary": "O velório do goleiro Diógenes e da família será na Vila Belmiro O presidente da Fifa, Gianni Infantino, publicou na tarde desta quarta-feira uma mensagem de solidariedade e pesar pela morte de Diógenes, goleiro do Santos. O jogador se envolveu num acidente de…",
+   "image": "https://s2-ge.glbimg.com/tDYVbpNngD0pS95IbgIe5TdRRlo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/y/SlhwIrQ1qDLcmSSvKueQ/screenshot-16.png",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/presidente-da-fifa-presta-homenagem-a-diogenes-goleiro-do-santos-perda-devastadora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:57:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "6e4c36a5aa9186f6",
+   "title": "Vila Nova confirma clássico com Goiás no Accioly e abre check-in para sócios",
+   "summary": "Presidente do Vila Nova detalha planos do clube para 2027 O Vila Nova confirmou nesta quarta-feira que o clássico contra o Goiás, pela 2ª rodada do Campeonato Goiano, será disputado no estádio Antônio Accioly, casa do Atlético-GO. O jogo está marcado para o…",
+   "image": "https://s2-ge.glbimg.com/p6bheiO_-8uySkb9OtPONc7zQTg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/d/bA608USZ6oJtPwQOqNTA/accioly.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/30/vila-nova-confirma-classico-com-goias-no-accioly-e-abre-check-in-para-socios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:55:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-go",
+    "goias",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "atletico-go": "Atlético-GO",
+    "goias": "Goiás",
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "4453bab46a3c3582",
    "title": "Dinamarquês do Porto Vitória pode fazer história na Copinha",
@@ -838,7 +878,7 @@
   {
    "id": "b310d0ef0f48819c",
    "title": "Corinthians anuncia saída de Duda Sampaio por valor recorde; meia defenderá clube dos EUA",
-   "summary": "O Corinthians anunciou nesta quarta-feira a saída da meio-campista Duda Sampaio. + Siga o canal ge Corinthians no WhatsApp A jogadora tem negociação encaminhada com o Kansas City, dos Estados Unidos. O clube norte-americano prepara o anúncio oficial para as…",
+   "summary": "André fora do Corinthians e reforço no São Paulo: as últimas da Central do Mercado O Corinthians oficializou nesta quarta-feira a saída da meio-campista Duda Sampaio. + Siga o canal ge Corinthians no WhatsApp A jogadora acertou sua transferência para o Kansas…",
    "image": "https://s2-ge.glbimg.com/TwgZswceCcuHxI5RUpV5Rszv1lQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/h/iPn1whRJeLEfH2VdAkxw/8ff1053f95349d0c77bda77816746eee12666a34.jpg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/30/corinthians-anuncia-saida-de-duda-sampaio-meia-defendera-clube-norte-americano.ghtml",
    "source": "GE (Globo Esporte)",
@@ -849,10 +889,14 @@
     "mercado"
    ],
    "clubs": [
-    "corinthians"
+    "corinthians",
+    "sao-paulo",
+    "central"
    ],
    "club_labels": {
-    "corinthians": "Corinthians"
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo",
+    "central": "Central"
    }
   },
   {
@@ -2390,24 +2434,6 @@
    }
   },
   {
-   "id": "13c490f861bc7047",
-   "title": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá também morrem em acidente com lancha em Búzios",
-   "summary": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios A mãe do goleiro do Santos Diógenes Vinicius da Silva, o filho de 11 meses do jogador e a babá da família também morreram em um acidente envolvendo lanchas…",
-   "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/mae-do-goleiro-diogenes-filho-de-11-meses-do-jogador-e-baba-morrem-em-acidente-com-lancha-em-buzios.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T08:54:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "6cc195f199383358",
    "title": "Morto em passeio de lancha, goleiro do Santos tem sonhos interrompidos",
    "summary": "Diógenes Vinicius da Silva, 25, vivia um grande momento. Havia se tornado o goleiro titular do Santos , após longa espera, e curtia os primeiros meses de paternidade. Tudo ruiu em um passeio de lancha, na última terça-feira (29), em Armação dos Búzios , no…",
@@ -2423,86 +2449,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "6f5f56728c13a323",
-   "title": "Imagens mostram barco com Diógenes inclinando antes de tragédia em Búzios; veja",
-   "summary": "Veja a lancha que estava Diógenes, familiares e amigos Um registro feito por uma embarcação que acompanhava a movimentação no mar de Armação dos Búzios, na Região dos Lagos do Rio, pode ajudar a esclarecer o acidente que envolveu o goleiro Diógenes, do…",
-   "image": "https://s2-ge.glbimg.com/ognVLESDibCTrr-uFr2B9Duvm50=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/J/QfYS5nRum0fZlgODAZiQ/snapgram.io-23lon4gvfr3c-ezgif.com-crop.gif",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/imagens-mostram-barco-de-diogenes-inclinando-antes-de-tragedia-em-buzios-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T08:14:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "237967f5b317bf67",
-   "title": "Veja como Mandaca se prepara para reforçar o Grêmio enquanto ainda não é anunciado",
-   "summary": "Mandaca recebe sugestão de treinos do Grêmio e faz pré-temporada individual Reforço do Grêmio para a próxima temporada, Mandaca está de férias há mais de um mês, mas segue impedido de se apresentar ao novo clube, pelo vínculo com o Juventude até esta…",
-   "image": "https://s2-ge.glbimg.com/LhxoJ01Epj-xsVzoFl4BswC_tQI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/L/jOdLxURiiqRwpcdgIY0Q/whatsapp-image-2026-12-29-at-gg-1-.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/veja-como-mandaca-se-prepara-para-reforcar-o-gremio-enquanto-ainda-nao-e-anunciado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "juventude"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "a10af9118a99e473",
-   "title": "Jair Ventura tem missão de valorizar base do Inter; veja aproveitamento no Vitória",
-   "summary": "Central do Mercado: Inter tenta reformular time para competir a Série B em 2027 O técnico Jair Ventura tem no Inter a clara missão de devolver o clube à Série A. Porém, no cenário de crise financeira, o trabalho passará diretamente pela valorização das…",
-   "image": "https://s2-ge.glbimg.com/fh5KUxj4ooLNKcKNILLfZJaQfjg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/X/B4lSBTQku8AgY5rhLoZw/img-9984.jpg.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/30/jair-ventura-tem-missao-de-valorizar-base-do-inter-veja-aproveitamento-no-vitoria.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "internacional",
-    "central"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "internacional": "Internacional",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "3c81d2a572a2093f",
-   "title": "Entenda como Scarpa foi de principal reforço a fora dos planos no Atlético-MG",
-   "summary": "Scarpa e Dudu não se apresentam para a pré-temporada do Atlético-MG Gustavo Scarpa passou por três anos agitados no Atlético-MG, indo de números positivos em campo até fechar a temporada com a menor minutagem em sua passagem pelo clube. Com o contrato até…",
-   "image": "https://s2-ge.glbimg.com/OG5_J9N-DUvgKx9lGZk5OWWqlW4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/B/9wHCa6Rl6jknNA6wcg7g/55091295371-c3a5781737-o.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/entenda-como-scarpa-foi-de-principal-reforco-a-fora-dos-planos-no-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
    }
   },
   {
@@ -2571,8 +2517,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "8e022ac5d50185a3",
@@ -2590,8 +2535,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "535ee77611eeaec6",
@@ -2609,8 +2553,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "100617656be96655",
@@ -2630,8 +2573,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "3ff51dd46d29d312",
@@ -2653,8 +2595,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "58359e1663e3f954",
@@ -2676,8 +2617,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "dbb1fe1a876f05a5",
@@ -2697,8 +2637,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "be90c549b7d6dc1d",
@@ -2718,8 +2657,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "d943389853bb8241",
@@ -2741,8 +2679,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "18754f2b89fa00bf",
@@ -2764,8 +2701,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T17:47:29.054739Z"
+   }
   },
   {
    "id": "f1672725e0b46c53",
@@ -2782,6 +2718,65 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:02:31.383777Z"
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T18:02:31.383777Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T18:02:31.383777Z"
   },
   {
    "id": "d445ca48cd64218d",
