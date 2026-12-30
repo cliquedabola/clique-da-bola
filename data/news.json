@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:27:17.602853Z",
+ "generated_at": "2026-12-30T07:32:20.594492Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2706,153 +2706,6 @@
    }
   },
   {
-   "id": "0c17119ca43fd4f9",
-   "title": "Portuguesa aguarda regularização para anunciar reforços antes do Paulistão",
-   "summary": "Central do Mercado: Santos perto de Gabigol e Volpi fora do Braga A Portuguesa segue a preparação para a temporada de 2027. O técnico Márcio Zanardi já tem boa parte do elenco à disposição para a disputa do Campeonato Paulista, que começa no próximo dia 9 de…",
-   "image": "https://s2-ge.glbimg.com/GB1vubBF0PDmYMZ2kwRfqWye0Qc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/3/2JeAbYRBCc4JDw8oXdFg/55699445174-f72436b96c-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/portuguesa/noticia/2026/12/29/portuguesa-aguarda-regularizacao-para-anunciar-reforcos-antes-do-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:18:59Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "central"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "be2d78d9f2265fcd",
-   "title": "Coritiba x Botafogo-SP - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Coritiba x Botafogo-SP: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/coritiba-botafogo-sp.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:12:09Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "coritiba",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "coritiba": "Coritiba",
-    "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "d2484e95f7905732",
-   "title": "Kuscevic, Pochettino e Crispim: executivo do Fortaleza abre o jogo sobre saídas e renovações",
-   "summary": "Fica ou sai do Fortaleza? Executivo de futebol explica situações de jogadores Ainda no processo de reformulação do elenco para 2027, a diretoria do Fortaleza encaminha saídas de atletas com história no clube. Em entrevista coletiva, nesta terça-feira (29), o…",
-   "image": "https://s2-ge.glbimg.com/4k_bYIhQtg-U4e1RRooM-JI7uFk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/i/PF3FK8RTKav28IRmR6GQ/whatsapp-image-2026-11-14-at-16.39.53.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/29/kuscevic-pochettino-e-crispim-executivo-do-fortaleza-abre-o-jogo-sobre-saidas-e-renovacoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:58:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "68ed491adbb7b896",
-   "title": "Com oito reforços entre titulares, Guarani empata jogo-treino; veja escalação",
-   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O Guarani realizou nesta terça-feira (29) o segundo jogo-treino preparatório para a disputa do Campeonato Paulista. Contra o Paulista de Jundiaí, da Série A3, o time comandado…",
-   "image": "https://s2-ge.glbimg.com/ZAOZqV8ypX7E3xiqbVreiEacxyk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/e/GPHrmjQNWj3bTEWszdcw/jogo-treino.guarani.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/29/com-oito-reforcos-entre-titulares-guarani-empata-jogo-treino-veja-escalacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:55:39Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "d2ef105733377946",
-   "title": "Técnico da Desportiva vê Troféu Camilo Cola como \"teste valendo\" para ajustar equipe",
-   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária terá mais um teste importante na preparação para a temporada 2027. Nesta quarta-feira, às 18h30, a Locomotiva Grená enfrenta o Estrela do Norte, no estádio Sumaré, em Cachoeiro de Itapemirim…",
-   "image": "https://s2-ge.glbimg.com/p4Al8fufSD8O9HkGdEzv_Voypks=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/5/kBB2RXS0OFUwtEFhEkiQ/whatsapp-image-2026-12-19-at-10.52.39.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/29/tecnico-da-desportiva-ve-trofeu-camilo-cola-como-teste-valendo-para-ajustar-equipe.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:54:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "desportiva-ferroviaria",
-    "estrela-do-norte"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria",
-    "estrela-do-norte": "Estrela do Norte"
-   }
-  },
-  {
-   "id": "ac8f1aa31631218d",
-   "title": "Técnico do Sub-20 admite ceder jogadores ao profissional do Corinthians durante a Copinha",
-   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida O técnico do Sub-20 do Corinthians, William Batista, reconheceu a possibilidade de ceder jogadores da categoria ao elenco profissional durante a disputa da Copa São Paulo de Futebol Júnior, que…",
-   "image": "https://s2-ge.glbimg.com/tNT4JNfPh7N7oQHwfLaKO_Z8EHg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/o/5Md6xJTtCiyBFc9AsWUg/whatsapp-image-2026-12-29-at-14.29.38.jpeg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/29/tecnico-do-sub-20-admite-ceder-jogadores-ao-profissional-do-corinthians-durante-a-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:51:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "corinthians",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "4ab7457d0f3d8c63",
-   "title": "Sergipana Eliatriz Almeida é convocada para comissão da seleção feminina de beach soccer",
-   "summary": "A sergipana Eliatriz Almeida foi convocada mais uma vez para a comissão técnica da Seleção Brasileira feminina de beach soccer. A nova lista foi divulgada na última segunda-feira (28) pela Confederação Brasileira de Futebol (CBF). Eliatriz Almeida na seleção…",
-   "image": "https://s2-ge.glbimg.com/yzlKmOoyCLWB_bcQPoDckE4W9Gc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/I/o5ajFnT1mJPlOUeQNnjA/eliatriz.jpg",
-   "link": "https://ge.globo.com/se/noticia/2026/12/29/sergipana-eliatriz-almeida-e-convocada-para-comissao-da-selecao-feminina-de-beach-soccer.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T17:48:51Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2867,6 +2720,146 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "4b180bcaf2769c37",
+   "title": "Saída 'surpresa' da CBF, recusa a ofertas e rival como 'espelho': Rodrigo Caetano faz 'trabalho silencioso' no Botafogo antes de chegar",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17684774/botafogo-rodrigo-caetano-trabalho-silencioso-saida-surpresa-cbf-recusa-ofertas-rival-espelho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:31:11Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:02:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
+  },
+  {
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T07:32:20.594492Z"
   },
   {
    "id": "d445ca48cd64218d",
