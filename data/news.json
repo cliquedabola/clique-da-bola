@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-30T21:12:13.810727Z",
+ "generated_at": "2026-12-30T21:17:15.066553Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "449e2592abf42e21",
+   "title": "Baterista do System of a Down homenageia Diógenes: \"Amigos de todo o mundo compartilham a dor\"",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O baterista do System of a Down, John Dolmayan, homenageou o goleiro Diógenes, do Santos, que morreu nesta terça-feira em um acidente de lancha em Búzios, no Rio de Janeiro. + Siga o canal ge Santos no WhatsApp!…",
+   "image": "https://s2-ge.glbimg.com/aU-OgVOUt2vO4SZQk7MBBmW4vDo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/0/FlKxwZSXuyAX17Af8feg/whatsapp-image-2026-12-30-at-18.07.31.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/baterista-do-system-of-a-down-homenageia-diogenes-amigos-de-todo-o-mundo-compartilham-a-dor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:13:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "99858a09ee0a6cb9",
+   "title": "Copinha 2027: forte calor em SP muda horário de jogos na primeira fase",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF (reportagem em atualização) A Federação Paulista de Futebol (FPF) alterou o horário de jogos das três rodadas da primeira fase da Copa São Paulo de Futebol Júnior de 2027 por conta da onda de calor…",
+   "image": "https://s2-ge.glbimg.com/NiF71WBl1lYTRRU10F6Mv7tYtXY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/R/Z/oxr5wlTvuMcAgJ9yBUaA/52652546028-75f9ee231d-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/copinha-2027-forte-calor-em-sp-muda-horario-de-jogos-na-primeira-fase.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:10:47Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "f6e24a0b0757e564",
+   "title": "América-RN vence Serra Branca no último teste da pré-temporada",
+   "summary": "O América venceu o Serra Branca por 2 a 1 nesta quarta-feira, no último teste antes da estreia no Campeonato Potiguar 2027. Luiz Thiago e Galvan fizeram os gols do Alvirrubro na Arena América, em Parnamirim. Gabriel descontou para a equipe paraibana. 📲 Clique…",
+   "image": "https://s2-ge.glbimg.com/6yK_iCcwAPnjHO7V5IxBYLJsSUE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/A/HgxzT7T6eeBStHKs88Cg/ranielle-ribeiro.jpg",
+   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/30/america-rn-vence-serra-branca-no-ultimo-teste-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:10:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "america-rn",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "america-rn": "América-RN",
+    "serra-branca": "Serra Branca"
+   }
+  },
   {
    "id": "f859c6d89afa7560",
    "title": "Paysandu abre venda de ingressos para estreia em 2027 com entradas a partir de R$ 10",
@@ -2587,62 +2645,6 @@
    "club_labels": {
     "chapecoense": "Chapecoense",
     "crb": "CRB"
-   }
-  },
-  {
-   "id": "b4359193253becff",
-   "title": "Polícia investiga se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
-   "summary": "Advogado do marinheiro comenta acidente que ocasionou a morte do goleiro Diógenes A Polícia Civil do Rio de Janeiro investiga se o bebê do goleiro Diógenes, do Santos, caiu no mar durante o acidente com lanchas em Búzios e se as demais vítimas se atiraram na…",
-   "image": "https://s2-ge.glbimg.com/f74C-H88MugJtRhKqEMOTRONqqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/n/HBLfy6Tm2skcKe6lSAUw/feliz-natal-.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:58:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2e91ae8f2ca4076e",
-   "title": "Irmão de Diógenes lamenta morte de familiares após acidente com lancha em Búzios",
-   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O goleiro Isaac Soares, do sub-17 do Palmeiras, lamentou a morte dos familiares no acidente de lancha que causou a morte de quatro pessoas: Diógenes, goleiro do Santos e irmão do jogador; a mãe…",
-   "image": "https://s2-ge.glbimg.com/Gu8-FvWZBoKHTWN10EAieUmbOK4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/h/NpHqQEQECvx9t85ZAhDw/captura-de-tela-2026-12-30-113655.png",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/irmao-de-diogenes-lamenta-morte-de-familiares-apos-acidente-com-lancha-em-buzios.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:51:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "e013ecaf2a351826",
-   "title": "Esposa de Diógenes recebe alta hospitalar após acidente que causou morte do goleiro do Santos",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Esposa de Diógenes, Maria Clara Coutinho recebeu alta hospitalar após o acidente que matou o goleiro do Santos. O corpo de Diógenes, de 25 anos, foi encontrado nesta quarta-feira em…",
-   "image": "https://s2-ge.glbimg.com/1VoLcNMubFuCTQCVeArI0tucLTc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/XD7gLdTfCLYbNPfQEyqg/saveclip.app-787179168-18458920060139050-1541989436974012442-n.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/esposa-de-diogenes-recebe-alta-hospitalar-apos-acidente-que-causou-morte-do-goleiro-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T14:47:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
