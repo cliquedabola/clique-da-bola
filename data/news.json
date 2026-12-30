@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:21:42.390809Z",
+ "generated_at": "2026-12-30T15:27:15.259651Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -22,8 +22,27 @@
    "club_labels": {
     "santos": "Santos",
     "chapecoense": "Chapecoense"
-   },
-   "og_tried_at": "2026-12-30T15:21:42.390809Z"
+   }
+  },
+  {
+   "id": "7985eff50a39ed4b",
+   "title": "Volante consegue na Justiça liberação do Guarani e fica livre para assinar com a Ferroviária",
+   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C O volante Igor Pereira conseguiu na Justiça a liberação do vínculo esportivo com o Guarani. A informação foi confirmada pela assessoria de imprensa do atleta. + ✅Clique aqui…",
+   "image": "https://s2-ge.glbimg.com/uDStBw4atW6Mp9ajBf3GLbdQruQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/w2wDc2QxWQmOZ0wcCcdA/igor-pereira.png",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/30/volante-consegue-na-justica-liberacao-do-guarani-e-fica-livre-para-assinar-com-a-ferroviaria.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:18:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "guarani",
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "guarani": "Guarani",
+    "ferroviaria": "Ferroviária"
+   }
   },
   {
    "id": "49855dde5d78ea48",
@@ -87,7 +106,7 @@
   },
   {
    "id": "b4359193253becff",
-   "title": "Investigação apura se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
+   "title": "Polícia investiga se bebê de Diógenes caiu no mar e vítimas pularam para resgatá-lo",
    "summary": "Advogado do marinheiro comenta acidente que ocasionou a morte do goleiro Diógenes A Polícia Civil do Rio de Janeiro investiga se o bebê do goleiro Diógenes, do Santos, caiu no mar durante o acidente com lanchas em Búzios e se as demais vítimas se atiraram na…",
    "image": "https://s2-ge.glbimg.com/f74C-H88MugJtRhKqEMOTRONqqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/n/HBLfy6Tm2skcKe6lSAUw/feliz-natal-.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/investigacao-indica-que-bebe-de-diogenes-caiu-no-mar-e-vitimas-pularam-para-resgata-lo.ghtml",
@@ -2759,29 +2778,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T14:47:28.199376Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-30T14:47:28.199376Z"
   },
