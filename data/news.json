@@ -1,9 +1,127 @@
 {
- "generated_at": "2026-12-30T16:12:17.807180Z",
+ "generated_at": "2026-12-30T16:17:16.887616Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "15ea5d7ef6349280",
+   "title": "'É isso que você quer pra sua vida?': Muniz lembra conselho de Filipe Luís que o fez repensar carreira no Flamengo",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764549_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17679846/muniz-lembra-conselho-filipe-luis-fez-repensar-carreira-flamengo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:17:04Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "b3b7dc59c8da7939",
+   "title": "Juventude perde jogo-treino contra o Hercílio Luz em primeiro teste para a temporada",
+   "summary": "Central do Mercado: Juventude anuncia a contratação de Edenilson e Vitor Bueno Em preparativo para a temporada 2027, o Juventude disputou jogo-treino na manhã desta quarta-feira, contra o Hercílio Luz, no CFAC, em Caxias do Sul. Foi o primeiro teste da…",
+   "image": "https://s2-ge.glbimg.com/JeSR94VzWnGbpK0fHTSxwhskBhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/0/M8NCZyQPeKiuxvx8GJUg/whatsapp-image-2026-12-30-at-11.59.52.jpeg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/30/juventude-perde-jogo-treino-contra-o-hercilio-luz-em-primeiro-teste-para-a-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:09:50Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "juventude",
+    "hercilio-luz",
+    "caxias",
+    "central"
+   ],
+   "club_labels": {
+    "juventude": "Juventude",
+    "hercilio-luz": "Hercílio Luz",
+    "caxias": "Caxias",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "5dd199a1c24124dc",
+   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:09:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "d5f4b6c9731512c5",
+   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:09:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "0bd7eb98585f117f",
+   "title": "Diógenes foi encontrado a 15 metros de profundidade e a 150m da costa, diz Bombeiros",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro O goleiro Diógenes, do Santos, foi encontrado a cerca de 15 metros de profundidade e a 150 metros da costa, informou o Corpo de Bombeiros nesta tarde. Ele foi uma das quatro vítimas…",
+   "image": "https://s2-ge.glbimg.com/b4DfGAuUTIByjDuOWDzlG74zPT0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/E/JGg4R3TTO8Lep86OYhNg/whatsapp-image-2026-12-30-at-05.51.06.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-foi-encontrado-a-15-metros-de-profundidade-e-a-150m-da-costa-diz-bombeiros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:08:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "8950814d1fa5c3eb",
    "title": "Santos se manifesta após confirmação de morte de Diógenes, decreta luto e põe dependências à disposição para o velório",
@@ -182,8 +300,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "8b51ae5da715c80c",
@@ -204,84 +321,6 @@
     "santos": "Santos",
     "internacional": "Internacional"
    }
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:52:25.720645Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
-   "id": "15ea5d7ef6349280",
-   "title": "'É isso que você quer pra sua vida?': Muniz lembra conselho de Filipe Luís que o fez repensar carreira no Flamengo",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764549_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17679846/muniz-lembra-conselho-filipe-luis-fez-repensar-carreira-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:52:25.720170Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
-   "id": "d5f4b6c9731512c5",
-   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:52:25.719748Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
-   "id": "5dd199a1c24124dc",
-   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:52:25.719284Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
   },
   {
    "id": "46d9bbf275a9a9bf",
@@ -1086,9 +1125,9 @@
   },
   {
    "id": "87ed6b09ac31c0e6",
-   "title": "Goleiro do Santos: Atlético-PI lamenta morte de Diógenes e familiares após tragédia em Búzios",
-   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos O Atlético-PI publicou uma nota de pesar pela morte do goleiro Diógenes Vinicius, de 25 anos, do Santos, vítima de um acidente de lancha ocorrido na última terça-feira, em Armação dos Búzios, no Rio…",
-   "image": "https://s2-ge.glbimg.com/HgoCjfjSnDZWvz2hfKHizlBx_70=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/L/x75JHIRQqwDKijvcSNAw/colagem-1798636896798.jpg",
+   "title": "Goleiro do Santos: clubes piauienses lamenta morte de Diógenes e familiares após tragédia em Búzios",
+   "summary": "Policia Civil confirma morte de Diógenes, goleiro do Santos Os clubes piauienses como Atlético-PI, River-PI, Altos, Fluminense-PI e Piripiri publicaram suas notas de pesares pela morte do goleiro Diógenes Vinicius, de 25 anos, do Santos, vítima de um acidente…",
+   "image": "https://s2-ge.glbimg.com/yUekRTa4cJpLQlieUfTiOSjHLN0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/u/GbArsAR6iAJ1PXfloPEg/design-sem-nome-12-.png",
    "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/goleiro-do-santos-atletico-pi-lamenta-morte-de-diogenes-e-familiares-apos-tragedia-em-buzios.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -1097,11 +1136,19 @@
    "categories": [],
    "clubs": [
     "santos",
-    "atletico-pi"
+    "fluminense",
+    "altos",
+    "atletico-pi",
+    "fluminense-pi",
+    "river-pi"
    ],
    "club_labels": {
     "santos": "Santos",
-    "atletico-pi": "Atlético-PI"
+    "fluminense": "Fluminense",
+    "altos": "Altos",
+    "atletico-pi": "Atlético-PI",
+    "fluminense-pi": "Fluminense-PI",
+    "river-pi": "River-PI"
    }
   },
   {
@@ -2430,124 +2477,6 @@
    }
   },
   {
-   "id": "211f6710b2bcf550",
-   "title": "Prefeito de Búzios atualiza buscas por Diógenes e confirma apoio de helicóptero e drones",
-   "summary": "Veja imagens de salvamento do acidente de lancha em Búzios envolvendo o goleiro Diógenes O prefeito de Armação dos Búzios, Alexandre Martins, publicou um vídeo para atualizar a situação das buscas por Diógenes. Em uma nota divulgada junto à publicação, o…",
-   "image": "https://s2-ge.glbimg.com/S5P5ZIlESMY70mugUrfU5lRs3tU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/v/0L0JqSQ5OwcsNupGGvaw/426295026-18414192886013843-2318338436334479662-n.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/prefeito-de-buzios-atualiza-buscas-por-diogenes-e-confirma-apoio-de-helicoptero-e-drones.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T03:38:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "1c7d36da43d9ae59",
-   "title": "“Não há negociação”: empresário revela impasse entre Milan e Real Madrid por Endrick",
-   "summary": "Central do mercado repercute esforço do Milan por Endrick; Mourinho é entrave O Milan segue interessado na contratação de Endrick e já teria apresentado propostas importantes para comprar o atacante em definitivo. No entanto, a negociação esbarra na…",
-   "image": "https://s2-ge.glbimg.com/gg-Zm-vyB8woeUUZdYUl0iQSkeA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/K/RRGoTDTc6JRtqxiP3DEQ/endrick.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/30/nao-ha-negociacao-empresario-revela-impasse-entre-milan-e-real-madrid-por-endrick.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T03:28:43Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
-   "id": "db0d5a64e5751116",
-   "title": "Ex-Flamengo e Santos, Geuvânio mira acesso à Série B: \"Tem que pensar grande\"",
-   "summary": "Lana é a solução do Amazonas para o Barezão Depois de construir uma carreira com passagens por alguns dos principais clubes do futebol brasileiro, Geuvânio tem um novo desafio pela frente no Amazonas. Aos 34 anos, o atacante quer transformar a experiência…",
-   "image": "https://s2-ge.glbimg.com/8Lzc4sqrgPBsdv3PZfOormRqOYY=/s.glbimg.com/es/ge/f/original/2018/03/18/agi20180318095.jpg",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/30/ex-flamengo-e-santos-geuvanio-mira-acesso-a-serie-b-tem-que-pensar-grande.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T03:09:18Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "flamengo",
-    "santos",
-    "amazonas"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "santos": "Santos",
-    "amazonas": "Amazonas"
-   }
-  },
-  {
-   "id": "f40749a2c63310bb",
-   "title": "Na mira do Krasnodar, Carrascal diz que continua no Flamengo: \"Até agora sim\"",
-   "summary": "Aos 16 min do 1º tempo - gol de dentro da área de Carrascal do Flamengo contra o Athletico-PR Carrascal foi um dos jogadores que terminaram a temporada em alta em um Flamengo que precisa vender jogadores em 2027. Por isso, o nome do colombiano de 28 anos…",
-   "image": "https://s2-ge.glbimg.com/AwMxH6msop1oUfk17q2fgjdZGwU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/v/DRABS2SeShiIcud428ig/whatsapp-image-2026-12-30-at-00.00.45.v2.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/na-mira-do-krasnodar-carrascal-diz-que-continua-no-flamengo-ate-agora-sim.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T03:05:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "518694eb95c3605e",
-   "title": "Diógenes: o que se sabe sobre o acidente de lancha e as buscas pelo goleiro do Santos",
-   "summary": "Prefeito comenta o que pode ter acontecido com lancha que estava o goleiro Diógenes O goleiro Diógenes, do Santos, foi encontrado morto nesta quarta-feira em Armação de Búzios, Rio de Janeiro. Ele havia desaparecido no mar após um acidente de lancha na última…",
-   "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-o-que-se-sabe-sobre-o-acidente-de-lancha-e-as-buscas-pelo-goleiro-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T03:00:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "35b5a1439cc4a9e5",
-   "title": "Caso Diógenes: condutor de lancha é detido por omissão",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765446_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686305/diogenes-santos-acidente-lancha-condutor-detido-policia-civil-vai-responder-omissao-de-socorro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T02:07:19.615595Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "df49dfef584e0b82",
    "title": "Cade recomenda saída da LiveMode, dona da CazéTV, da venda do Brasileirão",
    "summary": "A Superintendência-Geral do Cade (Conselho Administrativo de Defesa Econômica) recomendou o afastamento da LiveMode, dona da CazéTV , das negociações pelos direitos de transmissão do Campeonato Brasileiro conduzidas pela FFU (Futebol Forte União). Leia mais…",
@@ -2669,8 +2598,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "3ff51dd46d29d312",
@@ -2692,8 +2620,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "58359e1663e3f954",
@@ -2715,8 +2642,7 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "dbb1fe1a876f05a5",
@@ -2736,8 +2662,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "be90c549b7d6dc1d",
@@ -2757,8 +2682,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   }
   },
   {
    "id": "d943389853bb8241",
@@ -2780,8 +2704,30 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
    },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
+   "og_tried_at": "2026-12-30T16:17:16.887616Z"
   },
   {
    "id": "f1672725e0b46c53",
@@ -2798,6 +2744,65 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T16:17:16.887616Z"
+  },
+  {
+   "id": "794e26ac940d7fb7",
+   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-30T16:17:16.887616Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T16:17:16.887616Z"
   },
   {
    "id": "d445ca48cd64218d",
