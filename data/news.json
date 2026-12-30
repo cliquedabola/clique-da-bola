@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:02:16.631251Z",
+ "generated_at": "2026-12-30T16:07:13.064378Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -56,6 +56,60 @@
    ],
    "club_labels": {
     "santos": "Santos"
+   }
+  },
+  {
+   "id": "2c980eeee9559599",
+   "title": "Virada do ano na estrada: a jornada de quase 3 mil km de um time do CE rumo à Copinha",
+   "summary": "Virada do ano na estrada: a jornada de quase 3 mil km de um time do CE rumo à Copinha Você sabe dizer qual é o preço de um sonho? Uma dica: ele é alto. Para alguns, custa noites mal dormidas, custa ficar longe de casa… Mas, para o elenco sub-20 do Quixadá…",
+   "image": "https://s2-ge.glbimg.com/w0_OngX3OZ0e5uWoZ6_p8ATtkmg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/W/A2b0v2SlmLYyHEDAeETQ/selos-e-teloes-12-.jpg",
+   "link": "https://ge.globo.com/ce/futebol/noticia/2026/12/30/virada-do-ano-na-estrada-a-jornada-de-quase-3-mil-km-de-um-time-do-ce-rumo-a-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:00:01Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "f8b15c9f895b53b8",
+   "title": "Protagonista de título capixaba, Theo Kruger volta para o Rio Branco-ES: \"acompanhando sempre de fora\"",
+   "summary": "Entrevista completa com Theo Krüger, defensor do Rio Branco-ES O Rio Branco-ES terá um velho conhecido no elenco para a temporada de 2027. Um dos protagonistas na conquista do Campeonato Capixaba de 2025, Theo Kruger está de volta ao Capa-Preta após uma…",
+   "image": "https://s2-ge.glbimg.com/7JPHgpJCCK0tr_cpcBcnRm6VeHo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/u/0owu8QSLyuQL7vBimx9A/saveclip.app-524734003-18521176519051217-1778304296151320427-n.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/30/protagonista-de-titulo-capixaba-theo-kruger-volta-para-o-rio-branco-es-acompanhando-sempre-de-fora.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T16:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
+  {
+   "id": "346c97881638df63",
+   "title": "Testoni sobre o time titular do Atlético-PI: \"Algumas dúvidas, mas 90% da equipe está definida\"",
+   "summary": "Assista à entrevista coletiva de Jerson Testoni, técnico do Atlético-PI O técnico Jerson Testoni revelou que o Atlético-PI tem aproximadamente 90% da equipe titular definida para a estreia na Copa do Brasil de 2027, contra o Capitão Poço. Apesar de ainda ter…",
+   "image": "https://s2-ge.glbimg.com/2jYFjmN_6Q9s56-KewNbysywmIg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/R/M2RetQTWa5fZgv2xfcvA/samu1614.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/30/testoni-sobre-o-time-titular-do-atletico-pi-algumas-duvidas-mas-90percent-da-equipe-esta-definida.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T15:59:54Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
    }
   },
   {
@@ -2730,29 +2784,6 @@
    "og_tried_at": "2026-12-30T15:52:25.512279Z"
   },
   {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2767,48 +2798,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
-  },
-  {
-   "id": "794e26ac940d7fb7",
-   "title": "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0710%2Fr1687302_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T16:38:54Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-30T15:52:25.512279Z"
   },
   {
    "id": "d445ca48cd64218d",
