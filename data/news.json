@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-30T21:17:15.066553Z",
+ "generated_at": "2026-12-30T21:22:14.904358Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e60531bf037c05b",
+   "title": "Treze empata com Palmeira-RN em último teste do ano para a temporada 2027",
+   "summary": "Treze apresenta reforço para 2027 O Treze entrou em campo nesta quarta-feira (30) para seu último amistoso de 2026. O Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, em Campina Grande, em preparação para a temporada 2027. A partida terminou…",
+   "image": "https://s2-ge.glbimg.com/5C6kkAlQ9-478CCqgcPfopCjDQw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/E/W1zfIIS026nZAKKRV3yA/adriano-souza-tecnico-do-treze-2-.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/30/treze-empata-com-palmeira-rn-em-ultimo-teste-do-ano-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:17:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "treze"
+   ],
+   "club_labels": {
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "4a91e0ca4d0e5437",
+   "title": "Dourados começa preparação para o Sul-Mato-Grossense 2027",
+   "summary": "Dourados e Naviraiense disputam título da Copa MS, domingo O Dourados iniciou a preparação para o Campeonato Sul-Mato-Grossense 2027. O elenco se apresentou na segunda-feira (28) depois da pausa após o vice-campeonato na Copa MS. O técnico da equipe segue…",
+   "image": "https://s2-ge.glbimg.com/UO5uJzLnUaVfdZE_K4nVbhk_Vxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/D/bxA3j9QL6JiqCKtHJQFw/dourados.jpeg",
+   "link": "https://ge.globo.com/ms/futebol/times/dourados/noticia/2026/12/30/dourados-comeca-preparacao-para-o-sul-mato-grossense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:15:42Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "dourados",
+    "naviraiense"
+   ],
+   "club_labels": {
+    "dourados": "Dourados",
+    "naviraiense": "Naviraiense"
+   }
+  },
   {
    "id": "449e2592abf42e21",
    "title": "Baterista do System of a Down homenageia Diógenes: \"Amigos de todo o mundo compartilham a dor\"",
@@ -195,7 +235,7 @@
   {
    "id": "e16f196964b03e1c",
    "title": "Botafogo anuncia a contratação do meia Mateo Peralta",
-   "summary": "*Em atualização O Botafogo anunciou, na tarde desta quarta-feira, a contratação do meia Mateo Peralta, de 20 anos. O jogador assinou por quatro anos, até o fim de 2030. Mateo Peralta, novo jogador do Botafogo EDILZON GAMEZ / AFP Peralta defendia o Danubio, do…",
+   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo anunciou, na tarde desta quarta-feira, a contratação do meia Mateo Peralta, de 20 anos. O jogador assinou por quatro anos, até o fim de 2030. + Quem deve ser…",
    "image": "https://s2-ge.glbimg.com/na9CKTgO8Yvbspcd3ptHTqm_JUk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/b/IefGmkQ5AO0iLzNxPIdQ/mateo-peralta-danubio-scaled-e1792155961600.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-contratacao-de-peralta.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1250,7 +1290,7 @@
   },
   {
    "id": "2284cc8352966b0b",
-   "title": "Depoimentos à polícia contam detalhes de acidente que matou Diógenes e mais três; veja relatos",
+   "title": "Depoimentos à polícia contam novos detalhes de acidente que matou Diógenes e mais três; veja relatos",
    "summary": "Alexandre Martins, prefeito de Búzios: \"As pessoas estavam na proa\" Antes do acidente envolvendo a família de Diógenes, goleiro do Santos, em Búzios, as condições do mar na cidade preocupavam um dos responsáveis pelo passeio realizado na terça-feira. A ponto…",
    "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
    "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/depoimentos-a-policia-contam-detalhes-de-acidente-que-matou-diogenes-e-mais-tres-veja-relatos.ghtml",
@@ -2603,48 +2643,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "883e8a3290eac45f",
-   "title": "River Plate aposta em desejo de Montoro em retornar à Argentina por acerto com Botafogo",
-   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão Interessado na contratação de Montoro, o River Plate aposta em um desejo pessoal do meia para tentar chegar a um acerto com o Botafogo: a vontade de Montoro em retornar…",
-   "image": "https://s2-ge.glbimg.com/ri8LJG39rbcm2q3LpUiO9uUwg_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/8/G6p8a3Sxq0cvKpciBk5w/55609699751-ceeb0885a0-h.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/river-plate-aposta-em-desejo-de-montoro-em-retornar-a-argentina-por-acerto-com-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T15:11:45Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "19f60528a0829bcf",
-   "title": "CRB contrata quase um time para 2027; confira a lista de reforços",
-   "summary": "CRB anuncia contratação do meia Robert, ex-Chapecoense O CRB precisou reformular o elenco depois da saída de vários jogadores que defenderam o time em 2026. Contratações do CRB para 2027: veja quem chega, quem fica e quem vai embora Em reformulação, CRB perde…",
-   "image": "https://s2-ge.glbimg.com/jABargh8w4d7gbK2iiYTMdBgjBw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/7/8BKZQ6TtWAsDdQvssBOg/55727822152-31c2b6b246-k.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/crb-contrata-quase-um-time-para-2027-confira-a-lista-de-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T15:06:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "crb"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "crb": "CRB"
    }
   },
   {
