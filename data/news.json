@@ -1,9 +1,156 @@
 {
- "generated_at": "2026-12-30T21:52:15.452627Z",
+ "generated_at": "2026-12-30T21:57:26.699997Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5dd199a1c24124dc",
+   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.896468Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "d5f4b6c9731512c5",
+   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.896033Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.891933Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "7bd03d954d55b947",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.891454Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "10bc1f52c0ebd34d",
+   "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765571_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.890945Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "143917be08f59c38",
+   "title": "Esposa de Diógenes descreve acidente, afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:57:26.889152Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "a02c0e8a43b54d5f",
+   "title": "Breno diz estar bem fisicamente e avisa que coletivo no CRB é mais importante do que o lado individual",
+   "summary": "Apresentado oficialmente pelo CRB nesta quarta-feira, o volante Breno, de 26 anos, destacou a importância de colocar os objetivos do clube acima das metas individuais e afirmou que chega a Alagoas em um dos melhores momentos de sua condição física e mental. -…",
+   "image": "https://s2-ge.glbimg.com/OUrI3CQNnavgCQnHW-vqg10j4Bo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/B/YtQD6ARBSgjLxGScSvMg/55735434694-3da6632194-c.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/breno-diz-estar-bem-fisicamente-e-avisa-que-coletivo-no-crb-e-mais-importante-do-que-o-lado-individual.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T21:49:48Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "crb"
+   ],
+   "club_labels": {
+    "crb": "CRB"
+   }
+  },
   {
    "id": "94fbb9434504adaa",
    "title": "Em negócio por Júnior Santos, Atlético-MG acerta permanência de zagueiro na base",
@@ -106,24 +253,6 @@
    "club_labels": {
     "vitoria": "Vitória",
     "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:37:24.299720Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
@@ -473,60 +602,6 @@
    }
   },
   {
-   "id": "10bc1f52c0ebd34d",
-   "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765571_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:07:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:07:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "7bd03d954d55b947",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:07:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "2bbe03798301ec39",
    "title": "Flamengo-PI vence Teresina por 1 a 0 com gol de Pedro Paulo em amistoso antes do Piauiense",
    "summary": "Flamengo-PI 1 x 0 Teresina | Gol | Amistoso | Pré-temporada para 2027 O Flamengo-PI venceu o Teresina por 1 a 0 em amistoso realizado nesta quarta-feira, no setor de esportes da Universidade Federal do Piauí (UFPI), na zona Leste de Teresina. O gol da vitória…",
@@ -790,44 +865,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "5dd199a1c24124dc",
-   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:22:17Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "d5f4b6c9731512c5",
-   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:22:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2313,54 +2350,6 @@
    }
   },
   {
-   "id": "e8d009f310f646ba",
-   "title": "Retrospectiva 2026: Atlético-PI, Piauí, River-PI e Flamengo-PI fazem campanhas históricas no ano",
-   "summary": "Papo de elite! Atlético-PI fatura acesso inédito na A2 do Brasileirão O futebol piauiense encerrou 2026 com conquistas estaduais, acessos e campanhas inéditas em competições nacionais. O Atlético-PI alcançou as oitavas de final da Copa São Paulo de Futebol…",
-   "image": "https://s2-ge.glbimg.com/4p9lSqko9Vq5tLXN0n57-ng4Tps=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/R/jz04zASOe4N0TfufFlsA/colagem-1798649978625.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/retrospectiva-2026-atletico-pi-piaui-river-pi-e-flamengo-pi-fazem-campanhas-historicas-no-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T17:11:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "atletico-pi",
-    "flamengo-pi",
-    "river-pi"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "atletico-pi": "Atlético-PI",
-    "flamengo-pi": "Flamengo-PI",
-    "river-pi": "River-PI"
-   }
-  },
-  {
-   "id": "37753684240c8afb",
-   "title": "Santa Cruz oficializa contratação do volante João Vitor, ex-Londrina",
-   "summary": "Reformado, estádio Paulo Coelho receberá Petrolina x Santa Cruz O Santa Cruz oficializou a contratação do volante João Vitor, ex-Londrina, como mais um reforço para a temporada 2027. O jogador de 28 anos já estava no Recife e tinha um acerto encaminhado com o…",
-   "image": "https://s2-ge.glbimg.com/EmIF9IAG-C4--24W-A5Y-T2w20U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/R/jk54CUTJOU1oxuZLMAlg/55540623503-3bd2ed13cf-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/30/santa-cruz-oficializa-contratacao-do-volante-joao-vitor-ex-londrina.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T17:07:07Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "londrina",
-    "santa-cruz",
-    "petrolina"
-   ],
-   "club_labels": {
-    "londrina": "Londrina",
-    "santa-cruz": "Santa Cruz",
-    "petrolina": "Petrolina"
-   }
-  },
-  {
    "id": "640a80bff99d11cf",
    "title": "Irmã de Neymar se solidariza com esposa do goleiro Diógenes: “Você não está sozinha”",
    "summary": "Mensagem de Rafaella Santos nos stories reflete sobre a dor da perda e a apoia após Maria Clara Coutinho perder marido e filho em tragédia",
@@ -2394,142 +2383,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "28e48d94d4262ac6",
-   "title": "Clubes baianos lamentam morte de Diógenes, goleiro do Santos, e de seus familiares",
-   "summary": "Diógenes virou titular e teve melhor momento da carreira em 2026 Bahia e Vitória lamentaram a morte do goleiro Diógenes, do Santos, e de seus familiares, em acidente de lancha em Búzios, no Rio de Janeiro, na última terça-feira. Siga o ge Vitória nos Canais…",
-   "image": "https://s2-ge.glbimg.com/ugo-33ShMpvE-tUfZiG0i9vB57c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/Z/TMp3RPRneJliky5g1KBg/whatsapp-image-2026-12-30-at-13.46.23.jpeg",
-   "link": "https://ge.globo.com/ba/noticia/2026/12/30/clubes-baianos-lamentam-morte-de-diogenes-goleiro-do-santos-e-de-seus-familiares.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T16:57:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "bahia",
-    "vitoria"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "bahia": "Bahia",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "e0c838e8b6c4f7be",
-   "title": "Tombense solicita que jogo contra Cruzeiro pelo Mineiro passe do Almeidão para o Ipatingão",
-   "summary": "Esporte: veja os gols de Tombense 1 x 2 Cruzeiro pelo Campeonato Mineiro Não será desta vez que o torcedor do Tombense vai poder assistir a um grande atuar em Tombos pelo Campeonato Mineiro. O clube decidiu solicitar a mudança da partida contra o Cruzeiro…",
-   "image": "https://s2-ge.glbimg.com/d21qYvx_Q2Loi9I_xDGsmUnQWBI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/x/D/r0VShRRLWBG84Ad27yWA/whatsapp-image-2025-05-10-at-18.33.31.jpeg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/campeonato-mineiro/noticia/2026/12/30/tombense-solicita-que-jogo-contra-cruzeiro-pelo-mineiro-passe-do-almeidao-para-o-ipatingao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T16:54:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "tombense"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "tombense": "Tombense"
-   }
-  },
-  {
-   "id": "4e913bfa142da3d6",
-   "title": "Rival do Santos na Libertadores presta solidariedade após morte de Diógenes",
-   "summary": "O Everton de Viña del Mar será o rival do Santos na Pré-Libertadores. O clube chileno se pronunciou nas redes sociais",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-2298648090.jpg",
-   "link": "https://www.metropoles.com/esportes/rival-do-santos-na-libertadores-presta-solidariedade-apos-morte-de-diogenes",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T16:46:50Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "7b44a5ea98aaf4dc",
-   "title": "Velório de Diógenes será na Vila Belmiro, casa do Santos, nesta quinta-feira",
-   "summary": "O velório do goleiro Diógenes e da família será na Vila Belmiro O corpo do goleiro Diógenes será velado nesta quinta-feira, dia 31, na Vila Belmiro, casa do Santos. A cerimônia será realizada no Salão de Mármore do clube, restrita apenas a familiares e…",
-   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-sera-na-vila-belmiro-casa-do-santos-nesta-quinta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T16:44:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "ad8c30c2ba4cb228",
-   "title": "Empresário diz que Diógenes não sabia nadar e se jogou para salvar bebê: \"Ato de desespero e amor\"",
-   "summary": "Empresário de Diógenes fala sobre tragédia envolvendo o goleiro do Santos O empresário do goleiro Diógenes, do Santos, que faleceu na última terça-feira em acidente em Búzios, afirmou que o jogador não sabia nadar. Diego Taveira deu detalhes de como tudo…",
-   "image": "https://s2-ge.glbimg.com/u9VRjVvMACnK9SUNXudeqW8dQz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/K/6SV3zJQfAvnUUbz2sjeA/diogenes-lancha.avif",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/empresario-diz-que-diogenes-nao-sabia-nadar-e-se-jogou-para-salvar-bebe-ato-de-desespero-e-amor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T16:42:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "aa75e8e6ada77cc4",
-   "title": "Paredão da Vila: em última partida pelo Santos, Diógenes não tomou gol e foi destaque",
-   "summary": "Jogador de 25 anos morreu após acidente com lancha em Búzios, no Rio de Janeiro",
-   "image": "https://img.youtube.com/vi/j6uYo-6rJ5c/sddefault.jpg",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/paredao-da-vila-em-ultima-partida-pelo-santos-diogenes-nao-tomou-gols-e-foi-destaque/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T16:34:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "15ea5d7ef6349280",
-   "title": "'É isso que você quer pra sua vida?': Muniz lembra conselho de Filipe Luís que o fez repensar carreira no Flamengo",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764549_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17679846/muniz-lembra-conselho-filipe-luis-fez-repensar-carreira-flamengo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:17:04Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
@@ -2771,6 +2624,140 @@
    }
   },
   {
+   "id": "3ff51dd46d29d312",
+   "title": "São Paulo? Barletta tem acordo com outro clube",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
+  },
+  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2785,6 +2772,23 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "2eb7293761734af1",
+   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T17:27:46Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T21:57:26.699997Z"
   },
   {
    "id": "d445ca48cd64218d",
