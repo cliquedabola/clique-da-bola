@@ -1,9 +1,32 @@
 {
- "generated_at": "2026-12-30T17:22:18.762098Z",
+ "generated_at": "2026-12-30T17:27:14.348765Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fa5d0c4e9688052e",
+   "title": "Cruzeiro renova com goleira Camila, decisiva no título da Libertadores sobre o Corinthians",
+   "summary": "Cruzeiro conquistou a Libertadores com Camila decisiva na final O Cruzeiro acertou a renovação do contrato por um ano com a goleira Camila, que tinha vínculo apenas até 31 de dezembro. A jogadora tem 25 anos e defende as cores do clube desde 2024, com quatro…",
+   "image": "https://s2-ge.glbimg.com/4NvJ2S-k0OKcCmlDPc2aSuRP2Sw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/O/TTDBBIRKaYtZgEK5xZmw/55624439572-04eaf7d256-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/30/cruzeiro-renova-com-goleira-camila-decisiva-no-titulo-da-libertadores-sobre-o-corinthians.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:23:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "corinthians",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
   {
    "id": "2298e687c9a365dd",
    "title": "Delegado aponta negligência em morte de Diógenes e familiares: \"Não havia coletes suficientes\"",
@@ -20,8 +43,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T17:22:18.762098Z"
+   }
   },
   {
    "id": "b0eed411f7ff0046",
@@ -89,6 +111,42 @@
     "londrina": "Londrina",
     "santa-cruz": "Santa Cruz",
     "petrolina": "Petrolina"
+   }
+  },
+  {
+   "id": "640a80bff99d11cf",
+   "title": "Irmã de Neymar se solidariza com esposa do goleiro Diógenes: “Você não está sozinha”",
+   "summary": "Mensagem de Rafaella Santos nos stories reflete sobre a dor da perda e a apoia após Maria Clara Coutinho perder marido e filho em tragédia",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/irma-de-neymar-se-solidariza-com-esposa-do-goleiro-diogenes-voce-nao-esta-sozinha/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T16:59:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "35376e4bce6fadad",
+   "title": "Veja as últimas defesas do goleiro Diógenes com a camisa do Santos",
+   "summary": "Jogador morreu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Brazao-e1798644854660.jpeg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/veja-as-ultimas-defesas-do-goleiro-diogenes-com-a-camisa-do-santos/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-30T16:59:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -2717,66 +2775,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
    }
   },
   {
