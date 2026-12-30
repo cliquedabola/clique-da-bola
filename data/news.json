@@ -1,9 +1,75 @@
 {
- "generated_at": "2026-12-30T08:57:14.561677Z",
+ "generated_at": "2026-12-30T09:02:30.313734Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3a3e675123663f9f",
+   "title": "Retrospectiva 2026: Bragantino vive ano sem sufoco e mantém vaga em competição internacional",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Depois de viver momentos de aflição no fim das temporadas de 2024 e 2025, com risco de rebaixamento no Brasileirão, o Red Bull Bragantino teve um ano mais tranquilo em…",
+   "image": "https://s2-ge.glbimg.com/or3Im1UaFjldfaT9DjvfWYnMBYU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/O/YNhA6lQliPWPYH9FZT6w/55687126479-22211fb1f9-o.jpg",
+   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2026/12/30/retrospectiva-2026-bragantino-vive-ano-sem-sufoco-e-mantem-vaga-em-competicao-internacional.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T09:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "bd287c65c2f18571",
+   "title": "De sensação na 1ª fase à queda nos pênaltis: relembre a campanha do Athletic na Copinha 2026",
+   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O Athletic conta os dias para a estreia na Copa São Paulo de Futebol Júnior 2027. A equipe pega o anfitrião América-SP neste sábado, 2 de janeiro, a partir das 12h45 no Estádio Benedito…",
+   "image": "https://s2-ge.glbimg.com/pDOJBPsocok83N6sGNT_QQNCAO0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/I/O31eMjS1qvJTvyyjLqZw/whatsapp-image-2026-01-03-at-23.23.38.jpeg",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/30/de-sensacao-na-1a-fase-a-queda-nos-penaltis-relembre-a-campanha-do-athletic-na-copinha-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T09:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "athletic-club",
+    "america-sp"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "athletic-club": "Athletic Club",
+    "america-sp": "America-SP"
+   }
+  },
+  {
+   "id": "13c490f861bc7047",
+   "title": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
+   "summary": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios A mãe do goleiro do Santos Diógenes Vinicius da Silva, o filho de 11 meses do jogador e a babá da família morreram em um acidente envolvendo lanchas nesta…",
+   "image": "https://s2-ge.glbimg.com/Q-5ghKpyQDdsD7WtOCfZ-x178A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/D/Yx3GCxSaWVPvSqPzEONA/diogenes-lancha-2.avif",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/mae-do-goleiro-diogenes-filho-de-11-meses-do-jogador-e-baba-morrem-em-acidente-com-lancha-em-buzios.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T08:54:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "6cc195f199383358",
    "title": "Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana",
@@ -2482,68 +2548,6 @@
    }
   },
   {
-   "id": "c39f3b27294de1ca",
-   "title": "Supercopa: 43.538 ingressos já foram vendidos para Flamengo x Palmeiras",
-   "summary": "Flamengo e Palmieras se enfrentam no dia 24 de janeiro, pela Supercopa Rei, na Arena Mané Garrincha, em Brasília",
-   "image": "https://images.metroimg.com/2025/11/03212613/Palmeiras-x-Flamengo-2.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-43-538-ingressos-ja-foram-vendidos-para-flamengo-x-palmeiras",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T19:10:35Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "3ff4302733a6fa64",
-   "title": "Destaque do ASA na pré-temporada, colombiano renova contrato até o fim de 2028",
-   "summary": "Técnico Itamar Schülle analisa primeiro teste do ASA na pré-temporada para 2027 O colombiano Garcia Valência é um destaque do ASA na pré-temporada 2027. Promovido das categorias de base, o atleta, de 20 anos, mostrou personalidade no amistoso contra o Falcon…",
-   "image": "https://s2-ge.glbimg.com/w9supsfhKhh8d1OqgeVuF9OQRUg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/U/IIk8oQSCajcjtBdJuoRA/whatsapp-image-2026-12-28-at-16.20.54.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/29/destaque-do-asa-na-pre-temporada-colombiano-renova-contrato-ate-o-fim-de-2028.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:59:12Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "asa"
-   ],
-   "club_labels": {
-    "asa": "ASA"
-   }
-  },
-  {
-   "id": "14d9d08c3effdbd2",
-   "title": "Grêmio, prefeitura e empresas assinam acordo para demolição do estádio Olímpico",
-   "summary": "Acordo para demolição do Olímpico será assinado hoje pela prefeitura Depois de 13 anos abandonado, o estádio Olímpico ganhou um prazo oficial para ser demolido. O que sobrou da antiga casa do Grêmio na região central de Porto Alegre será colocado abaixo até…",
-   "image": "https://s2-ge.glbimg.com/fIAtw4tO0XRTNMI74P8h09nadr8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/1/dXgr2fToyeSw4hXasOuQ/whatsapp-image-2026-12-29-at-15.22.47.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/29/gremio-prefeitura-e-empresas-assinam-acordo-para-demolicao-do-estadio-olimpico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:48:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
    "id": "535ee77611eeaec6",
    "title": "Artur Victor se despede do São Paulo nas redes",
    "summary": "",
@@ -2710,80 +2714,6 @@
    }
   },
   {
-   "id": "963e3e3299378c96",
-   "title": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro",
-   "summary": "Ceará se despede de Luiz Otávio e encerra era de ídolos no elenco alvinegro Depois do Richard, o Ceará também se despediu do zagueiro e ídolo Luiz Otávio, na tarde desta terça-feira (29), após 10 temporadas vestindo a camisa do clube alvinegro. O Vovô não…",
-   "image": "https://s2-ge.glbimg.com/zTQJ8dnnvtwg2n_5xwP13-pLq_A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/0/VlzsBuTxaJHH7Dq2kghg/img-1224.jpg.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ceara/noticia/2026/12/29/ceara-se-despede-de-luiz-otavio-e-encerra-era-de-idolos-no-elenco-alvinegro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:42:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara"
-   ],
-   "club_labels": {
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "7f556b50bd268b26",
-   "title": "Napoli acerta a contratação de André do Corinthians, diz jornalista",
-   "summary": "O jovem de 20 anos deixa o clube em uma transferência de 13 milhões de euros (cerca de R$ 78,5 milhões)",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-2298498705.jpg",
-   "link": "https://www.metropoles.com/esportes/napoli-acerta-a-contratacao-de-andre-do-corinthians-diz-jornalista",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-29T18:35:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "c35d1559694a4bc0",
-   "title": "Sul-Mato-Grossense 2027: Federação altera datas de jogos da primeira fase; confira",
-   "summary": "Comercial herda vaga na Série A do Aquidauana e deve disputar primeira divisão em MS A Federação de Futebol de Mato Grosso do Sul (FFMS) publicou nesta terça-feira (29) a tabela atualizada da primeira fase do Campeonato Sul-Mato-Grossense 2027. Quatro…",
-   "image": "https://s2-ge.glbimg.com/1kWoMy0ZfxLIz_eHFaqiRL_elJo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/l/RR3WiWTmSBAwC3CMpgHw/trofeu.jpg",
-   "link": "https://ge.globo.com/ms/futebol/campeonato-sul-mato-grossense/noticia/2026/12/29/sul-mato-grossense-2027-federacao-altera-datas-de-jogos-da-primeira-fase-confira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:29:46Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "541584c8b611cc36",
-   "title": "Por reforma na Curuzu, FPF marca jogos do Paysandu na 1ª fase do Parazão no Mangueirão",
-   "summary": "Vice do Paysandu mostra processo de plantação do gramado da Curuzu O Paysandu mandará todos os seus três jogos da primeira fase do Parazão de 2027 no Estádio Olímpico do Pará, o Mangueirão. A decisão foi confirmada nesta terça-feira, dia 29, pela Federação…",
-   "image": "https://s2-ge.glbimg.com/h0MJ1VvTlYYp_Tf7t47ryhnyUoY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/w/TfXQP2RQCNkw4Z7uh5eA/384217035.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/29/por-reforma-na-curuzu-fpf-marca-jogos-do-paysandu-na-1a-fase-do-paraazao-no-mangueirao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-29T18:22:20Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "paysandu"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu"
-   }
-  },
-  {
    "id": "f1672725e0b46c53",
    "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
    "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
@@ -2859,6 +2789,82 @@
     "santos": "Santos",
     "botafogo": "Botafogo"
    }
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T16:38:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+  },
+  {
+   "id": "209224e66f8a7e17",
+   "title": "Paulo Cobos | Se 2027 for a sua 'Last Dance', Neymar terá algo em comum com a de Michael Jordan: a gastança irresponsável de seus times",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765219_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684522/opiniao-se-2027-for-sua-last-dance-neymar-tera-algo-comum-com-michael-jordan-gastanca-irresponsavel-seus-times",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T15:02:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+  },
+  {
+   "id": "171e48bda230eae6",
+   "title": "Zinho critica Corinthians por saída de André: 'Se fosse do Palmeiras seria vendido por 30 milhões de euros'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757681_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17684646/corinthians-zinho-critica-por-saida-andre-se-fosse-do-palmeiras-seria-vendido-por-30-milhoes-de-euros",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:59:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "corinthians"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-30T09:02:30.313734Z"
+  },
+  {
+   "id": "fb0b99d7edb4d337",
+   "title": "Dos salgados ao futebol, Deyverson se emociona ao relembrar volta por cima",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F1127%2Fr943279_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678131/deyverson-volta-por-cima-conversa-andreas-libertadores-2021",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T14:54:36Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-30T09:02:30.313734Z"
   },
   {
    "id": "d445ca48cd64218d",
