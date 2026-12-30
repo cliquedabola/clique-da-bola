@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-30T17:12:16.630078Z",
+ "generated_at": "2026-12-30T17:17:17.033545Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "37753684240c8afb",
+   "title": "Santa Cruz oficializa contratação do volante João Vitor, ex-Londrina",
+   "summary": "Reformado, estádio Paulo Coelho receberá Petrolina x Santa Cruz O Santa Cruz oficializou a contratação do volante João Vitor, ex-Londrina, como mais um reforço para a temporada 2027. O jogador de 28 anos já estava no Recife e tinha um acerto encaminhado com o…",
+   "image": "https://s2-ge.glbimg.com/EmIF9IAG-C4--24W-A5Y-T2w20U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/R/jk54CUTJOU1oxuZLMAlg/55540623503-3bd2ed13cf-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/30/santa-cruz-oficializa-contratacao-do-volante-joao-vitor-ex-londrina.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T17:07:07Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "londrina",
+    "santa-cruz",
+    "petrolina"
+   ],
+   "club_labels": {
+    "londrina": "Londrina",
+    "santa-cruz": "Santa Cruz",
+    "petrolina": "Petrolina"
+   }
+  },
   {
    "id": "28e48d94d4262ac6",
    "title": "Clubes baianos lamentam morte de Diógenes, goleiro do Santos, e de seus familiares",
@@ -2752,28 +2776,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
    }
   },
   {
