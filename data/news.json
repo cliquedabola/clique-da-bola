@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:27:29.511154Z",
+ "generated_at": "2026-12-30T19:32:15.025754Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -168,6 +168,24 @@
     "santos": "Santos"
    },
    "og_tried_at": "2026-12-30T19:27:29.511154Z"
+  },
+  {
+   "id": "8b0babaf6bb0c31d",
+   "title": "Santos posta vídeo com homenagem emocionante ao goleiro Diógenes: \"Dor\"",
+   "summary": "Diógenes morreu após um acidente de lancha em Búzios (RJ), local em que passava férias com a família",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
+   "link": "https://www.metropoles.com/esportes/santos-posta-video-com-homenagem-emocionante-ao-goleiro-diogenes-dor",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-30T19:24:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "b6fb0fe579fdb692",
@@ -2774,23 +2792,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2eb7293761734af1",
-   "title": "CBF anuncia amistosos contra Polônia e Suécia na 1ª Data Fifa de 2027; veja detalhes",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0712%2Fr1688365_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/selecao-brasileira/artigo/_/id/17684996/cbf-anuncia-amistosos-contra-polonia-e-suecia-na-1-data-fifa-de-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T17:27:46Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T19:27:29.511154Z"
   },
   {
    "id": "d445ca48cd64218d",
