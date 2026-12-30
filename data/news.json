@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:52:16.653274Z",
+ "generated_at": "2026-12-30T18:57:13.533531Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,14 +12,13 @@
    "link": "https://ge.globo.com/pr/futebol/copa-do-brasil/jogo/06-01-2027/parana-novo-hamburgo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-30T18:50:26Z",
+   "published_at": "2026-12-30T18:51:36Z",
    "module": "copa-do-brasil",
    "categories": [
     "copa-do-brasil"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+   "club_labels": {}
   },
   {
    "id": "f3d22d07338e96de",
@@ -41,20 +40,21 @@
    "club_labels": {
     "operario-pr": "Operário-PR",
     "maringa": "Maringá"
-   },
-   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+   }
   },
   {
    "id": "69e89f828616e8b3",
-   "title": "Rafael Lacerda faz escadinha até a Série A e não esquece Amazonas: \"Mudou minha vida\"",
+   "title": "Em ascensão, técnico sai da Série D para Série A em cinco anos e busca se firmar na elite",
    "summary": "Amazonas anuncia a volta do técnico Rafael Lacerda A elite do futebol brasileiro conheceu, nesta temporada, um dos treinadores mais jovens da Série A. Aos 42 anos, Rafael Lacerda alcançou um dos principais objetivos da carreira e chegou à Primeira Divisão…",
    "image": "https://s2-ge.glbimg.com/SjofsX5SfPA41nUcBC7g9pe-Xx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/6/H9H8jVTZayi7BASgSaSQ/55648582057-49f453fda7-k.jpg",
    "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/rafael-lacerda-faz-escadinha-ate-a-serie-a-e-nao-esquece-amazonas-mudou-minha-vida.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-30T18:45:19Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "brasileirao-d",
+   "categories": [
+    "brasileirao-d"
+   ],
    "clubs": [],
    "club_labels": {}
   },
@@ -76,8 +76,7 @@
    ],
    "club_labels": {
     "londrina": "Londrina"
-   },
-   "og_tried_at": "2026-12-30T18:52:16.653274Z"
+   }
   },
   {
    "id": "53acc1f13fbd2f51",
