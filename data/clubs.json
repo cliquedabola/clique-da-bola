@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 157,
+ "count": 158,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -1192,6 +1192,14 @@
    ],
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-25"
+  },
+  "uniao-rondonopolis": {
+   "name": "Uniao Rondonopolis",
+   "aliases": [
+    "uniao rondonopolis"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-30"
   },
   "urumajo": {
    "name": "Urumajo",

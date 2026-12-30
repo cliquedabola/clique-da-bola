@@ -1,9 +1,76 @@
 {
- "generated_at": "2026-12-30T19:12:18.054441Z",
+ "generated_at": "2026-12-30T19:17:16.338959Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "752b70f6bf2734a0",
+   "title": "QFC divulga convocados para a disputa da Copa São Paulo 2027",
+   "summary": "QFC define grupo de jogadores para a Copinha 2027 Raphael Oliveira O QFC anunciou nesta quarta-feira os 21 atletas convocados para a disputa da Copa São Paulo de Futebol Júnior de 2027. Esta será a segunda participação do clube de Parnamirim na maior…",
+   "image": "https://s2-ge.glbimg.com/bqjwiFaArDASZUE1F_fj-cNKtz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/crb9YBQnWW6wm82hgFCQ/qfc-1.jpeg",
+   "link": "https://ge.globo.com/rn/futebol/times/qfc/noticia/2026/12/30/qfc-divulga-convocados-para-a-disputa-da-copa-sao-paulo-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:13:20Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "selecao"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "qfc"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "qfc": "Qfc"
+   }
+  },
+  {
+   "id": "a1817cfe6ade012e",
+   "title": "União contrata atacante ex-Chapecoense com passagem pelo futebol português",
+   "summary": "União se prepara para o Campeonato Mato-grossense 2027 O União acertou a contratação do atacante Vinicius para a disputa do Campeonato Mato-grossense de 2027. O jogador tem passagem pelas categorias de base da Chapecoense e pelo futebol português. A chegada…",
+   "image": "https://s2-ge.glbimg.com/XAg0HQenWAThXOun6BuLBlM4iAM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/a/q/uk8DUEToGITg0byyYgdQ/whatsapp-image-2023-08-29-at-16.28.55.jpeg",
+   "link": "https://ge.globo.com/mt/futebol/times/uniao-rondonopolis/noticia/2026/12/30/uniao-contrata-atacante-ex-chapecoense-com-passagem-pelo-futebol-portugues.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:12:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "uniao-rondonopolis"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "uniao-rondonopolis": "Uniao Rondonopolis"
+   }
+  },
+  {
+   "id": "f04c436892d19ac7",
+   "title": "Botafogo anuncia a contratação do volante Jair, ex-Vasco",
+   "summary": "Matéria em atualização O Botafogo anunciou, nesta quarta-feira, a contratação do volante Jair. O jogador, vindo do rival Vasco, chega ao clube sem custos por estar livre no mercado. O contrato firmado com o Botafogo se estende por duas temporadas, até o fim…",
+   "image": "https://s2-ge.glbimg.com/WGlnXxW9cWNRjIqHCuLB8jmtXaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/N/6xAzlWTBSf6gexYOsKTw/35cc7afaff5e4661a724c170a293dcb3.png",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-30T19:10:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "265079b3424bdec3",
    "title": "Artilheiro do sub-20 da Tuna, Gilvan decide amistoso do profissional e vibra com oportunidade",
@@ -2584,64 +2651,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "e7ccd67a72b6a0d5",
-   "title": "Serra Branca reforça elenco com dupla formada no Grêmio e Rafael Jansen, ex-Treze e Campinense",
-   "summary": "Seis estádios devem receber os jogos do Campeonato Paraibano 2027 O Serra Branca anunciou mais três reforços para o elenco que defenderá suas cores em 2027. O volante Pedro Manoel e o zagueiro Tiago Marques, que acumulam passagens pelas categorias de base do…",
-   "image": "https://s2-ge.glbimg.com/LMM95SSkDKJJr0zeazIfLeWDFQU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/e/lJmnXATAqCTflJbQc9KQ/serra-branca-pedro-tiago-juntos.png",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/30/serra-branca-reforca-elenco-com-dupla-formada-no-gremio-e-rafael-jansen-ex-treze-e-campinense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T12:20:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "treze",
-    "serra-branca",
-    "campinense"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "treze": "Treze",
-    "serra-branca": "Serra Branca",
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "d29a22667d0a0606",
-   "title": "À CNN, empresário de Diógenes revela apoio de Neymar nas buscas ao goleiro do Santos",
-   "summary": "Jogador do Peixe faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/neymar_diogenes_santos-e1798595751771.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/a-cnn-empresario-de-diogenes-revela-apoio-de-neymar-nas-buscas-do-goleiro-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T12:01:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "aa03fcfa3881294f",
-   "title": "Gurupi tem maior jejum do Campeonato Tocantinense entre campeões; veja lista",
-   "summary": "Taça do Campeonato Tocantinense Édson Reis/ge O Campeonato Tocantinense de 2027 aproxima-se de seu início, previsto para o dia 16 de janeiro, apresentando um cenário de forte contraste histórico. Das oito equipes que disputarão a elite estadual, apenas quatro…",
-   "image": "https://s2-ge.glbimg.com/2tfqLYWW6z30SGiJps4KcHg1Q7U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/B/q/8pR6PZRKePPa78lrixLg/whatsapp-image-2023-04-09-at-15.00.51.jpeg",
-   "link": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/12/30/gurupi-tem-maior-jejum-do-campeonato-tocantinense-entre-campeoes-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T12:00:01Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "e57db307c2b6c14a",
