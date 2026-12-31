@@ -1,9 +1,71 @@
 {
- "generated_at": "2026-12-31T00:32:26.214256Z",
+ "generated_at": "2026-12-31T00:37:13.281007Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9b62b59810e49fe9",
+   "title": "Com ex-Vasco, Botafogo anuncia pacote de reforços para a temporada",
+   "summary": "O clube oficializou a chegada de três jogadores para a disputa do Campeonato Carioca, Copa do Brasil e Série B do Brasileirão",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-38-1.jpg",
+   "link": "https://www.metropoles.com/esportes/com-ex-vasco-botafogo-anuncia-pacote-de-reforcos-para-a-temporada",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T00:33:33Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "d3d32e477fc70339",
+   "title": "Eduardo Vassoura, ex-dirigente icônico do Flamengo, morre aos 68 anos",
+   "summary": "O profissional será velado na sede do Clube de Regatas do Flamengo, na Gávea-RJ, nesta quinta-feira (31/12)",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-37-1.jpg",
+   "link": "https://www.metropoles.com/esportes/eduardo-vassoura-ex-dirigente-iconico-do-flamengo-morre-aos-68-anos",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T00:32:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "2abc4b768a0f309a",
+   "title": "Botafogo anuncia saídas de cinco atletas em fim de contrato",
+   "summary": "O Botafogo anunciou na noite desta quarta-feira as saídas de cinco jogadores do elenco de 2026. Allan, Edenilson, Júnior Santos, Marçal e Tiquinho Soares não terão os vínculos renovados para a disputa da Série B em 2027. Todos tinham contratos apenas até o…",
+   "image": "https://s2-ge.glbimg.com/JrSIsu06N5uGAGZQpSUzqiGuaWQ=/4481x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/y/CKKZF0RDGM6070UDIm0g/60.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T00:32:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "botafogo"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-31T00:37:13.281007Z"
+  },
   {
    "id": "3c0ac662df9c2b91",
    "title": "ABC vence o Campinense em reencontro com a torcida no Frasqueirão",
@@ -2761,69 +2823,6 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T23:57:31.356710Z"
   },
   {
    "id": "f1672725e0b46c53",
