@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T21:57:11.233080Z",
+ "generated_at": "2026-12-31T22:02:11.706544Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5d57ae6581f8cceb",
+   "title": "Chegou, treinou e foi embora: meia peruano Luis Navea deixa o Nacional-AM antes de estreia",
+   "summary": "Nacional busca receita local para 2027 O Nacional-AM perdeu um dos últimos reforços antes mesmo de vê-lo estrear em campo. Anunciado no dia 19 de dezembro para a temporada 2027, o meia peruano Luis Navea não defenderá mais o Leão da Vila Municipal. Nessa…",
+   "image": "https://s2-ge.glbimg.com/q77iU3O_q7QyDvssobYnfA3kO7M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/b/bjVA99SO2uyd9Clc229g/whatsapp-image-2026-12-18-at-10.45.54.jpeg",
+   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/31/chegou-treinou-e-foi-embora-meia-peruano-luis-navea-deixa-o-nacional-am-antes-de-estreia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T21:59:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nacional-am"
+   ],
+   "club_labels": {
+    "nacional-am": "Nacional-AM"
+   }
+  },
   {
    "id": "f2b8d2ac364f5eab",
    "title": "Vasco vê negócio por Kaio César se complicar e aumenta proposta para tirar Amuzu do Grêmio; veja detalhes",
@@ -2665,25 +2683,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T21:47:21.953419Z"
   },
   {
    "id": "631dfb088088da66",
