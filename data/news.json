@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:02:13.000098Z",
+ "generated_at": "2026-12-31T09:07:15.712685Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -44,6 +44,24 @@
    ],
    "club_labels": {
     "ferroviaria": "Ferroviária"
+   }
+  },
+  {
+   "id": "21a4c1987eeb375f",
+   "title": "Morre Vassoura, ex-dirigente do Flamengo que virou meme com anúncio do “Sr. Waldemar”",
+   "summary": "Eduardo Moraes de Carvalho tinha 68 anos, atuou nas gestões de Hélio Ferraz e Patrícia Amorim, além de ter ficou marcado por histórico anúncio de treinador",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/joaquin-papa-tecnico-e1797017580716.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/morre-vassoura-ex-dirigente-do-flamengo-que-virou-meme-com-anuncio-do-sr-waldemar/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-31T08:58:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
    }
   },
   {
@@ -2807,27 +2825,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T08:57:24.504785Z"
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    },
    "og_tried_at": "2026-12-31T08:57:24.504785Z"
   },
