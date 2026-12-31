@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T11:12:13.566296Z",
+ "generated_at": "2026-12-31T11:17:15.711896Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "82748f2c7454acb3",
+   "title": "Paredes supera Messi e dupla do Palmeiras e é coroado Rei da América",
+   "summary": "Dupla do Palmeiras, Gustavo Gómez e Flaco López também concorreram ao prêmio de melhor jogador das Américas, vencido por Paredes, do Boca",
+   "image": "https://images.metroimg.com/2026/11/paredes.jpg",
+   "link": "https://www.metropoles.com/esportes/paredes-supera-messi-e-dupla-do-palmeiras-e-e-coroado-rei-da-america",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T11:12:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "405d3c9690173a45",
    "title": "Jornal inglês indica golaço do Novorizontino entre os mais bonitos de 2026",
@@ -2824,28 +2842,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "sport": "Sport"
-   }
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
    }
   },
   {
