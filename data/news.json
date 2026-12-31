@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:37:13.281007Z",
+ "generated_at": "2026-12-31T00:42:16.327475Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -48,8 +48,8 @@
   {
    "id": "2abc4b768a0f309a",
    "title": "Botafogo anuncia saídas de cinco atletas em fim de contrato",
-   "summary": "O Botafogo anunciou na noite desta quarta-feira as saídas de cinco jogadores do elenco de 2026. Allan, Edenilson, Júnior Santos, Marçal e Tiquinho Soares não terão os vínculos renovados para a disputa da Série B em 2027. Todos tinham contratos apenas até o…",
-   "image": "https://s2-ge.glbimg.com/JrSIsu06N5uGAGZQpSUzqiGuaWQ=/4481x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/y/CKKZF0RDGM6070UDIm0g/60.jpg",
+   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" O Botafogo anunciou na noite desta quarta-feira as saídas de cinco jogadores do elenco de 2026. Allan, Edenilson, Júnior Santos, Marçal e Tiquinho Soares não terão os vínculos renovados para…",
+   "image": "https://s2-ge.glbimg.com/zCU1-IwWSAtvkJfPukbBtgjd5jY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/y/CKKZF0RDGM6070UDIm0g/60.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -63,8 +63,7 @@
    "club_labels": {
     "santos": "Santos",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2026-12-31T00:37:13.281007Z"
+   }
   },
   {
    "id": "3c0ac662df9c2b91",
