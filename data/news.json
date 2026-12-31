@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-31T09:57:13.249261Z",
+ "generated_at": "2026-12-31T10:02:28.774473Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6c84e71f2bf1d14b",
+   "title": "São Silvestre: Chepkirui vence prova feminina; Nubia de Oliveira fica em 3º",
+   "summary": "Sheila Chepkirui, do Quênia, dominou a prova e ficou com o ouro da São Silvestre. Nubia de Oliveira conseguiu o melhor resultado do Brasil",
+   "image": "https://images.metroimg.com/2026/12/largada-feminina-sao-silvestre.jpg",
+   "link": "https://www.metropoles.com/esportes/sao-silvestre-chepkirui-vence-prova-feminina-nubia-de-oliveira-fica-em-3o",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T09:53:58Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "17dccd395e121f06",
    "title": "Imperatriz perde para o Águia de Marabá no último teste antes da estreia no Maranhense",
@@ -2387,109 +2403,6 @@
    }
   },
   {
-   "id": "6eb4ee7ce1d2c8ec",
-   "title": "Com anúncios de Capital e Araguaína, Tocantinense 2027 chega a 85 jogadores confirmados",
-   "summary": "Campeonato Tocantinense Aarte ge A menos de um mês do início do Campeonato Tocantinense de 2027, agendado para o dia 16 de janeiro, Capital FC e Araguaína movimentaram os bastidores do mercado da bola ao oficializarem, de forma conjunta, mais 12 reforços. +…",
-   "image": "https://s2-ge.glbimg.com/hqrUJu-P68gkCgklHf41wuHoghM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/U/owS6tSRK6aPApXWw7ihQ/copia-de-foto-e-montagem-vertical-81-.png",
-   "link": "https://ge.globo.com/to/futebol/campeonato-tocantinense/noticia/2026/12/30/com-anuncios-de-capital-e-araguaina-tocantinense-2027-chega-a-85-jogadores-confirmados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:58:27Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "araguaina"
-   ],
-   "club_labels": {
-    "araguaina": "Araguaina"
-   }
-  },
-  {
-   "id": "ea96139768e900d0",
-   "title": "Bahia decide não renovar contrato do volante argentino Lautaro López",
-   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 O volante Lautaro López não vai continuar no Bahia em 2027. Inicialmente, o clube baiano tinha definido a continuidade do jogador de 21 anos, mas mudou de ideia nas últimas horas. Com…",
-   "image": "https://s2-ge.glbimg.com/qbyPlnoXC9PaiXf7FnMS02BUluM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/k/AMV2CSRMGfawINFYB3gg/55650296307-fab56fcefb-k.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/30/bahia-renova-contrato-do-volante-argentino-lautaro-lopez.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:56:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "112be5bbf4ce61dd",
-   "title": "Íbis x Maguary - Campeonato Pernambucano 2026/2027 - globoesporte.com",
-   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Íbis x Maguary: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/campeonato-pernambucano/jogo/03-01-2027/ibis-maguary.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:54:45Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "maguary"
-   ],
-   "club_labels": {
-    "maguary": "Maguary"
-   }
-  },
-  {
-   "id": "e0afd616e617d9b0",
-   "title": "Hercílio Luz vence Juventude em último jogo-treino do ano",
-   "summary": "Hercílio Luz reforma o estádio para o Catarinense de 2027 O Hercílio Luz encerrou o ano com vitória por 2 a 0 sobre o Juventude, em jogo-treino disputado na manhã desta quarta-feira, em Caxias do Sul, no Rio Grande do Sul. Guilherme Queiroz e Miguel, em…",
-   "image": "https://s2-ge.glbimg.com/pGpmOfmkMAadNhG7T3DGY8Q7hmk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/1/x0dDQ8Rpqtuwr8quQBpg/img-1486.jpg.jpeg",
-   "link": "https://ge.globo.com/sc/futebol/times/hercilio-luz/noticia/2026/12/30/hercilio-luz-vence-juventude-em-ultimo-jogo-treino-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:54:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "juventude",
-    "hercilio-luz",
-    "caxias"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "juventude": "Juventude",
-    "hercilio-luz": "Hercílio Luz",
-    "caxias": "Caxias"
-   }
-  },
-  {
-   "id": "90d65b74b3382683",
-   "title": "Brenner desperta interesse do Cincinnati e de outros clubes da MLS; veja o que o Vasco pensa",
-   "summary": "Vasco promove reformas internas no CT Moacyr Barbosa e faz corredor de ídolos e conquistas Brenner recebeu sondagens do Cincinnati, e outros três clubes da MLS também acompanham a situação do jogador. O Vasco, que já esteve aberto a uma negociação no meio do…",
-   "image": "https://s2-ge.glbimg.com/kV7RoXVveP4C7QY5DNGb7C-ba0Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/Q/zxygZuTTuBymdfvcpKcg/dur-3499.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/brenner-desperta-interesse-do-cincinnati-e-de-outros-clubes-da-mls-veja-o-que-o-vasco-pensa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:53:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "3a30011adf748a23",
    "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
    "summary": "",
@@ -2838,6 +2751,94 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T10:02:28.774473Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T10:02:28.774473Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T10:02:28.774473Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T10:02:28.774473Z"
   },
   {
    "id": "f1672725e0b46c53",
