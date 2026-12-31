@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-12-31T21:42:11.427047Z",
+ "generated_at": "2026-12-31T21:47:21.953419Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f2b8d2ac364f5eab",
+   "title": "Vasco vê negócio por Kaio César se complicar e aumenta proposta para tirar Amuzu do Grêmio; veja detalhes",
+   "summary": "Atacante e Imortal não devem renovar vínculo após dias negociações",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0928%2Fr1552372_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17690828/vasco-negocio-kaio-cesar-complicar-aumenta-proposta-para-tirar-amuzu-gremio-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T21:47:22.113538Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "vasco"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-31T21:47:21.953419Z"
+  },
+  {
+   "id": "96d748dd82e522c3",
+   "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0407%2Fr1639793_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17690751/por-que-arboleda-ainda-nao-assinou-rescisao-sao-paulo-apos-contrato-enviado-para-zagueiro-entenda-imbroglio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T21:47:22.113013Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T21:47:21.953419Z"
+  },
   {
    "id": "196d30de040c1c34",
    "title": "Santos publica mensagem de luto e homenageia santistas que morreram em 2026",
@@ -2477,44 +2521,6 @@
    }
   },
   {
-   "id": "2eeefb217134ef06",
-   "title": "Itabaiana vence seleção local no último amistoso preparatório em 2026",
-   "summary": "Confira as notícias do esporte sergipano O último amistoso preparatório do Itabaiana no ano de 2026 terminou com vitória. Visando a temporada 2027, a equipe bateu a Seleção Municipal de Itabaiana por 4 a 0 no Estádio Francis de Andrade, na última quarta-feira…",
-   "image": "https://s2-ge.glbimg.com/5nDXSiwTMxMir0tSMlUVzaC3IpE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/3/TadZxOTAAx1GCGwSX6OQ/whatsapp-image-2026-12-30-at-20.43.40.jpeg",
-   "link": "https://ge.globo.com/se/futebol/times/itabaiana/noticia/2026/12/31/itabaiana-vence-selecao-local-no-ultimo-amistoso-preparatorio-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T11:54:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "itabaiana"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "itabaiana": "Itabaiana"
-   }
-  },
-  {
-   "id": "29c79057c829b207",
-   "title": "Massaro elogia pré-temporada do Sergipe e defende trabalho: “Sei o que estou fazendo”",
-   "summary": "Confira as notícias do esporte sergipano O Sergipe venceu na última quarta-feira o Falcon por 2 a 0 em seu último amistoso de pré-temporada visando 2027. O triunfo no Estádio João Hora de Oliveira foi motivo de elogios por parte do técnico Paulo Massaro, que…",
-   "image": "https://s2-ge.glbimg.com/CQHeZR0Di10FAlwwCNn4cy1AIYk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/B/szchtPQH20jyYL3jsGAw/massaro.jpg",
-   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/31/massaro-elogia-pre-temporada-do-sergipe-e-defende-trabalho-sei-o-que-estou-fazendo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T11:41:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sergipe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe"
-   }
-  },
-  {
    "id": "ce74282cb5fb0f35",
    "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
    "summary": "",
@@ -2548,30 +2554,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "e73287404953c6ad",
-   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T23:24:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
@@ -2683,6 +2665,25 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T21:47:21.953419Z"
   },
   {
    "id": "631dfb088088da66",
