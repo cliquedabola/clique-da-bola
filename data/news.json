@@ -1,9 +1,96 @@
 {
- "generated_at": "2026-12-31T17:12:15.622151Z",
+ "generated_at": "2026-12-31T17:17:16.879579Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3d6977e74de691f7",
+   "title": "Vila Nova oficializa a contratação de Mailton, do São Paulo",
+   "summary": "Destaque da Série B, Maílton chega ao Vila por empréstimo do São Paulo O Vila Nova oficializou nesta quinta-feira a contratação do lateral-direito Mailton. O jogador de 28 anos chega por empréstimo do São Paulo. Para liberar Mailton, no entanto, o clube…",
+   "image": "https://s2-ge.glbimg.com/GxthlSx7o1Qys6qtUUb_CjWGNkU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/m/6llvh2RFm2YwYSXWmJlA/mailton.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/31/vila-nova-oficializa-a-contratacao-de-mailton-do-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:11:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vila-nova": "Vila Nova"
+   }
+  },
+  {
+   "id": "a55c401f30d12770",
+   "title": "Análise: Thiago Couto ou Brenno? Quem larga na frente pelo gol do Sport em 2027",
+   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O Sport está bem servido de goleiros para a disputa da Série B do Campeonato Brasileiro em 2027. Essa é a avaliação do comentarista da TV Globo Cabral Neto, que considera Thiago Couto e Brenno duas…",
+   "image": "https://s2-ge.glbimg.com/0K0qHGUwcwv3bv-DptqTLlwxpPI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/g/V01i9cS7aEvPlovKCZQA/55721040893-f418f838ff-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/31/analise-thiago-couto-ou-brenno-quem-larga-na-frente-pelo-gol-do-sport-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:10:55Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "84938bf2b200026b",
+   "title": "Partiu, Copinha! Times sergipanos embarcam para disputa do torneio em São Paulo",
+   "summary": "Confira as notícias do esporte sergipano desta quinta-feira (31) Toda virada de ano é assim: enquanto muita gente pensa nas festas de Réveillon, os times que irão disputar a Copa São Paulo de Futebol Júnior viajam para participar da maior competição de base…",
+   "image": "https://s2-ge.glbimg.com/W_8iOqPU-d43ZZM81gBI-tGWphI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/U/6wuqVGQha4bFb4LB7LrA/whatsapp-image-2026-12-31-at-09.16.36.jpeg",
+   "link": "https://ge.globo.com/se/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/partiu-copinha-times-sergipanos-embarcam-para-disputa-do-torneio-em-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:10:20Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "55b782aeed54af04",
+   "title": "Fluminense x Fast - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Fluminense x Fast: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/to/futebol/copa-sp-de-futebol-junior/jogo/04-01-2027/fluminense-junior-fast.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:09:40Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "fast"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "fast": "Fast"
+   },
+   "og_tried_at": "2026-12-31T17:17:16.879579Z"
+  },
   {
    "id": "0e65c1134c7f6ca3",
    "title": "Conheça o barbeiro convocado por Vini Jr. para cuidar do visual nas férias no Brasil",
@@ -2561,84 +2648,6 @@
    "club_labels": {
     "santos": "Santos",
     "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "3c0ac662df9c2b91",
-   "title": "ABC vence o Campinense em reencontro com a torcida no Frasqueirão",
-   "summary": "Os gols de ABC 2 x 0 Campinense, amistoso disputado em Natal O ABC venceu o Campinense por 2 a 0 na noite desta quarta-feira, em amistoso disputado no Estádio Frasqueirão, em Natal. Os dois gols foram marcados por Rodrigo Alves e Igor Bahia ainda no primeiro…",
-   "image": "https://s2-ge.glbimg.com/UUozxOSmMATpAArhGbGzojHmjwY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/i/21elaWQr2rTWH1sFV8iw/rodrigo-3.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/30/abc-vence-o-campinense-em-reencontro-com-a-torcida-no-frasqueirao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T00:10:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia",
-    "abc",
-    "campinense"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "abc": "ABC",
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "3dc58fc319662e1f",
-   "title": "Com gol no 1º tempo, Santa Cruz-AC supera Independência em amistoso de pré-temporada",
-   "summary": "O Santa Cruz-AC bateu o Independência por 1 a 0, nesta quarta-feira (30), no CT do Cupuaçu, em Rio Branco, em amistoso de pré-temporada visando o Campeonato Acreano Série A de 2027. O zagueiro Salvador marcou o único gol da partida. Salvador marcou gol da…",
-   "image": "https://s2-ge.glbimg.com/wuO1A-CGbFhY5Lqup0l41EI4GK8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/y/llqkufRA6C3BPr2yRCpw/whatsapp-image-2026-12-30-at-18.16.46.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/30/com-gol-no-1o-tempo-santa-cruz-ac-supera-independencia-em-amistoso-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T00:00:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "independencia",
-    "santa-cruz-ac"
-   ],
-   "club_labels": {
-    "independencia": "Independencia",
-    "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "96ede083c2bc899b",
-   "title": "Santos vai arcar com salários de Diógenes até o fim do contrato",
-   "summary": "Morto em acidente com lancha em Búzios, goleiro tinha renovado com o Peixe recentemente até dezembro de 2028",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vini_real_madrid_9d04d0-e1798665844829.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-vai-arcar-com-salarios-de-diogenes-ate-o-fim-do-contrato/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T23:40:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "c38ec23f1f8104fd",
-   "title": "Aderbal Lana avalia empate do Amazonas com o Manaus em jogo-treino: \"Fiquei muito satisfeito\"",
-   "summary": "Lana é a solução do Amazonas para o Barezão O técnico Aderbal Lana aprovou o desempenho do Amazonas no primeiro teste da pré-temporada. A Onça-pintada empatou em 3 a 3 com o Manaus, nesta quarta-feira (30), em jogo-treino realizado no CT do Gavião, na capital…",
-   "image": "https://s2-ge.glbimg.com/5Agy1eYNMs7HBWTpWXiEkhgMdhU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/V/Q/wb5eATQSKFRl4t6gEH0w/whatsapp-image-2025-10-29-at-14.07.32.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/amazonas-fc/noticia/2026/12/30/aderbal-lana-avalia-empate-do-amazonas-com-o-manaus-em-jogo-treino-fiquei-muito-satisfeito.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T23:28:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "amazonas"
-   ],
-   "club_labels": {
-    "amazonas": "Amazonas"
    }
   },
   {
