@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-31T15:37:14.026490Z",
+ "generated_at": "2026-12-31T15:42:14.758920Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bb89c95c948d3ad2",
+   "title": "Queda do Remo, altos e baixos do Paysandu e tragédia do Águia: veja a retrospectiva do esporte no Pará em 2026",
+   "summary": "O ano de 2026 teve início com um agora ex-ídolo do Paysandu “atravessando a Almirante” e fechando com o Remo, algo que aconteceu novamente no final do ano. Nesta temporada, a expectativa de ver um time paraense na elite do futebol brasileiro virou, aos…",
+   "image": "https://s2-ge.glbimg.com/wNRyLxDe-2rynceyEqwg1eUt2yU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/G/iXuDw8RzSy9KTs2b9IAw/colagem-1798470858041.jpg",
+   "link": "https://ge.globo.com/pa/noticia/2026/12/31/queda-do-remo-altos-e-baixos-do-paysandu-e-tragedia-do-aguia-veja-a-retrospectiva-do-esporte-no-para-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:31:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "paysandu",
+    "altos"
+   ],
+   "club_labels": {
+    "paysandu": "Paysandu",
+    "altos": "Altos"
+   }
+  },
   {
    "id": "484a34744f143243",
    "title": "Vitinho, que disputou a Série B pelo Fortaleza, é oferecido ao Inter; saiba detalhes",
@@ -53,7 +73,7 @@
   {
    "id": "bd13a859c2f43dee",
    "title": "Chapecoense anuncia Gui Lobo, ex-Criciúma",
-   "summary": "Chapecoense inicia pré-temporada para 2027 Conforme adiantado pelo ge, a Chapecoense anunciou a contratação de Gui Lobo, o clube alviverde não divulgou oficialmente o tempo de contrato, que prevr três temporadas. O Verdão do Oeste comprou o volante de 27 anos…",
+   "summary": "Chapecoense inicia pré-temporada para 2027 Conforme adiantado pelo ge, a Chapecoense anunciou a contratação de Gui Lobo, o clube alviverde não divulgou oficialmente o tempo de contrato, que abrange três temporadas. O Verdão do Oeste comprou o volante de 27…",
    "image": "https://s2-ge.glbimg.com/hYea1kB6UhLBXDGCSX4LxQBMZmo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/W1v4ABRWAB5wnAehJBbg/img-4346.jpeg",
    "link": "https://ge.globo.com/sc/futebol/times/chapecoense/noticia/2026/12/31/chapecoense-anuncia-gui-lobo-ex-criciuma.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2641,25 +2661,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
