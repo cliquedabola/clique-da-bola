@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-31T13:02:34.297717Z",
+ "generated_at": "2026-12-31T13:07:10.977897Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9ecb730798936c12",
+   "title": "Sampaio Corrêa confirma retorno de Pimentinha para a temporada 2027",
+   "summary": "O Sampaio Corrêa confirmou nesta quinta-feira o retorno do atacante Pimentinha para a temporada 2027. O anúncio oficial foi feito em vídeo publicado nas redes sociais do clube, com o vereador de São Luís e deputado federal eleito Aldir Júnior apresentando a…",
+   "image": "https://s2-ge.glbimg.com/hUEQG5JkTElcgh-Nzr-YwVgJsuc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/A/oWxr7qRsiJWbWfqlFmHA/pimentinha.png",
+   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/31/sampaio-correa-confirma-retorno-de-pimentinha-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:59:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sampaio-correa"
+   ],
+   "club_labels": {
+    "sampaio-correa": "Sampaio Corrêa"
+   }
+  },
+  {
+   "id": "2145ec858bb500c5",
+   "title": "Capixaba Breno Herculano se despede do futebol coreano e tem novo desafio no Paulistão",
+   "summary": "Noroeste acerta contratação do atacante Breno Herculano para a temporada 2027 Depois de uma temporada no futebol da Coreia do Sul, o atacante capixaba Breno Herculano está de volta ao Brasil. Natural de Cachoeiro de Itapemirim, o jogador encerra sua passagem…",
+   "image": "https://s2-ge.glbimg.com/U_70oai30CHn54hK3uoFHy7POKs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/q/iTrBUgQMG8irOAG9SZNQ/whatsapp-image-2026-09-21-at-10.57.20.jpeg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/31/capixaba-breno-herculano-se-despede-do-futebol-coreano-e-tem-novo-desafio-no-paulistao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:58:57Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
   {
    "id": "4c1fd39a1d4435df",
    "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
@@ -2825,41 +2863,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T13:02:34.297717Z"
-  },
-  {
-   "id": "f1672725e0b46c53",
-   "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia",
-   "summary": "A Confederação Brasileira de Futebol (CBF) revelou, na tarde desta terça-feira (29), os primeiros compromissos da seleção masculina em 2027. Serão dois amistosos - ambos em março - contra adversários europeus. No dia 26 de março, uma sexta-feira, às 16h45…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713667&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-brasileira-abre-2027-com-amistosos-contra-polonia-e-suecia",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-29T17:34:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d445ca48cd64218d",
