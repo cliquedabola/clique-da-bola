@@ -1,9 +1,70 @@
 {
- "generated_at": "2026-12-31T12:12:16.523430Z",
+ "generated_at": "2026-12-31T12:17:10.321666Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "202744c2ab0b9033",
+   "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
+   "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/31/17987191006b36467c1dad2_1798719100_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/paredes-supera-messi-e-atletas-do-palmeiras-para-ser-coroado-rei-da-america.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2026-12-31T12:15:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T12:17:10.321666Z"
+  },
+  {
+   "id": "3a9652387beb68d6",
+   "title": "Byanca Brasil, craque do Cruzeiro, leva o prêmio de Rainha da América",
+   "summary": "Byanca Brasil superou Vic Albuquerque, ex-Corinthians, para ficar com o prêmio. Atacante conquistou a Libertadores Feminina pelo Cruzeiro",
+   "image": "https://images.metroimg.com/2026/12/byanca-brasil-cruzeiro-rainha-da-america.jpg",
+   "link": "https://www.metropoles.com/esportes/byanca-brasil-craque-do-cruzeiro-leva-o-premio-de-rainha-da-america",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T12:12:11Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "corinthians",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "d75903fb446646d3",
+   "title": "Após mais de dois meses de treinos, Real Soccer entra na reta final de preparação para a Copinha",
+   "summary": "Relembre a Copinha 2026: Sorocaba volta a ser sede da competição e Real Soccer estreia com empate O Real Soccer está preparado para disputar a segunda Copa São Paulo da sua história. O time fundado em 2023 tem um elenco formado por 40 jogadores inscritos…",
+   "image": "https://s2-ge.glbimg.com/tQA4IsTXKW5stwtUm767vjB5DJs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/N/ZQNQAwSVqk4s6d10ZY5A/whatsapp-image-2026-12-30-at-17.58.35.jpg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/apos-mais-de-dois-meses-de-treinos-real-soccer-entra-na-reta-final-de-preparacao-para-a-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:08:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "2b74e0ce0cb22a9f",
    "title": "Campinense perde para o ABC em único amistoso antes do Paraibano",
@@ -2635,22 +2696,6 @@
    }
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2665,24 +2710,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2702,24 +2729,6 @@
    "club_labels": {
     "santos": "Santos",
     "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "7bd03d954d55b947",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
-   "summary": "Goleiro de 25 anos faleceu após acidente de lancha em Búzios (RJ)",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:14:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
