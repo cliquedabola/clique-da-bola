@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-31T21:07:12.194662Z",
+ "generated_at": "2026-12-31T21:12:11.699733Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "696351c2a399e6d2",
+   "title": "De olho na Copa do Brasil, CSE vence amistoso contra o Cruzeiro-AL",
+   "summary": "O CSE mostrou força ao vencer o Cruzeiro-AL no amistoso da noite de quinta-feira, no Estádio Juca Sampaio, em Palmeira dos Índos. Na vitória por 3 a 1, marcaram para o Tricolor Geovânio, Alisson e Raí, com Igor descontando. O CSE vai disputar a Segunda…",
+   "image": "https://s2-ge.glbimg.com/nXjBIKqIa0D6aa__BGvziQ3Tw54=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/9/kDhDtuSWiUILx1uipsBw/didira.png",
+   "link": "https://ge.globo.com/al/noticia/2026/12/31/de-olho-na-copa-do-brasil-cse-vence-amistoso-contra-o-cruzeiro-al.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T21:10:35Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "vitoria",
+    "cruzeiro-al"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "vitoria": "Vitória",
+    "cruzeiro-al": "Cruzeiro-AL"
+   }
+  },
   {
    "id": "74de19d94b01a0db",
    "title": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
@@ -2695,23 +2719,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-31T20:22:26.827188Z"
   },
   {
    "id": "d167bdeaa146d345",
