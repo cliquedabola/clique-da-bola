@@ -1,9 +1,85 @@
 {
- "generated_at": "2026-12-31T13:27:13.415971Z",
+ "generated_at": "2026-12-31T13:32:23.162096Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "143917be08f59c38",
+   "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T13:32:23.334107Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "fd78c0432241079d",
+   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
+   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T13:32:23.333258Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T13:32:23.332238Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
+   "id": "8bee24e8a6a80788",
+   "title": "Após vitória em amistoso e pausa por fumaça, Amazônia Independente projeta 2º amistoso contra a Seleção de Belterra",
+   "summary": "Jogadores do Amazônia em Belterra Divulgação O Amazônia Independente volta a concentrar as atenções na reta final de preparação para o Campeonato Paraense de 2027 de olho no segundo amistoso da pré-temporada, previsto para o próximo sábado, contra a Seleção…",
+   "image": "https://s2-ge.glbimg.com/XvrZ8eq6AdWaw4PfCFj6AXKLPuM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/w/CmJrEsRE66rC7eoRxVXQ/whatsapp-image-2026-12-15-at-16.30.35.jpeg",
+   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/amazonia-independente/noticia/2026/12/31/apos-vitoria-em-amistoso-e-pausa-por-fumaca-amazonia-independente-projeta-2o-amistoso-contra-a-selecao-de-belterra.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:27:13Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "amazonia-independente"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "amazonia-independente": "Amazonia Independente"
+   }
+  },
   {
    "id": "811ed90344af1e39",
    "title": "São Raimundo encerra 2026 com amistoso em Belterra e vê estreia contra o Remo mudar de horário",
@@ -1681,24 +1757,6 @@
    }
   },
   {
-   "id": "143917be08f59c38",
-   "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:56:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "10bc1f52c0ebd34d",
    "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
    "summary": "",
@@ -2475,174 +2533,6 @@
    }
   },
   {
-   "id": "2bbe03798301ec39",
-   "title": "Flamengo-PI vence Teresina por 1 a 0 com gol de Pedro Paulo em amistoso antes do Piauiense",
-   "summary": "Flamengo-PI 1 x 0 Teresina | Gol | Amistoso | Pré-temporada para 2027 O Flamengo-PI venceu o Teresina por 1 a 0 em amistoso realizado nesta quarta-feira, no setor de esportes da Universidade Federal do Piauí (UFPI), na zona Leste de Teresina. O gol da vitória…",
-   "image": "https://s2-ge.glbimg.com/hDheaqdITrj2XVaz0jpmcRF_F80=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/h/NeBGmmRzK8M83HbLRKnQ/whatsapp-image-2026-12-30-at-17.39.11.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/campeonato-piauiense/noticia/2026/12/30/flamengo-pi-vence-teresina-por-1-a-0-com-gol-de-pedro-paulo-em-amistoso-antes-do-piauiense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:05:59Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "flamengo-pi"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "flamengo-pi": "Flamengo-PI"
-   }
-  },
-  {
-   "id": "2655a1826fe21f67",
-   "title": "Irmão de Diógenes, goleiro do Palmeiras se manifesta: \"Fazer de tudo para continuar o nosso sonho\"",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O goleiro do Palmeiras, Isaac Soares, usou as redes sociais nesta quarta-feira para lamentar a morte do irmão, Diógenes, e da mãe, Vilma Maria. Em uma publicação, o atleta de 17 anos fez um desabafo sobre a perda…",
-   "image": "https://s2-ge.glbimg.com/MLUBjjMgzaaoMrm_z9KlKM-QK7w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/w/73zTxTTqqdDbWAKzoeog/saveclip.app-603028671-18549368323013843-5798179124621330732-n.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/30/goleiro-do-palmeiras-homenageia-o-irmao-diogenes-irei-fazer-de-tudo-para-continuar-o-nosso-sonho.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:02:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "santos"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "cecec910f5bac719",
-   "title": "Bahia anuncia renovação de contrato com o goleiro Léo Vieira",
-   "summary": "Bahia anuncia contratação do zagueiro Wagner Leonardo para a temporada 2027 O Bahia anunciou a renovação com o goleiro Léo Vieira, que continua no clube até o fim de 2027. O atleta foi contratado em março deste ano com vínculo até o fim de dezembro e segue em…",
-   "image": "https://s2-ge.glbimg.com/aaQvCMlk2TdUS1p0Wt5aJjZqyVo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/h/lmqHdzRgCBLrOAuD67Hw/55249423191-87ff168374-o.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/30/bahia-anuncia-renovacao-de-contrato-com-o-goleiro-leo-vieira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:01:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "53fad5c0251e8b02",
-   "title": "Grêmio anuncia a contratação de Melk, ex-Ceará",
-   "summary": "Central do Mercado: Grêmio se aproxima de Melk e recebe sondagem por croata O Grêmio anunciou na tarde desta quarta-feira a contratação do meia-atacante Melk, ex-Ceará. O jogador de 20 anos, destaque do time cearense na última Série B, assina contrato por…",
-   "image": "https://s2-ge.glbimg.com/U9BFYN7z-2lPj1rV8c_KfVlQvy4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/o/2vAcBBScO23T1vepSm4w/whatsapp-image-2026-09-18-at-21.45.42.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/gremio-anuncia-a-contratacao-de-melk-ex-ceara.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:57:43Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "ceara",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "2149f07dbfbdaa39",
-   "title": "Botafogo-PB empata com o Santa Cruz-RN em jogo-treino no CT da Maravilha do Contorno",
-   "summary": "Botafogo-PB perde jogo-treino para o QFC por 2 a 1 O Botafogo-PB ficou no empate em 1 a 1 contra o Santa Cruz-RN, na tarde desta quarta-feira (30), no terceiro jogo-treino de olho na temporada 2027. A atividade, que foi disputada em dois tempos de 45 minutos…",
-   "image": "https://s2-ge.glbimg.com/71LkaX8RdPTE7Gp6944pRJu4RgI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/4/L9yxQASWyMOqlyvU7Hyw/botafogo-pb-empata-com-o-santa-cruz-rn-em-jogo-treino.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/botafogo-pb/noticia/2026/12/30/botafogo-pb-empata-com-o-santa-cruz-rn-em-jogo-treino-no-ct-da-maravilha-do-contorno.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:56:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "santa-cruz-rn"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "santa-cruz-rn": "Santa Cruz-RN"
-   }
-  },
-  {
-   "id": "e16f196964b03e1c",
-   "title": "Botafogo anuncia a contratação do meia Mateo Peralta",
-   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo anunciou, na tarde desta quarta-feira, a contratação do meia Mateo Peralta, de 20 anos. O jogador assinou por quatro anos, até o fim de 2030. + Quem deve ser…",
-   "image": "https://s2-ge.glbimg.com/na9CKTgO8Yvbspcd3ptHTqm_JUk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/b/IefGmkQ5AO0iLzNxPIdQ/mateo-peralta-danubio-scaled-e1792155961600.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-contratacao-de-peralta.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:52:03Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "46d39982236d0094",
-   "title": "Atlético-GO compra Geovany Soares, que assina por três anos",
-   "summary": "Geovany Soares, primo da Rainha Marta, brilha com quatro assistências na Série B O Atlético-GO concretizou a compra em definitivo do atacante Geovany Soares, que agora assinou contrato de três temporadas com o clube - até o fim de 2029. O Dragão contou com a…",
-   "image": "https://s2-ge.glbimg.com/ysLxUpnllxDITWKcxfqfGOa4LcI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/Y/UaWvAkRRyjB1yzkm1PrQ/agif26090921583949.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/30/atletico-go-compra-geovany-soares-que-assina-por-tres-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:47:02Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-go"
-   ],
-   "club_labels": {
-    "atletico-go": "Atlético-GO"
-   }
-  },
-  {
-   "id": "82616e6b9fa06367",
-   "title": "Botafogo anuncia contratação do volante Jair, ex-Vasco",
-   "summary": "Aos 32 anos, jogador chega para reforçar o meio-campo do Glorioso e assinou contrato até dezembro de 2028",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2b50.png",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-contratacao-do-volante-jair-ex-vasco/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T20:45:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "670175756471e0b4",
    "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
    "summary": "",
@@ -2715,6 +2605,42 @@
    }
   },
   {
+   "id": "3a30011adf748a23",
+   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2729,6 +2655,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2873,6 +2818,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T13:32:23.162096Z"
   },
   {
    "id": "d445ca48cd64218d",
