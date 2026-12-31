@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-31T07:02:14.880082Z",
+ "generated_at": "2026-12-31T07:07:14.533803Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5956eb5d67f767fe",
+   "title": "O maior erro do Santa Cruz seria acreditar que o mais difícil já passou",
+   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz precisa entrar em 2027 sabendo que a volta à Série B não pode ser tratada como ponto de chegada, mas como um ponto de partida para uma reconstrução. O acesso encerrou um longo período de…",
+   "image": "https://s2-ge.glbimg.com/4XBWqC3TTMPjZbM5tqwg4AcSoKE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/c/pqtJDkQrmj7ckHrxiB2Q/santa-1-.jpg",
+   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/o-maior-erro-do-santa-cruz-seria-acreditar-que-o-mais-dificil-ja-passou.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "baef378a17c9c86b",
    "title": "Retrospectiva Cruzeiro 2026: veja destaques e decepções no ano",
@@ -2816,28 +2832,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
