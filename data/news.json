@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T12:02:11.506489Z",
+ "generated_at": "2026-12-31T12:07:17.760814Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2b74e0ce0cb22a9f",
+   "title": "Campinense perde para o ABC em único amistoso antes do Paraibano",
+   "summary": "Os gols de ABC 2 x 0 Campinense, amistoso disputado em Natal O Campinense entrou em campo nesta quarta-feira (30) para seu único amistoso de preparação para o Campeonato Paraibano 2027. A Raposa visitou o ABC-RN, no Estádio Frasqueirão, em Natal, e foi…",
+   "image": "https://s2-ge.glbimg.com/wHfG2ueZwMvA1ZN4_48-WwsMi6w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/I/30wbJ0T8Sx6HVhBAgI8g/campinense-x-abc.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/31/campinense-perde-para-o-abc-em-unico-amistoso-antes-do-paraibano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:03:48Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "abc",
+    "campinense"
+   ],
+   "club_labels": {
+    "abc": "ABC",
+    "campinense": "Campinense"
+   }
+  },
   {
    "id": "8eb91ede421cbaa9",
    "title": "Sousa empata com Iguatu-CE no último amistoso de 2026",
@@ -92,7 +114,7 @@
    "id": "b9103f0a97316d62",
    "title": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
    "summary": "Como Leandro Paredes se tornou a grande referência do Boca Juniors Leandro Paredes é o Rei da América. O jornal El País, do Uruguai, responsável pelo prêmio, divulgou nesta quinta-feira os vencedores da disputa, e o volante do Boca Juniors recebeu 70 votos de…",
-   "image": "https://s2-ge.glbimg.com/LTK7cNEXEdmRm3rwx-IQs9yuePA=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/14/60/15266014",
+   "image": "https://s2-ge.glbimg.com/f1pS1vYpspcElX97hsjAmn4rtfo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/7/x3hFSxSn2ytSbAPnTTGw/afp-20261101-d63z72k-v1-highres-fblargbocariver.jpg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -104,8 +126,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T12:02:11.506489Z"
+   }
   },
   {
    "id": "2eeefb217134ef06",
@@ -2824,26 +2845,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "f1672725e0b46c53",
