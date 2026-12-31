@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-31T15:02:18.217729Z",
+ "generated_at": "2026-12-31T15:07:12.101647Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a4690542d32ea62e",
+   "title": "Avaí anuncia a contratação do atacante Kayon, do Náutico",
+   "summary": "Avaí apresenta reforços para a temporada O Avaí anunciou nesta quarta-feira a contratação do atacante Kayon, de 22 anos, para a temporada de 2027. O jogador chega por empréstimo do Náutico até o fim do próximo ano. Revelado pelas categorias de base do Timbu…",
+   "image": "https://s2-ge.glbimg.com/23csUwvIJxW-hGGbPo42MVZOnB0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/6/j/4bK3o8RDAzzPBrcsg2Lw/agif25020916235423.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/31/avai-anuncia-a-contratacao-do-atacante-kayon-do-nautico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:01:52Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "avai",
+    "nautico"
+   ],
+   "club_labels": {
+    "avai": "Avaí",
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "2227d2801fd77468",
+   "title": "Quais são as pendências do Vasco no mercado para 2027? Veja posições",
+   "summary": "Goiás desiste de vender Lucas Rodrigues para o Vasco O ano de 2027 se inicia nesta sexta-feira, e o Brasileirão já começa em menos de quatro semanas. O Vasco tem as chegadas de Carlos Vinicíus e Mosquera para o elenco, além de 12 saídas encaminhadas. Mas…",
+   "image": "https://s2-ge.glbimg.com/4KaIQSaYvE-kgdXUupMNirmjwBg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/B/YFrttdQFyfzXzbuDgGYA/telasco-segovia-inter-miami-scaled-e1796669240402.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/31/quais-sao-as-pendencias-do-vasco-no-mercado-para-2027-veja-posicoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "goias"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "goias": "Goiás"
+   }
+  },
   {
    "id": "8fb0aac1b564fd2e",
    "title": "Santos vai cumprir contrato de Diógenes até o fim, e família tem direito a seguro de vida",
@@ -2810,46 +2852,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "d445ca48cd64218d",
