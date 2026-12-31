@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-31T05:07:15.949064Z",
+ "generated_at": "2026-12-31T05:12:17.290949Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6124de3466ea4b6b",
+   "title": "Supercopa: Flamengo e Palmeiras fecham 2026 com títulos e protagonismo",
+   "summary": "Flamengo e Palmeiras decidem o título da Supercopa Rei no dia 24 de janeiro. Arena Mané Garrincha, em Brasília, será o palco do duelo",
+   "image": "https://images.metroimg.com/2026/12/palmeiras-flamengo.jpg",
+   "link": "https://www.metropoles.com/esportes/supercopa-flamengo-e-palmeiras-fecham-2026-com-titulos-e-protagonismo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T05:00:32Z",
+   "module": "ultimas",
+   "categories": [
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "5b9fd1eb315272d6",
+   "title": "Retrospectiva: fim da temporada e morte de Diógenes marcaram dezembro",
+   "summary": "O PSG conquistou o intercontinental, o Palmeiras levou a Copa do Brasil e Gabriel Medina conquistou o tetracampeonato no surfe",
+   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
+   "link": "https://www.metropoles.com/esportes/copa-do-brasil-morte-de-diogenes-e-titulo-de-medina-marcam-dezembro-veja",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T05:00:29Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "f64834dca25144e7",
    "title": "Rondônia no mapa da CBF: Saiba como chegam clubes e FFER para 2027",
@@ -2781,51 +2823,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo"
    }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
-   },
-   "og_tried_at": "2026-12-31T04:27:24.247001Z"
   },
   {
    "id": "f1672725e0b46c53",
