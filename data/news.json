@@ -1,9 +1,153 @@
 {
- "generated_at": "2026-12-31T07:07:14.533803Z",
+ "generated_at": "2026-12-31T07:12:15.639497Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "33c9e077a646416d",
+   "title": "Você sabia? Lucas Barbosa quase jogou no Palmeiras dez anos atrás, mas foi parar em rival",
+   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Primeiro reforço do Palmeiras para 2027, Lucas Barbosa quase vestiu a camisa…",
+   "image": "https://s2-ge.glbimg.com/B6SdTinOANtoldzLjpaVQPjQF9Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/H/qQdRB9QiKaoVyolSI99A/agif26042221464576.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/31/voce-sabia-lucas-barbosa-quase-jogou-no-palmeiras-dez-anos-atras-mas-foi-parar-em-rival.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "2da6f37df23d2910",
+   "title": "Náutico não pode confundir responsabilidade financeira com falta de ambição",
+   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico precisa entender que o principal aprendizado de 2026 não está apenas na dificuldade que enfrentou para permanecer na Série B, mas nos erros de gestão que quase comprometeram um projeto que…",
+   "image": "https://s2-ge.glbimg.com/6XtmvEDK5FkSRe70om1Y7dJKaIc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/S/dPSImAQCCfjlh6rzByFA/agif26121717015379.jpg",
+   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/nautico-nao-pode-confundir-responsabilidade-financeira-com-falta-de-ambicao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "5f1c3e5b9396c415",
+   "title": "Veja quanto o Fluminense receberá pela venda de Riquelme ao Bragantino",
+   "summary": "Aos 45 min do 2º tempo - gol de dentro da área de Riquelme do Fluminense contra o Mirassol O Fluminense encaminhou a venda de Riquelme Felipe ao Bragantino na quarta-feira, em negociação que movimentará US$ 8,5 milhões (R$ 48,6 milhões na cotação atual). O…",
+   "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/veja-quanto-o-fluminense-recebera-pela-venda-de-riquelme-ao-bragantino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense",
+    "bragantino",
+    "mirassol"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "7f946f23788e4122",
+   "title": "Retrospectiva 2026: relembre os campeões do futebol paraibano",
+   "summary": "Sete times têm técnicos para o Campeonato Paraibano 2027 A temporada 2026 do futebol paraibano chegou ao fim, mas deixou marcas importantes nas competições estaduais. O ano foi marcado pelo retorno do Botafogo-PB ao topo do estadual, pela hegemonia do…",
+   "image": "https://s2-ge.glbimg.com/8j1dGzDQ2BYsyZifgkw6vAqFFI8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/2/uTyA5VSnOACFWSOqmBaA/elenco-do-botafogo-pb-ergue-o-trofeu-de-campeao-paraibano-2026.jpg",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/31/retrospectiva-2026-relembre-os-campeoes-do-futebol-paraibano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB"
+   }
+  },
+  {
+   "id": "2a293b02af0b16e7",
+   "title": "Vina França explica integração da base com o profissional e destaca plano do Coritiba no Paranaense",
+   "summary": "Assista à reportagem sobre o gramado do Couto Pereira O Coritiba vai utilizar os primeiros compromissos do Campeonato Paranaense como oportunidade para dar experiência e visibilidade a jovens das categorias de base. À frente do sub-20, o técnico Vinícius…",
+   "image": "https://s2-ge.glbimg.com/hLfs5ya2mVblwNj8AV7nIKUzug8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/U/4BWNRxRyKhPvhMs8mkkA/snapinsta-ai-4052868502329862236.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/31/vina-franca-explica-integracao-da-base-com-o-profissional-e-destaca-plano-do-coritiba-no-paranaense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "ba50439c980b4dc3",
+   "title": "Joia 2027: Robert William driblou regra de escolinha e é candidato a camisa 10 do futuro do São Paulo",
+   "summary": "Robert William marcou na goleada sobre o União Atlético, pela Copa do Brasil sub-20 Robert William tem apenas 17 anos, mas já é visto pelo São Paulo como esperança para o futuro. Nascido em Aracaju, no Sergipe, ele foi apresentado ao futebol à moda antiga…",
+   "image": "https://s2-ge.glbimg.com/WqJ4amnvwWG47cmvs5NRbIrO3Do=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/4/dCV3wkQBCSPmYcR1QXKg/55614107056-54a259cd8b-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/31/joia-2027-robert-william-driblou-regra-de-escolinha-e-e-candidato-a-camisa-10-do-futuro-do-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "sergipe"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sergipe": "Sergipe"
+   }
+  },
+  {
+   "id": "fed9043d16d8ab5c",
+   "title": "Nove jogadores encerram contrato com o Corinthians; veja quem pode seguir em 2027",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida Os contratos de nove jogadores do Corinthians terminam nesta quinta-feira, último dia de 2026. + Siga o canal ge Corinthians no WhatsApp Allan, Matheus Pereira e Kaio César estão emprestados…",
+   "image": "https://s2-ge.glbimg.com/6W34TqmrppWX3qB3Sd2uRklezx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/rhUVdXQyykN7GhoxUeAg/247565.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "5956eb5d67f767fe",
    "title": "O maior erro do Santa Cruz seria acreditar que o mais difícil já passou",
@@ -19,6 +163,116 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "78cf236000c53bf6",
+   "title": "Sport precisa vencer seus próprios demônios para não reviver frustrações em 2027",
+   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport precisa entrar em 2027 entendendo que seu principal adversário, ultimamente, tem sido sua própria incapacidade de transformar sua dimensão e suas expectativas em um projeto de futebol consistente.…",
+   "image": "https://s2-ge.glbimg.com/uFGzAuM22Kh8g4bhlCmSubH_sjs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/K/reAAgURASzKvfVKdMKEw/55722180752-9c7ebe1f4c-k.jpg",
+   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/sport-precisa-vencer-seus-proprios-demonios-para-nao-reviver-frustracoes-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "c9bfb8575c6d4ab1",
+   "title": "Retrospectiva 2026: Botafogo vive caos administrativo, e queda livre culmina em rebaixamento no Brasileiro",
+   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" A torcida do Botafogo teve poucos momentos de paz na temporada - e, por isso, deve comemorar o fim de 2026 nesta quinta-feira. O ano alvinegro foi conturbado tanto dentro quanto fora de…",
+   "image": "https://s2-ge.glbimg.com/tx1JhYwCmHgEYWa9GVOlnu8M2Fk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/h/EIiVNyTmSwxdd8vtdlfQ/carrossel-botafogo-retrospectiva.png",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/retrospectiva-2026-botafogo-vive-caos-administrativo-e-queda-livre-culmina-em-rebaixamento-no-brasileiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "defd85b5089ab7ec",
+   "title": "Retrospectiva 2026: Ferroviário frustra sonho do acesso e vai da ameaça de rompimento à reconciliação com SAF",
+   "summary": "Relembre: Assembleia aprova busca por rompimento da SAF do Ferroviário A temporada de 2026 do Ferroviário considerou a participação do clube coral em três principais desafios na temporada: Campeonato Cearense, Copa do Nordeste e Série D do Campeonato…",
+   "image": "https://s2-ge.glbimg.com/vLa_FMQrKNFXYxrJmSzsueZdDDU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/N/tixVZtS02x1YxOJSLlsw/whatsapp-image-2026-03-28-at-18.04.56.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/times/ferroviario/noticia/2026/12/31/retrospectiva-2026-ferroviario-frustra-sonho-do-acesso-e-vai-da-ameaca-de-rompimento-a-reconciliacao-com-saf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviario"
+   ],
+   "club_labels": {
+    "ferroviario": "Ferroviário"
+   }
+  },
+  {
+   "id": "d6443689a153c1fa",
+   "title": "\"Espero ter contribuído\", escreveu Diógenes em texto ao Santos antes de acidente; leia a íntegra",
+   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O acidente de lancha que matou Diógenes e outras três pessoas na última terça-feira (29) interrompeu uma carreira que chegava ao auge no Santos. Semanas antes da tragédia, o goleiro se dizia orgulhoso da…",
+   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/31/espero-ter-contribuido-escreveu-diogenes-em-texto-ao-santos-antes-de-acidente-leia-a-integra.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "9b6890761ff6d97f",
+   "title": "Retrospectiva 2026: Vasco bate na trave, mas se reestrutura e fecha ano com esperança para 2027",
+   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 A impressão é que o Vasco viveu três anos diferentes dentro de 2026. O exemplo disso é que o primeiro treinador do clube na temporada foi Fernando Diniz - e você provavelmente não se lembrava disso.…",
+   "image": "https://s2-ge.glbimg.com/sTpjDVROwVApfdgSJ_inJ07bm3I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/M/OMGblWR0Ax5eR855Po3g/55681102233-ffade6763b-h-1-.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/31/retrospectiva-2026-vasco-bate-na-trave-mas-se-reestrutura-e-fecha-ano-com-esperanca-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "5de5edd3aecd9ca5",
+   "title": "Quiz: você sabe tudo sobre o Flamengo em 2026? Teste os seus conhecimentos",
+   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu No último dia do ano, o ge vai testar os seus conhecimentos sobre o 2026 do Flamengo. Tente responder de forma correta 10 perguntas que envolvem curiosidades da temporada rubro-negra. +…",
+   "image": "https://s2-ge.glbimg.com/-_EHjE1bmiC37bQh_Fhwee2X3bc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/E/YqcOIPRRKo0BA81an9HA/whatsapp-image-2026-12-31-at-00.16.32.jpeg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/quiz-voce-sabe-tudo-sobre-o-flamengo-em-2026-teste-os-seus-conhecimentos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
   },
   {
    "id": "baef378a17c9c86b",
@@ -2415,48 +2669,6 @@
    "club_labels": {}
   },
   {
-   "id": "f3d22d07338e96de",
-   "title": "Operário-PR x Maringá - Campeonato Paranaense 2027 - globoesporte.com",
-   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Operário-PR x Maringá: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/06-01-2027/operario-pr-maringa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:46:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "operario-pr",
-    "maringa"
-   ],
-   "club_labels": {
-    "operario-pr": "Operário-PR",
-    "maringa": "Maringá"
-   }
-  },
-  {
-   "id": "d7369fbff91c9759",
-   "title": "Foz do Iguaçu x Londrina - Campeonato Paranaense 2027 - globoesporte.com",
-   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Foz do Iguaçu x Londrina: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/06-01-2027/fozdoiguacu-londrina.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:45:16Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "londrina"
-   ],
-   "club_labels": {
-    "londrina": "Londrina"
-   }
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2471,24 +2683,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2508,24 +2702,6 @@
    "club_labels": {
     "santos": "Santos",
     "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "7bd03d954d55b947",
-   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
-   "summary": "Goleiro de 25 anos faleceu após acidente de lancha em Búzios (RJ)",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T15:14:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2651,188 +2827,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "535ee77611eeaec6",
-   "title": "Artur Victor se despede do São Paulo nas redes",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "100617656be96655",
-   "title": "Vasco encaminha a renovação com Pedro Emanuel",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3ff51dd46d29d312",
-   "title": "São Paulo? Barletta tem acordo com outro clube",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "sport"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "58359e1663e3f954",
-   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "corinthians"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
   },
   {
    "id": "f1672725e0b46c53",
