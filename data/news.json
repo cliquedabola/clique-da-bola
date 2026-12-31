@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T05:27:15.131197Z",
+ "generated_at": "2026-12-31T05:32:24.331637Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "33f4aca4d362b86d",
+   "title": "Nos pênaltis, Desportiva vence Estrela do Norte e conquista Troféu Camilo Cola",
+   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária conquistou o Troféu Camilo Cola 2027. Na noite desta quarta-feira, a equipe grená empatou em 0 a 0 com o Estrela do Norte, no estádio Sumaré, em Cachoeiro de Itapemirim, e venceu por 4 a 3 nas…",
+   "image": "https://s2-ge.glbimg.com/zg9I1onxQUczTuwbh20FaHodCmM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/A/xY9HbNRASolBZB83Nhmw/whatsapp-image-2026-12-30-at-22.19.00.jpeg",
+   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/31/nos-penaltis-desportiva-vence-estrela-do-norte-e-conquista-trofeu-camilo-cola.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T05:28:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ferroviaria",
+    "desportiva-ferroviaria",
+    "estrela-do-norte"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria",
+    "estrela-do-norte": "Estrela do Norte"
+   }
+  },
   {
    "id": "6124de3466ea4b6b",
    "title": "Supercopa: Flamengo e Palmeiras fecham 2026 com títulos e protagonismo",
@@ -2417,58 +2439,6 @@
    }
   },
   {
-   "id": "444a7547f8d84a79",
-   "title": "Corinthians: Duda Sampaio vira maior venda do futebol feminino brasileiro",
-   "summary": "Segundo o clube, a transferência foi por 80% dos direitos da atleta pelo valor de 1,05 milhão de euros (cerca de R$ 6,3 milhões)",
-   "image": "https://images.metroimg.com/2026/12/duda-sampaio-corinthians.jpg",
-   "link": "https://www.metropoles.com/esportes/corinthians-duda-sampaio-vira-maior-venda-do-futebol-feminino-brasileiro",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T18:40:34Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "f4dcec6fb886daf9",
-   "title": "Paraná x Paranavaí - Campeonato Paranaense 2027 - globoesporte.com",
-   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre Paraná x Paranavaí: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/03-01-2027/parana-paranavai.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:40:32Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "01a95c1ef87dd9a7",
-   "title": "São Joseense x FC Cascavel - Campeonato Paranaense 2027 - globoesporte.com",
-   "summary": "Campeonato Paranaense 2027 no globoesporte.com - acompanhe tudo sobre São Joseense x FC Cascavel: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/jogo/03-01-2027/independente-pr-fccascavel.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:39:25Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2823,6 +2793,52 @@
    "club_labels": {
     "sao-paulo": "São Paulo"
    }
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T05:32:24.331637Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T05:32:24.331637Z"
   },
   {
    "id": "f1672725e0b46c53",
