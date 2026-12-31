@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-31T20:07:10.458551Z",
+ "generated_at": "2026-12-31T20:12:15.882782Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "61f7642ea9ff252e",
+   "title": "Paratleta alagoano conquista Corrida de São Silvestre: \"Maior prazer de representar o estado\"",
+   "summary": "Paratleta alagoano Givaldo Santos comemora título da São Silvestre O alagoano Givaldo Augusto dos Santos foi o grande vencedor da São Silvestre na categoria 15 quilômetros PCD. Com um tempo de 48'34\", ele cruzou a linha de chagada na primeira colocação e…",
+   "image": "https://s2-ge.glbimg.com/RzL8SnMAO2zvA6GlWo4QU562umA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/S/L5tECQQzqLzB91YpXSwg/950702256-18481488496190685-8038483118565848238-n.jpg",
+   "link": "https://ge.globo.com/al/noticia/2026/12/31/paratleta-alagoano-conquista-corrida-de-sao-silvestre-maior-prazer-de-representar-o-estado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T20:00:58Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "f1c8eb373a2046e7",
    "title": "Fortaleza confirma renovação de Lucas Sasha até o fim de 2027",
@@ -2706,25 +2722,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T19:42:33.122680Z"
   },
   {
    "id": "767c90bcf31c39cb",
