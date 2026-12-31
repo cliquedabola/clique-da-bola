@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T10:32:17.580060Z",
+ "generated_at": "2026-12-31T10:37:14.320848Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e05aa3bfaf6007f1",
+   "title": "SAF do Comercial quer instalar gramado sintético no Palma Travassos",
+   "summary": "Ricardo Oliveira assume cargo em nova gestão no Comercial A futura SAF do Comercial quer instalar gramado sintético no Palma Travassos no futuro, segundo o advogado Caian Oliveira, um dos membros da Alliance Football - empresa que assumirá como sócia…",
+   "image": "https://s2-ge.glbimg.com/26Cy1aUOhguCjv8Ju7LhXeDJyzQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/n/efumYnRtO40GJtWsuADw/captura-de-tela-2026-09-11-180902.png",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/comercial-sp/noticia/2026/12/31/saf-do-comercial-quer-instalar-gramado-sintetico-no-palma-travassos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T10:30:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "comercial-sp"
+   ],
+   "club_labels": {
+    "comercial-sp": "Comercial-SP"
+   }
+  },
   {
    "id": "058205b15f3e1b3d",
    "title": "Cleiton Marcelino destaca evolução da Desportiva após título do Troféu Camilo Cola",
@@ -30,7 +48,7 @@
    "id": "6c84e71f2bf1d14b",
    "title": "São Silvestre: Chepkirui vence prova feminina; Nubia de Oliveira fica em 3º",
    "summary": "Sheila Chepkirui, do Quênia, dominou a prova e ficou com o ouro da São Silvestre. Nubia de Oliveira conseguiu o melhor resultado do Brasil",
-   "image": "https://images.metroimg.com/2026/12/largada-feminina-sao-silvestre.jpg",
+   "image": "https://images.metroimg.com/2026/12/sheila-chepkirui-vencedora-sao-silvestre.jpg",
    "link": "https://www.metropoles.com/esportes/sao-silvestre-chepkirui-vence-prova-feminina-nubia-de-oliveira-fica-em-3o",
    "source": "Metrópoles",
    "source_id": "metropoles",
@@ -2870,28 +2888,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "a6d24a28f019ed14",
-   "title": "Retrospectiva: Palmeiras sobressai na temporada e seleção decepciona",
-   "summary": "Qual a sua maior lembrança do futebol em 2026? Bruno Guimarães perdendo pênalti na Copa do Mundo masculina? O Flamengo campeão brasileiro pela 10ª vez? O Palmeiras tetracampeão da Copa Libertadores? O rebaixamento do Botafogo e do Internacional? Relembre…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712926&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-palmeiras-sobressai-na-temporada-e-selecao-decepciona",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-28T10:31:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
   },
   {
    "id": "ec33f260cf1bcf01",
