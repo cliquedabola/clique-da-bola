@@ -1,9 +1,69 @@
 {
- "generated_at": "2026-12-31T15:42:14.758920Z",
+ "generated_at": "2026-12-31T15:47:15.047957Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "436831f2fb42c07d",
+   "title": "Copinha 2027: Campo Grande-MS tem horários dos jogos alterados por conta do calor",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A Federação Paulista de Futebol (FPF) alterou o horário de jogos do Campo Grande-MS nas três rodadas da primeira fase da Copa São Paulo de Futebol Júnior de 2027. O motivo da alteração é a onda de…",
+   "image": "https://s2-ge.glbimg.com/NiF71WBl1lYTRRU10F6Mv7tYtXY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/R/Z/oxr5wlTvuMcAgJ9yBUaA/52652546028-75f9ee231d-k.jpg",
+   "link": "https://ge.globo.com/ms/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/copinha-2027-campo-grande-ms-tem-horarios-dos-jogos-alterados-por-conta-do-calor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:39:50Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "69fc4cf3ec78ba82",
+   "title": "Quem fica? Fortaleza tem 11 jogadores em fim de contrato; veja quem pode seguir em 2027",
+   "summary": "Fica ou sai do Fortaleza? Executivo de futebol explica situações de jogadores O Fortaleza conta com 11 jogadores que encerram seus contratos nesta quinta-feira (31), último dia de 2026. O departamento de futebol avalia, junto com a comissão técnica de…",
+   "image": "https://s2-ge.glbimg.com/pa_c_5UGrDJWsubQf8QMQ6j89Bs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/l/nxtcK1S3C3PqX9q7kMsQ/img-0361-easy-resize.com.jpg",
+   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/31/quem-fica-fortaleza-tem-11-jogadores-em-fim-de-contrato-veja-quem-pode-seguir-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:39:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "27288e94157f700b",
+   "title": "Com Bruno Samudio, Botafogo divulga lista de inscritos na Copinha 2027; veja nomes",
+   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo divulgou, nesta quarta-feira, a lista de jogadores inscritos para a disputa da Copa São Paulo de Futebol Júnior em 2027. A relação para a Copinha conta com…",
+   "image": "https://s2-ge.glbimg.com/U6plwnN3OuX3-YzQQP2uTA-z4yg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/a/0AsAlXRES6BZ5bnzinnQ/bruno-comemorando.jpeg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/com-bruno-samudio-botafogo-divulga-lista-de-inscritos-na-copinha-2027-veja-nomes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:37:39Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "bb89c95c948d3ad2",
    "title": "Queda do Remo, altos e baixos do Paysandu e tragédia do Águia: veja a retrospectiva do esporte no Pará em 2026",
@@ -2613,63 +2673,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "ab64878cad5691e9",
-   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:09:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
-   "id": "592615bcb14193fa",
-   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:09:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "631dfb088088da66",
