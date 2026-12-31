@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:17:14.823188Z",
+ "generated_at": "2026-12-31T02:22:14.882584Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -146,8 +146,8 @@
   {
    "id": "3c0ac662df9c2b91",
    "title": "ABC vence o Campinense em reencontro com a torcida no Frasqueirão",
-   "summary": "Jogadores de ABC e Campinense prestam homenagem a Diógenes, goleiro do Santos que morreu em acidente em Búzios, no Rio de Janeiro Augusto César Gomes O ABC venceu o Campinense por 2 a 0 na noite desta quarta-feira, em amistoso disputado no Estádio…",
-   "image": "https://s2-ge.glbimg.com/s75bKMzBYC3yG_bV_Rf1bjoQ3Sc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/h/LOWyvZSrqBdd7MwnRAvw/abc-campinense.jpg",
+   "summary": "Os gols de ABC 2 x 0 Campinense, amistoso disputado em Natal O ABC venceu o Campinense por 2 a 0 na noite desta quarta-feira, em amistoso disputado no Estádio Frasqueirão, em Natal. Os dois gols foram marcados por Rodrigo Alves e Igor Bahia ainda no primeiro…",
+   "image": "https://s2-ge.glbimg.com/eMvHZoxVDbvfidBymNGAxJR3mBo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/O/Z6w114QJ2bFCu9OvQcMA/igor.jpeg",
    "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/30/abc-vence-o-campinense-em-reencontro-com-a-torcida-no-frasqueirao.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -155,12 +155,12 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santos",
+    "bahia",
     "abc",
     "campinense"
    ],
    "club_labels": {
-    "santos": "Santos",
+    "bahia": "Bahia",
     "abc": "ABC",
     "campinense": "Campinense"
    }
@@ -1059,7 +1059,7 @@
   {
    "id": "f6e24a0b0757e564",
    "title": "América-RN vence Serra Branca no último teste da pré-temporada",
-   "summary": "Galvan marcou na vitória sobre o Serra Branca Daniel Santos/América FC O América venceu o Serra Branca por 2 a 1 nesta quarta-feira, no último teste antes da estreia no Campeonato Potiguar 2027. Luiz Thiago e Galvan fizeram os gols do Alvirrubro na Arena…",
+   "summary": "Os gols do América-RN em vitória sobre o Serra Branca; Ranielle Ribeiro avalia jogo-treino O América-RN venceu o Serra Branca por 2 a 1 nesta quarta-feira, no último teste antes da estreia no Campeonato Potiguar 2027. Luiz Thiago e Galvan fizeram os gols do…",
    "image": "https://s2-ge.glbimg.com/WtutrhJ3oai2iCV3erjLiM9zfjs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/Q/GjpY2dQ9qdm0Rx8VqiNQ/galvan.jpeg",
    "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/30/america-rn-vence-serra-branca-no-ultimo-teste-da-pre-temporada.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1068,13 +1068,11 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santos",
     "vitoria",
     "america-rn",
     "serra-branca"
    ],
    "club_labels": {
-    "santos": "Santos",
     "vitoria": "Vitória",
     "america-rn": "América-RN",
     "serra-branca": "Serra Branca"
