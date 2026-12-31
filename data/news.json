@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T17:17:16.879579Z",
+ "generated_at": "2026-12-31T17:22:11.935135Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1e5e0f61b4d67853",
+   "title": "Fluminense usará início de 2027 para observar elenco, identificar carências e definir futuros de jogadores",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 A definição de alguns detalhe do elenco do Fluminense para o ano de 2027 ocorrerá após os primeiros jogos da nova temporada. A reapresentação do elenco, neste sábado, também terá jogadores que…",
+   "image": "https://s2-ge.glbimg.com/gdONiZ701GGnNvpifPfTrxMNUn0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/a/A4KM24R5ajfVeMmIlRhQ/55592193792-79849a6ce4-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/fluminense-usara-inicio-de-2027-para-observar-elenco-identificar-carencias-e-definir-futuros-de-jogadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:16:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "3d6977e74de691f7",
    "title": "Vila Nova oficializa a contratação de Mailton, do São Paulo",
@@ -88,8 +106,7 @@
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense",
     "fast": "Fast"
-   },
-   "og_tried_at": "2026-12-31T17:17:16.879579Z"
+   }
   },
   {
    "id": "0e65c1134c7f6ca3",
@@ -145,6 +162,26 @@
     "atletico-mg": "Atlético-MG",
     "cruzeiro": "Cruzeiro",
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "5c0419dcb73acc68",
+   "title": "Presidente do Vélez acusa Botafogo de golpe em compra de Montoro: “Não recebemos nada”",
+   "summary": "Dirigente afirma que clube argentino não foi pago pela ida do jovem ao Glorioso",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jair_botafogo-e1798662860229.png?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/presidente-do-velez-acusa-botafogo-de-golpe-em-compra-de-montoro-nao-recebemos-nada/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-31T16:57:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
    }
   },
   {
@@ -2610,44 +2647,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "d3d32e477fc70339",
-   "title": "Eduardo Vassoura, ex-dirigente icônico do Flamengo, morre aos 68 anos",
-   "summary": "O profissional será velado na sede do Clube de Regatas do Flamengo, na Gávea (RJ), nesta quinta-feira (31/12)",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-37-1.jpg",
-   "link": "https://www.metropoles.com/esportes/eduardo-vassoura-ex-dirigente-iconico-do-flamengo-morre-aos-68-anos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T00:32:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "2abc4b768a0f309a",
-   "title": "Botafogo anuncia saídas de cinco atletas em fim de contrato",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" O Botafogo anunciou na noite desta quarta-feira as saídas de cinco jogadores do elenco de 2026. Allan, Edenilson, Júnior Santos, Marçal e Tiquinho Soares não terão os vínculos renovados para…",
-   "image": "https://s2-ge.glbimg.com/zCU1-IwWSAtvkJfPukbBtgjd5jY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/y/CKKZF0RDGM6070UDIm0g/60.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T00:32:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "botafogo": "Botafogo"
    }
   },
   {
