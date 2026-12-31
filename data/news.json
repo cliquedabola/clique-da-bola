@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:07:09.953504Z",
+ "generated_at": "2026-12-31T19:12:25.672572Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2365,70 +2365,6 @@
    "club_labels": {}
   },
   {
-   "id": "17dccd395e121f06",
-   "title": "Imperatriz perde para o Águia de Marabá no último teste antes da estreia no Maranhense",
-   "summary": "O Imperatriz foi superado pelo Águia de Marabá por 1 a 0, na quarta-feira (30), em Nova Ipixuna, no Pará, em mais um teste de pré-temporada para 2027. O gol da vitória do Azulão foi marcado por Rian. + TABELA DO CAMPEONATO MARANHENSE 2027 Imperatriz perdeu…",
-   "image": "https://s2-ge.glbimg.com/GfrdeUBiRr7WPi0KFrDBnYq-D-U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/B/K4PDYYQCC97yfrEwERrQ/imperatriz-em-maraba.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/times/imperatriz/noticia/2026/12/31/imperatriz-perde-para-o-aguia-de-maraba-no-ultimo-teste-antes-da-estreia-no-maranhense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T09:36:26Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "imperatriz",
-    "aguia-de-maraba"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "imperatriz": "Imperatriz",
-    "aguia-de-maraba": "Aguia de Maraba"
-   }
-  },
-  {
-   "id": "ebe7dcaf0865d538",
-   "title": "IAPE e Luminense fazem nesta quinta o último teste de pré-temporada dos maranhenses em 2026",
-   "summary": "O futebol maranhense se despede de 2026 em campo. IAPE e Luminense fazem nesta quinta-feira, às 9h, o último teste de pré-temporada dos clubes do estado no ano. O jogo-treino, inicialmente previsto para o Estádio Dário Santos, em São José de Ribamar, foi…",
-   "image": "https://s2-ge.glbimg.com/fo3bU-HNxFwsgWtT3_mA3U5Xpa0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/u/3zIGU0QPuSOBcKRaLk8w/whatsapp-image-2026-12-27-at-19.35.43.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/31/iape-e-luminense-fazem-nesta-quinta-o-ultimo-teste-de-pre-temporada-dos-maranhenses-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T09:32:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "iape",
-    "luminense"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "iape": "Iape",
-    "luminense": "Luminense"
-   }
-  },
-  {
-   "id": "7bbf89a85807c59a",
-   "title": "Retrospectiva do Vitória 2026: título regional, viradas, mudança de rota e alívio no fim",
-   "summary": "Michel Alves é apresentado como novo diretor do Vitória A temporada do Vitória terminou com agonia e alívio depois da luta contra o rebaixamento no Campeonato Brasileiro, mas o 2026 rubro-negro teve também espaço para outros sentimentos. A torcida viveu a…",
-   "image": "https://s2-ge.glbimg.com/UvW-Y6_hAjeztDFQpIJl8nLeEJE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/0/7AYQHFRA6BeiVTAaJSMg/vitoria-nodestao.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/31/retrospectiva-do-vitoria-2026-titulo-regional-viradas-mudanca-de-rota-e-alivio-no-fim.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T09:28:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "ce74282cb5fb0f35",
    "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
    "summary": "",
@@ -2703,6 +2639,25 @@
    "club_labels": {}
   },
   {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T19:12:25.672572Z"
+  },
+  {
    "id": "767c90bcf31c39cb",
    "title": "Torino, United e Chapecoense: relembre acidentes fatais no futebol",
    "summary": "A morte do goleiro Diógenes Vinicius da Silva, 25, do Santos , após um acidente com uma lancha em Armação dos Búzios , na Região dos Lagos do Rio, reacende a lembrança de tragédias que marcaram a história do futebol. Leia mais (12/30/2026 - 12h19)",
@@ -2845,6 +2800,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T19:12:25.672572Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T19:12:25.672572Z"
   },
   {
    "id": "d445ca48cd64218d",
