@@ -1,9 +1,67 @@
 {
- "generated_at": "2026-12-31T00:52:16.583700Z",
+ "generated_at": "2026-12-31T00:57:22.060623Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "585ebc0f90a79110",
+   "title": "Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio",
+   "summary": "O jogador chega para defender o Tricolor Gaúcho pelas próximas quatro temporadas",
+   "image": "https://images.metroimg.com/2026/12/design-sem-nome-39-1.jpg",
+   "link": "https://www.metropoles.com/esportes/destaque-na-serie-b-pelo-ceara-melk-e-anunciado-como-novo-atleta-do-gremio",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T00:52:10Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "gremio",
+    "ceara"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "9b62b59810e49fe9",
    "title": "Com ex-Vasco, Botafogo anuncia pacote de reforços para a temporada",
@@ -106,43 +164,6 @@
     "independencia": "Independencia",
     "santa-cruz-ac": "Santa Cruz-AC"
    }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T23:57:31.565058Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T23:57:31.564229Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-30T23:57:31.356710Z"
   },
   {
    "id": "96ede083c2bc899b",
@@ -2412,84 +2433,6 @@
    }
   },
   {
-   "id": "e796709d82a739c3",
-   "title": "Avaí vence o sub-20 do Grêmio em jogo-treino de pré-temporada",
-   "summary": "Avaí apresenta reforços para a temporada O Avaí venceu o sub-20 do Grêmio por 3 a 2 em jogo-treino realizado na manhã desta quarta-feira, na Ressacada, em Florianópolis. A atividade faz parte da preparação da equipe comandada por Bernardo Franco para a…",
-   "image": "https://s2-ge.glbimg.com/Od-DbsS2crVxxno3IsEhasVkMqo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/P/q3ku87S1uMDWgtS7s3AQ/55735459459-554d323b85-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/30/avai-vence-o-sub-20-do-gremio-em-jogo-treino-de-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:33:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "avai"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "avai": "Avaí"
-   }
-  },
-  {
-   "id": "71834b8dcb1aad5c",
-   "title": "Ferroviária vence último jogo-treino preparatório para 2027",
-   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária venceu o Capivariano por 1 a 0 na tarde desta quarta-feira, em Capivari (SP), no último jogo-treino preparatório para 2027. Foi o quarto jogo-treino da equipe…",
-   "image": "https://s2-ge.glbimg.com/gAoGoUZkqDaog5pSB736poO2aAo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/p/h3DB9SSyiPVW6MLE3Sfw/958296967-1737883581088443-4804522002198749205-n.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/30/ferroviaria-vence-ultimo-jogo-treino-preparatorio-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:29:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "capivariano"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "capivariano": "Capivariano"
-   }
-  },
-  {
-   "id": "b08b103dc7fb197d",
-   "title": "Em homenagem a Diógenes e familiares, Santos coloca bandeira a meio-mastro",
-   "summary": "O jogador morreu aos 25 anos após um acidente de lancha em Búzios, no Rio de Janeiro, durante as férias de fim de ano",
-   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-3.jpg",
-   "link": "https://www.metropoles.com/esportes/em-homenagem-a-diogenes-e-familiares-santos-coloca-bandeira-a-meio-mastro",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T18:29:18Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "4b8361dd03fffd10",
-   "title": "Com quatro gols de João Neto, CRB vence jogo-treino no Ninho do Galo",
-   "summary": "CRB segue preparação na pré-temporada 2027 O CRB realizou o primeiro jogo-treino da pré-temporada. Na manhã desta quarta-feira, o Galo venceu a equipe sub-20, que se prepara para a Copa São Paulo, por 4 a 0, com destaque para o atacante João Neto, autor dos…",
-   "image": "https://s2-ge.glbimg.com/nr4b1kmh8gY3jzBriLNg94HZSdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/R/8ZJwHeTm2KpZEF0AGAIA/55735329049-4eda8a68ad-k.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/com-quatro-gols-de-joao-neto-crb-vence-jogo-treino-no-ninho-do-galo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:24:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "crb"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "crb": "CRB"
-   }
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2504,24 +2447,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "81e2ab8474b26efc",
-   "title": "Morte de Diógenes: irmão do goleiro, Isaac Soares lamenta perda de familiares",
-   "summary": "Atleta do Santos, mãe e filho de 11 meses foram vítimas de acidente de lancha em Armação de Búzios, no litoral do Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Isaac-Soares.jpg?w=582",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/morte-de-diogenes-irmao-do-goleiro-isaac-soares-lamenta-perda-de-familiares/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T17:31:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
   },
   {
    "id": "79044b257d5ec951",
@@ -2822,6 +2747,94 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T00:57:22.060623Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T00:57:22.060623Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T00:57:22.060623Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T00:57:22.060623Z"
   },
   {
    "id": "f1672725e0b46c53",
