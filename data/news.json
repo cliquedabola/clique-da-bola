@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-31T08:02:16.843934Z",
+ "generated_at": "2026-12-31T08:07:14.697187Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "01eec952524ae8de",
+   "title": "Retrospectiva 2026: Grêmio se salva da queda e é coroado com vaga direta na Libertadores",
+   "summary": "Paulo Andrade: 'O Renato tem o tamanho para ajudar na reconstrução do Grêmio' O turbulento ano de 2026 do Grêmio termina com o torcedor possivelmente alegre e, mais ainda, aliviado pelo desfecho da temporada. O time evitou o rebaixamento apenas na última…",
+   "image": "https://s2-ge.glbimg.com/PZnzlGs-EKCbCMS3NHIaF9KFkOQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/5/FlGSLQQY2dNRBXbuNJAg/55687244958-3b02c97778-k.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/31/retrospectiva-2026-gremio-se-salva-da-queda-e-e-coroado-com-vaga-direta-na-libertadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T08:00:00Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [
+    "gremio"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio"
+   }
+  },
+  {
+   "id": "10168fa5a4a6a1b6",
+   "title": "Retrospectiva 2026: Juventude cumpre meta do acesso, mas falta de título frustra; veja destaques",
+   "summary": "Maurício Barbieri avalia pré-temporada do Juventude Com sua melhor campanha na história da Série B, o Juventude cumpriu com êxito a meta de voltar à elite um ano após o rebaixamento. Porém, mesmo com o acesso direto, o apito final no Alfredo Jaconi deixou um…",
+   "image": "https://s2-ge.glbimg.com/dbXXyzk392sTLxAIDt3TaYLLRck=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/S/i2rHqMRgCI544llTI8CA/agif26111416571571.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/31/retrospectiva-2026-juventude-cumpre-meta-do-acesso-mas-falta-de-titulo-frustra-veja-destaques.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "juventude"
+   ],
+   "club_labels": {
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "4a3ca342734d1b30",
+   "title": "Retrospectiva 2026: Inter é rebaixado em pior ano da história e termina com nota 0",
+   "summary": "Anatomia da Queda: problemas de gestão que levaram o Inter à Série B O ano de 2026 chega ao fim nesta quinta-feira marcado como o pior da história do Inter. O que os colorados acreditavam que nunca mais fosse ocorrer se repetiu 10 anos depois: o rebaixamento.…",
+   "image": "https://s2-ge.glbimg.com/QZzmUqqepe2u0OOTCLGRTIPLVHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/l/ZLh7P1Q42oGP4RzcNsgQ/agif2612022319374.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/retrospectiva-2026-inter-e-rebaixado-em-pior-ano-da-historia-e-termina-com-nota-0.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
   {
    "id": "33c9e077a646416d",
    "title": "Você sabia? Lucas Barbosa quase jogou no Palmeiras dez anos atrás, mas foi parar em rival",
@@ -2769,70 +2825,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
