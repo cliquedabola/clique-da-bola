@@ -1,9 +1,71 @@
 {
- "generated_at": "2026-12-31T18:17:14.798453Z",
+ "generated_at": "2026-12-31T18:22:11.697448Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7df2666f4c4fb22d",
+   "title": "Felipe Surian atualiza situação de lesionados do CSA e elogia revelação",
+   "summary": "Sergio Bareiro marca de pênalti para o CSA contra o América-SE Técnico do CSA, Felipe Surian comentou explicou depois da vitória por 1 a 0 sobre o América-SE como estão os jogadores entregues ao departamento médico. O lateral-direito Juaquin e o atacante…",
+   "image": "https://s2-ge.glbimg.com/vhfaaxtcNWOWXdM21VcdsRQ7AIk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/a/2W2bjVQu6V4uA79Nte2A/whatsapp-image-2026-12-30-at-17.33.49.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/31/felipe-surian-atualiza-situacao-de-lesionados-do-csa-e-elogia-revelacao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:17:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "csa"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "9ec795b233931321",
+   "title": "Sport define treinador e jogadores para as duas primeiras rodadas do Pernambucano",
+   "summary": "Sport terá voltas de Gustavo Coutinho, Atencio e Matheus Alexandre para 2027 O Sport definiu o planejamento para as duas primeiras rodadas do Campeonato Pernambucano de 2027. Assim como aconteceu na última temporada, o Leão iniciará o Estadual com uma equipe…",
+   "image": "https://s2-ge.glbimg.com/7iA59zfB80mlDhzEcsAlfy7K7LU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/g/ipjvZtRzSkQCpCZisssA/55735068811-26669914ab-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/31/sport-define-treinador-e-jogadores-para-as-duas-primeiras-rodadas-do-pernambucano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:15:25Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "acba21c6608e71ef",
+   "title": "FAF altera datas e horário de jogos do Barezão por conta de Vasco e Flamengo",
+   "summary": "A Federação Amazonense de Futebol (FAF) alterou a tabela da segunda e terceira rodada do Barezão 2027. A partida entre Nacional e Amazonas que estava marcada para 13 de janeiro na Arena da Amazônia, foi antecipado para o dia 12, por conflitar com a mesma data…",
+   "image": "https://s2-ge.glbimg.com/Xc1RZqztvd4QwUo3K1gmCI-dVl8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/D/q8bt3vTQmznanGABPVUw/captura-de-tela-2026-12-31-140533.png",
+   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/31/faf-altera-data-e-horario-de-jogos-do-barezao-por-conta-de-vasco-e-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:14:51Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo",
+    "vasco"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "95b3f2ff750ad4af",
    "title": "Com Bruno Samudio, Botafogo divulga lista de jogadores inscritos na Copinha 2027",
@@ -2598,66 +2660,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "5de5edd3aecd9ca5",
-   "title": "Quiz: você sabe tudo sobre o Flamengo em 2026? Teste os seus conhecimentos",
-   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu No último dia do ano, o ge vai testar os seus conhecimentos sobre o 2026 do Flamengo. Tente responder de forma correta 10 perguntas que envolvem curiosidades da temporada rubro-negra. +…",
-   "image": "https://s2-ge.glbimg.com/-_EHjE1bmiC37bQh_Fhwee2X3bc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/E/YqcOIPRRKo0BA81an9HA/whatsapp-image-2026-12-31-at-00.16.32.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/quiz-voce-sabe-tudo-sobre-o-flamengo-em-2026-teste-os-seus-conhecimentos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "baef378a17c9c86b",
-   "title": "Retrospectiva Cruzeiro 2026: veja destaques e decepções no ano",
-   "summary": "Com briga no fim, Cruzeiro vence Atlético-MG e é campeão mineiro A temporada do Cruzeiro começou com muita expectativa e um início atribulado, passou pelo título do Campeonato Mineiro e a demissão de Tite logo no começo do Brasileiro. Com a chegada de Artur…",
-   "image": "https://s2-ge.glbimg.com/-ZQjlyl1uVCuyPQF4MO9y1uUNpc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/A/boQAqBR1ql0IUvDRYueQ/agif26030820525278.jpg",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/31/retrospectiva-cruzeiro-2026-veja-destaques-e-decepcoes-no-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T06:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "31fd1d9164ea785a",
-   "title": "Da desconfiança à artilharia: como Bernard viveu melhor temporada desde o retorno ao Atlético-MG",
-   "summary": "Aos 26 min do 1º tempo - gol de falta de Bernard do Atlético-MG contra o Athletico-PR Apesar do fim de ano melancólico para o Atlético-MG, o meia Bernard viveu os melhores momentos no time desde o retorno em 2024. O jogador de 34 anos terminou a temporada…",
-   "image": "https://s2-ge.glbimg.com/E1Xc526i9071pF39hPQgeiYD3HQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/H/ZH1GEVTFyZS7lmtll5OQ/55626152023-7331125bfd-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/da-desconfianca-a-artilharia-como-bernard-viveu-melhor-temporada-desde-retorno-ao-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T06:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
