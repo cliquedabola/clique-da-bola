@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-31T18:42:26.308977Z",
+ "generated_at": "2026-12-31T18:47:13.403873Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3865f031d3b3544b",
+   "title": "Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil",
+   "summary": "Confira o sorteio da primeira fase da Copa do Brasil 2027 O Marcílio Dias recebe o Primavera, de Indaiatuba, na próxima terça-feira, dia 5 de janeiro, às 19h30 (de Brasília), no estádio Dr. Hercílio Luz, o Gigantão das Avenidas, em Itajaí, pela primeira fase…",
+   "image": "https://s2-ge.glbimg.com/EiEbub4-2JumOtQFnzoTA5WEbM8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/e/B/nInvxnSXmUwdMch4dBQA/28012947-74db-48d6-824d-ddd96422f6da.jfif",
+   "link": "https://ge.globo.com/sc/futebol/times/marcilio-dias/noticia/2026/12/31/marcilio-dias-x-primavera-onde-assistir-e-precos-dos-ingressos-pela-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:41:01Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "hercilio-luz",
+    "marcilio-dias"
+   ],
+   "club_labels": {
+    "hercilio-luz": "Hercílio Luz",
+    "marcilio-dias": "Marcilio Dias"
+   }
+  },
+  {
+   "id": "1d7c0624984a684a",
+   "title": "Dentista de Uberlândia completa São Silvestre pela 16ª vez: \"Correr é minha terapia\"",
+   "summary": "Quenianos dominam São Silvestre 2026, e Núbia Oliveira leva o Brasil ao pódio Desde 2010, o dentista Majo Yslei Sousa troca o consultório pelos tênis de corrida no último dia de cada ano. Morador de Uberlândia, o atleta de 50 anos completou nesta quinta-feira…",
+   "image": "https://s2-ge.glbimg.com/jXJ7K_KXboFKqlNRdM8hN1N6Kdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/a/Y1WwbVRru9ztH7BN8Yyw/untitled-design-6-.jpg",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/noticia/2026/12/31/dentista-de-uberlandia-completa-sao-silvestre-pela-16a-vez-correr-e-minha-terapia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:37:35Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sousa",
+    "uberlandia"
+   ],
+   "club_labels": {
+    "sousa": "Sousa",
+    "uberlandia": "Uberlandia"
+   }
+  },
   {
    "id": "dd2f99d781b9f298",
    "title": "Xabi Alonso explica por que deixou Estêvão fora de mais um jogo do Chelsea",
@@ -2821,46 +2863,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T18:42:26.308977Z"
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
    "id": "d445ca48cd64218d",
