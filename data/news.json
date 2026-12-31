@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:37:13.449296Z",
+ "generated_at": "2026-12-31T18:42:26.308977Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,6 +20,24 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "b9a4759abe93c0df",
+   "title": "Zé Ricardo confirma problemas no gramado do CT do Retrô e explica retorno do Santa Cruz ao Arruda",
+   "summary": "Assista à íntegra da entrevista do técnico Zé Ricardo, do Santa Cruz Após realizar a pré-temporada no CT do Retrô, em Camaragibe, o Santa Cruz voltou a treinar no Arruda nesta quinta-feira, último dia de 2026. A mudança de local foi motivada por problemas nas…",
+   "image": "https://s2-ge.glbimg.com/KeakWFqlqmS8hfCqXaEg7zcfOVM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/4/Z7Ug2QSBOKkuZwnwN3Tw/coletiva-ze-ricardo-integra.01-frame-21334.jpeg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/31/ze-ricardo-confirma-problemas-no-gramado-do-ct-do-retro-e-explica-retorno-do-santa-cruz-ao-arruda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:32:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
    }
   },
   {
@@ -255,6 +273,63 @@
    }
   },
   {
+   "id": "4322499b5d0216e6",
+   "title": "Corinthians anuncia venda de André para o Napoli",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:32:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "ca05412c39cfe00d",
+   "title": "Empresário de André revela papel de Ancelotti em saída do Corinthians para o Napoli: 'Disse que...'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0826%2Fr1707085_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:32:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "fd78c0432241079d",
+   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
+   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:26:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "4ae173469fb85645",
    "title": "Tiquinho Soares e Júnior Santos se despedem: \"Não nasci Botafogo, mas prometo ser para sempre\"",
    "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Tiquinho Soares utilizou as redes sociais para se despedir da torcida do Botafogo nesta quinta-feira. O atacante não terá o contrato renovado com o clube carioca e, a partir desta…",
@@ -271,6 +346,44 @@
    ],
    "club_labels": {
     "santos": "Santos",
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
    }
   },
@@ -720,26 +833,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "4322499b5d0216e6",
-   "title": "Corinthians anuncia venda de André para o Napoli",
-   "summary": "A negociação foi fechada em 11 milhões de euros (cerca de R$ 66,6 milhões) por 100% dos direitos econômicos",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T15:55:14Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
@@ -1245,42 +1338,6 @@
    }
   },
   {
-   "id": "fd78c0432241079d",
-   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
-   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:06:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "143917be08f59c38",
-   "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:06:38Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "e3c5b251337c1f8d",
    "title": "Madureira x Serra - Copa do Brasil 2027 - globoesporte.com",
    "summary": "Copa do Brasil 2027 no globoesporte.com - acompanhe tudo sobre Madureira x Serra: escalação, informações sobre o jogo, fotos e muito mais",
@@ -1675,6 +1732,24 @@
    }
   },
   {
+   "id": "143917be08f59c38",
+   "title": "Esposa de Diógenes descreve acidente",
+   "summary": "Esposa de Diógenes, Maria Clara Coutinho descreveu o acidente de lancha que vitimou goleiro do Santos e outros familiares em Búzios",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:22:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
    "id": "15a7a95ffe272dc3",
    "title": "Volta Redonda negocia saída definitiva de Gabriel Pinheiro ao Juventude",
    "summary": "Aos 19 min do 2º tempo - gol de cabeça de Gabriel Pinheiro do Juventude contra o São Paulo O Volta Redonda acertou a venda do zagueiro Gabriel Pinheiro, de 29 anos, ao Juventude. Os valores da negociação não foram divulgados. O defensor, que estava emprestado…",
@@ -1798,44 +1873,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:14:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:14:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -2337,14 +2374,117 @@
    }
   },
   {
-   "id": "21a4c1987eeb375f",
-   "title": "Morre Vassoura, ex-dirigente do Flamengo que virou meme com anúncio do “Sr. Waldemar”",
-   "summary": "Eduardo Moraes de Carvalho tinha 68 anos, atuou nas gestões de Hélio Ferraz e Patrícia Amorim, além de ter ficou marcado por histórico anúncio de treinador",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/joaquin-papa-tecnico-e1797017580716.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/morre-vassoura-ex-dirigente-do-flamengo-que-virou-meme-com-anuncio-do-sr-waldemar/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-31T08:58:41Z",
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "e73287404953c6ad",
+   "title": "Botafogo anuncia volante Jair, ex-Vasco e Atlético-MG, como primeiro reforço para 2027; veja os detalhes",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765773_992x558_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/botafogo/artigo/_/id/17688625/botafogo-anuncia-jair-ex-vasco-atletico-mg-primeiro-reforco-2027-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T23:24:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "botafogo",
+    "vasco"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "botafogo": "Botafogo",
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "d5f4b6c9731512c5",
+   "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765618_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687493/diogenes-santos-morte-choca-jornais-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T22:52:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "5dd199a1c24124dc",
+   "title": "Neymar, Gabigol, companheiros, astros da seleção e outros jogadores se despedem de Diógenes: 'Obrigado por tudo'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765622_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687560/neymar-gabigol-astros-selecao-se-despedem-diogenes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T22:52:19Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2352,17 +2492,18 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
-   "id": "36512a1418e747ab",
-   "title": "Esposa de Diógenes emociona com homenagem ao filho e à família: “Vocês eram tudo”",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro A esposa do goleiro Diógenes Vinicius, do Santos, Maria Clara, publicou uma série de homenagens nas redes sociais ao marido e aos familiares envolvidos no acidente marítimo em…",
-   "image": "https://s2-ge.glbimg.com/xzfUUo3tpCv7Odwgz7-tT95Hj7s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/r/n46h1oTI2ikOBmXmEUIw/snapgram.io-406394455386.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/31/esposa-de-diogenes-emociona-com-homenagem-ao-filho-e-a-familia-voces-eram-tudo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T08:37:55Z",
+   "id": "ab64878cad5691e9",
+   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2370,289 +2511,18 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
-   "id": "01eec952524ae8de",
-   "title": "Retrospectiva 2026: Grêmio se salva da queda e é coroado com vaga direta na Libertadores",
-   "summary": "Paulo Andrade: 'O Renato tem o tamanho para ajudar na reconstrução do Grêmio' O turbulento ano de 2026 do Grêmio termina com o torcedor possivelmente alegre e, mais ainda, aliviado pelo desfecho da temporada. O time evitou o rebaixamento apenas na última…",
-   "image": "https://s2-ge.glbimg.com/PZnzlGs-EKCbCMS3NHIaF9KFkOQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/5/FlGSLQQY2dNRBXbuNJAg/55687244958-3b02c97778-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/31/retrospectiva-2026-gremio-se-salva-da-queda-e-e-coroado-com-vaga-direta-na-libertadores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T08:00:00Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [
-    "gremio"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "10168fa5a4a6a1b6",
-   "title": "Retrospectiva 2026: Juventude cumpre meta do acesso, mas falta de título frustra; veja destaques",
-   "summary": "Maurício Barbieri avalia pré-temporada do Juventude Com sua melhor campanha na história da Série B, o Juventude cumpriu com êxito a meta de voltar à elite um ano após o rebaixamento. Porém, mesmo com o acesso direto, o apito final no Alfredo Jaconi deixou um…",
-   "image": "https://s2-ge.glbimg.com/dbXXyzk392sTLxAIDt3TaYLLRck=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/S/i2rHqMRgCI544llTI8CA/agif26111416571571.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/31/retrospectiva-2026-juventude-cumpre-meta-do-acesso-mas-falta-de-titulo-frustra-veja-destaques.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "juventude"
-   ],
-   "club_labels": {
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "4a3ca342734d1b30",
-   "title": "Retrospectiva 2026: Inter é rebaixado em pior ano da história e termina com nota 0",
-   "summary": "Anatomia da Queda: problemas de gestão que levaram o Inter à Série B O ano de 2026 chega ao fim nesta quinta-feira marcado como o pior da história do Inter. O que os colorados acreditavam que nunca mais fosse ocorrer se repetiu 10 anos depois: o rebaixamento.…",
-   "image": "https://s2-ge.glbimg.com/QZzmUqqepe2u0OOTCLGRTIPLVHs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/l/ZLh7P1Q42oGP4RzcNsgQ/agif2612022319374.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/retrospectiva-2026-inter-e-rebaixado-em-pior-ano-da-historia-e-termina-com-nota-0.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T08:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "33c9e077a646416d",
-   "title": "Você sabia? Lucas Barbosa quase jogou no Palmeiras dez anos atrás, mas foi parar em rival",
-   "summary": "Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Vem Lucas Barbosa, vai Belé: Central do mercado detalha troca entre Palmeiras e Bragantino Primeiro reforço do Palmeiras para 2027, Lucas Barbosa quase vestiu a camisa…",
-   "image": "https://s2-ge.glbimg.com/B6SdTinOANtoldzLjpaVQPjQF9Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/H/qQdRB9QiKaoVyolSI99A/agif26042221464576.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/31/voce-sabia-lucas-barbosa-quase-jogou-no-palmeiras-dez-anos-atras-mas-foi-parar-em-rival.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "2da6f37df23d2910",
-   "title": "Náutico não pode confundir responsabilidade financeira com falta de ambição",
-   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico precisa entender que o principal aprendizado de 2026 não está apenas na dificuldade que enfrentou para permanecer na Série B, mas nos erros de gestão que quase comprometeram um projeto que…",
-   "image": "https://s2-ge.glbimg.com/6XtmvEDK5FkSRe70om1Y7dJKaIc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/S/dPSImAQCCfjlh6rzByFA/agif26121717015379.jpg",
-   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/nautico-nao-pode-confundir-responsabilidade-financeira-com-falta-de-ambicao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "5f1c3e5b9396c415",
-   "title": "Veja quanto o Fluminense receberá pela venda de Riquelme ao Bragantino",
-   "summary": "Aos 45 min do 2º tempo - gol de dentro da área de Riquelme do Fluminense contra o Mirassol O Fluminense encaminhou a venda de Riquelme Felipe ao Bragantino na quarta-feira, em negociação que movimentará US$ 8,5 milhões (R$ 48,6 milhões na cotação atual). O…",
-   "image": "https://s2-ge.glbimg.com/GAI_XpsnHnrVJLWPxEYhD4PQ7hg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/e/i9NFdBRauA7CyXQI3BQQ/20-22-.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/veja-quanto-o-fluminense-recebera-pela-venda-de-riquelme-ao-bragantino.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "bragantino",
-    "mirassol"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "7f946f23788e4122",
-   "title": "Retrospectiva 2026: relembre os campeões do futebol paraibano",
-   "summary": "Sete times têm técnicos para o Campeonato Paraibano 2027 A temporada 2026 do futebol paraibano chegou ao fim, mas deixou marcas importantes nas competições estaduais. O ano foi marcado pelo retorno do Botafogo-PB ao topo do estadual, pela hegemonia do…",
-   "image": "https://s2-ge.glbimg.com/8j1dGzDQ2BYsyZifgkw6vAqFFI8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/2/uTyA5VSnOACFWSOqmBaA/elenco-do-botafogo-pb-ergue-o-trofeu-de-campeao-paraibano-2026.jpg",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/31/retrospectiva-2026-relembre-os-campeoes-do-futebol-paraibano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB"
-   }
-  },
-  {
-   "id": "2a293b02af0b16e7",
-   "title": "Vina França explica integração da base com o profissional e destaca plano do Coritiba no Paranaense",
-   "summary": "Assista à reportagem sobre o gramado do Couto Pereira O Coritiba vai utilizar os primeiros compromissos do Campeonato Paranaense como oportunidade para dar experiência e visibilidade a jovens das categorias de base. À frente do sub-20, o técnico Vinícius…",
-   "image": "https://s2-ge.glbimg.com/hLfs5ya2mVblwNj8AV7nIKUzug8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/U/4BWNRxRyKhPvhMs8mkkA/snapinsta-ai-4052868502329862236.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2026/12/31/vina-franca-explica-integracao-da-base-com-o-profissional-e-destaca-plano-do-coritiba-no-paranaense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "ba50439c980b4dc3",
-   "title": "Joia 2027: Robert William driblou regra de escolinha e é candidato a camisa 10 do futuro do São Paulo",
-   "summary": "Robert William marcou na goleada sobre o União Atlético, pela Copa do Brasil sub-20 Robert William tem apenas 17 anos, mas já é visto pelo São Paulo como esperança para o futuro. Nascido em Aracaju, no Sergipe, ele foi apresentado ao futebol à moda antiga…",
-   "image": "https://s2-ge.glbimg.com/WqJ4amnvwWG47cmvs5NRbIrO3Do=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/4/dCV3wkQBCSPmYcR1QXKg/55614107056-54a259cd8b-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/31/joia-2027-robert-william-driblou-regra-de-escolinha-e-e-candidato-a-camisa-10-do-futuro-do-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo",
-    "sergipe"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sergipe": "Sergipe"
-   }
-  },
-  {
-   "id": "fed9043d16d8ab5c",
-   "title": "Nove jogadores encerram contrato com o Corinthians; veja quem pode seguir em 2027",
-   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida Os contratos de nove jogadores do Corinthians terminam nesta quinta-feira, último dia de 2026. + Siga o canal ge Corinthians no WhatsApp Allan, Matheus Pereira e Kaio César estão emprestados…",
-   "image": "https://s2-ge.glbimg.com/6W34TqmrppWX3qB3Sd2uRklezx8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/rhUVdXQyykN7GhoxUeAg/247565.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "5956eb5d67f767fe",
-   "title": "O maior erro do Santa Cruz seria acreditar que o mais difícil já passou",
-   "summary": "Santa Cruz anuncia contratação do zagueiro Ricardo Silva O Santa Cruz precisa entrar em 2027 sabendo que a volta à Série B não pode ser tratada como ponto de chegada, mas como um ponto de partida para uma reconstrução. O acesso encerrou um longo período de…",
-   "image": "https://s2-ge.glbimg.com/4XBWqC3TTMPjZbM5tqwg4AcSoKE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/c/pqtJDkQrmj7ckHrxiB2Q/santa-1-.jpg",
-   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/o-maior-erro-do-santa-cruz-seria-acreditar-que-o-mais-dificil-ja-passou.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "78cf236000c53bf6",
-   "title": "Sport precisa vencer seus próprios demônios para não reviver frustrações em 2027",
-   "summary": "Fábio Matias vê o Sport como maior desafio da carreira O Sport precisa entrar em 2027 entendendo que seu principal adversário, ultimamente, tem sido sua própria incapacidade de transformar sua dimensão e suas expectativas em um projeto de futebol consistente.…",
-   "image": "https://s2-ge.glbimg.com/uFGzAuM22Kh8g4bhlCmSubH_sjs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/K/reAAgURASzKvfVKdMKEw/55722180752-9c7ebe1f4c-k.jpg",
-   "link": "https://ge.globo.com/pe/blogs/cabral-neto/post/2026/12/31/sport-precisa-vencer-seus-proprios-demonios-para-nao-reviver-frustracoes-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "c9bfb8575c6d4ab1",
-   "title": "Retrospectiva 2026: Botafogo vive caos administrativo, e queda livre culmina em rebaixamento no Brasileiro",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" A torcida do Botafogo teve poucos momentos de paz na temporada - e, por isso, deve comemorar o fim de 2026 nesta quinta-feira. O ano alvinegro foi conturbado tanto dentro quanto fora de…",
-   "image": "https://s2-ge.glbimg.com/tx1JhYwCmHgEYWa9GVOlnu8M2Fk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/h/EIiVNyTmSwxdd8vtdlfQ/carrossel-botafogo-retrospectiva.png",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/retrospectiva-2026-botafogo-vive-caos-administrativo-e-queda-livre-culmina-em-rebaixamento-no-brasileiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "defd85b5089ab7ec",
-   "title": "Retrospectiva 2026: Ferroviário frustra sonho do acesso e vai da ameaça de rompimento à reconciliação com SAF",
-   "summary": "Relembre: Assembleia aprova busca por rompimento da SAF do Ferroviário A temporada de 2026 do Ferroviário considerou a participação do clube coral em três principais desafios na temporada: Campeonato Cearense, Copa do Nordeste e Série D do Campeonato…",
-   "image": "https://s2-ge.glbimg.com/vLa_FMQrKNFXYxrJmSzsueZdDDU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/N/tixVZtS02x1YxOJSLlsw/whatsapp-image-2026-03-28-at-18.04.56.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/ferroviario/noticia/2026/12/31/retrospectiva-2026-ferroviario-frustra-sonho-do-acesso-e-vai-da-ameaca-de-rompimento-a-reconciliacao-com-saf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviario"
-   ],
-   "club_labels": {
-    "ferroviario": "Ferroviário"
-   }
-  },
-  {
-   "id": "d6443689a153c1fa",
-   "title": "\"Espero ter contribuído\", escreveu Diógenes em texto ao Santos antes de acidente; leia a íntegra",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O acidente de lancha que matou Diógenes e outras três pessoas na última terça-feira (29) interrompeu uma carreira que chegava ao auge no Santos. Semanas antes da tragédia, o goleiro se dizia orgulhoso da…",
-   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/31/espero-ter-contribuido-escreveu-diogenes-em-texto-ao-santos-antes-de-acidente-leia-a-integra.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
+   "id": "592615bcb14193fa",
+   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2660,7 +2530,46 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
    "id": "631dfb088088da66",
@@ -2699,6 +2608,42 @@
    }
   },
   {
+   "id": "3a30011adf748a23",
+   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2713,6 +2658,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2857,6 +2821,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T18:42:26.308977Z"
   },
   {
    "id": "d445ca48cd64218d",
