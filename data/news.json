@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T18:12:11.584494Z",
+ "generated_at": "2026-12-31T18:17:14.798453Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "95b3f2ff750ad4af",
+   "title": "Com Bruno Samudio, Botafogo divulga lista de jogadores inscritos na Copinha 2027",
+   "summary": "O Glorioso, em busca do título inédito, está no Grupo 13 da Copa São Paulo de Futebol Júnior, com sede em Ribeirão Preto",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/55533241595_b074d97776_o-e1798735540538.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/com-bruno-samudio-botafogo-divulga-lista-de-jogadores-inscritos-na-copinha-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2026-12-31T18:07:28Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "59b93c8fe4d6be1c",
    "title": "Novo camisa 10: Willyan Sotto é esperança criativa no meio-campo do Rio Branco-ES",
@@ -2636,28 +2658,6 @@
    "club_labels": {
     "atletico-mg": "Atlético-MG",
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "33f4aca4d362b86d",
-   "title": "Nos pênaltis, Desportiva vence Estrela do Norte e conquista Troféu Camilo Cola",
-   "summary": "SAF da Desportiva Ferroviária é assinada A Desportiva Ferroviária conquistou o Troféu Camilo Cola 2027. Na noite desta quarta-feira, a equipe grená empatou em 0 a 0 com o Estrela do Norte, no estádio Sumaré, em Cachoeiro de Itapemirim, e venceu por 4 a 3 nas…",
-   "image": "https://s2-ge.glbimg.com/zg9I1onxQUczTuwbh20FaHodCmM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/A/xY9HbNRASolBZB83Nhmw/whatsapp-image-2026-12-30-at-22.19.00.jpeg",
-   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/31/nos-penaltis-desportiva-vence-estrela-do-norte-e-conquista-trofeu-camilo-cola.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T05:28:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "desportiva-ferroviaria",
-    "estrela-do-norte"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria",
-    "estrela-do-norte": "Estrela do Norte"
    }
   },
   {
