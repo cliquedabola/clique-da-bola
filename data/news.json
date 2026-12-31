@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-31T01:17:14.059548Z",
+ "generated_at": "2026-12-31T01:22:16.148813Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "617876974887bf3d",
+   "title": "Ex-analista do Santos e atual técnico do Araguaína-TO relembra dedicação do goleiro Diógenes",
+   "summary": "Diógenes: tragédia causa comoção entre jogadores, clubes e amigos A morte do goleiro Diógenes Vinícius da Silva, de 25 anos, do Santos, nesta quarta-feira (30), gerou forte comoção nacional e reviveu lembranças do atual técnico do Araguaína, Ivan Mazzuia, que…",
+   "image": "https://s2-ge.glbimg.com/zQ22E_7USPWXbpGfppaNOXFSkx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/T/QM2NYqSiAEAWnXN1m1KA/51822054385-89dbcca851-o.jpg.jpeg",
+   "link": "https://ge.globo.com/to/futebol/noticia/2026/12/30/ex-analista-do-santos-e-atual-tecnico-do-araguaina-to-relembra-dedicacao-do-goleiro-diogenes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T01:16:34Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "araguaina"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "araguaina": "Araguaina"
+   }
+  },
   {
    "id": "585ebc0f90a79110",
    "title": "Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio",
@@ -2810,29 +2830,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-31T00:57:22.060623Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-31T00:57:22.060623Z"
   },
