@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T18:32:18.146331Z",
+ "generated_at": "2026-12-31T18:37:13.449296Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dd2f99d781b9f298",
+   "title": "Xabi Alonso explica por que deixou Estêvão fora de mais um jogo do Chelsea",
+   "summary": "Estêvão ficou fora até do banco de reservas na vitória por 4 x 0 do Chelsea sobre o Ipswich Town, válida pelo Campeonato Inglês",
+   "image": "https://images.metroimg.com/2026/11/estevao-chelsea-psg.jpg",
+   "link": "https://www.metropoles.com/esportes/xabi-alonso-explica-por-que-deixou-estevao-fora-de-mais-um-jogo-do-chelsea",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T18:34:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "7df2666f4c4fb22d",
    "title": "Felipe Surian atualiza situação de lesionados do CSA e elogia revelação",
@@ -2642,24 +2660,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "9b6890761ff6d97f",
-   "title": "Retrospectiva 2026: Vasco bate na trave, mas se reestrutura e fecha ano com esperança para 2027",
-   "summary": "De volta! Vasco se reapresentou hoje pra temporada de 2027 A impressão é que o Vasco viveu três anos diferentes dentro de 2026. O exemplo disso é que o primeiro treinador do clube na temporada foi Fernando Diniz - e você provavelmente não se lembrava disso.…",
-   "image": "https://s2-ge.glbimg.com/sTpjDVROwVApfdgSJ_inJ07bm3I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/M/OMGblWR0Ax5eR855Po3g/55681102233-ffade6763b-h-1-.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/31/retrospectiva-2026-vasco-bate-na-trave-mas-se-reestrutura-e-fecha-ano-com-esperanca-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
