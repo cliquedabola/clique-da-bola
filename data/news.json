@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-31T08:57:24.504785Z",
+ "generated_at": "2026-12-31T09:02:13.000098Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "61d84a3bd2b8f95e",
+   "title": "Técnico exalta metodologia da base no Athletic e justifica elenco mais jovem na Copa São Paulo 2027",
+   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O Athletic começa neste sábado a disputa da segunda Copinha de história do clube. Apesar da Copa São Paulo ser de “Futebol Júnior” no nome, o time mineiro vai apostar em um elenco ainda mais…",
+   "image": "https://s2-ge.glbimg.com/90wkKCbtS6c9P-19g0Vw9-YosAU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/g/Lj3LK1RiSM8Exo52F5ig/whatsapp-image-2026-12-29-at-08.49.19.jpeg",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/31/tecnico-exalta-metodologia-da-base-no-athletic-e-justifica-elenco-mais-jovem-na-copa-sao-paulo-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T09:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "5dc5664e46367de5",
+   "title": "Retrospectiva 2026: Ferroviária tem ano mágico no masculino e bate na trave no feminino",
+   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 Com dois acessos na mesma temporada pela primeira vez na história, a Ferroviária construiu um ano mágico no futebol masculino. Depois de bater na trave em 2024 e 2025, o tão…",
+   "image": "https://s2-ge.glbimg.com/os4dlJp2oZ0D6bN0BIdtW1fYqBE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/u/Xb8prVTneQQvjfy5MKyw/whatsapp-image-2026-05-13-at-21.12.22.jpeg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/31/retrospectiva-2026-ferroviaria-tem-ano-magico-no-masculino-e-bate-na-trave-no-feminino.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T09:00:00Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "ferroviaria"
+   ],
+   "club_labels": {
+    "ferroviaria": "Ferroviária"
+   }
+  },
   {
    "id": "36512a1418e747ab",
    "title": "Esposa de Diógenes emociona com homenagem ao filho e à família: “Vocês eram tudo”",
@@ -2786,52 +2828,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-31T08:57:24.504785Z"
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-31T08:57:24.504785Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-31T08:57:24.504785Z"
   },
