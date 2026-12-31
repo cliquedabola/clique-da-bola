@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-31T19:02:12.619895Z",
+ "generated_at": "2026-12-31T19:07:09.953504Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "26a2352376d47839",
+   "title": "CBF prepara novas marcas para competições e começa pela Copa do Brasil",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O calendário das competições nacionais começará mais cedo em 2027. A Copa do Brasil inaugura a temporada para a CBF a partir do próximo dia 6 de janeiro, e de cara nova. O torneio tem uma nova identidade…",
+   "image": "https://s2-ge.glbimg.com/Ld2vsLNCVA6-3W2H0dNbokKoP0Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/g/pNizGCRKuDZ3d8MR6rvA/colagem-1798735487460.jpg",
+   "link": "https://ge.globo.com/ce/futebol/copa-do-brasil/noticia/2026/12/31/cbf-prepara-novas-marcas-para-competicoes-e-comeca-pela-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T19:00:37Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "3d9b3b5b542d2bbb",
+   "title": "Oeirense divulga camisa do Piauiense 2027 e inicia venda; saiba preço, tamanhos e como comprar",
+   "summary": "Farmando tradição! Oeirense vai para 4ª participação no Piauiense O Oeirense divulgou o uniforme azul para a disputa do Campeonato Piauiense de 2027 e iniciou a comercialização da camisa para os torcedores. O modelo custa R$ 130 e está disponível nos tamanhos…",
+   "image": "https://s2-ge.glbimg.com/zFCXX1t8J3SCkIbylkFpovLJyA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/o/lLTkKORFCs59yKtx3Lmw/novo-projeto.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/oeirense/noticia/2026/12/31/oeirense-divulga-camisa-do-piauiense-2027-e-inicia-venda-saiba-preco-tamanhos-e-como-comprar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:58:37Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "oeirense"
+   ],
+   "club_labels": {
+    "oeirense": "Oeirense"
+   }
+  },
   {
    "id": "0e9d3f4dcce7b4e2",
    "title": "Atleta Raio, de Angra dos Reis, termina São Silvestre em 19º lugar no pelotão geral",
@@ -2667,24 +2703,6 @@
    "club_labels": {}
   },
   {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "767c90bcf31c39cb",
    "title": "Torino, United e Chapecoense: relembre acidentes fatais no futebol",
    "summary": "A morte do goleiro Diógenes Vinicius da Silva, 25, do Santos , após um acidente com uma lancha em Armação dos Búzios , na Região dos Lagos do Rio, reacende a lembrança de tragédias que marcaram a história do futebol. Leia mais (12/30/2026 - 12h19)",
@@ -2827,27 +2845,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T18:52:25.756660Z"
   },
   {
    "id": "d445ca48cd64218d",
