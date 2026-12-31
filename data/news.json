@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-31T20:12:15.882782Z",
+ "generated_at": "2026-12-31T20:17:11.683146Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "459f32e4d2633b89",
+   "title": "Vini Jr. é o maior artilheiro da Seleção em um ano desde Neymar em 2014",
+   "summary": "Atacante do Real Madrid, Vini Jr. marcou 11 gols em 2026 pelo Brasil e estabeleceu a maior marca de gols na Seleção desde 2014",
+   "image": "https://images.metroimg.com/2026/10/vini-jr-selecao-brasileira.jpg",
+   "link": "https://www.metropoles.com/esportes/vini-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T20:15:20Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "61f7642ea9ff252e",
    "title": "Paratleta alagoano conquista Corrida de São Silvestre: \"Maior prazer de representar o estado\"",
@@ -2689,23 +2705,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-31T19:42:33.122680Z"
   },
   {
    "id": "d167bdeaa146d345",
