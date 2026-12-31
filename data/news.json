@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:27:15.702115Z",
+ "generated_at": "2026-12-31T14:32:17.476720Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/es/ao-vivo/assista-ao-globo-esporte-edicao-espirito-santo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2026-12-31T14:19:01Z",
+   "published_at": "2026-12-31T14:29:55Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -20,6 +20,46 @@
    ],
    "club_labels": {
     "espirito-santo": "Espirito Santo"
+   }
+  },
+  {
+   "id": "31978dc6aafe2a64",
+   "title": "Com filho de Hulk, Atlético-MG divulga jogadores para a Copinha; veja lista",
+   "summary": "Filho de Hulk marca duas vezes em goleada por 10 a 0 O Atlético-MG divulgou a lista de jogadores que vão atuar na próxima Copa São Paulo de Futebol Júnior. São 30 jogadores relacionados. O Galo está no Grupo 9, com sede em Franca. Mais notícias do Atlético Na…",
+   "image": "https://s2-ge.glbimg.com/WDoAV1a0qBZ8gunJflFuNuncFhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/t/I4lRRtRSeDAG09RJV78g/ps-94244.jpg-scaled.jpeg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/com-filho-de-hulk-atletico-mg-divulga-jogadores-para-a-copinha-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:26:54Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "aae969dfe9968efb",
+   "title": "Camboriú anuncia novo patrocinador para a temporada de 2027",
+   "summary": "Campeonato Catarinense 2027 terá 10 times na disputa O Camboriú anunciou um novo patrocinador para a temporada de 2027. O clube fechou acordo com a Rede Graal, que estará ao lado da equipe nas disputas do Campeonato Catarinense e da Série D do Campeonato…",
+   "image": "https://s2-ge.glbimg.com/XKdVd_4_hsnF6lwIQY4ONhNXurQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/Y/o5t1FlTMuTkBnAUCX4cg/saveclip.app-982506411-2271593237575277-2453194029879285491-n.png",
+   "link": "https://ge.globo.com/sc/futebol/times/camboriu/noticia/2026/12/31/camboriu-anuncia-novo-patrocinador-para-a-temporada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:26:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "camboriu"
+   ],
+   "club_labels": {
+    "camboriu": "Camboriu"
    }
   },
   {
@@ -2615,44 +2655,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "631dfb088088da66",
