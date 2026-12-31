@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-31T19:17:11.742135Z",
+ "generated_at": "2026-12-31T19:22:14.080110Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "601d7622d4666967",
+   "title": "Athletico se despede do goleiro Santos após duas temporadas e homenageia ídolo; veja o vídeo",
+   "summary": "Athletico-PR posta despedida ao goleiro Santos no último dia de contrato O Athletico publicou nesta quinta-feira uma mensagem de despedida ao goleiro Santos, no último dia de contrato do jogador com o clube. Aos 36 anos, o ídolo rubro-negro encerra sua…",
+   "image": "https://s2-ge.glbimg.com/OyEZ-Z4o40HxdTddHyRNfwblg34=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/z/jggLj5ScufifGwmKBrrw/agif26051101064576.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/31/athletico-se-despede-do-goleiro-santos-apos-duas-temporadas-e-homenageia-idolo-veja-o-video.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T19:15:06Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
@@ -20,8 +40,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T19:17:11.742135Z"
+   }
   },
   {
    "id": "bba3b53e4201b854",
@@ -2676,25 +2695,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T19:12:25.672572Z"
   },
   {
    "id": "767c90bcf31c39cb",
