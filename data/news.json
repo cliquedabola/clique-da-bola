@@ -1,9 +1,86 @@
 {
- "generated_at": "2026-12-31T14:12:12.022248Z",
+ "generated_at": "2026-12-31T14:17:16.446186Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a0e4811b54a6a963",
+   "title": "Corinthians confirma venda do volante André ao Napoli, da Itália",
+   "summary": "André disputou 56 jogos profissionais com a camisa do Corinthians e conquistou os títulos da Copa do Brasil de 2025 e da Supercopa de 2026",
+   "image": "https://images.metroimg.com/2026/11/andre-luiz-corinthians.jpg",
+   "link": "https://www.metropoles.com/esportes/corinthians-confirma-venda-do-volante-andre-ao-napoli-da-italia",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T14:15:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "e900ccc702748cdc",
+   "title": "CEO do Bahia analisa temporada e anuncia que clube vai tentar concessão da Arena Fonte Nova",
+   "summary": "Mensagens de fim de ano e aniversário do CEO do Bahia, Raul Aguirre CEO do Bahia, Raul Aguirre divulgou, nesta quinta-feira, véspera do aniversário de 96 anos do clube, um vídeo em que analisa a temporada 2026 da equipe baiana e anuncia os próximos passos.…",
+   "image": "https://s2-ge.glbimg.com/sH2kHVrYUx47VOf5X404zt7YHY0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Q/n/f0fDX8SRiksrWtwgB9SQ/arenafontenova-06.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/31/ceo-do-bahia-analisa-temporada-e-anuncia-que-clube-vai-ter-concessao-da-arena-fonte-nova.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:13:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "80ea9100f2caa41d",
+   "title": "Corinthians fecha venda de André para o Napoli por 11 milhões de euros",
+   "summary": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual) nesta quinta-feira, no último dia de 2026. + Siga o canal ge Corinthians no…",
+   "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:13:04Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "5333c18323ee77c5",
+   "title": "Vitória-ES x Porto-BA - Copa do Brasil 2027 - globoesporte.com",
+   "summary": "Copa do Brasil 2027 no globoesporte.com - acompanhe tudo sobre Vitória-ES x Porto-BA: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/es/futebol/copa-do-brasil/jogo/06-01-2027/vitoria-es-porto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:10:03Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   },
+   "og_tried_at": "2026-12-31T14:17:16.446186Z"
+  },
   {
    "id": "3ff3f0bd1aa40898",
    "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
@@ -2616,23 +2693,6 @@
    "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2647,25 +2707,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2810,46 +2851,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "d445ca48cd64218d",
