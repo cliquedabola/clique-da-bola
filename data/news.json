@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:27:28.110497Z",
+ "generated_at": "2026-12-31T11:32:14.441596Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -43,6 +43,26 @@
     "botafogo": "Botafogo"
    },
    "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "6d93412cda257f81",
+   "title": "Ademir Fesan pede “pés no chão” ao Confiança após último amistoso de pré-temporada",
+   "summary": "Confira as notícias do esporte sergipano O último compromisso de pré-temporada do Confiança para 2027 terminou com vitória. O triunfo por 2 a 1 sobre o Penedense fora de casa, em Penedo (AL), animou o técnico Ademir Fesan. Porém, acima de tudo, ele cobrou…",
+   "image": "https://s2-ge.glbimg.com/bRuHrsZYkIvrDwbYL-cHfJzlPEM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/I/YKNzBZRrqExAcky8NWpg/vlcsnap-2026-12-31-08h16m19s419.png",
+   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2026/12/31/ademir-fesan-pede-pes-no-chao-ao-confianca-apos-ultimo-amistoso-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T11:25:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "confianca"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "confianca": "Confiança"
+   }
   },
   {
    "id": "82748f2c7454acb3",
@@ -2829,29 +2849,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-31T11:27:28.110497Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-31T11:27:28.110497Z"
   },
