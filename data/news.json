@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T08:37:16.768717Z",
+ "generated_at": "2026-12-31T08:41:11.138732Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "36512a1418e747ab",
+   "title": "Esposa de Diógenes emociona com homenagem ao filho e à família: “Vocês eram tudo”",
+   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro A esposa do goleiro Diógenes Vinicius, do Santos, Maria Clara, publicou uma série de homenagens nas redes sociais ao marido e aos familiares envolvidos no acidente marítimo em…",
+   "image": "https://s2-ge.glbimg.com/xzfUUo3tpCv7Odwgz7-tT95Hj7s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/r/n46h1oTI2ikOBmXmEUIw/snapgram.io-406394455386.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/31/esposa-de-diogenes-emociona-com-homenagem-ao-filho-e-a-familia-voces-eram-tudo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T08:37:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "01eec952524ae8de",
    "title": "Retrospectiva 2026: Grêmio se salva da queda e é coroado com vaga direta na Libertadores",
@@ -2805,26 +2823,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
