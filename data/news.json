@@ -1,9 +1,98 @@
 {
- "generated_at": "2026-12-31T14:02:12.541304Z",
+ "generated_at": "2026-12-31T14:07:25.129702Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "fd78c0432241079d",
+   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
+   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:06:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "143917be08f59c38",
+   "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:06:38Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "e3c5b251337c1f8d",
+   "title": "Madureira x Serra - Copa do Brasil 2027 - globoesporte.com",
+   "summary": "Copa do Brasil 2027 no globoesporte.com - acompanhe tudo sobre Madureira x Serra: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/es/futebol/copa-do-brasil/jogo/05-01-2027/madureira-serra.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:04:22Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+  },
+  {
+   "id": "503dafe127f2a7c8",
+   "title": "Entenda por que Léo Nannetti, promovido ao profissional do Flamengo, carrega tanta expectativa para 2027",
+   "summary": "Léo Nannetti elege maiores referências no Flamengo e no futebol mundial A virada do ano mudará o rumo da carreira de Léo Nannetti. Com a saída de Dyogo Alves, que não teve o contrato renovado, o goleiro será a terceira opção do elenco principal do Flamengo…",
+   "image": "https://s2-ge.glbimg.com/U8iBup8s2FAP4UX9qtP0t7Aoqso=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/n/5lY8F0QvKIiIsp3IBsUg/5.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/entenda-por-que-leo-nannetti-promovido-ao-profissional-do-flamengo-carrega-tanta-expectativa-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "58176d15bb3aaeef",
    "title": "Treze acerta retorno do volante Pedro Ivo para a temporada 2027",
@@ -85,62 +174,6 @@
     "palmeiras": "Palmeiras",
     "vasco": "Vasco"
    }
-  },
-  {
-   "id": "143917be08f59c38",
-   "title": "Esposa de Diógenes afirma que vítimas caíram no mar e diz que não viu piloto prestar socorro: 'Havia só um colete salva-vida'",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T13:32:23.334107Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fd78c0432241079d",
-   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
-   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T13:32:23.333258Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2026-12-31T13:32:23.162096Z"
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T13:32:23.332238Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2026-12-31T13:32:23.162096Z"
   },
   {
    "id": "92c694e6e1082f61",
@@ -2455,188 +2488,6 @@
    }
   },
   {
-   "id": "2274fe7af836b6d8",
-   "title": "Serra Branca é derrotado pelo América-RN em 2º teste na pré-temporada",
-   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 O Serra Branca foi derrotado por 2 a 1 pelo América-RN, na tarde desta quarta-feira (30), em jogo-treino preparatório para o Campeonato Paraibano 2027. Em partida disputada no CT do clube potiguar, em…",
-   "image": "https://s2-ge.glbimg.com/HUBr9gEiG5spJ9auqpuKr74niAk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/v/Nl2YGDQRSBpIAIMRNR1g/whatsapp-image-2026-12-30-at-18.10.53.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2026/12/30/serra-branca-e-derrotado-pelo-america-rn-em-2o-teste-na-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:22:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-rn",
-    "serra-branca"
-   ],
-   "club_labels": {
-    "america-rn": "América-RN",
-    "serra-branca": "Serra Branca"
-   }
-  },
-  {
-   "id": "dc5821c7fb5ffae8",
-   "title": "Panamenho Carlos Hernández é apresentado pelo CRB",
-   "summary": "Nesta quarta-feira, o atacante Carlos Hernández, de 21 anos, foi apresentado oficialmente pelo CRB. Ele lembrou sua passagem pelo ex-clube, Veraguas United, do Panamá, e falou sobre a expectativa para entrar em campo aqui no Brasil. — Cheguei ao Veraguas com…",
-   "image": "https://s2-ge.glbimg.com/NRUT2IFiPUTIZNXjZLMwxPJV5aE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/N/rzKmb1Suqywn5dyY5EJA/55734271757-a1446a35a3-k.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/panamenho-carlos-hernadez-e-apresentado-pelo-crb.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:22:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "6f78f7e81d04373f",
-   "title": "Atlético-PI e River-PI empata em 1 a 1 em último amistoso antes de compromissos para 2027",
-   "summary": "Atlético-PI viaja domingo para pegar o Capitão Poço, terça-feira (05), no Pará O Atlético-PI empatou por 1 a 1 com o River-PI nesta quarta-feira, no Centro de Treinamento do CAP, em Teresina, no último amistoso da pré-temporada para 2027. Rafael Goiano abriu…",
-   "image": "https://s2-ge.glbimg.com/FmdLtORJu6EOME8JtNm9JSUf8_c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/m/recAqoTO6SDLct1d3bLg/samu2935.jpg.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/30/atletico-pi-empata-em-1-a-1-com-river-pi-em-ultimo-amistoso-antes-da-estreia-na-copa-do-brasil-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:20:35Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "atletico-pi",
-    "river-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI",
-    "river-pi": "River-PI"
-   }
-  },
-  {
-   "id": "8846065512580561",
-   "title": "Rio Branco-AC entra na reta final de preparação para estreia na Copa do Brasil; embarque no domingo",
-   "summary": "O Rio Branco-AC está na reta final de preparação no CT José de Melo, na capital acreana, visando a estreia na primeira fase da Copa do Brasil. O Estrelão viaja para Rolim de Moura (RO) na noite do próximo domingo (3) para o confronto contra o Rondoniense na…",
-   "image": "https://s2-ge.glbimg.com/t6Z19XhWfvLsJWjh6akEsui38_o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/a/zas2ETSTa0JT7a320SRg/whatsapp-image-2026-12-15-at-13.43.04-2-.jpeg",
-   "link": "https://ge.globo.com/ac/futebol/times/rio-branco-ac/noticia/2026/12/30/rio-branco-ac-entra-na-reta-final-de-preparacao-para-estreia-na-copa-do-brasil-embarque-no-domingo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:20:00Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "rio-branco-ac"
-   ],
-   "club_labels": {
-    "rio-branco-ac": "Rio Branco-AC"
-   }
-  },
-  {
-   "id": "8e60531bf037c05b",
-   "title": "Treze empata com Palmeira-RN em último teste do ano para a temporada 2027",
-   "summary": "Treze apresenta reforço para 2027 O Treze entrou em campo nesta quarta-feira (30) para seu último amistoso de 2026. O Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, em Campina Grande, em preparação para a temporada 2027. A partida terminou…",
-   "image": "https://s2-ge.glbimg.com/5C6kkAlQ9-478CCqgcPfopCjDQw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/E/W1zfIIS026nZAKKRV3yA/adriano-souza-tecnico-do-treze-2-.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2026/12/30/treze-empata-com-palmeira-rn-em-ultimo-teste-do-ano-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:17:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "treze"
-   ],
-   "club_labels": {
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "4a91e0ca4d0e5437",
-   "title": "Dourados começa preparação para o Sul-Mato-Grossense 2027",
-   "summary": "Dourados e Naviraiense disputam título da Copa MS, domingo O Dourados iniciou a preparação para o Campeonato Sul-Mato-Grossense 2027. O elenco se apresentou na segunda-feira (28) depois da pausa após o vice-campeonato na Copa MS. O técnico da equipe segue…",
-   "image": "https://s2-ge.glbimg.com/UO5uJzLnUaVfdZE_K4nVbhk_Vxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/D/bxA3j9QL6JiqCKtHJQFw/dourados.jpeg",
-   "link": "https://ge.globo.com/ms/futebol/times/dourados/noticia/2026/12/30/dourados-comeca-preparacao-para-o-sul-mato-grossense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:15:42Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "dourados",
-    "naviraiense"
-   ],
-   "club_labels": {
-    "dourados": "Dourados",
-    "naviraiense": "Naviraiense"
-   }
-  },
-  {
-   "id": "449e2592abf42e21",
-   "title": "Baterista do System of a Down homenageia Diógenes: \"Amigos de todo o mundo compartilham a dor\"",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O baterista do System of a Down, John Dolmayan, homenageou o goleiro Diógenes, do Santos, que morreu nesta terça-feira em um acidente de lancha em Búzios, no Rio de Janeiro. + Siga o canal ge Santos no WhatsApp!…",
-   "image": "https://s2-ge.glbimg.com/aU-OgVOUt2vO4SZQk7MBBmW4vDo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/0/FlKxwZSXuyAX17Af8feg/whatsapp-image-2026-12-30-at-18.07.31.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/baterista-do-system-of-a-down-homenageia-diogenes-amigos-de-todo-o-mundo-compartilham-a-dor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:13:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "99858a09ee0a6cb9",
-   "title": "Copinha 2027: forte calor em SP muda horário de jogos da primeira fase",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A Federação Paulista de Futebol (FPF) alterou o horário de jogos das três rodadas da primeira fase da Copa São Paulo de Futebol Júnior de 2027 por conta da onda de calor que atinge o estado neste…",
-   "image": "https://s2-ge.glbimg.com/NiF71WBl1lYTRRU10F6Mv7tYtXY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/R/Z/oxr5wlTvuMcAgJ9yBUaA/52652546028-75f9ee231d-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/copinha-2027-forte-calor-em-sp-muda-horario-de-jogos-na-primeira-fase.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:10:47Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "f6e24a0b0757e564",
-   "title": "América-RN vence Serra Branca no último teste da pré-temporada",
-   "summary": "Os gols do América-RN em vitória sobre o Serra Branca; Ranielle Ribeiro avalia jogo-treino O América-RN venceu o Serra Branca por 2 a 1 nesta quarta-feira, no último teste antes da estreia no Campeonato Potiguar 2027. Luiz Thiago e Galvan fizeram os gols do…",
-   "image": "https://s2-ge.glbimg.com/WtutrhJ3oai2iCV3erjLiM9zfjs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/Q/GjpY2dQ9qdm0Rx8VqiNQ/galvan.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/30/america-rn-vence-serra-branca-no-ultimo-teste-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:10:16Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "america-rn",
-    "serra-branca"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "america-rn": "América-RN",
-    "serra-branca": "Serra Branca"
-   }
-  },
-  {
    "id": "ab64878cad5691e9",
    "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
    "summary": "",
@@ -2671,6 +2522,44 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "631dfb088088da66",
@@ -2709,6 +2598,42 @@
    }
   },
   {
+   "id": "3a30011adf748a23",
+   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+  },
+  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2723,6 +2648,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2867,6 +2811,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "d445ca48cd64218d",
