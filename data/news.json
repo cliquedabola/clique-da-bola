@@ -1,9 +1,23 @@
 {
- "generated_at": "2026-12-31T04:02:15.793617Z",
+ "generated_at": "2026-12-31T04:07:15.624956Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f64834dca25144e7",
+   "title": "Rondônia no mapa da CBF: Saiba como chegam clubes e FFER para 2027",
+   "summary": "Os rankings divulgados pela Confederação Brasileira de Futebol (CBF) para 2027 colocam Rondônia na 24ª posição do Ranking Nacional das Federações no futebol masculino, somando 2.181 pontos, e reúnem representantes do estado entre os clubes ranqueados no…",
+   "image": "https://s2-ge.glbimg.com/g7Ic4t9WsUDnrY5f2mqkRW1JHNI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/j/gyABZxRvGmcWrUXHkjcw/1001121792.jpg",
+   "link": "https://ge.globo.com/ro/noticia/2026/12/31/rondonia-no-mapa-da-cbf-saiba-como-chegam-clubes-e-ffer-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T04:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "bd9df21e557f92c2",
    "title": "Itacoatiara vence seleção local por 3 a 0 em jogo-treino no Florão",
@@ -2808,28 +2822,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   }
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
