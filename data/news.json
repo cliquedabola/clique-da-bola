@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T18:57:10.919196Z",
+ "generated_at": "2026-12-31T19:02:12.619895Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "0e9d3f4dcce7b4e2",
+   "title": "Atleta Raio, de Angra dos Reis, termina São Silvestre em 19º lugar no pelotão geral",
+   "summary": "Atleta de Angra dos Reis enfrenta desafio de duas São Silvestre em menos de uma semana O atleta José Ferreira de Sousa Neto, conhecido como Atleta Raio, de Angra dos Reis, terminou a 101ª Corrida Internacional de São Silvestre, disputada nesta quinta-feira…",
+   "image": "https://s2-ge.glbimg.com/xKk4TE4lXjRKooQ2IMuKyLh4qGk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/c/lqVDn2SJAeybB4z0J3Xg/whatsapp-image-2026-12-31-at-12.27.07.jpeg",
+   "link": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/31/atleta-raio-de-angra-dos-reis-termina-sao-silvestre-em-19o-lugar-no-pelotao-geral.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:57:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sousa"
+   ],
+   "club_labels": {
+    "sousa": "Sousa"
+   }
+  },
   {
    "id": "1777cedb0175df0a",
    "title": "Coritiba tem proposta recusada por Igor Rabello, do Fluminense",
@@ -2823,25 +2841,6 @@
    "categories": [
     "mercado"
    ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T18:52:25.756660Z"
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
    "clubs": [
     "palmeiras"
    ],
