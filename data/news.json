@@ -1,9 +1,47 @@
 {
- "generated_at": "2026-12-31T09:32:16.482767Z",
+ "generated_at": "2026-12-31T09:37:18.784009Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7bbf89a85807c59a",
+   "title": "Retrospectiva do Vitória 2026: título regional, viradas, mudança de rota e alívio no fim",
+   "summary": "Michel Alves é apresentado como novo diretor do Vitória A temporada do Vitória terminou com agonia e alívio depois da luta contra o rebaixamento no Campeonato Brasileiro, mas o 2026 rubro-negro teve também espaço para outros sentimentos. A torcida viveu a…",
+   "image": "https://s2-ge.glbimg.com/UvW-Y6_hAjeztDFQpIJl8nLeEJE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/0/7AYQHFRA6BeiVTAaJSMg/vitoria-nodestao.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/31/retrospectiva-do-vitoria-2026-titulo-regional-viradas-mudanca-de-rota-e-alivio-no-fim.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T09:28:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
+  {
+   "id": "aec70b07422c6661",
+   "title": "Retrospectiva do Bahia 2026: quedas precoces, título estadual e marcas históricas no Brasileiro",
+   "summary": "Rogério Ceni projeta mais minutos para a base do Bahia em 2027 O 2026 do Bahia começou com o incontestável título estadual como injeção de ânimo, mas que logo deu lugar às frustrantes eliminações precoces nas copas e a intensos protestos de torcedores. Depois…",
+   "image": "https://s2-ge.glbimg.com/fGZEmms3VNdBNr4JVhNrPMk-Om8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/Y/2Dnc3JTqK54nOFIhh7cQ/55687372514-ad6a4e5291-k.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/31/retrospectiva-do-bahia-2026-quedas-precoces-titulo-estadual-e-marcas-historicas-no-brasileiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T09:25:13Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "61d84a3bd2b8f95e",
    "title": "Técnico exalta metodologia da base no Athletic e justifica elenco mais jovem na Copa São Paulo 2027",
@@ -2793,52 +2831,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-31T09:12:29.688542Z"
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-31T09:12:29.688542Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-31T09:12:29.688542Z"
   },
