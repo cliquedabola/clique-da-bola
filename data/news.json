@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:32:22.552058Z",
+ "generated_at": "2026-12-31T22:37:10.722189Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -7,7 +7,7 @@
   {
    "id": "bf45de3843bbbbb2",
    "title": "Paysandu define os 18 convocados para a disputa da Copinha 2027; veja a lista",
-   "summary": "A delegação sub-20 do Paysandu embarca na madrugada deste sábado, dia 2, rumo a São Paulo para a disputa da Copinha 2027. O técnico Wesley Raad convocou 18 atletas para o torneio. O Papão está no Grupo 32, ao lado de Atlético-GO, Brasiliense-DF e…",
+   "summary": "De volta ao Paysandu: Matheus Nogueira retorna após empréstimos ao São Bernardo e Ceará A delegação sub-20 do Paysandu embarca na madrugada deste sábado, dia 2, rumo a São Paulo para a disputa da Copinha 2027. O técnico Wesley Raad convocou 18 atletas para o…",
    "image": "https://s2-ge.glbimg.com/stJh395Rzvv0ErF_1vdQNeaPdqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/k/JBKhFvSa6U5185SxzBLw/55720406642-1e929b53c7-k.jpg",
    "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/31/paysandu-define-os-18-convocados-para-a-disputa-da-copinha-2027-veja-a-lista.ghtml",
    "source": "GE (Globo Esporte)",
@@ -20,12 +20,12 @@
    ],
    "clubs": [
     "sao-paulo",
-    "atletico-go",
+    "ceara",
     "paysandu"
    ],
    "club_labels": {
     "sao-paulo": "São Paulo",
-    "atletico-go": "Atlético-GO",
+    "ceara": "Ceará",
     "paysandu": "Paysandu"
    }
   },
