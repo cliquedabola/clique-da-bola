@@ -1,14 +1,100 @@
 {
- "generated_at": "2026-12-31T12:22:15.271707Z",
+ "generated_at": "2026-12-31T12:27:14.906163Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "15a7a95ffe272dc3",
+   "title": "Volta Redonda negocia saída definitiva de Gabriel Pinheiro ao Juventude",
+   "summary": "Aos 19 min do 2º tempo - gol de cabeça de Gabriel Pinheiro do Juventude contra o São Paulo O Volta Redonda acertou a venda do zagueiro Gabriel Pinheiro, de 29 anos, ao Juventude. Os valores da negociação não foram divulgados. O defensor, que estava emprestado…",
+   "image": "https://s2-ge.glbimg.com/dVf7nZCG6ZV5C34nkXj78Y08h74=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/C/i/vsLNSbSFeZYMAmbqjamg/whatsapp-image-2025-04-27-at-18.25.32-1-.jpeg",
+   "link": "https://ge.globo.com/rj/sul-do-rio-costa-verde/futebol/times/volta-redonda/noticia/2026/12/31/volta-redonda-negocia-saida-definitiva-de-gabriel-pinheiro-ao-juventude.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:19:30Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "juventude",
+    "volta-redonda"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "juventude": "Juventude",
+    "volta-redonda": "Volta Redonda"
+   }
+  },
+  {
+   "id": "35366c4450683ce7",
+   "title": "Retrospectiva 2026: Atlético-PI enumera conquistas no futebol masculino, feminino e futsal",
+   "summary": "Brasileirão feminino 2027: Atlético-PI anuncia reforços para a temporada O ano de 2026 foi a temporada mais bem-sucedida da história do Atlético-PI como um todo. O clube conquistou diversos feitos inéditos e conquistas marcantes em todos os seus…",
+   "image": "https://s2-ge.glbimg.com/0DdYzudKuRfPo8fvQd6r2W7Vukg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/9/ED74IuSeiHqudyVYivew/saveclip.app-887143106-18129132574865867-2610476267132497628-n.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/31/retrospectiva-2026-atletico-pi-enumera-conquistas-no-futebol-masculino-feminino-e-futsal.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:18:58Z",
+   "module": "futebol-feminino",
+   "categories": [
+    "futebol-feminino"
+   ],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
+   }
+  },
+  {
+   "id": "a56feb6f93695311",
+   "title": "Retrospectiva 2026: River-PI e Flamengo-PI retornam à elite estadual; Leão encerra jejum",
+   "summary": "River-PI vence o Flamengo-PI e conquista título do Campeonato Piauiense Série B 2026 O retorno de River-PI e Flamengo-PI à elite marcou a temporada de 2026. Os dois maiores campeões do futebol local conquistaram o acesso à Primeira Divisão Estadual após…",
+   "image": "https://s2-ge.glbimg.com/4thkVGun4sMF2cHWT-VtQDnRdGM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/0/ey5BORSI21fv3a51KbSA/colagem-1798663901651.jpg",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/31/retrospectiva-2026-river-pi-e-flamengo-pi-retornam-a-elite-estadual-apos-quatro-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:18:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "flamengo-pi",
+    "river-pi"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI",
+    "river-pi": "River-PI"
+   }
+  },
+  {
+   "id": "bf817872844eddca",
+   "title": "Maguary divulga imagens dos uniformes para 2027",
+   "summary": "AB Esporte: Central lança novos uniformes para 2027 e os Gols do ge desta quarta (23) O Maguary compartilhou nas redes sociais as imagens dos novos uniformes para a temporada 2027. Os padrões foram divulgados junto a confirmação da chegada de dois novos…",
+   "image": "https://s2-ge.glbimg.com/ufpzgbB05sD9VauxqH1XxVTXMgA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/O/RgMTvIScehrKmulVD8Yw/capa-nota-ge-64-.png",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/maguary/noticia/2026/12/31/maguary-divulga-imagens-dos-uniformes-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T12:17:10Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "maguary",
+    "central"
+   ],
+   "club_labels": {
+    "maguary": "Maguary",
+    "central": "Central"
+   }
+  },
+  {
    "id": "595c52b51a47ebf4",
    "title": "Rainha da América 2026: artilheira do Cruzeiro, Byanca Brasil amplia hegemonia do Brasil",
    "summary": "Cruzeiro termina campeão da Libertadores Feminina em final eletrizante contra o Corinthians Artilheira do Cruzeiro, com 17 gols em 33 partidas, a atacante Byanca Brasil ampliou a hegemonia do Brasil na tradicional votação do jornal uruguaio El País sobre os…",
-   "image": "https://s2-ge.glbimg.com/1LiNig8vB4qGD-gI-gRwrx3t6bo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/f/0DwDpURT2wZbTCOVM4Og/rib6299.jpg",
+   "image": "https://s2-ge.glbimg.com/xqXxVQLTqii2Vc1welz3pVJ3obc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/d/UrkiItRNiAN7gBMuBdpg/2026-11-01t011938z-625314878-up1emb103opmj-rtrmadp-3-soccer-libertadores-cor-cru.jpg",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/31/rainha-da-america-2026-artilheira-do-cruzeiro-byanca-brasil-amplia-hegemonia-do-brasil.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2596,88 +2682,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "1a926a2c968a67a2",
-   "title": "União Mogi x Vasco - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre União Mogi x Vasco: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/jogo/09-01-2027/uniao-mogi-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:12:58Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "7518a34cb83cf969",
-   "title": "Camboriú promove quatro jogadores da base na reta final da pré-temporada",
-   "summary": "Campeonato Catarinense 2027 terá 10 times na disputa O Camboriú encerra nesta quarta-feira as atividades de 2026. Após pouco mais de três semanas de preparação para o Campeonato Catarinense, o elenco comandado por Bruno Coutinho terá dois dias de folga e se…",
-   "image": "https://s2-ge.glbimg.com/3zPg8qi31cynWzIHMFc1-NeZzbk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/L/Lja4bbQKCN9kOeNb2xGQ/whatsapp-image-2026-12-11-at-10.50.07.jpeg",
-   "link": "https://ge.globo.com/sc/futebol/times/camboriu/noticia/2026/12/30/camboriu-promove-quatro-jogadores-da-base-na-reta-final-da-pre-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:10:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "camboriu"
-   ],
-   "club_labels": {
-    "camboriu": "Camboriu"
-   }
-  },
-  {
-   "id": "ce9e1d8aafd74fcb",
-   "title": "Barra-SC x Vasco - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Barra-SC x Vasco: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/jogo/06-01-2027/barra-sc-vasco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:10:53Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco",
-    "barra-sc"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco",
-    "barra-sc": "Barra-SC"
-   }
-  },
-  {
-   "id": "20cd51501af3ed61",
-   "title": "Inter de Limeira lança novo programa de sócio-torcedor; veja os planos",
-   "summary": "Plano SAF: Enrico Ambrogini conta detalhes do projeto da Inter de Limeira A Inter de Limeira reformulou o programa de sócio-torcedor para 2027. Em meio à nova fase como SAF, com a participação dos pentacampeões Ronaldo e Roberto Carlos no projeto, o clube…",
-   "image": "https://s2-ge.glbimg.com/YEoHsZqcLteI5HQQzKWEARAdSM8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/I/iGO5upRZ2PJxU9pk0hBw/img-4253.jpg.jpeg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/12/30/inter-de-limeira-lanca-novo-programa-de-socio-torcedor-veja-os-planos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:10:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "inter-de-limeira"
-   ],
-   "club_labels": {
-    "inter-de-limeira": "Inter de Limeira"
    }
   },
   {
