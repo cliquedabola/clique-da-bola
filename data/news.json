@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T14:22:12.922292Z",
+ "generated_at": "2026-12-31T14:27:15.702115Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "290ee41e85664ee6",
+   "title": "Assista ao Globo Esporte Edição Espírito Santo",
+   "summary": "Assista ao Globo Esporte Edição Espírito Santo Fique bem informado com as informações do esporte capixaba",
+   "image": "https://s2-ge.glbimg.com/xFUO0NtXo94vBrvp3F-3msXeceQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/R/IR3L2VTzqBvXEO2CaasA/thumbnail-ge.mp4-snapshot-00.02.372.jpg.jpeg",
+   "link": "https://ge.globo.com/es/ao-vivo/assista-ao-globo-esporte-edicao-espirito-santo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:19:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "espirito-santo": "Espirito Santo"
+   }
+  },
   {
    "id": "a0e4811b54a6a963",
    "title": "Corinthians confirma venda do volante André ao Napoli, da Itália",
@@ -43,7 +61,7 @@
   {
    "id": "80ea9100f2caa41d",
    "title": "Corinthians vende André ao Napoli por 11 milhões de euros",
-   "summary": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual) nesta quinta-feira, no último dia de 2026. + Siga o canal ge Corinthians no…",
+   "summary": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual). O negócio foi anunciado pelos clubes nesta quinta-feira, no último dia de…",
    "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2671,25 +2689,6 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
-  },
-  {
-   "id": "3a30011adf748a23",
-   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
   },
   {
    "id": "d167bdeaa146d345",
