@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:22:12.122781Z",
+ "generated_at": "2026-12-31T04:27:24.247001Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2427,26 +2427,6 @@
    "club_labels": {}
   },
   {
-   "id": "944d73e88cdd9869",
-   "title": "Sem Mercado e Alan Patrick, Inter faz último treino do ano",
-   "summary": "Central do Mercado: Rochet deixa o Inter e clube notifica outros jogadores O Inter realizou o último treino de 2026 nesta quarta-feira, antes do recesso para o réveillon. Gabriel Mercado e Alan Patrick foram desfalques, enquanto Maripán, Bernabei, Villagra…",
-   "image": "https://s2-ge.glbimg.com/8828dFZ5PX7edeeTty_hwqQ_xGg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/B/YcGDduS8aPXQhUBB91fQ/rfd-6940-19e009e6ac.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/30/sem-mercado-e-alan-patrick-inter-faz-ultimo-treino-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:35:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional",
-    "central"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "central": "Central"
-   }
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2823,6 +2803,29 @@
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
    }
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T04:27:24.247001Z"
   },
   {
    "id": "f1672725e0b46c53",
