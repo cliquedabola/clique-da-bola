@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T23:47:10.244418Z",
+ "generated_at": "2026-12-31T23:52:12.304763Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8fff2e588e235786",
+   "title": "Com um dos elencos mais jovens, Cuiabá se prepara para estreia na Copinha; veja relacionados",
+   "summary": "Preparação do Cuiabá para Copa São Paulo 2027 O Cuiabá terá um dos elencos mais jovens da Copa São Paulo de Futebol Júnior de 2027. Com média de idade de 18,11 anos entre os 33 jogadores relacionados, o time mato-grossense está entre os 20 mais jovens das 128…",
+   "image": "https://s2-ge.glbimg.com/ABUeqDip-1Yi4OcT3VzVHgxwfio=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/X/KNS73zQGKjN7rYcdfJ7g/eduardo.jpg",
+   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/31/com-um-dos-elencos-mais-jovens-cuiaba-se-prepara-para-estreia-na-copinha-veja-relacionados.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T23:45:43Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "cuiaba": "Cuiabá"
+   }
+  },
   {
    "id": "ce8241ea5b5f078d",
    "title": "Botafogo anuncia contratação de Ademir, ex-atacante do Bahia",
@@ -2674,24 +2696,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
