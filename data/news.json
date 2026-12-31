@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-31T15:57:15.131766Z",
+ "generated_at": "2026-12-31T16:02:33.771041Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f83fac3429e82999",
+   "title": "De Allan a Viña: veja os jogadores que retornam ao Flamengo em 2027",
+   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu O dia 31 de dezembro é uma data importante no futebol brasileiro. Afinal, com a virada do ano, centenas de contratos chegam ao fim e inúmeros jogadores seguem para outros clubes — ou retornam às…",
+   "image": "https://s2-ge.glbimg.com/6qq-GSk_vASSdmAXHdu7nxGN8aM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/A/1j7ARlTAax5MLHzx51Og/carrossel-emprestados-flamengo.v1.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/de-allan-a-vina-veja-os-jogadores-que-retornam-ao-flamengo-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T16:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "4322499b5d0216e6",
+   "title": "Corinthians anuncia venda de André para o Napoli",
+   "summary": "A negociação foi fechada em 11 milhões de euros (cerca de R$ 66,6 milhões) por 100% dos direitos econômicos",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T15:55:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
+  },
   {
    "id": "6a7d74aa27df92f5",
    "title": "Macapá embarca para a Copinha e estreia domingo em novo horário",
@@ -83,7 +122,7 @@
   {
    "id": "27288e94157f700b",
    "title": "Com Bruno Samudio e nomes do sub-17, Botafogo divulga inscritos na Copinha 2027; veja lista",
-   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo divulgou, nesta quarta-feira, a lista de jogadores inscritos para a disputa da Copa São Paulo de Futebol Júnior em 2027. A relação para a Copinha conta com…",
+   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo divulgou, nesta quarta-feira, a lista de jogadores inscritos para a disputa da Copa São Paulo de Futebol Júnior em 2027, tradicional torneio sub-20. A…",
    "image": "https://s2-ge.glbimg.com/U6plwnN3OuX3-YzQQP2uTA-z4yg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/a/0AsAlXRES6BZ5bnzinnQ/bruno-comemorando.jpeg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/com-bruno-samudio-botafogo-divulga-lista-de-inscritos-na-copinha-2027-veja-nomes.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2381,96 +2420,6 @@
    }
   },
   {
-   "id": "19cc48600b70d3c1",
-   "title": "Coruripe vence o Maruinense e testa nova formação em amistoso",
-   "summary": "Jaelson Marcelino comenta conquistas sobre CSA e CRB em finais do Alagoano O Coruripe venceu o Maruinense por 1 a 0 nesta quarta-feira, no Estádio Gerson Amaral, em Coruripe, em seu quarto amistoso da pré-temporada. O gol da vitória alviverde foi marcado por…",
-   "image": "https://s2-ge.glbimg.com/PhaDdm6eD45CCHXmZ6_x0zayOAY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/f/4yKcBKSeKWT5rorn0n9w/aac-foto-jogo-coruripe-x-maruinense-30-12-26.jpeg",
-   "link": "https://ge.globo.com/al/futebol/noticia/2026/12/30/coruripe-vence-o-maruinense-e-testa-nova-formacao-em-amistoso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T23:01:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "crb",
-    "csa",
-    "coruripe"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "crb": "CRB",
-    "csa": "CSA",
-    "coruripe": "Coruripe"
-   }
-  },
-  {
-   "id": "691c289ea8e7e238",
-   "title": "Resumo da Central: Botafogo anuncia três, Grêmio fecha com Melk e Carrascal fala sobre futuro no Fla",
-   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O mercado da bola segue com suas movimentações, mesmo nos últimos dias de 2026. O Botafogo foi o destaque, com três reforços anunciados nesta quarta-feira: o meia Mateo Peralta…",
-   "image": "https://s2-ge.glbimg.com/u9PUHdUMDBtLv_aP8bdEM6GWIMY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/l/g1pJljQiKtgmYJ625fjg/whatsapp-image-2026-09-13-at-20.22.00.jpeg",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/30/resumo-da-central-botafogo-anuncia-tres-gremio-fecha-com-melk-e-carrascal-fala-sobre-futuro-no-fla.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T23:00:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio",
-    "botafogo",
-    "fluminense",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio",
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "10bc1f52c0ebd34d",
-   "title": "Diógenes foi encontrado a 15m de profundidade; Corpo de Bombeiros detalha como foram buscas",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765571_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687845/diogenes-foi-encontrado-a-15m-de-profundidade-corpo-de-bombeiros-detalha-como-foram-buscas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T22:56:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "7db46fa85cc95d20",
-   "title": "Clubes do Amazonas e FAF homenageiam goleiro do Santos morto em acidente de lancha",
-   "summary": "Clubes de futebol do Amazonas e a Federação Amazonense de Futebol (FAF) prestaram homenagens ao goleiro Diógenes Vinicius da Silva, do Santos, morto aos 25 anos em um acidente de lancha em Armação dos Búzios, no Rio de Janeiro. As manifestações foram…",
-   "image": "https://s2-ge.glbimg.com/Hdzyiomv8H5K-kqpYkqfyi_NeAM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/C/vaXGQSQtAi2tNhtiDsvQ/colagem-1798671170268.jpg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/clubes-do-amazonas-e-faf-homenageiam-goleiro-do-santos-morto-em-acidente-de-lancha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:54:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "d5f4b6c9731512c5",
    "title": "Morte de Diógenes em acidente choca jornais pelo mundo: 'Drama no Brasil'",
    "summary": "",
@@ -2509,32 +2458,14 @@
    }
   },
   {
-   "id": "8fe8868a07f5cc0c",
-   "title": "Velório de Diógenes e familiares será nesta sexta-feira, em Santos",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O velório do goleiro Diógenes, de sua mãe, Vilma Maria SIlva, e de seu filho, Miguel Vinicius, será nesta sexta-feira, 1º de janeiro, no Memorial Necrópole Ecumênica, em Santos, das 10h às 14h (de Brasília). A…",
-   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-e-familiares-sera-nesta-sexta-feira-em-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:47:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "b481ea7db129f585",
-   "title": "Destaque do Flamengo em 2026, Samuel Lino cria instituto em sua cidade natal e inspira crianças",
-   "summary": "Instituto Samuel Lino, atende crianças em São Bernardo do Campo A melhor temporada da carreira de Samuel Lino não foi construída só com gols, assistências, títulos e prêmios individuais. Fora de campo, o atacante também deixou sua marca em 2026: em março…",
-   "image": "https://s2-ge.glbimg.com/nF9yDVC1-3Kq8IpZxQGL1fXHUqI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/E/IPnyi1Qd60yNq6Fp5Ayw/whatsapp-image-2026-12-30-at-19.18.05.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/destaque-do-flamengo-em-2026-samuel-lino-cria-instituto-em-sua-cidade-natal-e-inspira-criancas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:40:15Z",
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2542,135 +2473,84 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
-   "id": "6f23a48474bb76ff",
-   "title": "Vasco divulga lista de inscritos para a Copinha de 2027; veja relacionados",
-   "summary": "Vasco divulga os jogadores relacionados para a Copinha; veja os nomes O Vasco divulgou nesta quarta-feira a lista de relacionados para a Copinha de 2027. O clube relacionou 30 atletas para a competição, em que o clube estreia já no dia 3 de janeiro. A sede do…",
-   "image": "https://s2-ge.glbimg.com/YBntS33xgt06Mv4sSndYXEAwUPA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/X/Mwu29CS8CpxcVgl9zpaQ/hae-75xwoaecjrf.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/30/vasco-divulga-lista-de-inscritos-para-a-copinha-de-2027-veja-relacionados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:36:48Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3e42da3e767936e9",
-   "title": "Ewerton Potiguar marca e QFC bate Cruzeiro-PB em amistoso",
-   "summary": "Ewerton Potiguar faz o gol da vitória do QFC sobre o Cruzeiro-PB O QFC venceu o Cruzeiro-PB por 1 a 0 em amistoso que marcou a inauguração da ampliação do Estádio Francisco Ribeiro, casa do próprio QFC, em Parnamirim. 📲 Clique aqui para seguir o canal do ge…",
-   "image": "https://s2-ge.glbimg.com/A-M3plT12dMbpgZShkiGpgtO65Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/f/I4uZcBQ9ywjvHdRqVcSA/qfc-9.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/times/qfc/noticia/2026/12/30/ewerton-potiguar-marca-e-qfc-bate-cruzeiro-pb-em-amistoso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:29:40Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "vitoria",
-    "qfc",
-    "cruzeiro-pb"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "vitoria": "Vitória",
-    "qfc": "Qfc",
-    "cruzeiro-pb": "Cruzeiro-PB"
-   }
-  },
-  {
-   "id": "e9f05298cd91a343",
-   "title": "Em seu segundo ano no profissional, Brian diz que pretende se firmar como titular no Paysandu",
-   "summary": "De volta ao Paysandu: Matheus Nogueira retorna após empréstimos ao São Bernardo e Ceará Com a experiência de 25 jogos no profissional e três títulos conquistados em 2026, o volante Brian Macapá, de 18 anos, está pronto para iniciar sua segunda temporada no…",
-   "image": "https://s2-ge.glbimg.com/xu_T39WGLTgWCp3UCrvM2hqJRZ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/M/FRzOieSNikGII75O2fjQ/55731447372-e5e8f47127-k.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/30/em-seu-segundo-ano-no-profissional-brian-diz-que-pretende-se-firmar-como-titular-no-paysandu.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:26:32Z",
+   "id": "ab64878cad5691e9",
+   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "ceara",
-    "paysandu"
+    "santos"
    ],
    "club_labels": {
-    "ceara": "Ceará",
-    "paysandu": "Paysandu"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
-   "id": "0b2a054970bce0fc",
-   "title": "Forte calor em SP altera horários de jogos de Paysandu e Tailândia na Copinha 2027",
-   "summary": "Assista a íntegra do Globo Esporte Pará no JL1 desta quarta-feira, 30 de dezembro de 2026 A Federação Paulista de Futebol (FPF) anunciou nesta quarta-feira (30) alterações nos horários de jogos das três rodadas da primeira fase da Copa São Paulo de Futebol…",
-   "image": "https://s2-ge.glbimg.com/arF6p8TVdWj8Lthv2v5QYh2HwmQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/o/wo5iOOQReaf6CjZRyDlw/55672202613-47160212ab-k.jpg",
-   "link": "https://ge.globo.com/pa/futebol/copa-sp-de-futebol-junior/noticia/2026/12/30/forte-calor-em-sp-altera-horarios-de-jogos-de-paysandu-e-tailandia-na-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:09:41Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "paysandu"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "paysandu": "Paysandu"
-   }
-  },
-  {
-   "id": "567ee52254b972cd",
-   "title": "Sampaio e MAC ficam no empate em amistoso de preparação para 2027",
-   "summary": "Maranhão Atlético Clube e Sampaio Corrêa empataram sem gols nesta quarta-feira (30), em amistoso disputado no Estádio Nhozinho Santos, em São Luís. O confronto marcou mais uma etapa da preparação das duas equipes para as competições da temporada 2027. MAC e…",
-   "image": "https://s2-ge.glbimg.com/myQ3Kl4gkz7rbrqyYwLMLBHiZ_c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/w/rAWymtTBAYcvcj33Ufuw/whatsapp-image-2026-12-30-at-18.44.16.jpeg",
-   "link": "https://ge.globo.com/ma/futebol/noticia/2026/12/30/sampaio-e-mac-ficam-no-empate-em-amistoso-de-preparacao-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T22:09:03Z",
+   "id": "592615bcb14193fa",
+   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "santos",
-    "sampaio-correa",
-    "maranhao"
+    "santos"
    ],
    "club_labels": {
-    "santos": "Santos",
-    "sampaio-correa": "Sampaio Corrêa",
-    "maranhao": "Maranhao"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
-   "id": "6ed23d7315dd99f1",
-   "title": "Premier League: Chelsea vence Ipswich Town e afunda adversário na lanterna",
-   "summary": "Os Blues visitaram o último colocado da elite do Campeonato Inglês e alcançaram a segunda vitória consecutiva",
-   "image": "https://images.metroimg.com/2026/12/gettyimages-2312314119.jpg",
-   "link": "https://www.metropoles.com/esportes/premier-league-chelsea-vence-ipswich-town-e-afunda-adversario-na-lanterna",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T22:07:28Z",
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "vitoria"
+    "santos"
    ],
    "club_labels": {
-    "vitoria": "Vitória"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
    "id": "631dfb088088da66",
@@ -2709,6 +2589,42 @@
    }
   },
   {
+   "id": "3a30011adf748a23",
+   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
+  },
+  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2723,6 +2639,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2867,6 +2802,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T16:02:33.771041Z"
   },
   {
    "id": "d445ca48cd64218d",
