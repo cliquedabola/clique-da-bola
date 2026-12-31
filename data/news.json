@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T14:42:17.989649Z",
+ "generated_at": "2026-12-31T14:47:10.449787Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "fd0088333e0ee5a4",
+   "title": "Ponte Preta terá nova votação sobre SAF; oposição responde a desafio de presidente",
+   "summary": "Paralisação na Ponte Preta por falta de pagamentos chega ao terceiro dia seguido O Conselho Deliberativo da Ponte Preta convocou uma reunião extraordinária para o dia 11 de janeiro de 2027, quando estará em votação a criação da Sociedade Anônima do Futebol…",
+   "image": "https://s2-ge.glbimg.com/LTXmfyfR-E19WHlqoT9-TZTk8bY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/S/6/8Of6IgQFKDm0fhVpsSuQ/54855787754-7b6516646e-k.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2026/12/31/ponte-preta-tera-nova-votacao-sobre-saf-oposicao-responde-a-desafio-de-presidente.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:43:26Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
   {
    "id": "ae4800e82df4e0a7",
    "title": "Sul-Mato-Grossense 2027: veja quem são os técnicos dos 10 clubes",
@@ -2640,24 +2658,6 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "e77b53f67264a716",
-   "title": "Esposa de Diógenes diz que grupo foi arremessado ao mar em Búzios e lancha só tinha um colete",
-   "summary": "Morre goleiro Diógenes, do Santos, após acidente de lancha no Rio de Janeiro Esposa de Diógenes, Maria Clara Coutinho recebeu alta hospitalar após o acidente que matou o goleiro do Santos e se manifestou nas redes sociais via assessoria, detalhando a tragédia…",
-   "image": "https://s2-ge.glbimg.com/1VoLcNMubFuCTQCVeArI0tucLTc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/D/XD7gLdTfCLYbNPfQEyqg/saveclip.app-787179168-18458920060139050-1541989436974012442-n.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/esposa-de-diogenes-diz-que-grupo-foi-arremessado-ao-mar-em-acidente-e-lancha-so-tinha-um-colete.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:23:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
