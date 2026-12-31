@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T17:57:10.771890Z",
+ "generated_at": "2026-12-31T18:02:11.731704Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "77c6f248a3f5459d",
+   "title": "Entenda por que o Flamengo não disputará a Copinha em 2027",
+   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu Ano novo, vida nova, mas algumas coisas seguem iguais, como a Copa São Paulo de Futebol Júnior. Disputada em janeiro, a tradicional competição de base não contará com o Flamengo pelo segundo ano…",
+   "image": "https://s2-ge.glbimg.com/RVN66ZILVRKN-rVTKHcG65TKwzM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/i/A/zDWxUTT4CwieMJIhNAUQ/captura-de-tela-2025-01-05-191756.png",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/31/entenda-por-que-o-flamengo-nao-disputara-a-copinha-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:58:36Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "flamengo",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "9d4346c05dc98e40",
    "title": "Fluminense terá jogadores de cinco países diferentes na Copinha 2027",
@@ -904,7 +926,7 @@
    "id": "88954ce38f8aa46e",
    "title": "Vasco anuncia empréstimo de Spinelli ao Mirassol",
    "summary": "Vasco quer renovar com Puma Rodríguez e aceita proposta do Mirassol por Spinelli O Vasco oficializou, por meio de seu site, o empréstimo do atacante argentino Claudio Spinelli ao Mirassol até dezembro de 2027. Veja também + Mozart se diz pronto para Série A e…",
-   "image": "https://s2-ge.glbimg.com/Pn6wQtyEBv5H6k8NWN0IMFU68fM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/Y/bsaGwkRWGiAkcRRXMEwQ/afp-20260722-c2wt9jd-v1-midres-fblsudamericanamedellinvasco.jpg",
+   "image": "https://s2-ge.glbimg.com/yZOnD9wdEOCZPcVhbK-Iv8DMSps=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/j/z7rEd2RVaRjeo5opiYgQ/colagem-1798739669488.jpg",
    "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/31/vasco-anuncia-emprestimo-de-spinelli-ao-mirassol.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2631,26 +2653,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "5b9fd1eb315272d6",
-   "title": "Retrospectiva: fim da temporada e morte de Diógenes marcaram dezembro",
-   "summary": "O PSG conquistou o intercontinental, o Palmeiras levou a Copa do Brasil e Gabriel Medina conquistou o tetracampeonato no surfe",
-   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
-   "link": "https://www.metropoles.com/esportes/copa-do-brasil-morte-de-diogenes-e-titulo-de-medina-marcam-dezembro-veja",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T05:00:29Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
     "palmeiras": "Palmeiras"
    }
   },
