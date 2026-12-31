@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:32:11.781237Z",
+ "generated_at": "2026-12-31T19:37:09.969529Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -7,14 +7,16 @@
   {
    "id": "f667f85b895e3f90",
    "title": "Ganso se despede do Fluminense: \"Os ciclos se encerram, mas a história permanece\"",
-   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino Camisa 10 do Fluminense, Ganso usou as redes sociais para se despedir do clube nesta quinta-feira. O jogador e o Fluminense optaram por não renovar o contrato, que se encerra neste 31 de…",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino Camisa 10 do Fluminense, Ganso usou as redes sociais para se despedir do clube nesta quinta-feira. O jogador queria permanecer no clube, mas não houve acordo para renovação do contrato…",
    "image": "https://s2-ge.glbimg.com/xhuRSARSupUmnXhsZithigPzcso=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/l/3CyMvTSF6btYAFok3CgA/55451708329-7541558b0d-k.jpg",
    "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/ganso-se-despede-do-fluminense-os-ciclos-se-encerram-mas-a-historia-permanece.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2026-12-31T19:23:30Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "fluminense",
     "bragantino",
@@ -87,7 +89,7 @@
   {
    "id": "26a2352376d47839",
    "title": "CBF prepara novas marcas para competições e começa pela Copa do Brasil",
-   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O calendário das competições nacionais começará mais cedo em 2027. A Copa do Brasil inaugura a temporada para a CBF a partir do próximo dia 6 de janeiro, e de cara nova. O torneio tem uma nova identidade…",
+   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O calendário das competições nacionais começará mais cedo em 2027. A Copa do Brasil inaugura a temporada para a CBF a partir do próximo dia 5 de janeiro, e de cara nova. O torneio tem uma nova identidade…",
    "image": "https://s2-ge.glbimg.com/Ld2vsLNCVA6-3W2H0dNbokKoP0Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/g/pNizGCRKuDZ3d8MR6rvA/colagem-1798735487460.jpg",
    "link": "https://ge.globo.com/ce/futebol/copa-do-brasil/noticia/2026/12/31/cbf-prepara-novas-marcas-para-competicoes-e-comeca-pela-copa-do-brasil.ghtml",
    "source": "GE (Globo Esporte)",
