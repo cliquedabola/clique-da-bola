@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 160,
+ "count": 161,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -1096,6 +1096,14 @@
     "spfc"
    ],
    "source": "cadastro"
+  },
+  "sao-raimundo-pa": {
+   "name": "Sao Raimundo-PA",
+   "aliases": [
+    "sao raimundo pa"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2026-12-31"
   },
   "sergipe": {
    "name": "Sergipe",

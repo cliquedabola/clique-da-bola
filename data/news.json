@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-31T13:22:15.729214Z",
+ "generated_at": "2026-12-31T13:27:13.415971Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "811ed90344af1e39",
+   "title": "São Raimundo encerra 2026 com amistoso em Belterra e vê estreia contra o Remo mudar de horário",
+   "summary": "São Raimundo no Estádio Dedé Cão, em Belterra Divulgação O São Raimundo encerra a agenda de 2026 com um amistoso na manhã desta quinta-feira (31 de dezembro), no Estádio Dedé Cão, em Belterra, diante da Seleção de Belterra. A movimentação fecha a quinta…",
+   "image": "https://s2-ge.glbimg.com/aeskzJo1oebYzZoXv-r38JooOE4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/5/3uqAmWQzKM1jw089D0ug/whatsapp-image-2026-12-31-at-10.16.33.jpeg",
+   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/sao-raimundo-pa/noticia/2026/12/31/sao-raimundo-encerra-2026-com-amistoso-em-belterra-e-ve-estreia-contra-o-remo-mudar-de-horario.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-raimundo-pa"
+   ],
+   "club_labels": {
+    "sao-raimundo-pa": "Sao Raimundo-PA"
+   }
+  },
+  {
+   "id": "a514aaebc4fc14b5",
+   "title": "Conselho do São Bento questiona origem de recursos e rejeita orçamento para 2027",
+   "summary": "São Bento segue preparação para a disputa da Série A3 do Campeonato Paulista O Conselho Deliberativo do São Bento rejeitou a proposta de orçamento do clube para a temporada 2027. A decisão acata o parecer do Conselho Fiscal que, entre outros pontos, questiona…",
+   "image": "https://s2-ge.glbimg.com/T_Snq3OCHUWMp9nt8-ReRrlxY1w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/n/61Fv3VSPS1u5qOl4WBtg/whatsapp-image-2026-04-22-at-18.17.11.jpeg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/sao-bento/noticia/2026/12/31/conselho-do-sao-bento-questiona-origem-de-recursos-e-rejeita-orcamento-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:15:39Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-bento"
+   ],
+   "club_labels": {
+    "sao-bento": "Sao Bento"
+   }
+  },
+  {
+   "id": "d0f025661cf44a3f",
+   "title": "Galvez encara Independência em amistoso de pré-temporada nesta quinta-feira",
+   "summary": "Galvez e Independência se enfrentam nesta quinta-feira (31), no Estádio Florestinha, em Rio Branco, em amistoso preparatório para o início da próxima temporada. A bola rola a partir das 15h. Estádio Florestinha, em Rio Branco Arquivo pessoal/Rhawan Vital O…",
+   "image": "https://s2-ge.glbimg.com/L05vsvSjAGgu7Y1lsxFfje_jcH8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/o/B8uoAlQTqGIo54X6jESg/img-7759.jpg",
+   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/31/galvez-encara-independencia-em-amistoso-de-pre-temporada-nesta-quinta-feira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:15:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "galvez",
+    "independencia"
+   ],
+   "club_labels": {
+    "galvez": "Galvez",
+    "independencia": "Independencia"
+   }
+  },
   {
    "id": "5747e1430c7c7f97",
    "title": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; confira a lista",
@@ -2659,40 +2715,6 @@
    }
   },
   {
-   "id": "3a30011adf748a23",
-   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2707,24 +2729,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
   },
   {
    "id": "767c90bcf31c39cb",
