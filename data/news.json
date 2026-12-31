@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-31T22:18:59.470967Z",
+ "generated_at": "2026-12-31T22:22:24.617742Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f2b8d2ac364f5eab",
+   "title": "Vasco vê negócio por Kaio César se complicar e aumenta proposta para tirar Amuzu do Grêmio; veja detalhes",
+   "summary": "Atacante e Imortal não devem renovar vínculo após dias negociações",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0928%2Fr1552372_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17690828/vasco-negocio-kaio-cesar-complicar-aumenta-proposta-para-tirar-amuzu-gremio-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T22:21:43Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "vasco"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "96d748dd82e522c3",
+   "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0407%2Fr1639793_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17690751/por-que-arboleda-ainda-nao-assinou-rescisao-sao-paulo-apos-contrato-enviado-para-zagueiro-entenda-imbroglio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T22:16:47Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "5d57ae6581f8cceb",
    "title": "Chegou, treinou e foi embora: meia peruano Luis Navea deixa o Nacional-AM antes de estreia",
@@ -21,50 +63,6 @@
    "club_labels": {
     "nacional-am": "Nacional-AM"
    }
-  },
-  {
-   "id": "f2b8d2ac364f5eab",
-   "title": "Vasco vê negócio por Kaio César se complicar e aumenta proposta para tirar Amuzu do Grêmio; veja detalhes",
-   "summary": "Atacante e Imortal não devem renovar vínculo após dias negociações",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F0928%2Fr1552372_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17690828/vasco-negocio-kaio-cesar-complicar-aumenta-proposta-para-tirar-amuzu-gremio-veja-detalhes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T21:47:22.113538Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "vasco"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2026-12-31T21:47:21.953419Z"
-  },
-  {
-   "id": "96d748dd82e522c3",
-   "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0407%2Fr1639793_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17690751/por-que-arboleda-ainda-nao-assinou-rescisao-sao-paulo-apos-contrato-enviado-para-zagueiro-entenda-imbroglio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T21:47:22.113013Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-31T21:47:21.953419Z"
   },
   {
    "id": "196d30de040c1c34",
@@ -2521,24 +2519,6 @@
    }
   },
   {
-   "id": "b9103f0a97316d62",
-   "title": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; veja lista",
-   "summary": "Como Leandro Paredes se tornou a grande referência do Boca Juniors Leandro Paredes é o Rei da América. O jornal El País, do Uruguai, responsável pelo prêmio, divulgou nesta quinta-feira os vencedores da disputa, e o volante do Boca Juniors recebeu 70 votos de…",
-   "image": "https://s2-ge.glbimg.com/f1pS1vYpspcElX97hsjAmn4rtfo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/7/x3hFSxSn2ytSbAPnTTGw/afp-20261101-d63z72k-v1-highres-fblargbocariver.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T11:55:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "ce74282cb5fb0f35",
    "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
    "summary": "",
@@ -2683,6 +2663,25 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T22:22:24.617742Z"
   },
   {
    "id": "631dfb088088da66",
