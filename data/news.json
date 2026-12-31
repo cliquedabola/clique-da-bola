@@ -1,14 +1,36 @@
 {
- "generated_at": "2026-12-31T00:07:14.128200Z",
+ "generated_at": "2026-12-31T00:12:14.460837Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "3c0ac662df9c2b91",
+   "title": "ABC vence o Campinense em reencontro com a torcida no Frasqueirão",
+   "summary": "Jogadores de ABC e Campinense prestam homenagem a Diógenes, goleiro do Santos que morreu em acidente em Búzios, no Rio de Janeiro Augusto César Gomes O ABC venceu o Campinense por 2 a 0 na noite desta quarta-feira, em amistoso disputado no Estádio…",
+   "image": "https://s2-ge.glbimg.com/s75bKMzBYC3yG_bV_Rf1bjoQ3Sc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/h/LOWyvZSrqBdd7MwnRAvw/abc-campinense.jpg",
+   "link": "https://ge.globo.com/rn/futebol/times/abc/noticia/2026/12/30/abc-vence-o-campinense-em-reencontro-com-a-torcida-no-frasqueirao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T00:10:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "abc",
+    "campinense"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "abc": "ABC",
+    "campinense": "Campinense"
+   }
+  },
+  {
    "id": "3dc58fc319662e1f",
    "title": "Com gol no 1º tempo, Santa Cruz-AC supera Independência em amistoso de pré-temporada",
    "summary": "O Santa Cruz-AC bateu o Independência por 1 a 0, nesta quarta-feira (30), no CT do Cupuaçu, em Rio Branco, em amistoso de pré-temporada visando o Campeonato Acreano Série A de 2027. O zagueiro Salvador marcou o único gol da partida. Salvador marcou gol da…",
-   "image": "https://s2-ge.glbimg.com/fyW-5W_nPZOowkTntFA8eSuFWiw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/o/E7VyVnT4KGX2lAp61Umw/whatsapp-image-2026-12-30-at-18.16.45.jpeg",
+   "image": "https://s2-ge.glbimg.com/wuO1A-CGbFhY5Lqup0l41EI4GK8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/y/llqkufRA6C3BPr2yRCpw/whatsapp-image-2026-12-30-at-18.16.46.jpeg",
    "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/30/com-gol-no-1o-tempo-santa-cruz-ac-supera-independencia-em-amistoso-de-pre-temporada.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2800,29 +2822,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-30T23:57:31.356710Z"
-  },
-  {
-   "id": "18754f2b89fa00bf",
-   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "cruzeiro": "Cruzeiro"
    },
    "og_tried_at": "2026-12-30T23:57:31.356710Z"
   },
