@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:17:16.446186Z",
+ "generated_at": "2026-12-31T14:22:12.922292Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -42,7 +42,7 @@
   },
   {
    "id": "80ea9100f2caa41d",
-   "title": "Corinthians fecha venda de André para o Napoli por 11 milhões de euros",
+   "title": "Corinthians vende André ao Napoli por 11 milhões de euros",
    "summary": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual) nesta quinta-feira, no último dia de 2026. + Siga o canal ge Corinthians no…",
    "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
    "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
@@ -78,8 +78,7 @@
    ],
    "club_labels": {
     "vitoria": "Vitória"
-   },
-   "og_tried_at": "2026-12-31T14:17:16.446186Z"
+   }
   },
   {
    "id": "3ff3f0bd1aa40898",
