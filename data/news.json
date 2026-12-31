@@ -1,9 +1,35 @@
 {
- "generated_at": "2026-12-31T18:02:11.731704Z",
+ "generated_at": "2026-12-31T18:07:10.156848Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "59b93c8fe4d6be1c",
+   "title": "Novo camisa 10: Willyan Sotto é esperança criativa no meio-campo do Rio Branco-ES",
+   "summary": "Entrevista completa com Willyan Sotto, meia do Rio Branco-ES O Rio Branco-ES aposta na experiência de Willyan Sotto para dar mais criatividade ao meio-campo na temporada de 2027. Com passagens recentes por Desportiva Ferroviária e Porto Vitória, o jogador…",
+   "image": "https://s2-ge.glbimg.com/kdP6jvC_uynjTW1r1h335oHP29I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/J/kB6YusRuCmPr5bVEGYmg/saveclip.app-957934089-18660338047061088-2462924592251550889-n.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/31/novo-camisa-10-willyan-sotto-e-esperanca-criativa-no-meio-campo-do-rio-branco-es.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T18:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "ferroviaria",
+    "rio-branco-es",
+    "desportiva-ferroviaria",
+    "porto-vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "ferroviaria": "Ferroviária",
+    "rio-branco-es": "Rio Branco-ES",
+    "desportiva-ferroviaria": "Desportiva Ferroviaria",
+    "porto-vitoria": "Porto Vitoria"
+   }
+  },
   {
    "id": "77c6f248a3f5459d",
    "title": "Entenda por que o Flamengo não disputará a Copinha em 2027",
@@ -2632,28 +2658,6 @@
     "ferroviaria": "Ferroviária",
     "desportiva-ferroviaria": "Desportiva Ferroviaria",
     "estrela-do-norte": "Estrela do Norte"
-   }
-  },
-  {
-   "id": "6124de3466ea4b6b",
-   "title": "Supercopa: Flamengo e Palmeiras fecham 2026 com títulos e protagonismo",
-   "summary": "Flamengo e Palmeiras decidem o título da Supercopa Rei no dia 24 de janeiro. Arena Mané Garrincha, em Brasília, será o palco do duelo",
-   "image": "https://images.metroimg.com/2026/12/palmeiras-flamengo.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-flamengo-e-palmeiras-fecham-2026-com-titulos-e-protagonismo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T05:00:32Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
    }
   },
   {
