@@ -1,9 +1,29 @@
 {
- "generated_at": "2026-12-31T16:27:13.682107Z",
+ "generated_at": "2026-12-31T16:32:18.460561Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6ae30d8574ce6629",
+   "title": "Uberlândia vence Crac em último jogo-treino antes da estreia no Mineiro 2027",
+   "summary": "Uberlândia apresenta novos uniformes para 2027 com patch de campeão da Série D O Uberlândia venceu o Crac no último jogo-treino da equipe antes da estreia no Campeonato Mineiro 2027. O duelo foi disputado no Estádio Parque do Sabiá na tarde de quarta-feira. +…",
+   "image": "https://s2-ge.glbimg.com/quwNrQsn_M_jGdPnSD0xgc_z_xo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/W/LU5BUJSDAkIZiBkoPyKA/snapinsta-ai-4063881243052955244.png",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/times/uberlandia/noticia/2026/12/31/uberlandia-vence-crac-em-ultimo-jogo-treino-antes-da-estreia-no-mineiro-2027-1.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T16:26:17Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "uberlandia"
+   ],
+   "club_labels": {
+    "uberlandia": "Uberlandia"
+   }
+  },
   {
    "id": "2031f32f0cf8837f",
    "title": "Inter acerta contratação de Danny Morais para as categorias de base",
@@ -2810,25 +2830,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T16:17:33.538874Z"
   },
   {
    "id": "d445ca48cd64218d",
