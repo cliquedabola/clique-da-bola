@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T11:42:16.130519Z",
+ "generated_at": "2026-12-31T11:47:13.762488Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "29c79057c829b207",
+   "title": "Massaro elogia pré-temporada do Sergipe e defende trabalho: “Sei o que estou fazendo”",
+   "summary": "Confira as notícias do esporte sergipano O Sergipe venceu na última quarta-feira o Falcon por 2 a 0 em seu último amistoso de pré-temporada visando 2027. O triunfo no Estádio João Hora de Oliveira foi motivo de elogios por parte do técnico Paulo Massaro, que…",
+   "image": "https://s2-ge.glbimg.com/CQHeZR0Di10FAlwwCNn4cy1AIYk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/B/szchtPQH20jyYL3jsGAw/massaro.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/31/massaro-elogia-pre-temporada-do-sergipe-e-defende-trabalho-sei-o-que-estou-fazendo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T11:41:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sergipe"
+   ],
+   "club_labels": {
+    "sergipe": "Sergipe"
+   }
+  },
   {
    "id": "08a397ce5fffc3b6",
    "title": "Rei da América: Abel Ferreira é eleito melhor técnico do continente em 2026",
@@ -2823,27 +2841,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T11:27:28.110497Z"
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    },
    "og_tried_at": "2026-12-31T11:27:28.110497Z"
   },
