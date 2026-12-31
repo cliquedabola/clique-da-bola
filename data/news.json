@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T17:42:16.932549Z",
+ "generated_at": "2026-12-31T17:47:15.968513Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
    "id": "4ae173469fb85645",
-   "title": "Tiquinho Soares se despede: \"Não nasci Botafogo, mas prometo ser para sempre\"",
+   "title": "Tiquinho Soares e Júnior Santos se despedem: \"Não nasci Botafogo, mas prometo ser para sempre\"",
    "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Tiquinho Soares utilizou as redes sociais para se despedir da torcida do Botafogo nesta quinta-feira. O atacante não terá o contrato renovado com o clube carioca e, a partir desta…",
    "image": "https://s2-ge.glbimg.com/V3EMfEX-PqO2LqRnuhu2_GbToWQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/z/sz8tn2TTyZtZhH6w1mUQ/55576040101-b8c68511be-k.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/tiquinho-soares-se-despede-nao-nasci-botafogo-mas-prometo-ser-para-sempre.ghtml",
@@ -16,9 +16,11 @@
    "module": "ultimas",
    "categories": [],
    "clubs": [
+    "santos",
     "botafogo"
    ],
    "club_labels": {
+    "santos": "Santos",
     "botafogo": "Botafogo"
    }
   },
