@@ -1,9 +1,77 @@
 {
- "generated_at": "2026-12-31T15:27:10.656040Z",
+ "generated_at": "2026-12-31T15:32:12.544355Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "484a34744f143243",
+   "title": "Vitinho, que disputou a Série B pelo Fortaleza, é oferecido ao Inter; saiba detalhes",
+   "summary": "Central do Mercado: Inter tenta reformular time para competir a Série B em 2027 O atacante Vitinho, que ajudou o Fortaleza a subir para a Série A, mas pertence ao Tijuana, do México, foi oferecido ao Inter. A direção avalia a possibilidade de contratar o…",
+   "image": "https://s2-ge.glbimg.com/xpIU9R-GPZf-rLFX5Ur0TmEezp0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/s/8Xy2FMTMOyTnBwM4Vvew/for-x-nov-4-.jpg.jpeg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/vitinho-que-disputou-a-serie-b-pelo-fortaleza-e-oferecido-ao-inter-saiba-detalhes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:31:30Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "internacional",
+    "fortaleza",
+    "central"
+   ],
+   "club_labels": {
+    "internacional": "Internacional",
+    "fortaleza": "Fortaleza",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "e3c5fac3faff941d",
+   "title": "De rival a reforço: Magatão chega ao Rio Branco-ES após títulos por Vitória-ES e Serra",
+   "summary": "Entrevista completa com Thiago Magatão, lateral do Rio Branco-ES O Rio Branco-ES ganhou um reforço conhecido do futebol capixaba para a temporada de 2027. Depois de duas temporadas de destaque por Vitória-ES e Serra, Thiago Magatão chega ao Capa-Preta e, pela…",
+   "image": "https://s2-ge.glbimg.com/nti6rSJf6fcDDCGqR6bMX2orRUU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/D/9kqwzOTieiuuBp1S02lA/2026-12-23-treino-106.jpg.jpeg",
+   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/31/de-rival-a-reforco-magatao-chega-ao-rio-branco-es-apos-titulos-por-vitoria-es-e-serra.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:31:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vitoria",
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
+  {
+   "id": "bd13a859c2f43dee",
+   "title": "Chapecoense anuncia Gui Lobo, ex-Criciúma",
+   "summary": "Chapecoense inicia pré-temporada para 2027 Conforme adiantado pelo ge, a Chapecoense anunciou a contratação de Gui Lobo, o clube alviverde não divulgou oficialmente o tempo de contrato, que prevr três temporadas. O Verdão do Oeste comprou o volante de 27 anos…",
+   "image": "https://s2-ge.glbimg.com/hYea1kB6UhLBXDGCSX4LxQBMZmo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/W1v4ABRWAB5wnAehJBbg/img-4346.jpeg",
+   "link": "https://ge.globo.com/sc/futebol/times/chapecoense/noticia/2026/12/31/chapecoense-anuncia-gui-lobo-ex-criciuma.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T15:29:24Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "criciuma",
+    "chapecoense"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "criciuma": "Criciúma",
+    "chapecoense": "Chapecoense"
+   }
+  },
   {
    "id": "a4690542d32ea62e",
    "title": "Avaí anuncia a contratação do atacante Kayon, do Náutico",
@@ -2639,42 +2707,6 @@
    }
   },
   {
-   "id": "3a30011adf748a23",
-   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2689,25 +2721,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "767c90bcf31c39cb",
