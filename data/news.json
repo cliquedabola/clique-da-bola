@@ -1,9 +1,65 @@
 {
- "generated_at": "2026-12-31T11:02:16.190328Z",
+ "generated_at": "2026-12-31T11:07:16.083280Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "405d3c9690173a45",
+   "title": "Jornal inglês indica golaço do Novorizontino entre os mais bonitos de 2026",
+   "summary": "Gol de bicicleta de Matheus Bianqui entra em lista de mais bonitos do The Guardian O meia Matheus Bianqui, do Novorizontino, teve um dos gols marcados na temporada de 2026 reconhecido internacionalmente. A bicicleta anotada na vitória por 2 a 1 sobre o…",
+   "image": "https://s2-ge.glbimg.com/GK53ignslIdPneHIhZs5WjQw1cQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/w/UtctlnSEAwHyBgjrNxVg/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/31/jornal-ingles-indica-golaco-do-novorizontino-entre-os-mais-bonitos-de-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T11:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "6316ffbe038d95d7",
+   "title": "Há 30 anos: como foi o caso que começou a discussão sobre o fim da Lei do Passe no Brasil",
+   "summary": "Relembre a trajetória de Claudinho na Ponte Preta Três décadas separam dois momentos em que questões trabalhistas envolvendo jogadores colocaram a Ponte Preta em evidência. Atualmente, em meio a uma grave crise financeira, virou rotina o clube perder…",
+   "image": "https://s2-ge.glbimg.com/-KDsgiKqyaZxASUHXwPAd3Wvwwc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/X/B3DQs4SaSo5F9oKlpUsA/claudinho.ponte.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/31/ha-30-anos-como-foi-o-caso-que-comecou-a-discussao-sobre-o-fim-da-lei-do-passe-no-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T11:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
+  {
+   "id": "1c03b407dacf67aa",
+   "title": "Retrospectiva Atlético-MG 2026: veja destaques e decepções no ano",
+   "summary": "Ataque é o maior problema do Atlético para a temporada 2027 A temporada do Atlético-MG gerou expectativas nas competições de mata-mata, mas acabou em decepção com um ano sem títulos e também fora da Libertadores de 2027. Com Eduardo Domínguez, que substituiu…",
+   "image": "https://s2-ge.glbimg.com/So-6edyMKOh_-YlYdw0HPmkpMdA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/e/nS026DQwOlID2fYdPhQg/agif2608291928543.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/retrospectiva-atletico-mg-2026-veja-destaques-e-decepcoes-no-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T11:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
   {
    "id": "e05aa3bfaf6007f1",
    "title": "SAF do Comercial quer instalar gramado sintético no Palma Travassos",
@@ -2791,71 +2847,6 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "dbb1fe1a876f05a5",
-   "title": "Palmeiras terá volta de atleta que estava emprestado",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T10:02:28.774473Z"
-  },
-  {
-   "id": "be90c549b7d6dc1d",
-   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2026-12-31T10:02:28.774473Z"
-  },
-  {
-   "id": "d943389853bb8241",
-   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T18:47:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "gremio"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "gremio": "Grêmio"
-   },
-   "og_tried_at": "2026-12-31T10:02:28.774473Z"
   },
   {
    "id": "f1672725e0b46c53",
