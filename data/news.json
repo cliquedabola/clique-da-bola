@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:32:23.162096Z",
+ "generated_at": "2026-12-31T13:37:14.863223Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -59,6 +59,68 @@
     "corinthians": "Corinthians"
    },
    "og_tried_at": "2026-12-31T13:32:23.162096Z"
+  },
+  {
+   "id": "92c694e6e1082f61",
+   "title": "Abertas as inscrições para a corrida de 5 km dos 83 anos do São Raimundo em Santarém",
+   "summary": "São Raimundo, Panterão Rony Aires A celebração pelos 83 anos do São Raimundo ganha as ruas de Santarém no dia 31 de janeiro, com a realização de uma corrida de 5 km em homenagem ao Pantera. A concentração está marcada para as 5h30, e a largada ocorre às 6h30…",
+   "image": "https://s2-ge.glbimg.com/uHtFmz_StvH2Eug5rR7iHYk6XcA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/o/YEFTIrQleUNWkdWtqOFw/img-9126.jpg",
+   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/sao-raimundo-pa/noticia/2026/12/31/abertas-as-inscricoes-para-a-corrida-de-5-km-dos-83-anos-do-sao-raimundo-em-santarem.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:31:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-raimundo-pa"
+   ],
+   "club_labels": {
+    "sao-raimundo-pa": "Sao Raimundo-PA"
+   }
+  },
+  {
+   "id": "00ad7d9252b61471",
+   "title": "São Paulo se acerta com Vila Nova, libera Mailton, mas impõe cláusula de retorno; entenda",
+   "summary": "Pelo Fortaleza, Mailton foi o lateral com mais participações em gols no Brasil O São Paulo chegou a um acordo com o Vila Nova para o empréstimo do lateral-direito Mailton por uma temporada. Para liberar o jogador de 28 anos, porém, o Tricolor fez uma…",
+   "image": "https://s2-ge.glbimg.com/HX5kjYKizF5OIfd_Tbt9A4QHvTE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/D/wZojvBT261FplMWv1tzA/whatsapp-image-2026-11-14-at-17.37.05.jpeg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/31/sao-paulo-se-acerta-com-vila-nova-libera-mailton-mas-impoe-clausula-de-retorno-entenda.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:30:41Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fortaleza",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fortaleza": "Fortaleza",
+    "vila-nova": "Vila Nova"
+   }
+  },
+  {
+   "id": "8e34dcbf3b73fb2f",
+   "title": "Tonet avalia teste contra Teresina e aponta potencial de crescimento do Flamengo-PI para 2027",
+   "summary": "Fernando Tonet analisa vitória do Flamengo-PI em amistoso contra o Teresina O técnico Fernando Tonet avaliou positivamente a preparação do Flamengo-PI para o Campeonato Piauiense de 2027 e destacou o potencial de crescimento da equipe após a vitória por 1 a 0…",
+   "image": "https://s2-ge.glbimg.com/HEJZ4rIwQKZjD8c_GTvmScsSaBE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/0/K0jv8PSAOL7IcdJY6TAg/screenshot-1.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/31/tonet-avalia-teste-contra-teresina-e-aponta-potencial-de-crescimento-do-flamengo-pi-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T13:28:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "flamengo-pi"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "flamengo-pi": "Flamengo-PI"
+   }
   },
   {
    "id": "8bee24e8a6a80788",
@@ -2657,25 +2719,6 @@
    "club_labels": {}
   },
   {
-   "id": "79044b257d5ec951",
-   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T16:14:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T13:32:23.162096Z"
-  },
-  {
    "id": "767c90bcf31c39cb",
    "title": "Torino, United e Chapecoense: relembre acidentes fatais no futebol",
    "summary": "A morte do goleiro Diógenes Vinicius da Silva, 25, do Santos , após um acidente com uma lancha em Armação dos Búzios , na Região dos Lagos do Rio, reacende a lembrança de tragédias que marcaram a história do futebol. Leia mais (12/30/2026 - 12h19)",
@@ -2818,46 +2861,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "c7611b359b95404e",
-   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T13:32:23.162096Z"
-  },
-  {
-   "id": "8e022ac5d50185a3",
-   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-29T23:14:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2026-12-31T13:32:23.162096Z"
   },
   {
    "id": "d445ca48cd64218d",
