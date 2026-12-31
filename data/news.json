@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T17:22:11.935135Z",
+ "generated_at": "2026-12-31T17:27:10.368521Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ca62f1b27cdff601",
+   "title": "Pegador de pênaltis, Renan Bragança não se esconde e projeta disputa com Muriel no Náutico",
+   "summary": "Ronald troca o Santa Cruz pelo Náutico e busca novas conquistas O goleiro Renan Bragança está de volta ao Náutico para uma segunda passagem pelo clube, desta vez com a missão de disputar posição com Muriel, um dos líderes do atual elenco. Titular em 2026 e…",
+   "image": "https://s2-ge.glbimg.com/M4bU6HECO9vzanmz_l-PQFgFBtw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/P/8W26ZST5aMv1joJQX4Xg/55729575585-c931a4149a-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/31/pegador-de-penaltis-renan-braganca-nao-se-esconde-e-projeta-disputa-com-muriel-no-nautico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:18:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
   {
    "id": "1e5e0f61b4d67853",
    "title": "Fluminense usará início de 2027 para observar elenco, identificar carências e definir futuros de jogadores",
@@ -110,7 +128,7 @@
   },
   {
    "id": "0e65c1134c7f6ca3",
-   "title": "Conheça o barbeiro convocado por Vini Jr. para cuidar do visual nas férias no Brasil",
+   "title": "Conheça o barbeiro convocado por Vini Jr. para cuidar do visual do atacante nas férias",
    "summary": "Conheça o barbeiro pernambucano que fez o cabelo de Vini Jr. em Alagoas De um pequeno salão no Alto José do Pinho, na Zona Norte do Recife, para cuidar do visual de um dos principais jogadores do futebol mundial. Essa é a trajetória do pernambucano Alyson…",
    "image": "https://s2-ge.glbimg.com/kmWKkG3HC6KyiSJcGG1toMPDMo0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/9/fdWN2UT5yR9BdU6w8o3g/saveclip.app-985232833-2205620476708043-4517377188719563573-n-fotor-2026123114335.png",
    "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/conheca-o-barbeiro-convocado-por-vini-jr-para-cuidar-do-visual-nas-ferias-no-brasil.ghtml",
@@ -2624,29 +2642,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "9b62b59810e49fe9",
-   "title": "Com ex-Vasco, Botafogo anuncia pacote de reforços para a temporada",
-   "summary": "O clube oficializou a chegada de três jogadores para a disputa do Campeonato Carioca, Copa do Brasil e Série B do Brasileirão",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-38-1.jpg",
-   "link": "https://www.metropoles.com/esportes/com-ex-vasco-botafogo-anuncia-pacote-de-reforcos-para-a-temporada",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T00:33:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
