@@ -1,9 +1,31 @@
 {
- "generated_at": "2026-12-31T19:22:14.080110Z",
+ "generated_at": "2026-12-31T19:27:15.267697Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f667f85b895e3f90",
+   "title": "Ganso se despede do Fluminense: \"Os ciclos se encerram, mas a história permanece\"",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino Camisa 10 do Fluminense, Ganso usou as redes sociais para se despedir do clube nesta quinta-feira. O jogador e o Fluminense optaram por não renovar o contrato, que se encerra neste 31 de…",
+   "image": "https://s2-ge.glbimg.com/xhuRSARSupUmnXhsZithigPzcso=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/l/3CyMvTSF6btYAFok3CgA/55451708329-7541558b0d-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/ganso-se-despede-do-fluminense-os-ciclos-se-encerram-mas-a-historia-permanece.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T19:23:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
   {
    "id": "601d7622d4666967",
    "title": "Athletico se despede do goleiro Santos após duas temporadas e homenageia ídolo; veja o vídeo",
@@ -2663,22 +2685,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "8a0dc2be0b176b16",
-   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "d167bdeaa146d345",
