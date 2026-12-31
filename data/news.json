@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:07:25.129702Z",
+ "generated_at": "2026-12-31T14:12:12.022248Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -72,8 +72,7 @@
     "copa-do-brasil"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2026-12-31T14:07:25.129702Z"
+   "club_labels": {}
   },
   {
    "id": "503dafe127f2a7c8",
