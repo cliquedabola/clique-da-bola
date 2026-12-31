@@ -1,9 +1,45 @@
 {
- "generated_at": "2026-12-31T21:22:12.028437Z",
+ "generated_at": "2026-12-31T21:27:10.689131Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "196d30de040c1c34",
+   "title": "Santos publica mensagem de luto e homenageia santistas que morreram em 2026",
+   "summary": "O goleiro Diógenes, titular do Santos, morreu nos últimos dias do ano, após um acidente de lancha em Búzios (RJ)",
+   "image": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-30-at-11-57-03-3x2-1.jpg",
+   "link": "https://www.metropoles.com/esportes/santos-publica-mensagem-de-luto-e-homenageia-santistas-que-morreram-em-2026",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2026-12-31T21:23:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "c0bdebcc13e9c5f0",
+   "title": "Itamar Schülle resume goleada do ASA no último teste de 2026: \"Equipe teve atitude\"",
+   "summary": "Itamar Schülle avalia goleada do ASA contra o Guarany-SE em amistoso O ASA sobrou no último amistoso da pré-temporada e venceu o Guarany-SE, por 6 a 0, na noite de quarta-feira no Municipal de Arapiraca. ASA goleia o Guarany-SE por 6 a 0 Após o teste, o…",
+   "image": "https://s2-ge.glbimg.com/WlN8Z6_SsvwvOIzhqKW1C5bIggs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/2/KlDx9pQeCssniQofl3jg/whatsapp-image-2026-12-30-at-23.30.50.jpeg",
+   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/31/itamar-schulle-resume-goleada-do-asa-no-ultimo-teste-de-2026-equipe-teve-atitude.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T21:21:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "asa"
+   ],
+   "club_labels": {
+    "asa": "ASA"
+   }
+  },
   {
    "id": "696351c2a399e6d2",
    "title": "De olho na Copa do Brasil, CSE vence amistoso contra o Cruzeiro-AL",
@@ -2649,24 +2685,6 @@
    }
   },
   {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "631dfb088088da66",
    "title": "Na Vila, santistas lamentam morte de Diógenes: 'Torcemos para que não fosse verdade'",
    "summary": "O analista de RH Luiz Sanches, 25, parecia inquieto e abria raros sorrisos ao lado dos familiares na porta de entrada do Memorial das Conquistas, como é chamado o museu do Santos Futebol Clube localizado na Vila Belmiro. Leia mais (12/30/2026 - 17h15)",
@@ -2700,24 +2718,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "3a30011adf748a23",
-   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T19:05:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
