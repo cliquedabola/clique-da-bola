@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:52:17.322359Z",
+ "generated_at": "2026-12-31T08:57:24.504785Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2398,84 +2398,6 @@
    "club_labels": {}
   },
   {
-   "id": "a44ba4ae16e76b5c",
-   "title": "Trâmites de liberação atrasam, e velório de Diógenes e familiares muda de data e local",
-   "summary": "Veja a homenagem do Santos ao goleiro Diógenes O Santos informou que o velório do goleiro Diógenes e dois de seus familiares, previsto inicialmente para esta quinta-feira (31) na Vila Belmiro, acontecerá no dia 1 ou 2 de janeiro, em outro local. As mudanças…",
-   "image": "https://s2-ge.glbimg.com/tO-y5PaNONq8QC-txKvu6dhL2Rk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/ZwCjEtQBWIBPrBgxnrqg/55618651606-56a993225a-k.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/tramites-de-liberacao-atrasam-e-velorio-de-diogenes-e-familiares-muda-de-data-e-local.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:35:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "931f6ceceea66842",
-   "title": "Náutico confirma contratação do atacante Kleiton Pego, ex-Paysandu, para 2027",
-   "summary": "Náutico apresentou três reforços no Centro de Treinamentos O Náutico oficializou a contratação do atacante Kleiton Pego para a temporada 2027. O jogador de 27 anos, como já havia sido antecipado, chega por empréstimo da Tombense e assinou contrato com o Timbu…",
-   "image": "https://s2-ge.glbimg.com/ZY6Yd0gUAe3Bmq5hgBWk9Wc7h5M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/G/1Ee16JTTeC9OgtzmQ6JA/55735273513-c9cf354d3d-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/30/nautico-confirma-contratacao-do-atacante-kleiton-pego-ex-paysandu-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:33:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "paysandu",
-    "nautico",
-    "tombense"
-   ],
-   "club_labels": {
-    "paysandu": "Paysandu",
-    "nautico": "Náutico",
-    "tombense": "Tombense"
-   }
-  },
-  {
-   "id": "4f76302f00d3b6af",
-   "title": "América-RN lança feirão para atrair novos sócios e renovar planos para 2027",
-   "summary": "América-RN lança feirão para atrair novos sócios e renovar planos para 2027 Ricardo Oliveira/@rickoliveirafotos O América-RN lançou e abriu nesta quarta-feira o Feirão do Sócio Mecão 2027, com condições especiais para novas adesões e renovações. A campanha…",
-   "image": "https://s2-ge.glbimg.com/DGIvfl8U7Kr4DQgclZTfHP6W2EM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/m/K/8OxkgtQayEytG8ZD1R8w/img-7358.jpg",
-   "link": "https://ge.globo.com/rn/futebol/times/america-rn/noticia/2026/12/30/america-rn-lanca-feirao-para-atrair-novos-socios-e-renovar-planos-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:31:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "america-rn"
-   ],
-   "club_labels": {
-    "america-rn": "América-RN"
-   }
-  },
-  {
-   "id": "ada9f2a5304741fa",
-   "title": "Presidente da Fifa lamenta morte do goleiro Diógenes: “Perda devastadora”",
-   "summary": "Gianni Infantino usou as redes sociais para prestar condolências à família do jogador do Santos após falecimento do atleta",
-   "image": "https://img.youtube.com/vi/DG286z_hi10/sddefault.jpg",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/presidente-da-fifa-lamenta-morte-do-goleiro-diogenes-perda-devastadora/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T19:26:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "3a30011adf748a23",
    "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
    "summary": "",
@@ -2824,6 +2746,94 @@
     "flamengo": "Flamengo",
     "corinthians": "Corinthians"
    }
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T08:57:24.504785Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T08:57:24.504785Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T08:57:24.504785Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T08:57:24.504785Z"
   },
   {
    "id": "f1672725e0b46c53",
