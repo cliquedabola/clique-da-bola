@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:37:13.485888Z",
+ "generated_at": "2026-12-31T07:42:25.192082Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2402,151 +2402,6 @@
    }
   },
   {
-   "id": "8b0babaf6bb0c31d",
-   "title": "Santos posta vídeo com homenagem emocionante ao goleiro Diógenes: \"Dor\"",
-   "summary": "Diógenes morreu após um acidente de lancha em Búzios (RJ), local em que passava férias com a família",
-   "image": "https://images.metroimg.com/2026/12/diogenes-goleiro-santos-1.jpg",
-   "link": "https://www.metropoles.com/esportes/santos-posta-video-com-homenagem-emocionante-ao-goleiro-diogenes-dor",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-30T19:24:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "db7d215e898a852f",
-   "title": "Imprensa europeia repercute morte de Diógenes, goleiro do Santos",
-   "summary": "Jornais publicaram a notícia do falecimento do jogador do Peixe; corpo do atleta de 25 anos foi encontrado após 16 horas de buscas, em Armação dos Búzios, na Região dos Lagos, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Capa_Lequipe.jpg?w=644",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/imprensa-europeia-repercute-morte-de-diogenes-goleiro-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T19:23:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "b6fb0fe579fdb692",
-   "title": "Retrospectiva 2026: Sergipe se reencontra e volta a ser campeão, mas amarga decepção na Série D",
-   "summary": "Confira as notícias do esporte sergipano A temporada 2026 reservava incertezas para o Sergipe. Após um 2025 onde o clube viveu péssimos resultados dentro de campo, crise administrativa com três presidentes e problemas financeiros, o cenário não era animador.…",
-   "image": "https://s2-ge.glbimg.com/CnSot-vU9TwhOaIoA9vvKeJPgZM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Z/SzJXZ8S2altMWUi3I5kw/whatsapp-image-2026-03-14-at-19.18.39.jpeg",
-   "link": "https://ge.globo.com/se/futebol/times/sergipe/noticia/2026/12/30/retrospectiva-2026-sergipe-se-reencontra-e-volta-a-ser-campeao-mas-amarga-decepcao-na-serie-d.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:19:21Z",
-   "module": "brasileirao-d",
-   "categories": [
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "sergipe"
-   ],
-   "club_labels": {
-    "sergipe": "Sergipe"
-   }
-  },
-  {
-   "id": "752b70f6bf2734a0",
-   "title": "QFC divulga convocados para a disputa da Copa São Paulo 2027",
-   "summary": "QFC define grupo de jogadores para a Copinha 2027 Raphael Oliveira O QFC anunciou nesta quarta-feira os 21 atletas convocados para a disputa da Copa São Paulo de Futebol Júnior de 2027. Esta será a segunda participação do clube de Parnamirim na maior…",
-   "image": "https://s2-ge.glbimg.com/bqjwiFaArDASZUE1F_fj-cNKtz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/R/crb9YBQnWW6wm82hgFCQ/qfc-1.jpeg",
-   "link": "https://ge.globo.com/rn/futebol/times/qfc/noticia/2026/12/30/qfc-divulga-convocados-para-a-disputa-da-copa-sao-paulo-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:13:20Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "selecao"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "qfc"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "qfc": "Qfc"
-   }
-  },
-  {
-   "id": "a1817cfe6ade012e",
-   "title": "União contrata atacante ex-Chapecoense com passagem pelo futebol português",
-   "summary": "União se prepara para o Campeonato Mato-grossense 2027 O União acertou a contratação do atacante Vinicius para a disputa do Campeonato Mato-grossense de 2027. O clube também confirmou a chegada do zagueiro João Teixeira para reforçar o elenco comandado pelo…",
-   "image": "https://s2-ge.glbimg.com/XAg0HQenWAThXOun6BuLBlM4iAM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2023/a/q/uk8DUEToGITg0byyYgdQ/whatsapp-image-2023-08-29-at-16.28.55.jpeg",
-   "link": "https://ge.globo.com/mt/futebol/times/uniao-rondonopolis/noticia/2026/12/30/uniao-contrata-atacante-ex-chapecoense-com-passagem-pelo-futebol-portugues.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:12:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "uniao-rondonopolis"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "uniao-rondonopolis": "Uniao Rondonopolis"
-   }
-  },
-  {
-   "id": "f04c436892d19ac7",
-   "title": "Botafogo anuncia a contratação do volante Jair, ex-Vasco",
-   "summary": "Veja os gols de Túlio Eduardo, reforço do Botafogo para 2027, durante o último Brasileirão O Botafogo anunciou, nesta quarta-feira, a contratação do volante Jair, campeão do Brasileiro, da Copa do Brasil e do Campeonato Mineiro com o Atlético-MG em 2021. O…",
-   "image": "https://s2-ge.glbimg.com/WGlnXxW9cWNRjIqHCuLB8jmtXaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/N/6xAzlWTBSf6gexYOsKTw/35cc7afaff5e4661a724c170a293dcb3.png",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:10:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg",
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "265079b3424bdec3",
-   "title": "Artilheiro do sub-20 da Tuna, Gilvan decide amistoso do profissional e vibra com oportunidade",
-   "summary": "Pedro Henrique Chaves comandará a Tuna A Tuna Luso fechou o ano de 2026 com vitória. Em amistoso de pré-temporada realizado no Estádio do Borrachão, a Águia Guerreira venceu a Seleção de Anapu por 1 a 0. O único gol do jogo foi marcado pelo atacante Gilvan…",
-   "image": "https://s2-ge.glbimg.com/eoPy1206VeJwKnnDSIJJcRoPhvk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/U/U/oO3Em6QT2LCDNGla0UWw/colagem-1798655813295.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/tuna-luso/noticia/2026/12/30/artilheiro-do-sub-20-da-tuna-gilvan-decide-amistoso-do-profissional-e-vibra-com-oportunidade.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:08:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "tuna-luso"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "tuna-luso": "Tuna Luso"
-   }
-  },
-  {
    "id": "3a30011adf748a23",
    "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
    "summary": "",
@@ -2581,94 +2436,6 @@
    "club_labels": {}
   },
   {
-   "id": "2284cc8352966b0b",
-   "title": "Depoimentos à polícia contam novos detalhes de acidente que matou Diógenes e mais três; veja relatos",
-   "summary": "Alexandre Martins, prefeito de Búzios: \"As pessoas estavam na proa\" Antes do acidente envolvendo a família de Diógenes, goleiro do Santos, em Búzios, as condições do mar na cidade preocupavam um dos responsáveis pelo passeio realizado na terça-feira. A ponto…",
-   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/depoimentos-a-policia-contam-detalhes-de-acidente-que-matou-diogenes-e-mais-tres-veja-relatos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:02:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "b338a840a900d2a4",
-   "title": "Karateca cearense Lorena Santos fecha ano com medalhas mundiais e mira evolução em 2027",
-   "summary": "Karateca e coroinha: cearense brilha na igreja e no tatame Ainda criança, Lorena Santos se viu diante de uma escolha: foi colocada no balé, mas viu que aquilo não era para ela, então, decidiu que queria praticar karatê. Mesmo com receio, no início, contou com…",
-   "image": "https://s2-ge.glbimg.com/ZsIMqcEE8LcSP5wuc9pi5vdwhCI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/5/wNBWCYT8uHyYR90eRZhg/whatsapp-image-2026-12-29-at-17.04.57-1-.jpeg",
-   "link": "https://ge.globo.com/ce/noticia/2026/12/30/karateca-cearense-lorena-santos-fecha-ano-com-medalhas-mundiais-e-mira-evolucao-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:02:28Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "08b8c1801c8e85cc",
-   "title": "Grêmio encaminha negociação de volante com clube da Romênia",
-   "summary": "Central do Mercado: Grêmio se aproxima de Melk e recebe sondagem por croata O volante Ronald, do Grêmio, tem acerto com o FCSB (antigo Steua Bucareste), da Romênia, para a próxima temporada. O atleta viajou ao país europeu para realizar exames médicos e…",
-   "image": "https://s2-ge.glbimg.com/WvF8MRC5Vln4HFiiCeOdhSXnlW4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/d/zuAM3oS1iPE77jGZr2Sg/whatsapp-image-2026-07-28-at-22.59.25.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/gremio-encaminha-negociacao-de-volante-com-clube-da-romenia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:55:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "52d203ab56cbc891",
-   "title": "Com direito a camarote \"all inclusive\", clube do Paulistão aumenta capacidade de estádio",
-   "summary": "Ex-seleção, Ramon Menezes é apresentado no Primavera O Estádio Ítalo Mário Limongi, em Indaiatuba, passa por novas obras para receber os jogos do Primavera SAF no próximo Paulistão. Depois de uma reforma geral para se adequar à estreia do clube na elite…",
-   "image": "https://s2-ge.glbimg.com/gRfD-vyJc-rZSHsDy-mT8ZwiBgg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/a/2GAZl8SG2UJS9k3sddLg/whatsapp-image-2026-12-30-at-10.53.50-1-.jpeg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/noticia/2026/12/30/com-direito-a-camarote-all-inclusive-clube-do-paulistao-aumenta-capacidade-de-estadio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:55:36Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "a8e6e3d397823dd8",
-   "title": "Paraná x Novo Hamburgo - Copa do Brasil 2027 - globoesporte.com",
-   "summary": "Copa do Brasil 2027 no globoesporte.com - acompanhe tudo sobre Paraná x Novo Hamburgo: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pr/futebol/copa-do-brasil/jogo/06-01-2027/parana-novo-hamburgo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T18:51:36Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2683,6 +2450,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2703,6 +2489,25 @@
     "santos": "Santos",
     "chapecoense": "Chapecoense"
    }
+  },
+  {
+   "id": "7bd03d954d55b947",
+   "title": "Morre Diógenes Vinicius, goleiro do Santos, após acidente de lancha no Rio de Janeiro",
+   "summary": "Goleiro de 25 anos faleceu após acidente de lancha em Búzios (RJ)",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765588_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686303/morre-diogenes-vinicius-goleiro-santos-apos-acidente-lancha-rio-janeiro",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T15:14:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
   },
   {
    "id": "bc7d1751c2b83160",
@@ -2827,6 +2632,220 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "535ee77611eeaec6",
+   "title": "Artur Victor se despede do São Paulo nas redes",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0526%2Fr1664157_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17685158/artur-victor-despede-sao-paulo-publica-mensagem-emocionante-maior-orgulho-do-mundo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "100617656be96655",
+   "title": "Vasco encaminha a renovação com Pedro Emanuel",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1119%2Fr1748338_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17684849/vasco-encaminha-a-renovacao-de-contrato-com-pedro-emanuel-ate-o-fim-de-2028",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "3ff51dd46d29d312",
+   "title": "São Paulo? Barletta tem acordo com outro clube",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0722%2Fr1692524_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683745/alvo-sao-paulo-chrystian-barletta-tem-venda-encaminhada-sport-para-houston-dynamo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "sport"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "sport": "Sport"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T07:42:25.192082Z"
   },
   {
    "id": "f1672725e0b46c53",
