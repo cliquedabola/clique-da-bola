@@ -1,9 +1,109 @@
 {
- "generated_at": "2026-12-31T17:47:15.968513Z",
+ "generated_at": "2026-12-31T17:52:13.578508Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9d4346c05dc98e40",
+   "title": "Fluminense terá jogadores de cinco países diferentes na Copinha 2027",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O Fluminense terá representantes de cinco países diferentes na disputa da Copa São Paulo de Futebol Júnior de 2027. A lista de inscritos reúne jogadores nascidos no Brasil, em Portugal…",
+   "image": "https://s2-ge.glbimg.com/L2Ej1526LooWB40iknqNDEM2rJk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/p/S/AcAZgpSZyA0EbmrE9qqw/thiago-zag-portugues.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/fluminense-tera-jogadores-de-cinco-paises-diferentes-na-copinha-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:49:25Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "c5437b6999eec016",
+   "title": "Jornalista panamenho opina sobre Carlos Hernández, aposta do CRB para 2027; assista",
+   "summary": "Jornalista panamenho Samuel McCollin opina sobre atacante Carlos Hernández, do CRB Apresentado oficialmente pelo CRB na última quarta-feira, o atacante panamenho Carlos Hernández é uma das principais apostas do clube para a temporada 2027. Em sua primeira…",
+   "image": "https://s2-ge.glbimg.com/SLyJQ-w5wu1Ls41ALlWNABobdyk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/u/6SMs2WTIuyBlII5mAK0A/captura-de-tela-2026-12-30-164703.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/31/jornalista-panamenho-opina-sobre-carlos-hernandez-aposta-do-crb-para-2027-assista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:47:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "crb"
+   ],
+   "club_labels": {
+    "crb": "CRB"
+   }
+  },
+  {
+   "id": "f2ac26c9d7758ae0",
+   "title": "Athletic se despede de 20 jogadores no último dia de 2026; veja lista de saídas",
+   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O último dia de 2026 foi de despedidas no Athletic. Em uma postagem nas redes sociais, o clube mineiro confirmou a saída de 20 jogadores que fizeram parte do elenco alvinegro na Série B do…",
+   "image": "https://s2-ge.glbimg.com/VO6Ew78b9b3k6CfQsb9FKfGhBz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/r/tA4ZWaQEKxih8oMseKmA/jl-tm-96-.jpg",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/31/athletic-se-despede-de-20-jogadores-no-ultimo-dia-de-2026-veja-lista-de-saidas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:46:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "athletic-club"
+   ],
+   "club_labels": {
+    "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "f67e9bef54bab4c5",
+   "title": "Torcida do Inter elege gol de Bernabei o mais bonito de 2026; veja",
+   "summary": "Aos 16 min do 2º tempo - gol de fora da área de Bernabei do Internacional contra o São Luiz O gol de Bernabei na vitória 3 a 1 sobre o São Luiz, pelas quartas de final do Gauchão, foi eleito o gol mais bonito do Inter na temporada 2026 em enquete promovida…",
+   "image": "https://s2-ge.glbimg.com/0uUEKSisnewl03J4rv_1OHSJQEg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/w/DYgForSH6rMTnIgznpVA/55085690008-f1790c3fbc-k.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/torcida-do-inter-elege-o-gol-de-bernabei-o-mais-bonito-de-2026-veja.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:45:53Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria",
+    "internacional"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "780ac595b0a3c1da",
+   "title": "Endrick sofre fratura no pé esquerdo e vai precisar passar por cirurgia",
+   "summary": "Central do mercado repercute esforço do Milan por Endrick; Mourinho é entrave O atacante Endrick sofreu uma fratura na base do primeiro metatarso do pé esquerdo e vai precisar passar por cirurgia nos próximos dias. O Real Madrid emitiu comunicado sobre a nova…",
+   "image": "https://s2-ge.glbimg.com/yi3J4l577Shoe6dAWka1hu9ON3Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/p/niUJAyRjiAZ4uCLtkZSg/afp-20261018-d3nk842-v1-highres-fblespligarealmadridsevilla.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/endrick-sofre-fratura-no-pe-esquerdo-e-vai-precisar-passar-por-cirurgia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T17:36:11Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "central"
+   ],
+   "club_labels": {
+    "central": "Central"
+   }
+  },
   {
    "id": "4ae173469fb85645",
    "title": "Tiquinho Soares e Júnior Santos se despedem: \"Não nasci Botafogo, mas prometo ser para sempre\"",
@@ -2552,98 +2652,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "f64834dca25144e7",
-   "title": "Rondônia no mapa da CBF: Saiba como chegam clubes e FFER para 2027",
-   "summary": "Os rankings divulgados pela Confederação Brasileira de Futebol (CBF) para 2027 colocam Rondônia na 24ª posição do Ranking Nacional das Federações no futebol masculino, somando 2.181 pontos, e reúnem representantes do estado entre os clubes ranqueados no…",
-   "image": "https://s2-ge.glbimg.com/g7Ic4t9WsUDnrY5f2mqkRW1JHNI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/j/gyABZxRvGmcWrUXHkjcw/1001121792.jpg",
-   "link": "https://ge.globo.com/ro/noticia/2026/12/31/rondonia-no-mapa-da-cbf-saiba-como-chegam-clubes-e-ffer-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T04:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "bd9df21e557f92c2",
-   "title": "Itacoatiara vence seleção local por 3 a 0 em jogo-treino no Florão",
-   "summary": "Com foco na estreia do Campeonato Amazonense 2027, o Itacoatiara realizou um jogo-treino nesta quarta-feira à tarde no estádio Floro de Mendonça, o Florão. E no teste, o Tigre da Velha Serpa venceu a Seleção Itacoatiarense por 3 a 0. Leonardo Reis, Samario e…",
-   "image": "https://s2-ge.glbimg.com/Ye1LDq5hKhYg162abIjb8B4VdLE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/I/wU84AATwWTxgOUkI8KTA/30122026-mg-6152.jpg.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/itacoatiara/noticia/2026/12/30/itacoatiara-vence-selecao-local-por-3-a-0-em-jogo-treino-no-florao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T02:30:26Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "itacoatiara"
-   ],
-   "club_labels": {
-    "itacoatiara": "Itacoatiara"
-   }
-  },
-  {
-   "id": "617876974887bf3d",
-   "title": "Ex-analista do Santos e atual técnico do Araguaína-TO relembra dedicação do goleiro Diógenes",
-   "summary": "Diógenes: tragédia causa comoção entre jogadores, clubes e amigos A morte do goleiro Diógenes Vinícius da Silva, de 25 anos, do Santos, nesta quarta-feira (30), gerou forte comoção nacional e reviveu lembranças do atual técnico do Araguaína, Ivan Mazzuia, que…",
-   "image": "https://s2-ge.glbimg.com/zQ22E_7USPWXbpGfppaNOXFSkx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/T/QM2NYqSiAEAWnXN1m1KA/51822054385-89dbcca851-o.jpg.jpeg",
-   "link": "https://ge.globo.com/to/futebol/noticia/2026/12/30/ex-analista-do-santos-e-atual-tecnico-do-araguaina-to-relembra-dedicacao-do-goleiro-diogenes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T01:16:34Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "araguaina"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "araguaina": "Araguaina"
-   }
-  },
-  {
-   "id": "585ebc0f90a79110",
-   "title": "Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio",
-   "summary": "O jogador chega para defender o Tricolor Gaúcho pelas próximas quatro temporadas",
-   "image": "https://images.metroimg.com/2026/12/design-sem-nome-39-1.jpg",
-   "link": "https://www.metropoles.com/esportes/destaque-na-serie-b-pelo-ceara-melk-e-anunciado-como-novo-atleta-do-gremio",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T00:52:10Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "gremio",
-    "ceara"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "ceara": "Ceará"
-   }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
