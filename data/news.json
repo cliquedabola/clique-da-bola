@@ -1,9 +1,49 @@
 {
- "generated_at": "2026-12-31T11:22:16.494516Z",
+ "generated_at": "2026-12-31T11:27:28.110497Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T11:27:28.262979Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T11:27:28.261138Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
   {
    "id": "82748f2c7454acb3",
    "title": "Paredes supera Messi e dupla do Palmeiras e é coroado Rei da América",
@@ -2359,28 +2399,6 @@
    }
   },
   {
-   "id": "63a594160cddf85f",
-   "title": "Vasco x Camaçariense - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Vasco x Camaçariense: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vasco-camacariense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:08:28Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "a96e2ba58dd91c3b",
    "title": "Acabou o dinheiro",
    "summary": "\"Acabou o dinheiro\". A frase foi dita por Marcio Braga, então dirigente do Flamengo , em 2009. Está atual. O cenário mostra que os clubes ricos e organizados terão dificuldades. Os outros tentarão apenas se manter de pé. Leia mais (12/30/2026 - 17h08)",
@@ -2396,124 +2414,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "de2109b44e871a3a",
-   "title": "Amistosos: Manaus e Amazonas empatam e Princesa do Solimões vence o Fast",
-   "summary": "O ano de 2026 está no fim e os clubes do Amazonas estão em reta final de preparação para o Campeonato Amazonense de 2027. Nesta quarta-feira aconteceram três amistosos. Manaus e Amazonas empataram, assim como Manauara e Nacional-AM. Já o Princesa do Solimões…",
-   "image": "https://s2-ge.glbimg.com/tu39RKT2CKliU0wP9Jn0QqYWMpM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/j/gLBIr1QIuxuSnTWFPVBA/whatsapp-image-2026-12-30-at-14.47.16.jpeg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/amistosos-manaus-e-amazonas-empatam-e-princesa-do-solimoes-vence-o-fast.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:05:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "manauara",
-    "fast",
-    "nacional-am"
-   ],
-   "club_labels": {
-    "manauara": "Manauara",
-    "fast": "Fast",
-    "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "89153d114c26ada0",
-   "title": "Direção do Sport confirma voltas de Gustavo Coutinho, Atencio e Matheus Alexandre para 2027",
-   "summary": "Torcedores do Sport sentirão falta de Barletta? O atacante Gustavo Coutinho, o meia Rodrigo Atencio e o lateral-direito Matheus Alexandre estão confirmados no elenco do Sport para 2027 e têm reapresentação prevista para a primeira semana de janeiro, na Ilha…",
-   "image": "https://s2-ge.glbimg.com/U-lpCrBR1PABFdUES_7tBO6B3Fo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/n/FSTk9SSUmGKlsdmozkzw/matheusalexandre-7.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/30/direcao-do-sport-confirma-voltas-de-gustavo-coutinho-atencio-e-matheus-alexandre-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:05:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
-   "id": "fe24c53d1d328755",
-   "title": "Remo anuncia contratação do meia-atacante Marcinho, ex-Chapecoense",
-   "summary": "David Braga comenta expectativa por mais uma temporada pelo Remo O Remo anunciou nesta quarta-feira, dia 30, a contratação do meia-atacante Marcinho, de 31 anos. O jogador é um velho conhecido da torcida, já que defendeu o clube em 2016. Ele estava há quatro…",
-   "image": "https://s2-ge.glbimg.com/yTsN83JJtPZk5hA8h-HCqN_gmCA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/Z/5B8KMKS2udLS0toKwDgw/marcinho-atacante-da-chapecoense.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2026/12/30/remo-anuncia-contratacao-do-meia-atacante-marcinho-ex-chapecoense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:04:33Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "remo"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "8a149b8ed9717bda",
-   "title": "Quem é Diógenes, goleiro do Santos que morreu",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765488_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687220/quem-diogenes-vinicius-goleiro-santos-morreu-acidente-lancha-buzios-ferias",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:02:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "a1e54f5009c36ea0",
-   "title": "Recuperado de lesão, Fernando Henrique volta a ser referência dentro de campo no Rio Branco-ES",
-   "summary": "Entrevista completa com Fernando Henrique, goleiro do Rio Branco-ES O Rio Branco-ES terá Fernando Henrique novamente à disposição para a temporada de 2027. Depois de um ano marcado por uma lesão no ombro e pouco tempo em campo, o goleiro está recuperado e…",
-   "image": "https://s2-ge.glbimg.com/lhgf7TUsjlPfeocFnK5slNTLUsQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/H/B2VB6CTQS9R01cNQ1WLg/2026-04-21-treino-258-1-.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/30/recuperado-de-lesao-fernando-henrique-volta-a-ser-referencia-dentro-de-campo-no-rio-branco-es.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T20:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "df91044f8a4c1f21",
-   "title": "Athletico intensifica procura por goleiro para disputar titularidade com Mycael; entenda a situação",
-   "summary": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título O Athletico tem a contratação de um goleiro entre as prioridades no mercado para a temporada de 2027. Depois de um ano de oscilações de Santos e Mycael, o clube busca ao menos um jogador…",
-   "image": "https://s2-ge.glbimg.com/WEIUuoZ5KMvXSyVjJt5HCk9dfKw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/9/57g4FBRryQcvmdfceBpQ/agif26110420414937.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/30/athletico-intensifica-procura-por-goleiro-para-disputar-titularidade-com-mycael-entenda-a-situacao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T19:59:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -2843,6 +2743,117 @@
     "sao-paulo": "São Paulo",
     "sport": "Sport"
    }
+  },
+  {
+   "id": "58359e1663e3f954",
+   "title": "Alvo de Corinthians e Flamengo? Edu Gaspar responde",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F1104%2Fr1410230_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17684547/interesse-de-corinthians-e-flamengo-a-resposta-de-edu-gaspar-a-espn-sobre-possivel-procura-de-gigantes-do-brasil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "corinthians"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "dbb1fe1a876f05a5",
+   "title": "Palmeiras terá volta de atleta que estava emprestado",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752877_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17684839/palmeiras-retorno-luighi-negociacao-venda-esfriar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "be90c549b7d6dc1d",
+   "title": "Lucas Moura 'veta' rivais do São Paulo e prioriza MLS",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1030%2Fr1738513_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "d943389853bb8241",
+   "title": "Grêmio e Flamengo mantêm conversas por Luiz Araujo; entenda",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0614%2Fr1345586_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17683035/gremo-flamengo-tem-negociacao-travada-por-luiz-araujo-veja-bastidores",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "gremio"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "gremio": "Grêmio"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
+  },
+  {
+   "id": "18754f2b89fa00bf",
+   "title": "Cruzeiro quer zagueiro e tem trio no radar para o mercado",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0817%2Fr1702830_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T18:47:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2026-12-31T11:27:28.110497Z"
   },
   {
    "id": "f1672725e0b46c53",
