@@ -1,9 +1,27 @@
 {
- "generated_at": "2026-12-31T14:52:16.158381Z",
+ "generated_at": "2026-12-31T14:57:19.200647Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8fb0aac1b564fd2e",
+   "title": "Santos vai cumprir contrato de Diógenes até o fim, e família tem direito a seguro de vida",
+   "summary": "Velório de Diógenes, da mãe e do filho será reservado a familiares e amigos próximos O Santos decidiu cumprir o contrato de Diógenes até o fim, mantendo os pagamentos que o goleiro receberia até dezembro de 2028. A informação foi publicada inicialmente pelo…",
+   "image": "https://s2-ge.glbimg.com/Nc-nhX3Vi1wE4OXS_vxX7rfQebU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/I/wowJJ8R3mxVKHchVB8iA/agif26123021550543.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/31/santos-vai-cumprir-contrato-de-diogenes-ate-o-fim-e-familia-tem-direito-a-seguro-de-vida.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2026-12-31T14:56:16Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "24153e3cf6d35ba6",
    "title": "Retrospectiva 2026: com feito do Juventude, futebol feminino sergipano se destaca a nível nacional",
@@ -2449,32 +2467,6 @@
    }
   },
   {
-   "id": "de33052729927a8e",
-   "title": "Sub-20 do Grêmio perde jogo-treino para o Avaí em preparação para o Gauchão",
-   "summary": "Central do Mercado: Grêmio se aproxima de Melk e recebe sondagem por croata Em preparação para o Gauchão 2027, a equipe sub-20 do Grêmio disputou jogo-treino com o time principal do Avaí nesta quarta-feira, no CT do Leão da Ilha, em Florianópolis, e perdeu…",
-   "image": "https://s2-ge.glbimg.com/H0MmKoGE9tQ8yX7E8ZczxZZ85Gs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/s/qksh3IT0qxzqsC03FnHA/068bj000011spmlqae-1000295620.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/30/sub-20-do-gremio-perde-jogo-treino-para-o-avai-em-preparacao-para-o-gauchao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:55:43Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "gremio",
-    "sport",
-    "avai",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "sport": "Sport",
-    "avai": "Avaí",
-    "central": "Central"
-   }
-  },
-  {
    "id": "5c4258ea08c47af0",
    "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
    "summary": "",
@@ -2493,138 +2485,14 @@
    }
   },
   {
-   "id": "a02c0e8a43b54d5f",
-   "title": "Breno diz estar bem fisicamente e avisa que coletivo no CRB é mais importante do que o lado individual",
-   "summary": "Reforço do CRB, Breno diz que lesões fazem parte do passado: \"Nunca me senti tão bem\" Apresentado oficialmente pelo CRB nesta quarta-feira, o volante Breno, de 26 anos, destacou a importância de colocar os objetivos do clube acima das metas individuais e…",
-   "image": "https://s2-ge.glbimg.com/OUrI3CQNnavgCQnHW-vqg10j4Bo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/B/YtQD6ARBSgjLxGScSvMg/55735434694-3da6632194-c.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/30/breno-diz-estar-bem-fisicamente-e-avisa-que-coletivo-no-crb-e-mais-importante-do-que-o-lado-individual.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:49:48Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "94fbb9434504adaa",
-   "title": "Em negócio por Júnior Santos, Atlético-MG acerta permanência de zagueiro na base",
-   "summary": "Júnior Santos: 28 jogos, 2 gols, e 2 assistências pelo Atlético O Atlético-MG fez mais um movimento na negociação que envolve o empréstimo do atacante Júnior Santos ao Juventude. Como vai arcar com a maior parte do salário do jogador, o clube acertou a…",
-   "image": "https://s2-ge.glbimg.com/pGuxF25fjmR3P0b8xq-oGNafl5s=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/p/b2znjpT3WquAN8mQrOBw/55678768963-62c1f5b9b6-k-1-.jpg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/30/em-negocio-por-junior-santos-atletico-mg-acerta-permanencia-de-zagueiro-na-base.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:46:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "atletico-mg",
-    "juventude"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "atletico-mg": "Atlético-MG",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "0cf9a94f06cd20bc",
-   "title": "Ferroviária anuncia saída de seis jogadoras; veja lista",
-   "summary": "Ferroviária perde de virada para o Palmeiras e fica com o vice-campeonato em Araraquara A Ferroviária anunciou na noite desta quarta-feira a saída de seis jogadoras do elenco feminino para a próxima temporada. Com isso, o clube inicia a reformulação no grupo…",
-   "image": "https://s2-ge.glbimg.com/tjJRNTSXBqnY6AfJ8mMmEDGJrTc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/w/k/BAup15RUKde1qJEtFpXg/dsc-3095.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2026/12/30/ferroviaria-anuncia-saida-de-seis-jogadoras-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:42:38Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "palmeiras",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "ferroviaria": "Ferroviária"
-   }
-  },
-  {
-   "id": "e9aa36d08cd2cb66",
-   "title": "Morre Eduardo Vassoura, ex-diretor do Flamengo",
-   "summary": "\"O novo técnico do Flamengo é...\": Waldemar relembra meme famoso Morreu nesta quarta-feira, aos 68 anos, Eduardo Moraes de Carvalho, o Vassoura, ex-dirigente do Flamengo nas gestões dos presidentes Hélio Ferraz, como diretor de futebol em 2003, e Patrícia…",
-   "image": "https://s2-ge.glbimg.com/0sQQhQQ88tImMu1Kln_umq-WSZk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/M/i2QZDNTsW5XFFRUOLtOA/whatsapp-image-2026-12-30-at-18.31.08.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/morre-eduardo-vassoura-ex-diretor-do-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:41:48Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "d2503b554aeab9ac",
-   "title": "Botafogo anuncia contratação de atacante Túlio Eduardo",
-   "summary": "Depois do volante Jair e do meia Peralta, o Botafogo anunciou a contratação do atacante Túlio Eduardo, de 22 anos. nesta quarta-feira. O clube carioca vai desembolsar a multa rescisória de R$ 8 milhões para contar com o jogador por quatro temporadas. Túlio…",
-   "image": "https://s2-ge.glbimg.com/q2gi2zIXrnaentbxeDZNWKjfjIE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/L/u2FTNzTAaVGKqNujDXoA/55452758955-21cab031fc-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-contratacao-de-atacante-tulio-eduardo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:40:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "d95341eed0d08eca",
-   "title": "Fora de casa, Confiança bate o Penedense no último amistoso do ano",
-   "summary": "Confira as notícias do esporte sergipano O último amistoso do Confiança em 2026 terminou com vitória. Na tarde desta quarta-feira (30) o Dragão foi até o Estádio Alfredo Leahy, em Penedo (AL), e bateu o Penedense por 2 a 1. + Leia mais notícias do Confiança…",
-   "image": "https://s2-ge.glbimg.com/4Fd4CKaU3MSVZUNfa4GibG5NxMM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/A/8o3uV4TMWnWMENLAahuw/whatsapp-image-2026-12-30-at-18.01.22-1-1-.jpeg",
-   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2026/12/30/fora-de-casa-confianca-bate-o-penedense-no-ultimo-amistoso-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:39:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "confianca"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "confianca": "Confiança"
-   }
-  },
-  {
-   "id": "5ad8595caf0352a4",
-   "title": "Vini Jr. homenageia Diógenes e cobra investigação das autoridades: “Simples passeio destruiu família”",
-   "summary": "Atacante do Real Madrid prestou condolências após morte de goleiro do Santos",
-   "image": "https://img.youtube.com/vi/DG286z_hi10/sddefault.jpg",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/vini-jr-homenageia-diogenes-e-cobra-investigacao-das-autoridades-simples-passeio-destruiu-familia/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-30T21:36:47Z",
+   "id": "ab64878cad5691e9",
+   "title": "Clubes se solidarizam após morte de Diógenes, goleiro do Santos",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1003%2Fr1725182_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686448/clubes-solidarizam-apos-morte-diogenes-goleiro-santos",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2632,35 +2500,18 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
-   "id": "3700cafe9b9703a8",
-   "title": "Vasco x Madureira: venda presencial de ingressos para duelo em Manaus começa no dia 4",
-   "summary": "Além da compra on-line, a partir da próxima segunda-feira (4), o torcedor vascaíno também poderá comprar seu ingresso presencial para o duelo entre Vasco e Madureira, que ocorre no dia 13 de janeiro, às 21h30 (de Brasília), pelo Campeonato Carioca 2027, na…",
-   "image": "https://s2-ge.glbimg.com/3go_WFmJgUCSY_nrcB2DyvJ3GuI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/U/iplYCiQXySCIWWk1gB9g/55681102233-ffade6763b-h.jpg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2026/12/30/vasco-x-madureira-venda-presencial-de-ingressos-para-duelo-em-manaus-comeca-no-dia-4.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:35:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "d3f321d31ef78247",
-   "title": "Vídeo mostra Diógenes mergulhando no mar com colete horas antes do acidente",
-   "summary": "Veja o vídeo com mergulho de Diógenes com colete salva-vidas Um vídeo filmado pela mãe de Diógenes, Vilma Maria Silva, mostra o goleiro mergulhando no mar com colete salva-vidas horas antes do acidente que matou quatro pessoas em Búzios, na terça-feira.…",
-   "image": "https://s2-ge.glbimg.com/PlxCX2_Qr3whcXvO0czWieG1q-U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/I/0tjcvSQ1OPdpy4ddNptw/dioooo111.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/video-mostra-diogenes-mergulhando-no-mar-com-colete-horas-antes-do-acidente.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-30T21:34:12Z",
+   "id": "592615bcb14193fa",
+   "title": "O post de Neymar após goleiro Diógenes, do Santos, morrer em acidente de lancha",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1016%2Fr1731735_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686408/neymar-post-diogenes-santos-morre-acidente-de-lancha",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:09:48Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -2668,7 +2519,46 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "631dfb088088da66",
@@ -2707,6 +2597,42 @@
    }
   },
   {
+   "id": "3a30011adf748a23",
+   "title": "Clube mexicano recusa primeira abordagem do Palmeiras por Helinho; veja detalhes",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765565_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17687791/palmeiras-toluca-recusa-primeira-abordagem-helinho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
+  },
+  {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: tempo real das principais contratações",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T19:05:15Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
+  },
+  {
    "id": "d167bdeaa146d345",
    "title": "Jogos em campos sintéticos batem recorde no Brasileiro em meio a críticas de atletas",
    "summary": "A resistência de jogadores ao gramado sintético ganhou força no futebol brasileiro nos últimos anos, mas convive com a expansão desse tipo de piso nos estádios. Em 2026, cinco clubes da Série A do Campeonato Brasileiro mandaram partidas em campos de grama…",
@@ -2721,6 +2647,25 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "79044b257d5ec951",
+   "title": "Deyverson diz que 'telefone tem tocado' e abre até chance em rival do Palmeiras",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1226%2Fr1764356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17678048/deyverson-dribla-aposentadoria-diz-telefone-tem-tocado-abre-chance-reforcar-rival-palmeiras-esta-montando-timaco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T16:14:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "767c90bcf31c39cb",
@@ -2865,6 +2810,46 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "c7611b359b95404e",
+   "title": "Palmeiras recusa proposta de clube europeu de quase R$ 40 milhões pelo zagueiro Benedetti",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765374_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685926/palmeiras-benedetti-recusa-oferta-udinese-quase-40-milhoes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
+  },
+  {
+   "id": "8e022ac5d50185a3",
+   "title": "De férias em Portugal, Abel Ferreira é homenageado e aplaudido de pé em partida de ex-clube",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1229%2Fr1765356_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17685789/palmeiras-abel-ferreira-homenageado-aplaudido-de-pe-penafiel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-29T23:14:09Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2026-12-31T14:57:19.200647Z"
   },
   {
    "id": "d445ca48cd64218d",
