@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:37:32.595580Z",
+ "generated_at": "2027-01-01T05:42:25.500200Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2670,8 +2670,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+   }
   },
   {
    "id": "5c4258ea08c47af0",
@@ -2689,8 +2688,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+   }
   },
   {
    "id": "670175756471e0b4",
@@ -2708,8 +2706,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+   }
   },
   {
    "id": "2be4107f6b5823b7",
@@ -2727,8 +2724,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+   }
   },
   {
    "id": "631dfb088088da66",
