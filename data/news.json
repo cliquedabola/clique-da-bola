@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T14:42:12.354369Z",
+ "generated_at": "2027-01-01T14:47:11.412210Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "61764d789ab49b6b",
+   "title": "Com gol de Luan Bahia, Galvez bate Independência no último amistoso de pré-temporada",
+   "summary": "O Galvez venceu o Independência por 1 a 0, nessa quinta-feira (31), no Estádio Florestinha, em Rio Branco, no último amistoso preparatório antes da estreia na Copa do Brasil. Luan Bahia, de pênalti, marcou o único gol da partida. Galvez x Independência -…",
+   "image": "https://s2-ge.glbimg.com/wxJ2yWJtDts5E4BFXTP68Ek93RQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/m/9/qVR2D7QBGuz9cGaDfHjA/saveclip.app-958755622-2729740704126455-1601059342798173715-n.png",
+   "link": "https://ge.globo.com/ac/futebol/noticia/2027/01/01/com-gol-de-luan-bahia-galvez-bate-independencia-no-ultimo-amistoso-de-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T14:37:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia",
+    "galvez",
+    "independencia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia",
+    "galvez": "Galvez",
+    "independencia": "Independencia"
+   }
+  },
   {
    "id": "30880ba222ab237e",
    "title": "Acertado com o Grêmio, Mandaca se despede do Juventude: \"Sempre terá minha gratidão\"",
@@ -2725,25 +2747,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T14:27:25.037175Z"
   },
   {
    "id": "631dfb088088da66",
