@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:32:13.696600Z",
+ "generated_at": "2027-01-01T20:37:22.638007Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -26,8 +26,8 @@
   },
   {
    "id": "5a45637a257d30bd",
-   "title": "Que venha 2027! CSA registra imagens da festa de ano novo de seus jogadores; veja",
-   "summary": "Jogoadores do CSA comemora o ano novo em Maceió O CSA fez um registro no primeiro dia de 2027 de alguns de seus jogadores curtindo a festa de fim de ano em Maceió. Alguns foram à praia, outros ficaram em casa com a família, mas todos tiveram que seguir a…",
+   "title": "Que venha 2027! CSA registra imagens da festa de Ano Novo de seus jogadores; veja",
+   "summary": "Jogoadores do CSA comemoram o Ano Novo em Maceió O CSA fez um registro no primeiro dia de 2027 de alguns de seus jogadores curtindo a festa de fim de ano em Maceió. Alguns foram à praia, outros ficaram em casa com a família, mas todos tiveram que seguir a…",
    "image": "https://s2-ge.glbimg.com/2noe7LI9Gw21vDN5zsoxbzJ4KEI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/X/s/eOdV2fQpOpBc7xC6RPBQ/sergiobareiro.png",
    "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2027/01/01/que-venha-2027-csa-registra-imagens-da-festa-de-ano-novo-de-seus-jogadores-veja.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2590,68 +2590,6 @@
    "club_labels": {}
   },
   {
-   "id": "27d87fb6f39966b1",
-   "title": "Supercopa: Flamengo conta com estrela de Samuel Lino para vencer Palmeiras",
-   "summary": "Samuel Lino cresceu em 2026 e se tornou um dos principais jogadores do Flamengo. O Rubro-Negro encara o Palmeiras pela Supercopa do Brasil",
-   "image": "https://images.metroimg.com/2026/12/samuel-lino-flamengo-campeonato-brasileiro.jpg",
-   "link": "https://www.metropoles.com/esportes/supercopa-flamengo-conta-com-estrela-de-samuel-lino-para-vencer-palmeiras",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T05:00:18Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "e88041245801d03e",
-   "title": "Em ótima fase, Sosa é trunfo do Palmeiras contra o Flamengo na Supercopa",
-   "summary": "Sosa marcou o gol do título da Libertadores da América e estará em campo na Supercopa, quando o Palmeiras enfrenta o Flamengo, em Brasília",
-   "image": "https://images.metroimg.com/2026/12/ramon-sosa-palmeiras-flamengo.jpg",
-   "link": "https://www.metropoles.com/esportes/em-otima-fase-sosa-e-trunfo-do-palmeiras-contra-o-flamengo-na-supercopa",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T05:00:15Z",
-   "module": "ultimas",
-   "categories": [
-    "supercopa"
-   ],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "e3cb3188febf7720",
-   "title": "Janela de inverno na Europa: veja as datas dos principais mercados",
-   "summary": "Central do mercado repercute esforço do Milan por Endrick; Mourinho é entrave A janela de transferências de janeiro de 2027 começa nos principais mercados do futebol da Europa nesta sexta-feira e entre o dia 4 de janeiro, com destaque para Inglaterra…",
-   "image": "https://s2-ge.glbimg.com/3-j81xpDAVi-94H5SZHdYGYJPfo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/u/FtqsKnQquxOprnVO442g/napoli.jpeg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/janela-de-inverno-na-europa-veja-as-datas-dos-principais-mercados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T05:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
    "id": "96d748dd82e522c3",
    "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
    "summary": "",
@@ -2783,8 +2721,66 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
    },
-   "og_tried_at": "2027-01-01T20:17:24.926203Z"
+   "og_tried_at": "2027-01-01T20:37:22.638007Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T20:37:22.638007Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T20:37:22.638007Z"
   },
   {
    "id": "202744c2ab0b9033",
