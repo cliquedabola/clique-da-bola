@@ -1,9 +1,41 @@
 {
- "generated_at": "2027-01-01T18:22:12.061972Z",
+ "generated_at": "2027-01-01T18:27:03.187951Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ee26a11dad0a0f38",
+   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
+   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T18:27:03.398850Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a90237c8a7f77ba9",
+   "title": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
+   "summary": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/esposa_arthur_sales-e1798822962175.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/clubes-brasileiros-lamentam-morte-de-arthur-sales-do-mamelodi-sundowns/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T18:18:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "c37a8a28eb5469ff",
    "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
@@ -44,8 +76,29 @@
     "sao-paulo": "São Paulo",
     "fluminense": "Fluminense",
     "fluminense-pi": "Fluminense-PI"
-   },
-   "og_tried_at": "2027-01-01T18:22:12.061972Z"
+   }
+  },
+  {
+   "id": "ac4efb7795636adf",
+   "title": "São Paulo anuncia Rafael Guanaes como técnico",
+   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T18:11:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "mirassol"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "mirassol": "Mirassol"
+   }
   },
   {
    "id": "10acebd84d46e855",
@@ -222,28 +275,6 @@
    }
   },
   {
-   "id": "ac4efb7795636adf",
-   "title": "São Paulo anuncia Rafael Guanaes como técnico",
-   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:47:28.644116Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "mirassol"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
    "id": "aac1e4e0a9691d82",
    "title": "São Paulo oficializa Cícero Souza, ex-Palmeiras e CBF, como novo executivo de futebol",
    "summary": "Aos 52 anos, o profissional com passagens por clubes da elite nacional e Seleção Brasileira chega para o cargo que era ocupado por Rafinha",
@@ -299,24 +330,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro",
     "cruzeiro-al": "Cruzeiro-AL"
-   }
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:33:14Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
@@ -623,7 +636,7 @@
    "id": "ae12323d44a9a49f",
    "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
    "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/cciero_souza_spfc-e1798824729326.jpg?w=200",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/arthur_sales_mamelodi_2-e1798826928443.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2572,206 +2585,6 @@
    }
   },
   {
-   "id": "74de19d94b01a0db",
-   "title": "Resumo da Central: Corinthians vende André ao Napoli, Ganso se despede do Flu e Botafogo tem saídas",
-   "summary": "Central do Mercado: as ultimas atualizações do mercado da bola do ultimo dia do ano de 2026 O último dia de 2026 foi marcado pelo desfecho de negociações e algumas despedidas marcantes no mercado da bola do futebol brasileiro. O Corinthians oficializou a…",
-   "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/resumo-da-central-corinthians-vende-andre-ao-napoli-ganso-se-despede-do-flu-e-botafogo-tem-saidas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T21:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians",
-    "botafogo",
-    "fluminense",
-    "central"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "5e5511d5a3ac448d",
-   "title": "Ganso se despede do Fluminense: \"Nem tudo depende da nossa vontade\"",
-   "summary": "Após oito anos, Paulo Henrique Ganso se despediu do Fluminense. O meia ainda não anunciou aonde jogará em 2027",
-   "image": "https://images.metroimg.com/2025/11/19191347/GettyImages-2222939423.jpg",
-   "link": "https://www.metropoles.com/esportes/ganso-se-despede-do-fluminense-nem-tudo-depende-da-nossa-vontade",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T20:37:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "d2e322b779cecbdb",
-   "title": "Atlético-GO renova com zagueiro Natã Felipe por mais um ano",
-   "summary": "Atlético-GO compra Geovany Soares; Vila Nova anuncia Mailton O Atlético-GO renovou o empréstimo do zagueiro Natã Felipe por mais um ano. O jogador, que pertence ao Juventude, continuará no Dragão até o fim de 2027. Natã fez 24 jogos com a camisa rubro-negra…",
-   "image": "https://s2-ge.glbimg.com/9DepvCmkrxagRSIAS2tHPmW7uS0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/V/0RK3bAQ5CLOGZIFamneQ/55110838004-1c2d8db55b-k.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/atletico-go/noticia/2026/12/31/atletico-go-renova-com-zagueiro-nata-felipe-por-mais-um-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T20:22:52Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-go",
-    "vila-nova",
-    "juventude"
-   ],
-   "club_labels": {
-    "atletico-go": "Atlético-GO",
-    "vila-nova": "Vila Nova",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "459f32e4d2633b89",
-   "title": "Vini Jr. é o maior artilheiro da Seleção em um ano desde Neymar em 2014",
-   "summary": "Atacante do Real Madrid, Vini Jr. marcou 11 gols em 2026 pelo Brasil e estabeleceu a maior marca de gols na Seleção desde 2014",
-   "image": "https://images.metroimg.com/2026/06/criticas-juiz-pioto-anulacao-gol-vini3.jpg",
-   "link": "https://www.metropoles.com/esportes/vini-jr-e-o-maior-artilheiro-da-selecao-em-um-ano-desde-neymar-em-2014",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T20:15:20Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "61f7642ea9ff252e",
-   "title": "Paratleta alagoano conquista Corrida de São Silvestre: \"Maior prazer de representar o estado\"",
-   "summary": "Paratleta alagoano Givaldo Santos comemora título da São Silvestre O alagoano Givaldo Augusto dos Santos foi o grande vencedor da São Silvestre na categoria 15 quilômetros PCD. Com um tempo de 48'34\", ele cruzou a linha de chagada na primeira colocação e…",
-   "image": "https://s2-ge.glbimg.com/RzL8SnMAO2zvA6GlWo4QU562umA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/S/L5tECQQzqLzB91YpXSwg/950702256-18481488496190685-8038483118565848238-n.jpg",
-   "link": "https://ge.globo.com/al/noticia/2026/12/31/paratleta-alagoano-conquista-corrida-de-sao-silvestre-maior-prazer-de-representar-o-estado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T20:00:58Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "f1c8eb373a2046e7",
-   "title": "Fortaleza confirma renovação de Lucas Sasha até o fim de 2027",
-   "summary": "Lucas Sasha quer voltar para Série A com o Fortaleza: \"decisão mais importante\" O Fortaleza confirmou nesta quinta-feira (31) a renovação de contrato com Lucas Sasha até o fim de 2027. Um dos líderes do elenco tricolor e destaque na campanha de acesso à Série…",
-   "image": "https://s2-ge.glbimg.com/nTSrt79qQ7AJQ-ej7JTHOLLXViU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/X/TbbnBJQACaoV3AuyHOeQ/whatsapp-image-2026-09-27-at-19.50.10-1-.jpeg",
-   "link": "https://ge.globo.com/ce/futebol/times/fortaleza/noticia/2026/12/31/fortaleza-confirma-renovacao-de-lucas-sasha-ate-o-fim-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:59:53Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fortaleza"
-   ],
-   "club_labels": {
-    "fortaleza": "Fortaleza"
-   }
-  },
-  {
-   "id": "7b2e4dd7a71485ba",
-   "title": "Clubes piauienses fecham lista de amistosos em 2026 durante pré-temporada para o Piauiense 2027",
-   "summary": "Fernando Tonet analisa vitória do Flamengo-PI em amistoso contra o Teresina O Campeonato Piauiense 2027 começa a partir de 9 de janeiro, e os clubes piauienses seguem em pré-temporada. Até o penúltimo dia de 2026, as equipes realizaram amistosos. Os dois…",
-   "image": "https://s2-ge.glbimg.com/fz9BGZlCbVAXD4eWOG9m7gXINcg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/y/OArV6AQFmZ2J1BK8kmnw/snapinsta-ai-4055848836948792807.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/31/clubes-piauienses-fecham-lista-de-amistosos-em-2026-durante-pre-temporada-para-o-piauiense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:54:22Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "flamengo-pi",
-    "teresina"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "flamengo-pi": "Flamengo-PI",
-    "teresina": "Teresina"
-   }
-  },
-  {
-   "id": "580ffe5b377fc5df",
-   "title": "Thiago Maia se despede do Inter e lamenta rebaixamento: \"Sei o quanto dói no coração\"",
-   "summary": "Thiago Maia ganha prêmio no melhores do ano da Fifa pela atuação nas enchentes A direção já tinha confirmado, mas Thiago Maia se despediu do Inter na tarde desta quinta-feira. O volante agradeceu pelas três temporadas de Beira-Rio, mas com a tristeza pelo…",
-   "image": "https://s2-ge.glbimg.com/c1yYSt2qjg3R3Z_j2LfPegMsGH0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/p/Pgcnt8SvWGovji3SvBPg/55594170789-23a6eea471-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/thiago-maia-se-despede-do-inter-e-lamenta-rebaixamento-sei-o-quanto-doi-no-coracao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:47:20Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "2a5edff12ec24fd3",
-   "title": "Retrospectiva de 2026: penta do CRB, acesso do ASA à Série C e mais títulos para UDA",
-   "summary": "CRB empata com o ASA e conquista o penta A Federação Alagoana de Futebol (FAF) divulgou nesta quinta-feira o balanço da temporada de 2026. Ao todo, foram disputadas 14 competições em Alagoas, totalizando 553 jogos, 1.878 gols e mais de 3.500 atletas inscritos…",
-   "image": "https://s2-ge.glbimg.com/FDIs4XqDG-7wbddZllK6X2ogEn4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/M/hvPI0RQxONe80mGmSnBw/whatsapp-image-2026-02-28-at-17.06.25.jpeg",
-   "link": "https://ge.globo.com/al/noticia/2026/12/31/retrospetiva-de-2026-penta-do-crb-acesso-do-asa-a-serie-c-e-mais-titulos-para-uda.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:37:36Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c"
-   ],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "f667f85b895e3f90",
-   "title": "Ganso se despede e lamenta saída do Fluminense: \"Nem tudo depende da nossa vontade\"",
-   "summary": "Ganso publica vídeo de despedida do Fluminense Camisa 10 do Fluminense, Ganso usou as redes sociais para se despedir do clube nesta quinta-feira. O jogador queria permanecer no clube, mas não houve acordo para renovação do contrato, que se encerra neste 31 de…",
-   "image": "https://s2-ge.glbimg.com/xhuRSARSupUmnXhsZithigPzcso=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/l/3CyMvTSF6btYAFok3CgA/55451708329-7541558b0d-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/ganso-se-despede-do-fluminense-os-ciclos-se-encerram-mas-a-historia-permanece.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:23:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2790,6 +2603,143 @@
    }
   },
   {
+   "id": "4322499b5d0216e6",
+   "title": "Corinthians anuncia venda de André para o Napoli",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:32:34Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "ca05412c39cfe00d",
+   "title": "Empresário de André revela papel de Ancelotti em saída do Corinthians para o Napoli: 'Disse que...'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0826%2Fr1707085_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:32:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "fd78c0432241079d",
+   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
+   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:26:50Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2806,6 +2756,44 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:27:03.187951Z"
   },
   {
    "id": "631dfb088088da66",
