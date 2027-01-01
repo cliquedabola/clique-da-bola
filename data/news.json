@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-01T21:37:10.391284Z",
+ "generated_at": "2027-01-01T21:42:11.321845Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "bcacf7b60cc478d5",
+   "title": "De volta? Zagueiro Reynaldo aparece em Belém ao lado de goleiros do Remo",
+   "summary": "O zagueiro Reynaldo, de 29 anos, foi visto em Belém nesta semana ao lado dos goleiros Marcelo Rangel e Ygor Vinhas, do Remo. Em vídeo compartilhado nas redes sociais, os jogadores aparecem confraternizando na residência de Rangel. A aparição do defensor na…",
+   "image": "https://s2-ge.glbimg.com/rHCzgc3t8W-1PIoj6vPdF1YEbVA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/B/U/GTTNewTAKjFESWiw8rVw/treino-imprensa5-1-.jpg",
+   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2027/01/01/de-volta-zagueiro-reynaldo-aparece-em-belem-ao-lado-de-goleiros-do-remo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T21:34:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "remo"
+   ],
+   "club_labels": {
+    "remo": "Remo"
+   }
+  },
   {
    "id": "eb247119e192e1aa",
    "title": "Copinha 2027: União ABC viaja para São Paulo e estreia no domingo; veja elenco",
@@ -70,7 +88,7 @@
    "id": "8f616f320737bc8f",
    "title": "CBF e Presidente da Fifa lamentam morte de Arthur Sales: \"Profundamente entristecido\"",
    "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira A Confederação de Brasileira de Futebol (CBF) e o presidente da Fifa, Gianni Infantino, manifestaram-se em relação à morte de Arthur Sales, ocorrida nesta sexta-feira, 1º de janeiro…",
-   "image": "https://s2-ge.glbimg.com/AcnubvcLnR4l0La5DxwtNJTlvDE=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/05/71/15377105",
+   "image": "https://s2-ge.glbimg.com/f--Axe3HPpz27if22tsl9u_AFbA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/g/U/DBcu39TKWuR33TQbrpHw/arthur.jpeg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/presidente-da-fifa-e-cbf-se-manifestam-sobre-morte-de-arthur-sales-profundamente-entristecido.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2757,27 +2775,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "ea3af9a53e58f9b6",
-   "title": "Joia do Cruzeiro: monitorado pelo Bayern e titular da Seleção, volante é aposta de Artur Jorge no Mineiro",
-   "summary": "Com Pape titular, seleção sub-17 foi eliminada pela Itália no Mundial de 2026 + P ese se Novidade do elenco profissional do Cruzeiro na pré-temporada para 2027, Eduardo Pape se apresenta não só como uma joia do clube, mas também do futebol brasileiro.…",
-   "image": "https://s2-ge.glbimg.com/_pwFJ934HwI_jKDiuBQJzWJCqxw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/9/CTRFL0SqGHUtPxJKIIog/pape.jpeg",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/01/joia-do-cruzeiro-monitorado-pelo-bayern-e-titular-da-selecao-volante-e-aposta-de-artur-jorge-no-mineiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T06:00:01Z",
-   "module": "selecao",
-   "categories": [
-    "selecao",
-    "estaduais"
-   ],
-   "clubs": [
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
