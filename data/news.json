@@ -1,9 +1,96 @@
 {
- "generated_at": "2027-01-01T19:12:12.641926Z",
+ "generated_at": "2027-01-01T19:17:31.739471Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "99a24430502db065",
+   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
+   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:17:31.942954Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
+   "id": "ddf93a146cef0761",
+   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
+   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:17:31.942420Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
+   "id": "5ae49342686e094a",
+   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
+   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:17:31.937741Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "1cbd1aa352c48289",
+   "title": "Antes de Arthur Sales, Mamelodi sofreu com morte de outro jogador há menos de seis meses",
+   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira Num período em que surpreendeu o mundo ao chegar à final da Copa Intercontinental contra o PSG depois de passar pelo favorito Palmeiras, o Mamelodi Sundowns sofreu duas tragédias num…",
+   "image": "https://s2-ge.glbimg.com/pvpICh-U0QHpgJ-yr9DXMWGlYbY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/k/W/4SZG40SqC4uVBRTggh3g/2026-12-12t202912z-1323558034-up1emcc1kwnre-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/antes-de-arthur-sales-mamelodi-sofreu-com-morte-de-outro-jogador-ha-menos-de-seis-meses.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:14:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "vasco",
+    "bahia"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "vasco": "Vasco",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "ee26a11dad0a0f38",
    "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
@@ -24,8 +111,8 @@
   },
   {
    "id": "f10324ba4567a956",
-   "title": "Abalado, irmão de Arthur Sales lamenta a perda: \"O céu ganhou uma estrela forte!\"",
-   "summary": "Morre capixaba Arthur Sales, ex-Vasco, aos 24 anos Irmão do atacante Arthur Sales do Mamelodi Sundowns, que faleceu nesta sexta-feira, 1º de janeiro, Henrique Tapias falou com a reportagem do ge de forma breve. Abalado, ele agradeceu o carinho das pessoas e…",
+   "title": "Abalado, irmão de Arthur Sales lamenta a perda: \"O céu ganhou uma estrela forte\"",
+   "summary": "Morre capixaba Arthur Sales, ex-Vasco, aos 24 anos Irmão do atacante Arthur Sales, atacante do Mamelodi Sundowns, que faleceu nesta sexta-feira, 1º de janeiro, Henrique Tapias falou com a reportagem do ge de forma breve. Abalado, ele agradeceu o carinho do…",
    "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
    "link": "https://ge.globo.com/es/futebol/noticia/2027/01/01/abalado-irmao-de-arthur-sales-lamenta-a-perda-o-ceu-ganhou-uma-estrela-forte.ghtml",
    "source": "GE (Globo Esporte)",
@@ -1015,24 +1102,6 @@
    }
   },
   {
-   "id": "5ae49342686e094a",
-   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
-   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T15:48:58Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "26cfc145160ccdce",
    "title": "São Paulo anuncia a contratação de Rafael Guanaes",
    "summary": "Veja a vibração de Rafael Guanaes com vitória do Mirassol sobre o Lanús na Libertadores O São Paulo anunciou a contratação do técnico Rafael Guanaes. O treinador assume o novo clube com contrato de duas temporadas. + Siga o canal ge São Paulo no WhatsApp…",
@@ -1093,7 +1162,7 @@
   {
    "id": "cd2540fa55bdd587",
    "title": "Morre Arthur Sales, ex-Vasco, aos 24 anos",
-   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira O atacante Arthur Sales, de 24 anos, morreu nesta sexta-feira, 1º de janeiro de 2027. O Mamelodi Sundowns, clube do brasileiro, comunicou o falecimento do jovem em nota oficial.…",
+   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira O atacante Arthur Sales, de 24 anos, morreu nesta sexta-feira, 1º de janeiro de 2027. O Mamelodi Sundowns, clube do brasileiro, comunicou o falecimento do jovem em nota oficial. — O…",
    "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/morre-arthur-sales-ex-vasco-aos-24-anos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2480,137 +2549,6 @@
    }
   },
   {
-   "id": "1eba55eb2caeab7e",
-   "title": "Retrospectiva 2026: Rio Branco-ES tem pior temporada da era SAF e fica de fora das competições nacionais em 2027",
-   "summary": "Vitória e Rio Branco dão adeus ao Campeonato Brasileiro Série D Depois de duas temporadas de conquistas e de briga pelo acesso à Série C do Campeonato Brasileiro, o Rio Branco-ES viveu um 2026 de oscilações e frustrações, a pior dos três anos da era SAF. Com…",
-   "image": "https://s2-ge.glbimg.com/UUvwTwZYhiqdwcmwejhGf36Auho=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/99/88/14738899",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/31/retrospectiva-2026-rio-branco-es-tem-pior-temporada-da-era-saf-e-fica-de-fora-das-competicoes-nacionais-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T00:25:38Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c",
-    "brasileirao-d"
-   ],
-   "clubs": [
-    "vitoria",
-    "rio-branco-es"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "rio-branco-es": "Rio Branco-ES"
-   }
-  },
-  {
-   "id": "263d0c05f73e6af3",
-   "title": "Retrospectiva 2026: Vitória-ES bate na trave em torneios estaduais e amplia estádio",
-   "summary": "Vitória-ES 1 (4 x 5) 5 Porto Vitória | Gols | Semifinal | Campeonato Capixaba 2026 Em um 2026 com gosto de quase, o Vitória-ES ganhou destaque pelo bom futebol praticado, mas deixou a desejar em momentos decisivos. Dominante na fase classificatória do…",
-   "image": "https://s2-ge.glbimg.com/zDXq3Cmb2jOQ_X6_SZEgwjyZLDM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/Z/qquIQjTt64c7CA0l4BhA/55030156589-e52f94808f-o.jpg",
-   "link": "https://ge.globo.com/es/futebol/times/vitoria-es/noticia/2026/12/31/retrospectiva-2026-vitoria-es-bate-na-trave-em-torneios-estaduais-e-amplia-estadio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T00:22:15Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "vitoria",
-    "vitoria-es",
-    "porto-vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "vitoria-es": "Vitoria-ES",
-    "porto-vitoria": "Porto Vitoria"
-   }
-  },
-  {
-   "id": "1cf084821c12263b",
-   "title": "Retrospectiva 2026: Desportiva completa dez anos sem títulos, mas renova esperança com a SAF",
-   "summary": "Gol de Ruan livrou a Desportiva do rebaixamento em 2026 Briga contra o rebaixamento, confusão administrativa, portões fechados, herói transferido para o rival e retorno de ídolo fora de forma. O ano da Desportiva Ferroviária foi carregado de problemas do…",
-   "image": "https://s2-ge.glbimg.com/iateotb9BXKaLFi9G_hacgpqa9M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/H/SkwcVwSUivL4k8kldxgg/whatsapp-image-2026-03-05-at-19.31.05.jpeg",
-   "link": "https://ge.globo.com/es/futebol/times/desportiva-ferroviaria/noticia/2026/12/31/retrospectiva-2026-desportiva-completa-dez-anos-sem-titulos-mas-renova-esperanca-com-a-saf.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T00:20:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria",
-    "desportiva-ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária",
-    "desportiva-ferroviaria": "Desportiva Ferroviaria"
-   }
-  },
-  {
-   "id": "67041d28fab033b6",
-   "title": "Botafogo anuncia a contratação do lateral-esquerdo Benedetti, ex-Estudiantes",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" O Botafogo anunciou a contratação do lateral-esquerdo Gastón Benedetti. O ex-jogador do Estudiantes, titular no clube argentino, chega por empréstimo até 2027. O clube carioca vai pagar US$…",
-   "image": "https://s2-ge.glbimg.com/GIBAZhKss11219o6GRxOuTGNuzs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/c/73USSgSSALrZa0ivBAxw/captura-de-tela-2026-12-31-210633.png",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/botafogo-anuncia-a-contratacao-do-lateral-esquerdo-benedetti-ex-estudiantes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T00:03:57Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "8fff2e588e235786",
-   "title": "Com um dos elencos mais jovens, Cuiabá se prepara para estreia na Copinha; veja relacionados",
-   "summary": "Preparação do Cuiabá para Copa São Paulo 2027 O Cuiabá terá um dos elencos mais jovens da Copa São Paulo de Futebol Júnior de 2027. Com média de idade de 18,11 anos entre os 33 jogadores relacionados, o time mato-grossense está entre os 20 com menor média de…",
-   "image": "https://s2-ge.glbimg.com/ABUeqDip-1Yi4OcT3VzVHgxwfio=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/X/KNS73zQGKjN7rYcdfJ7g/eduardo.jpg",
-   "link": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/31/com-um-dos-elencos-mais-jovens-cuiaba-se-prepara-para-estreia-na-copinha-veja-relacionados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T23:45:43Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "ce8241ea5b5f078d",
-   "title": "Botafogo anuncia contratação de Ademir, ex-atacante do Bahia",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" O Botafogo anunciou a contratação do atacante Ademir, de 31 anos. O jogador havia atingido metas para renovar automaticamente com o Bahia, mas foi liberado sem custos por não estar nos…",
-   "image": "https://s2-ge.glbimg.com/iaaQ9RejnkMNMjTAb5ew5lH31lY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/g/wfLDX2T7icV5XcBRBtcA/ee736d0ba7a74192813aee9d0506ce87.png",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/botafogo-anuncia-contratacao-de-ademir-ex-atacante-do-bahia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T23:34:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "96d748dd82e522c3",
    "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
    "summary": "",
@@ -2628,51 +2566,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "e050d1799cf9a776",
-   "title": "Treinador de Neymar na infância é demitido pelo Fast na véspera do Ano Novo e a 9 dias da estreia",
-   "summary": "Em reconstrução, Fast mira título em 2027 O Fast decidiu mudar o comando técnico antes mesmo do início do Campeonato Amazonense. Ex-treinador de Neymar Jr. na infância, Darlan Sant’Ana foi demitido nesta quinta-feira (31), a nove dias da estreia do Rolo…",
-   "image": "https://s2-ge.glbimg.com/_E1s3TO_d_0bx3HQQe2b672UaBg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/5/caKAjgRD6fGA67TiZPEA/gemini-generated-image-v6o1v0v6o1v0v6o1.jfif",
-   "link": "https://ge.globo.com/am/futebol/times/fast/noticia/2026/12/31/treinador-de-neymar-na-infancia-e-demitido-pelo-fast-na-vespera-do-ano-novo-e-a-9-dias-da-estreia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T23:25:18Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fast"
-   ],
-   "club_labels": {
-    "fast": "Fast"
-   }
-  },
-  {
-   "id": "bf45de3843bbbbb2",
-   "title": "Paysandu define os 18 convocados para a disputa da Copinha 2027; veja a lista",
-   "summary": "De volta ao Paysandu: Matheus Nogueira retorna após empréstimos ao São Bernardo e Ceará A delegação sub-20 do Paysandu embarca na madrugada deste sábado, dia 2, rumo a São Paulo para a disputa da Copinha 2027. O técnico Wesley Raad convocou 18 atletas para o…",
-   "image": "https://s2-ge.glbimg.com/stJh395Rzvv0ErF_1vdQNeaPdqU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/k/JBKhFvSa6U5185SxzBLw/55720406642-1e929b53c7-k.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/paysandu/noticia/2026/12/31/paysandu-define-os-18-convocados-para-a-disputa-da-copinha-2027-veja-a-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T22:26:29Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "selecao"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "ceara",
-    "paysandu"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "ceara": "Ceará",
-    "paysandu": "Paysandu"
    }
   },
   {
@@ -2790,6 +2683,65 @@
    }
   },
   {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2806,6 +2758,44 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T19:17:31.739471Z"
   },
   {
    "id": "631dfb088088da66",
