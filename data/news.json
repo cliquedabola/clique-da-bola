@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-01T15:27:10.822375Z",
+ "generated_at": "2027-01-01T15:32:11.905559Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f721d5c48b3a694e",
+   "title": "Palmeiras anuncia retorno de Raphael Veiga: \"O mesmo, mas melhor\"",
+   "summary": "Veja todos os gols de falta de Raphael Veiga no Brasileirão O Palmeiras anunciou nesta sexta-feira o retorno de Raphael Veiga. Emprestado ao América do México até o fim de 2026, o meia está nos planos de Abel Ferreira para 2027. O Palmeiras apenas aguardava a…",
+   "image": "https://s2-ge.glbimg.com/OFezXvQZZ9waI9OQD7adgs4yWJs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/v/c/Q7wLWGQPitLBJmHkN8ag/raphael-veiga-palmeiras.webp",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:25:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "1ca41262d59d62c4",
    "title": "Leandro Sena aponta evolução do Sousa no segundo teste de olho no Paraibano 2027",
@@ -2715,24 +2733,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "3d23c7b3d0a1e84a",
-   "title": "Conselho Fiscal expõe crise do Guarani e questiona gastos; veja valores",
-   "summary": "Rômulo Amaro, presidente do Guarani, se pronuncia pela primeira vez desde a Série C Um parecer do Conselho Fiscal do Guarani revela a gravidade da crise financeira enfrentada pelo clube, questiona decisões do Conselho de Administração, liderado pelo…",
-   "image": "https://s2-ge.glbimg.com/6P6JM4fR1Km17qZ6dpDhoCVBqTk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/h/v/MlBTKfRZmBErtTiTyLTA/54012131830-5d88d1fd65-k.jpg",
-   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/guarani/noticia/2026/12/31/conselho-fiscal-expoe-crise-do-guarani-e-questiona-gastos-veja-valores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:33:28Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "guarani"
-   ],
-   "club_labels": {
-    "guarani": "Guarani"
-   }
   },
   {
    "id": "202744c2ab0b9033",
