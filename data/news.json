@@ -1,9 +1,61 @@
 {
- "generated_at": "2027-01-01T03:02:13.083193Z",
+ "generated_at": "2027-01-01T03:07:10.574851Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a215aa79273de7b8",
+   "title": "Relevância nacional? Veja todas as participações de paraibanos no Campeonato Brasileiro desde 2001",
+   "summary": "Botafogo-PB fatura série D e é o primeiro campeão brasileiro no ano Pela primeira vez na história, a Paraíba terá cinco clubes dentro das quatro divisões do Campeonato Brasileiro. Botafogo-PB, Campinense, Sousa, Serra Branca e Treze serão os representantes do…",
+   "image": "https://s2-ge.glbimg.com/-HXFJwX1Z5MEoMHQF-n9jv267Ng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/4/Ji1VErSFiRqJvlxyxuAA/design-sem-nome-34-.png",
+   "link": "https://ge.globo.com/pb/futebol/noticia/2027/01/01/relevancia-nacional-veja-todas-as-participacoes-de-paraibanos-no-campeonato-brasileiro-desde-2001.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T03:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "botafogo",
+    "botafogo-pb",
+    "treze",
+    "campinense",
+    "serra-branca",
+    "sousa"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-pb": "Botafogo-PB",
+    "treze": "Treze",
+    "campinense": "Campinense",
+    "serra-branca": "Serra Branca",
+    "sousa": "Sousa"
+   }
+  },
+  {
+   "id": "af6687e4339cf6db",
+   "title": "Treze reformula elenco do Sub-20 para Copinha 2027 após promoção de campeões da Copa Paraíba",
+   "summary": "Treze é campeão do Paraibano Sub-20 Único representante da Paraíba na Copa São Paulo de Futebol Júnior 2027, o Treze precisou passar por uma reformulação no elenco para participar da principal competição de base do Brasil. É que alguns atletas do Sub-20 do…",
+   "image": "https://s2-ge.glbimg.com/ATxQ8cMrb1Qfok9uB6H8Fjq1hVo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/Q/tH8lS2SCiK8BrrVEtJAw/saveclip.app-920911698-18648224797021764-6942236833073609830-n.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/01/treze-reformula-elenco-do-sub-20-para-copinha-2027-apos-promocao-de-campeoes-da-copa-paraiba.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T03:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "treze"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "treze": "Treze"
+   }
+  },
   {
    "id": "b5c2c18a2910f497",
    "title": "Cuiabá x Coimbra - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -2673,24 +2725,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
