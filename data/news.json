@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-01T17:57:09.977489Z",
+ "generated_at": "2027-01-01T18:02:11.778704Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "655f6f6761d9239e",
+   "title": "Noroeste oficializa a contratação do atacante Breno Herculano",
+   "summary": "Colecionador reúne 213 camisas do Noroeste em acervo alvirrubro O Noroeste oficializou nesta sexta-feira a contratação do atacante Breno Herculano, de 27 anos, para a disputa do Campeonato Paulista de 2027. O ge havia antecipado, no início de dezembro, que o…",
+   "image": "https://s2-ge.glbimg.com/zdWvHVPGNu-7RZpgEZX7tMC6dRA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/F/aj9K9URlGWB0wgEPPTKQ/whatsapp-image-2026-07-29-at-15.41.18-1-.jpeg",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2027/01/01/noroeste-oficializa-a-contratacao-do-atacante-breno-herculano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:55:32Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "noroeste"
+   ],
+   "club_labels": {
+    "noroeste": "Noroeste"
+   }
+  },
   {
    "id": "57a4d53e91010b1c",
    "title": "Jonatan Gómez e Edinho disputam amistoso no CSA e são elogiados por Surian",
@@ -22,6 +42,28 @@
    "club_labels": {
     "vitoria": "Vitória",
     "csa": "CSA"
+   }
+  },
+  {
+   "id": "2b16f117a8f6d7b7",
+   "title": "Artur Jorge fala da janela do Cruzeiro e revela sondagem do Flamengo",
+   "summary": "Após boa temporada no Cruzeiro, Artur Jorge comenta sobre a procura internacional por Kaio Jorge, artilheiro da equipe na temporada",
+   "image": "https://images.metroimg.com/2026/08/jornais-ingleses-23.png",
+   "link": "https://www.metropoles.com/esportes/artur-jorge-fala-da-janela-do-cruzeiro-e-revela-sondagem-do-flamengo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T17:54:21Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2727,25 +2769,6 @@
    "og_tried_at": "2027-01-01T17:47:28.458669Z"
   },
   {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-01T17:47:28.458669Z"
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2762,25 +2785,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T17:47:28.458669Z"
   },
   {
    "id": "631dfb088088da66",
