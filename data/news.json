@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-01T15:07:10.483847Z",
+ "generated_at": "2027-01-01T15:12:12.451904Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8e8ee6f55b80d01e",
+   "title": "São Paulo anuncia Cícero Souza como executivo de futebol",
+   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco O São Paulo anunciou Cícero Souza nesta sexta-feira para o cargo de executivo de futebol. O ex-dirigente da CBF negociou com Marcelo Portugal Gouvêa antes mesmo da eleição do último…",
+   "image": "https://s2-ge.glbimg.com/rwY-MSfqvaFc96wWUlaRoyV-vJg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/P/kogI4yTnezLrr8uYuk9w/984500376-1443085547899345-6067713921167541490-n.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-anuncia-cicero-souza-como-executivo-de-futebol.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:03:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "01e79de60870f371",
    "title": "Vasco enxuga folha salarial e economizará mais de R$ 3 milhões mensais com saída de jogadores",
@@ -2714,24 +2732,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
