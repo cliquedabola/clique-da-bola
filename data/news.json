@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:07:25.835508Z",
+ "generated_at": "2027-01-01T14:12:11.751672Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -26,7 +26,7 @@
    "id": "707664416496ac6f",
    "title": "Yamal se recupera de lesão e volta ao Barcelona contra o Espanyol",
    "summary": "Yamal é o grande craque da nova geração na Champions League Depois de um mês fora, Lamine Yamal voltará a defender o Barcelona. O atacante espanhol se recuperou de lesão na coxa direita e foi confirmado pelo técnico Hansi Flick na relação dos jogadores que…",
-   "image": "https://s2-ge.glbimg.com/-qOe8i-1Q-NYePlFwynnCwxQt94=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/A/XP4x3vTjaGy22A50CB6A/2026-12-19t195951z-1208943977-up1emcj1jjpch-rtrmadp-3-soccer-spain-bar-rso.jpg",
+   "image": "https://s2-ge.glbimg.com/B2n7hl0nhO9Htc3lnVI4ibw87A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/z/AFuBXjSkGcFSVm0zAF3Q/2026-12-02t215545z-1246231469-up1emc21owwvh-rtrmadp-3-soccer-spain-bar-atm.jpg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/yamal-se-recupera-de-lesao-e-volta-ao-barcelona-contra-o-espanyol.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -81,6 +81,24 @@
    ],
    "club_labels": {
     "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "37d301db16d0c5fd",
+   "title": "“Eterno Menino da Vila”: torcida do Santos homenageia Diógenes em velório do goleiro",
+   "summary": "Torcedores penduraram faixa no local em que acontece sepultamento de goleiro",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/eterno-menino-da-vila-torcida-do-santos-homenageia-diogenes-em-velorio/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T13:59:59Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -2712,25 +2730,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T14:07:25.835508Z"
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
