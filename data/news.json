@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T16:27:11.260373Z",
+ "generated_at": "2027-01-01T16:32:12.555029Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "8f1fbc8e2fefe3f8",
+   "title": "São Paulo anuncia contratação do treinador Rafael Guanaes, ex-Mirassol",
+   "summary": "O treinador de 45 anos assinou contrato com o Tricolor Paulista até dezembro de 2028. Ele passou as duas últimas temporadas no Mirassol",
+   "image": "https://images.metroimg.com/2027/01/design-sem-nome-37.jpg",
+   "link": "https://www.metropoles.com/esportes/sao-paulo-anuncia-contratacao-do-treinador-rafael-guanaes-ex-mirassol",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T16:29:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "mirassol"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "mirassol": "Mirassol"
+   }
+  },
   {
    "id": "360e0dddee50abc6",
    "title": "Esposa de Arthur Sales se pronuncia após morte de jogador de 24 anos",
@@ -162,7 +184,7 @@
   {
    "id": "cd2540fa55bdd587",
    "title": "Morre Arthur Sales, ex-Vasco, aos 24 anos",
-   "summary": "Arthur Sales comenta sobre a cobrança de pênalti defendida por Carlos Miguel O atacante Arthur Sales, de 24 anos, morreu nesta sexta-feira, 1º de janeiro de 2027. O Mamelodi Sundowns, clube do brasileiro, comunicou o falecimento do jovem em nota oficial. — O…",
+   "summary": "Arthur Sales comenta cobrança de pênalti defendida por Carlos Miguel O atacante Arthur Sales, de 24 anos, morreu nesta sexta-feira, 1º de janeiro de 2027. O Mamelodi Sundowns, clube do brasileiro, comunicou o falecimento do jovem em nota oficial. — O Mamelodi…",
    "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/morre-arthur-sales-ex-vasco-aos-24-anos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -180,7 +202,7 @@
   {
    "id": "717c29e07635d7d4",
    "title": "São Paulo não chega a acordo com o Vasco e recua em negócio por Adson",
-   "summary": "O São Paulo não deve mais contratar o atacante Adson, do Vasco. O ge apurou que os clubes não chegaram a um acordo para a divisão dos salários do jogador durante o empréstimo. Adson seria emprestado ao São Paulo até o fim de 2027, para substituir Artur, que…",
+   "summary": "São Paulo não chega a acordo com o Vasco e recua em negociação por Adson O São Paulo não deve mais contratar o atacante Adson, do Vasco. O ge apurou que os clubes não chegaram a um acordo para a divisão dos salários do jogador durante o empréstimo. Adson…",
    "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-nao-chega-a-acordo-com-o-vasco-e-recua-em-negocio-por-adson.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2757,25 +2779,6 @@
    "summary": "",
    "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:17:25.308006Z"
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-31T00:36:41Z",
