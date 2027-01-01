@@ -1,9 +1,55 @@
 {
- "generated_at": "2027-01-01T01:12:11.886526Z",
+ "generated_at": "2027-01-01T01:17:31.596411Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "b5c2c18a2910f497",
+   "title": "Cuiabá x Coimbra - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Cuiabá x Coimbra: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/cuiaba-coimbra.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T01:09:09Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "cuiaba"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "cuiaba": "Cuiabá"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
+  },
+  {
+   "id": "d76626db379c11eb",
+   "title": "Votuporanguense x Paulistano-MT - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Votuporanguense x Paulistano-MT: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/votuporanguense-paulistano-mt.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T01:08:11Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "votuporanguense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "votuporanguense": "Votuporanguense"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
+  },
   {
    "id": "478e8c47fc75e280",
    "title": "Clube mais antigo de MT, Paulistano estreia na Copinha; veja convocados",
@@ -2549,28 +2595,6 @@
    }
   },
   {
-   "id": "595c52b51a47ebf4",
-   "title": "Rainha da América 2026: artilheira do Cruzeiro, Byanca Brasil amplia hegemonia do Brasil",
-   "summary": "Cruzeiro termina campeão da Libertadores Feminina em final eletrizante contra o Corinthians Artilheira do Cruzeiro, com 17 gols em 33 partidas, a atacante Byanca Brasil ampliou a hegemonia do Brasil na tradicional votação do jornal uruguaio El País sobre os…",
-   "image": "https://s2-ge.glbimg.com/xqXxVQLTqii2Vc1welz3pVJ3obc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/d/UrkiItRNiAN7gBMuBdpg/2026-11-01t011938z-625314878-up1emb103opmj-rtrmadp-3-soccer-libertadores-cor-cru.jpg",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/31/rainha-da-america-2026-artilheira-do-cruzeiro-byanca-brasil-amplia-hegemonia-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:15:26Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "corinthians",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2589,132 +2613,99 @@
    }
   },
   {
-   "id": "3a9652387beb68d6",
-   "title": "Byanca Brasil, craque do Cruzeiro, leva o prêmio de Rainha da América",
-   "summary": "Byanca Brasil superou Vic Albuquerque, ex-Corinthians, para ficar com o prêmio. Atacante conquistou a Libertadores Feminina pelo Cruzeiro",
-   "image": "https://images.metroimg.com/2026/12/byanca-brasil-cruzeiro-rainha-da-america.jpg",
-   "link": "https://www.metropoles.com/esportes/byanca-brasil-craque-do-cruzeiro-leva-o-premio-de-rainha-da-america",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T12:12:11Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "corinthians",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "d75903fb446646d3",
-   "title": "Após mais de dois meses de treinos, Real Soccer entra na reta final de preparação para a Copinha",
-   "summary": "Relembre a Copinha 2026: Sorocaba volta a ser sede da competição e Real Soccer estreia com empate O Real Soccer está preparado para disputar a segunda Copa São Paulo da sua história. O time fundado em 2023 tem um elenco formado por 40 jogadores inscritos…",
-   "image": "https://s2-ge.glbimg.com/tQA4IsTXKW5stwtUm767vjB5DJs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/N/ZQNQAwSVqk4s6d10ZY5A/whatsapp-image-2026-12-30-at-17.58.35.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/apos-mais-de-dois-meses-de-treinos-real-soccer-entra-na-reta-final-de-preparacao-para-a-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:08:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "2b74e0ce0cb22a9f",
-   "title": "Campinense perde para o ABC em único amistoso antes do Paraibano",
-   "summary": "Os gols de ABC 2 x 0 Campinense, amistoso disputado em Natal O Campinense entrou em campo nesta quarta-feira (30) para seu único amistoso de preparação para o Campeonato Paraibano 2027. A Raposa visitou o ABC, no Estádio Frasqueirão, em Natal, e foi derrotada…",
-   "image": "https://s2-ge.glbimg.com/wHfG2ueZwMvA1ZN4_48-WwsMi6w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/I/30wbJ0T8Sx6HVhBAgI8g/campinense-x-abc.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/31/campinense-perde-para-o-abc-em-unico-amistoso-antes-do-paraibano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:03:48Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "abc",
-    "campinense"
-   ],
-   "club_labels": {
-    "abc": "ABC",
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "8eb91ede421cbaa9",
-   "title": "Sousa empata com Iguatu-CE no último amistoso de 2026",
-   "summary": "Sousa de olho em 2027 O Sousa encerrou o calendário de amistosos de 2026 com um empate diante do Iguatu-CE. As equipes ficaram no 1 a 1, no Estádio Marizão, em Sousa. O Dinossauro saiu atrás no placar, mas conseguiu igualar o marcador com gol de Luís…",
-   "image": "https://s2-ge.glbimg.com/4D97YLl17c5j32id05aY3cytZT8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/z/9AJqcMThCvrQAm69LYxg/sousa-x-iguatu.png",
-   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2026/12/31/sousa-empata-com-iguatu-ce-no-ultimo-amistoso-de-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:00:01Z",
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
-    "sousa"
+    "santos"
    ],
    "club_labels": {
-    "sousa": "Sousa"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
   },
   {
-   "id": "5a9b27f0dc984afd",
-   "title": "Confira a logística da viagem e treinos do Batalhão para a Copinha 2027",
-   "summary": "Batalhão foi vice-campeão da Segunda Divisão Tocantinense 2026 em preparação para Copinha Divulgação/Elenilson Garcia O Batalhão FC entra na fase final de preparação para viajar rumo a Osasco (SP), onde disputará, pela segunda vez em sua história, a Copa São…",
-   "image": "https://s2-ge.glbimg.com/0ITpgDCTpZsfOEFIv_ckAdbIFAk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/A/zrsnkCQbeAIpRx7s43nA/copia-de-foto-e-montagem-vertical-2-.png",
-   "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2026/12/31/confira-a-logistica-da-viagem-e-treinos-do-batalhao-para-a-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "batalhao"
+    "santos"
    ],
    "club_labels": {
-    "batalhao": "Batalhao"
-   }
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
   },
   {
-   "id": "7baa234c85222efa",
-   "title": "Avaí estreia na Copinha neste domingo e reencontra algoz de 2026 na primeira fase",
-   "summary": "Avaí apresenta reforços para a temporada O Avaí estreia na Copa São Paulo de Futebol Júnior neste domingo, às 15h (de Brasília), contra o Noroeste-SP, no estádio Luís Perissinotto, em Paulínia, no interior de São Paulo. O Leão da Ilha é um dos quatro…",
-   "image": "https://s2-ge.glbimg.com/lD-HI7_9U36LkMn4la6i3pyyKQU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/I/OWcRchSUKxMLQQscAGZw/55731742511-17895e6b1c-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/31/avai-estreia-na-copinha-neste-domingo-e-reencontra-algoz-de-2026-na-primeira-fase.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
-    "sao-paulo",
-    "sport",
-    "avai",
-    "noroeste"
+    "flamengo"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo",
-    "sport": "Sport",
-    "avai": "Avaí",
-    "noroeste": "Noroeste"
-   }
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T01:17:31.596411Z"
   },
   {
    "id": "631dfb088088da66",
