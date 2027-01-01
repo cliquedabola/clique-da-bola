@@ -1,9 +1,51 @@
 {
- "generated_at": "2027-01-01T08:02:11.312139Z",
+ "generated_at": "2027-01-01T08:07:10.365319Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ffd59e3c411faf0b",
+   "title": "Inter abre 2027 com seis reforços acertados e prepara anúncios; veja quem são",
+   "summary": "De saída do Internacional, Rochet acerta com o Inter Miami e jogará ao lado de Messi Após o traumático 2026, o Inter abre 2027 com a missão de enfrentar a dívida bilionária e sair da Série B. Para buscar o acesso, a nova direção prometeu uma reformulação no…",
+   "image": "https://s2-ge.glbimg.com/DUQc57Rx-lyoEneVowSojwqA-vo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/h/mNR5ljQ3CfoN7pdOfUmg/agif26080920225622.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/01/inter-abre-2027-com-seis-reforcos-acertados-e-prepara-anuncios-veja-quem-sao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "e81d6c0d25d45de7",
+   "title": "Grêmio vira o ano sem acerto com jogadores em fim de contrato; veja situação de cada um",
+   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação O ano de 2026 chegou ao fim e com ele o contrato de seis jogadores do Grêmio. Destes, três já têm a vida resolvida, enquanto o atacante Amuzu e o volante Dodi ainda negociam a permanência no clube…",
+   "image": "https://s2-ge.glbimg.com/UL_2WNDCCK-ohbvSRGcW533uMvE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/e/0SPB7YQZmh6IGWHuABVg/55248543292-50ab6fe3fd-k.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/01/gremio-vira-o-ano-sem-acerto-com-jogadores-em-fim-de-contrato-veja-situacao-de-cada-um.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "central"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "central": "Central"
+   }
+  },
   {
    "id": "30446afa53736775",
    "title": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar",
@@ -2669,42 +2711,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
