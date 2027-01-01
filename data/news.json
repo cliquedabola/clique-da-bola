@@ -1,9 +1,30 @@
 {
- "generated_at": "2027-01-01T00:37:10.636370Z",
+ "generated_at": "2027-01-01T00:42:14.631166Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "478e8c47fc75e280",
+   "title": "Clube mais antigo de MT, Paulistano estreia na Copinha; veja convocados",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O Paulistano, clube mais antigo de Mato Grosso, fará sua estreia na Copa São Paulo de Futebol Júnior de 2027 com um elenco de 23 jogadores. Desse total, 19 são remanescentes da equipe vice-campeã…",
+   "image": "https://s2-ge.glbimg.com/MbiEN6GqVGn68cXOCujV-GNsxa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/I/r3gyplRHe9mB8dhhBL2w/img-6510.jpg-1-.jpeg",
+   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/clube-mais-antigo-de-mt-paulistano-estreia-na-copinha-veja-convocados.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T00:39:44Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "selecao"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "1eba55eb2caeab7e",
    "title": "Retrospectiva 2026: Rio Branco-ES tem pior temporada da era SAF e fica de fora das competições nacionais em 2027",
@@ -2693,26 +2714,6 @@
     "sport": "Sport",
     "avai": "Avaí",
     "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "f147a7390fac1d37",
-   "title": "Volta Redonda se reapresenta dia 2, de olho na estreia no Campeonato Carioca",
-   "summary": "Volta Redonda anuncia reforços para a temporada de 2027 O Volta Redonda volta aos treinos neste sábado, dia 2 de janeiro, para iniciar a reta final da preparação para a temporada 2027. O elenco encerrou o primeiro ciclo de trabalhos na quarta-feira, com um…",
-   "image": "https://s2-ge.glbimg.com/YgDpV3ec6EkP086LvcS45q4edJI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/H/qH0ZCsRduipCCCx0sVTQ/whatsapp-image-2026-12-30-at-20.16.56.jpeg",
-   "link": "https://ge.globo.com/rj/sul-do-rio-costa-verde/futebol/times/volta-redonda/noticia/2026/12/31/volta-redonda-se-reapresenta-dia-2-de-olho-na-estreia-no-campeonato-carioca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T11:58:08Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "volta-redonda"
-   ],
-   "club_labels": {
-    "volta-redonda": "Volta Redonda"
    }
   },
   {
