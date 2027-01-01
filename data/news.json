@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T17:42:11.583196Z",
+ "generated_at": "2027-01-01T17:47:28.458669Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ac4efb7795636adf",
+   "title": "São Paulo anuncia Rafael Guanaes como técnico",
+   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T17:47:28.644116Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "mirassol"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "mirassol": "Mirassol"
+   }
+  },
   {
    "id": "aac1e4e0a9691d82",
    "title": "São Paulo oficializa Cícero Souza, ex-Palmeiras e CBF, como novo executivo de futebol",
@@ -119,29 +141,6 @@
    "club_labels": {
     "gremio": "Grêmio"
    }
-  },
-  {
-   "id": "ac4efb7795636adf",
-   "title": "São Paulo anuncia Rafael Guanaes como técnico",
-   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:22:26.944507Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "mirassol"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "mirassol": "Mirassol"
-   },
-   "og_tried_at": "2027-01-01T17:22:26.788860Z"
   },
   {
    "id": "2ec75a2f5d249cd6",
@@ -407,7 +406,7 @@
    "id": "ae12323d44a9a49f",
    "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
    "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/cciero_souza_spfc-e1798824729326.jpg?w=200",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/esposa_arthur_sales-e1798822962175.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2594,102 +2593,6 @@
    }
   },
   {
-   "id": "bba3b53e4201b854",
-   "title": "São Raimundo vence Seleção de Belterra por 2 a 0 e fecha agenda de amistosos de 2026",
-   "summary": "São Raimundo no Dedé Cão Divulgação O São Raimundo encerrou a sequência de testes de 2026 com vitória. Na manhã desta quinta-feira (31 de dezembro), no Estádio Dedé Cão, em Belterra, o Pantera superou a Seleção de Belterra por 2 a 0, com gols de André Cunha e…",
-   "image": "https://s2-ge.glbimg.com/F27fCvREVW9v7bEmXJmtovWHvjE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/E/IwBRFXSh2KbGjHB1kqWQ/whatsapp-image-2026-12-31-at-16.05.55-1-.jpeg",
-   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/sao-raimundo-pa/noticia/2026/12/31/sao-raimundo-vence-selecao-de-belterra-por-2-a-0-e-fecha-agenda-de-amistosos-de-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:11:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "sao-raimundo-pa"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "sao-raimundo-pa": "Sao Raimundo-PA"
-   }
-  },
-  {
-   "id": "26a2352376d47839",
-   "title": "CBF prepara novas marcas para competições e começa pela Copa do Brasil",
-   "summary": "Entenda como serão as fases da Copa do Brasil de 2027 O calendário das competições nacionais começará mais cedo em 2027. A Copa do Brasil inaugura a temporada para a CBF a partir do próximo dia 5 de janeiro, e de cara nova. O torneio tem uma nova identidade…",
-   "image": "https://s2-ge.glbimg.com/Ld2vsLNCVA6-3W2H0dNbokKoP0Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/g/pNizGCRKuDZ3d8MR6rvA/colagem-1798735487460.jpg",
-   "link": "https://ge.globo.com/ce/futebol/copa-do-brasil/noticia/2026/12/31/cbf-prepara-novas-marcas-para-competicoes-e-comeca-pela-copa-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:00:37Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "3d9b3b5b542d2bbb",
-   "title": "Oeirense divulga camisa do Piauiense 2027 e inicia venda; saiba preço, tamanhos e como comprar",
-   "summary": "Farmando tradição! Oeirense vai para 4ª participação no Piauiense O Oeirense divulgou o uniforme azul para a disputa do Campeonato Piauiense de 2027 e iniciou a comercialização da camisa para os torcedores. O modelo custa R$ 130 e está disponível nos tamanhos…",
-   "image": "https://s2-ge.glbimg.com/zFCXX1t8J3SCkIbylkFpovLJyA8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/o/lLTkKORFCs59yKtx3Lmw/novo-projeto.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/oeirense/noticia/2026/12/31/oeirense-divulga-camisa-do-piauiense-2027-e-inicia-venda-saiba-preco-tamanhos-e-como-comprar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T18:58:37Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "oeirense"
-   ],
-   "club_labels": {
-    "oeirense": "Oeirense"
-   }
-  },
-  {
-   "id": "0e9d3f4dcce7b4e2",
-   "title": "Atleta Raio, de Angra dos Reis, termina São Silvestre em 19º lugar no pelotão geral",
-   "summary": "Atleta de Angra dos Reis enfrenta desafio de duas São Silvestre em menos de uma semana O atleta José Ferreira de Sousa Neto, conhecido como Atleta Raio, de Angra dos Reis, terminou a 101ª Corrida Internacional de São Silvestre, disputada nesta quinta-feira…",
-   "image": "https://s2-ge.glbimg.com/xKk4TE4lXjRKooQ2IMuKyLh4qGk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/c/lqVDn2SJAeybB4z0J3Xg/whatsapp-image-2026-12-31-at-12.27.07.jpeg",
-   "link": "https://ge.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/31/atleta-raio-de-angra-dos-reis-termina-sao-silvestre-em-19o-lugar-no-pelotao-geral.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T18:57:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sousa"
-   ],
-   "club_labels": {
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "1777cedb0175df0a",
-   "title": "Coritiba tem proposta recusada por Igor Rabello, do Fluminense",
-   "summary": "Coritiba se reapresenta para temporada 2027 O Coritiba tentou a contratação do zagueiro Igor Rabello, do Fluminense, para reforçar o elenco na temporada 2027, mas teve a proposta recusada. Nos últimos dias, o departamento de futebol do Coxa procurou o…",
-   "image": "https://s2-ge.glbimg.com/REfW4EeAK3NPz_a9uTlenUnvtRI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/X/FgA1hES62N5UQgbByd6g/55466509720-4e631c8b53-k.jpg",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/31/coritiba-tem-proposta-recusada-por-igor-rabello-do-fluminense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T18:45:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "fluminense",
-    "coritiba"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "coritiba": "Coritiba"
-   }
-  },
-  {
    "id": "4322499b5d0216e6",
    "title": "Corinthians anuncia venda de André para o Napoli",
    "summary": "",
@@ -2764,6 +2667,65 @@
    }
   },
   {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T17:47:28.458669Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T17:47:28.458669Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T17:47:28.458669Z"
+  },
+  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2780,6 +2742,44 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T17:47:28.458669Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T17:47:28.458669Z"
   },
   {
    "id": "631dfb088088da66",
