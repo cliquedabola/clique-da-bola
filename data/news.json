@@ -1,9 +1,45 @@
 {
- "generated_at": "2027-01-01T18:52:13.859355Z",
+ "generated_at": "2027-01-01T18:57:24.446046Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ee26a11dad0a0f38",
+   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
+   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:08:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "24be0fad4bd02246",
+   "title": "Guanaes explica estilo de jogo e o que espera construir no São Paulo: \"Torcedor se sentir representado\"",
+   "summary": "São Paulo anuncia Rafael Guanaes; veja primeira entrevista O novo técnico do São Paulo, Rafael Guanaes, falou pela primeira vez sobre o desafio de comandar o Tricolor na temporada 2027. Ele destacou que seu principal objetivo é fazer com que o torcedor se…",
+   "image": "https://s2-ge.glbimg.com/L8HytwSc8pdjUAWX_mUMl7Pytrc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/p/K/IeBj3OSJ20iY4wiP2pbA/55738546396-44c614f1c7-6k.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/guanaes-explica-estilo-de-jogo-e-o-que-espera-construir-no-sao-paulo-torcedor-se-sentir-representado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T18:52:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "410bc157f27b1b3c",
    "title": "Botafogo tem negociações avançadas por transferência do atacante Artur ao Bahia",
@@ -64,24 +100,6 @@
    ],
    "club_labels": {
     "oeirense": "Oeirense"
-   }
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T18:27:03.398850Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
@@ -2560,23 +2578,6 @@
    }
   },
   {
-   "id": "74b972493fddbbce",
-   "title": "FAF fecha parceria com empresa amazonense para venda de ingressos do Barezão 2027",
-   "summary": "A Federação Amazonense de Futebol (FAF) firmou parceria com a DOZE Tickets para a venda de ingressos do Campeonato Amazonense 2027. A empresa amazonense será responsável pela comercialização digital das entradas para as partidas do Barezão, por meio do site…",
-   "image": "https://s2-ge.glbimg.com/UI7AvDswoJ5lImXI_GX6C9LjNZg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/f/9SwgM7RDmtSS92yHxKWw/colagem-1798755706157.jpg",
-   "link": "https://ge.globo.com/am/futebol/campeonato-amazonense/noticia/2026/12/31/faf-fecha-parceria-com-empresa-amazonense-para-venda-de-ingressos-do-barezao-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T22:24:11Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "f2b8d2ac364f5eab",
    "title": "Vasco vê negócio por Kaio César se complicar e aumenta proposta para tirar Amuzu do Grêmio; veja detalhes",
    "summary": "Atacante e Imortal não devem renovar vínculo após dias negociações",
@@ -2596,84 +2597,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "5d57ae6581f8cceb",
-   "title": "Chegou, treinou e foi embora: meia peruano Luis Navea deixa o Nacional-AM antes de estreia",
-   "summary": "Nacional busca receita local para 2027 O Nacional-AM perdeu um dos últimos reforços antes mesmo de vê-lo estrear em campo. Anunciado no dia 19 de dezembro para a temporada 2027, o meia peruano Luis Navea não defenderá mais o Leão da Vila Municipal. Nessa…",
-   "image": "https://s2-ge.glbimg.com/q77iU3O_q7QyDvssobYnfA3kO7M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/b/bjVA99SO2uyd9Clc229g/whatsapp-image-2026-12-18-at-10.45.54.jpeg",
-   "link": "https://ge.globo.com/am/futebol/times/nacional-am/noticia/2026/12/31/chegou-treinou-e-foi-embora-meia-peruano-luis-navea-deixa-o-nacional-am-antes-de-estreia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T21:59:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nacional-am"
-   ],
-   "club_labels": {
-    "nacional-am": "Nacional-AM"
-   }
-  },
-  {
-   "id": "196d30de040c1c34",
-   "title": "Santos publica mensagem de luto e homenageia santistas que morreram em 2026",
-   "summary": "O goleiro Diógenes, titular do Santos, morreu nos últimos dias do ano, após um acidente de lancha em Búzios (RJ)",
-   "image": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-30-at-11-57-03-3x2-1.jpg",
-   "link": "https://www.metropoles.com/esportes/santos-publica-mensagem-de-luto-e-homenageia-santistas-que-morreram-em-2026",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T21:23:05Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "c0bdebcc13e9c5f0",
-   "title": "Itamar Schülle resume goleada do ASA no último teste de 2026: \"Equipe teve atitude\"",
-   "summary": "Itamar Schülle avalia goleada do ASA contra o Guarany-SE em amistoso O ASA sobrou no último amistoso da pré-temporada e venceu o Guarany-SE, por 6 a 0, na noite de quarta-feira no Municipal de Arapiraca. ASA goleia o Guarany-SE por 6 a 0 Após o teste, o…",
-   "image": "https://s2-ge.glbimg.com/WlN8Z6_SsvwvOIzhqKW1C5bIggs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/2/KlDx9pQeCssniQofl3jg/whatsapp-image-2026-12-30-at-23.30.50.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2026/12/31/itamar-schulle-resume-goleada-do-asa-no-ultimo-teste-de-2026-equipe-teve-atitude.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T21:21:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "asa"
-   ],
-   "club_labels": {
-    "asa": "ASA"
-   }
-  },
-  {
-   "id": "696351c2a399e6d2",
-   "title": "De olho na Copa do Brasil, CSE vence amistoso contra o Cruzeiro-AL",
-   "summary": "O CSE mostrou força ao vencer o Cruzeiro-AL no amistoso da noite de quinta-feira, no Estádio Juca Sampaio, em Palmeira dos Índos. Na vitória por 3 a 1, marcaram para o Tricolor Geovânio, Alisson e Raí, com Igor descontando. O CSE vai disputar a Segunda…",
-   "image": "https://s2-ge.glbimg.com/nXjBIKqIa0D6aa__BGvziQ3Tw54=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/9/kDhDtuSWiUILx1uipsBw/didira.png",
-   "link": "https://ge.globo.com/al/noticia/2026/12/31/de-olho-na-copa-do-brasil-cse-vence-amistoso-contra-o-cruzeiro-al.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T21:10:35Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "cruzeiro",
-    "vitoria",
-    "cruzeiro-al"
-   ],
-   "club_labels": {
-    "cruzeiro": "Cruzeiro",
-    "vitoria": "Vitória",
-    "cruzeiro-al": "Cruzeiro-AL"
    }
   },
   {
@@ -2712,8 +2635,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+   }
   },
   {
    "id": "ca05412c39cfe00d",
@@ -2731,8 +2653,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+   }
   },
   {
    "id": "fd78c0432241079d",
@@ -2750,8 +2671,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+   }
   },
   {
    "id": "91951bdd87fbce0c",
@@ -2769,8 +2689,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+   }
   },
   {
    "id": "0894dbb2f0233c5a",
@@ -2790,8 +2709,45 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
    },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
+   "og_tried_at": "2027-01-01T18:57:24.446046Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T18:57:24.446046Z"
   },
   {
    "id": "202744c2ab0b9033",
@@ -2810,6 +2766,44 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:57:24.446046Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:57:24.446046Z"
   },
   {
    "id": "631dfb088088da66",
