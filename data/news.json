@@ -1,9 +1,49 @@
 {
- "generated_at": "2027-01-01T22:07:12.701625Z",
+ "generated_at": "2027-01-01T22:12:12.029622Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a29de172fffe6452",
+   "title": "Thiago Alves deixa cargo de gerente de futebol do Botafogo",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Contratado em agosto de 2026, Thiago Alves, o Thiagão, pediu para deixar o Botafogo neste início de ano. O agora ex-gerente de futebol alvinegro alegou questões familiares…",
+   "image": "https://s2-ge.glbimg.com/Wky_8Kx2gPr4et7p82nFXXROAqo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/3/w/JRQ2BjQ4Oj3Dmjxb1wmg/captura-de-tela-2027-01-01-185752.png",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/thiago-alves-deixa-cargo-de-gerente-de-futebol-do-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T22:05:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "a5543079a9a73760",
+   "title": "Estilo Fenômeno... Jogadores do CRB raspam a cabeça antes da estreia na Copinha; assista",
+   "summary": "Jogadores do CRB na Copinha raspam a cabeça antes da estreia A Copa São Paulo já subiu à cabeça dos jogadores do CRB. Calma! Eles não ficaram marrentos depois da viagem, apenas resolveram mudar o visual e apresentar à torcida um corte no estilo Ronaldo…",
+   "image": "https://s2-ge.glbimg.com/ZMEPF5b24e8cb3eRwZY-ojx4LWA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/w/8/G8mXEOTMADuAUsNgOu8g/crbcareca.png",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2027/01/01/estilo-fenomeno-jogadores-do-crb-raspam-a-cabeca-antes-da-estreia-na-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T22:05:04Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "crb"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "bcacf7b60cc478d5",
    "title": "De volta? Zagueiro Reynaldo aparece em Belém ao lado de goleiros do Remo",
@@ -2739,42 +2779,6 @@
    "club_labels": {
     "santa-cruz": "Santa Cruz",
     "petrolina": "Petrolina"
-   }
-  },
-  {
-   "id": "c76c561a78dbe252",
-   "title": "Quais são os desejos do Botafogo para 2027? Veja lista de pendências para a temporada",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Um novo ano começa e, com ele, a torcida do Botafogo renova seus desejos. As expectativas terão de ser mais baixas devido à participação na Série B pela quarta vez, mas ainda há diversos…",
-   "image": "https://s2-ge.glbimg.com/uH4Tnw2o_T2dX1H98J5w8mzVvx4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/FPQlLMSwC7lIlbglSo5w/agif26042117103094.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/quais-sao-os-desejos-do-botafogo-para-2027-veja-lista-de-pendencias-para-a-temporada.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "46228d86910ec16b",
-   "title": "Flamengo abre 2027 com dez jogadores em reta final de contrato; veja lista",
-   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu Feliz ano novo! No Flamengo, porém, a rotina segue agitada mesmo no primeiro dia do ano. Isso porque dez jogadores abrem 2027 em reta final de contrato e, a partir de julho, poderão assinar…",
-   "image": "https://s2-ge.glbimg.com/JpdqcYGfzY8QoFs2bn71RK8cwe4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/s/HtAbzBRceeds4BqBA8jA/1.jpg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/flamengo-abre-2027-com-dez-jogadores-em-reta-final-de-contrato-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
