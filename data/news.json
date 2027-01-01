@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T01:57:14.136773Z",
+ "generated_at": "2027-01-01T02:02:10.613914Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2946,26 +2946,6 @@
    "categories": [],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "2aaa64cfc16074fa",
-   "title": "Palmeiras e Flamengo ampliam abismo sobre rivais no Ranking Folha Nacional",
-   "summary": "Flamengo e Palmeiras ampliaram ainda mais a distância que os separa dos demais clubes brasileiros em 2026. Os dois concentraram as principais conquistas ao longo da temporada e aumentaram a vantagem para 410 e 274 pontos, respectivamente, sobre o terceiro…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/26/17982915236b2fc043558e6_1798291523_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-e-flamengo-ampliam-abismo-sobre-rivais-no-ranking-folha-nacional.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-27T02:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo",
-    "palmeiras"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "palmeiras": "Palmeiras"
-   }
   }
  ]
 }
