@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-01T11:27:11.604894Z",
+ "generated_at": "2027-01-01T11:32:13.558764Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9e00fc7972b0a1e9",
+   "title": "Vitória repete calendário e vai fazer de 54 a 68 jogos em 2027",
+   "summary": "Michel Alves é apresentado como novo diretor do Vitória Depois de 2026 sem a desejada classificação para a Copa Sul-Americana, o Vitória vai disputar as mesmas quatro competições em 2027 e pode chegar a 68 jogos neste ano. Siga o ge Vitória nos Canais do…",
+   "image": "https://s2-ge.glbimg.com/pnrbXtwGxNHlOSiULlBSUgN8LGU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/t/9TX9RwRkOaAo8dbGb3qA/55651195928-d8f41da808-3k-1-.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2027/01/01/vitoria-repete-calendario-e-vai-fazer-de-54-a-68-jogos-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T11:26:30Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "692869135cb41540",
    "title": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos",
@@ -2687,24 +2705,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
