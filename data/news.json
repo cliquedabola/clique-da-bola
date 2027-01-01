@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:32:12.234854Z",
+ "generated_at": "2027-01-01T00:37:10.636370Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -25,8 +25,7 @@
    "club_labels": {
     "vitoria": "Vitória",
     "rio-branco-es": "Rio Branco-ES"
-   },
-   "og_tried_at": "2027-01-01T00:32:12.234854Z"
+   }
   },
   {
    "id": "263d0c05f73e6af3",
