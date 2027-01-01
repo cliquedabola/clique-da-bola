@@ -1,9 +1,67 @@
 {
- "generated_at": "2027-01-01T14:57:10.132765Z",
+ "generated_at": "2027-01-01T15:02:12.228512Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "01e79de60870f371",
+   "title": "Vasco enxuga folha salarial e economizará mais de R$ 3 milhões mensais com saída de jogadores",
+   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" A barca das saídas no Vasco está partindo de São Januário e gerando uma grande economia. Ao todo, o clube economizará mais de R$ 3 milhões na folha salarial com as saídas de 12…",
+   "image": "https://s2-ge.glbimg.com/-lLQ119HFxrdF4GHR6ROiwXVtbw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/y/plPMLdSMKLgza9BtWfGg/gettyimages-2276750223.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/01/vasco-enxuga-folha-salarial-e-economizara-mais-de-r-3-milhoes-mensais-com-saida-de-jogadores.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "420f6f07f6e7298d",
+   "title": "Jogadores do Santos e ex-colegas prestam homenagens em velório de Diógenes",
+   "summary": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes Jogadores do elenco atual do Santos, ex-companheiros e funcionários do clube estiveram no velório de Diógenes na manhã desta sexta-feira (1º), no Memorial Necrópole Ecumênica, em Santos. O…",
+   "image": "https://s2-ge.glbimg.com/vocuB7XflT4PgAulMh2u6q5aawM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/J/92qJ7ZThaGa7QdXWe1jA/whatsapp-image-2027-01-01-at-09.53.58.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/jogadores-do-santos-e-ex-companheiros-prestam-homenagens-em-velorio-de-diogenes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T14:59:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "8075ab00212eb5eb",
+   "title": "Emocionado, presidente do Santos confirma homenagem ao goleiro Diógenes na Copinha",
+   "summary": "Marcelo Teixeira revelou ação do clube na competição que o Peixe estreia no próximo domingo (3)",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/faixa_torcida_diogenes-e1798811401156.jpeg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/emocionado-presidente-do-santos-confirma-homenagem-ao-goleiro-diogenes-na-copinha/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T14:47:32Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "61764d789ab49b6b",
    "title": "Com gol de Luan Bahia, Galvez bate Independência no último amistoso de pré-temporada",
@@ -2677,24 +2735,6 @@
    }
   },
   {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2710,42 +2750,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
