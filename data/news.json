@@ -1,14 +1,77 @@
 {
- "generated_at": "2027-01-01T13:02:11.808312Z",
+ "generated_at": "2027-01-01T13:07:11.448960Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "3f0d48c92bc6d451",
+   "title": "Veja os jogos dos catarinenses na Copinha 2027 e onde assistir ao vivo",
+   "summary": "Copa São Paulo de Futebol Júnior divulga tabela oficial O Barra abre a participação de Santa Catarina na 57ª edição da Copa São Paulo de Futebol Júnior neste domingo, dia 3 de janeiro. Às 8h45 (de Brasília), o Pescador enfrenta o União Mogi, anfitrião do…",
+   "image": "https://s2-ge.glbimg.com/NiF71WBl1lYTRRU10F6Mv7tYtXY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/R/Z/oxr5wlTvuMcAgJ9yBUaA/52652546028-75f9ee231d-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2027/01/01/veja-os-jogos-dos-catarinenses-na-copinha-2027-e-onde-assistir-ao-vivo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T13:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "8acc50fa25522398",
+   "title": "Com saídas de titulares e poucas contratações, Mirassol tem lacunas no elenco para 2027",
+   "summary": "Mirassol apresenta oficialmente o técnico Mozart para a temporada 2027 A caminho da terceira temporada consecutiva na Série A do Campeonato Brasileiro, o Mirassol terá o desafio de corrigir os problemas apresentados em 2026 com um novo treinador, sem o…",
+   "image": "https://s2-ge.glbimg.com/Rd1wPLBmpgWTYE-ZlwyadVcakvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/0/BRTs7DShudK2pdbmB6AA/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2027/01/01/com-saidas-de-titulares-e-poucas-contratacoes-mirassol-tem-lacunas-no-elenco-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T13:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "mirassol"
+   ],
+   "club_labels": {
+    "mirassol": "Mirassol"
+   }
+  },
+  {
+   "id": "345d27e48cfd6b60",
+   "title": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
+   "summary": "O artilheiro do Figueirense em 2026 vai jogar no Avaí em 2027. O Leão da Ilha anunciou a contratação do atacante Emerson Galego, de 27 anos, que marcou oito gols em 22 jogos pelo Alvinegro nesta temporada. Foram seis na Série C do Brasileiro e dois na Copa…",
+   "image": "https://s2-ge.glbimg.com/Y0BOVf_nSQ6OZImDsx8zSWxAIkc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/w/O1ampjStAazuGaAtsRfw/51232791760-34dd8e18b1-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/noticia/2027/01/01/confira-alguns-jogadores-que-ja-vestiram-as-camisas-de-avai-e-figueirense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sport",
+    "avai",
+    "figueirense"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "avai": "Avaí",
+    "figueirense": "Figueirense"
+   }
+  },
+  {
    "id": "abe32396bccb531e",
    "title": "Botafogo anuncia contratação de Rodrigo Caetano para comandar o futebol do clube a partir de 2027",
    "summary": "Pacotão de reforços: Botafogo anuncia três novidades para 2027 O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não…",
-   "image": "https://s2-ge.glbimg.com/Mk6vxk2YnJ339ivH5nvOp13zqR0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/k/qDAOHcSBu9CaAYdbiASQ/29out2026-convocacao-15-rodrig.jpg",
+   "image": "https://s2-ge.glbimg.com/DVF5pfJblYZTnIP2mVUZGIQ3MCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/E/g/3wFxKoQyAbOBAEPzXCtQ/ac4e9b2a394741c2a90b179a950763f7.png",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2658,60 +2721,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "290ee41e85664ee6",
-   "title": "Assista ao Globo Esporte Edição Espírito Santo",
-   "summary": "Assista ao Globo Esporte Edição Espírito Santo Fique bem informado com as informações do esporte capixaba",
-   "image": "https://s2-ge.glbimg.com/xFUO0NtXo94vBrvp3F-3msXeceQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/R/IR3L2VTzqBvXEO2CaasA/thumbnail-ge.mp4-snapshot-00.02.372.jpg.jpeg",
-   "link": "https://ge.globo.com/es/ao-vivo/assista-ao-globo-esporte-edicao-espirito-santo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T14:29:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
