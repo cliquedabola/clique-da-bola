@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T19:52:11.233628Z",
+ "generated_at": "2027-01-01T19:57:11.259258Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9b6b6a7b3138f31e",
+   "title": "São Paulo negocia rescisão de contrato de André Silva, que deve ir para o Athletico-PR",
+   "summary": "São Paulo anuncia Rafael Guanaes; veja primeira entrevista O São Paulo está negociando a rescisão contratual do atacante André Silva. O destino do jogador deve ser o Athletico-PR. + Siga o canal ge São Paulo no WhatsApp O atacante tem contrato com o São Paulo…",
+   "image": "https://s2-ge.glbimg.com/HVKI0sx2GmiRK7rjo3s6JfoVjFc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/P/OIB2BfSqiil986J4uW2w/rib1027.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-negocia-rescisao-de-contrato-de-andre-silva-que-deve-ir-para-o-athletico-pr.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:51:06Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "9e89671b25f3848b",
    "title": "Romance, família e praia: jogadores do Bragantino celebram a chegada de 2027",
@@ -2756,26 +2778,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
