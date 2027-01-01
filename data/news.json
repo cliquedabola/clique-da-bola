@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:07:10.138873Z",
+ "generated_at": "2027-01-01T19:12:12.641926Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,6 +20,68 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "f10324ba4567a956",
+   "title": "Abalado, irmão de Arthur Sales lamenta a perda: \"O céu ganhou uma estrela forte!\"",
+   "summary": "Morre capixaba Arthur Sales, ex-Vasco, aos 24 anos Irmão do atacante Arthur Sales do Mamelodi Sundowns, que faleceu nesta sexta-feira, 1º de janeiro, Henrique Tapias falou com a reportagem do ge de forma breve. Abalado, ele agradeceu o carinho das pessoas e…",
+   "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
+   "link": "https://ge.globo.com/es/futebol/noticia/2027/01/01/abalado-irmao-de-arthur-sales-lamenta-a-perda-o-ceu-ganhou-uma-estrela-forte.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:07:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "a2b6040686859446",
+   "title": "CSE viaja para a disputa da Copinha 2027; estreia de domingo tem horário alterado devido ao calor",
+   "summary": "Copinha começa neste domingo com jogos em sedes da região do Centro-Oeste e Oeste Paulista A delegação do CSE já está a caminho da Copa São Paulo de Futebol Júnior. Comandado pelo técnico Sóstenes Félix, o grupo tricolor embarcou de ônibus no dia 31 de…",
+   "image": "https://s2-ge.glbimg.com/3KYhcFH1OUJNUOUyq4GY66ZEhSk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/O/L/Mb16A3SFGpph2ofcnlxQ/csecopinha.png",
+   "link": "https://ge.globo.com/al/futebol/times/cse/noticia/2027/01/01/cse-viaja-para-a-disputa-da-copinha-2027-estreia-de-domingo-tem-horario-alterado-devido-ao-calor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:06:05Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "cse"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "cse": "Cse"
+   }
+  },
+  {
+   "id": "423dc318495019a2",
+   "title": "Pode isso? Atacante Walter, ex-Fluminense e Inter, é anunciado por dois clubes em oito dias",
+   "summary": "Assista a gol de falta de Walter pelo Santa Cruz, em 2022 Em um intervalo de oito dias, o atacante Walter, de 37 anos, foi anunciado como reforço de dois clubes. Após acertar com o Grêmio Catanduvense para a disputa da Bezinha, a quinta divisão do Campeonato…",
+   "image": "https://s2-ge.glbimg.com/XIygEGfjYsjP-NRyt8P2WgRrYwk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/B/J/SuyPerSomxcZHPBVJyIw/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2027/01/01/pode-isso-atacante-walter-ex-fluminense-e-inter-e-anunciado-por-dois-clubes-em-oito-dias.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:04:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "fluminense",
+    "catanduvense"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "fluminense": "Fluminense",
+    "catanduvense": "Catanduvense"
    }
   },
   {
@@ -2726,64 +2788,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T18:57:24.446046Z"
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-01T18:57:24.446046Z"
   },
   {
    "id": "202744c2ab0b9033",
