@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T23:12:10.958968Z",
+ "generated_at": "2027-01-01T23:17:32.059845Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f48b7c3aec5ec108",
+   "title": "Fluminense anuncia inscritos para a Copinha 2027; veja lista",
+   "summary": "Voz do Setorista: Fred projeta impacto do sub-20 no Fluminense O Fluminense anunciou a lista de jogadores inscritos na Copa São Paulo de Futebol Júnior de 2027. Os comandados de Fred viajam neste sábado (02/01) para Osasco, onde ficarão sediados durante a…",
+   "image": "https://s2-ge.glbimg.com/Q9Tve5z2Iq3nA4d-ahbtSlCyUH0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/V/3ifFNnRBGVgDVePQ9qtw/55721459858-cf103ad1d3-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/fluminense-anuncia-inscritos-para-a-copinha-2027-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T23:14:55Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "d768f7d647841630",
    "title": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
@@ -2738,24 +2760,6 @@
    }
   },
   {
-   "id": "65dd0488c5ce0684",
-   "title": "O que ainda falta saber sobre o acidente de lancha em Búzios que matou o goleiro Diógenes",
-   "summary": "Velório de Diógenes, da mãe e do filho será reservado a familiares e amigos próximos Três dias depois, algumas perguntas ainda seguem sem resposta sobre o acidente de lancha que deixou quatro mortos em Armação de Búzios, na terça-feira (29). A investigação…",
-   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/o-que-ainda-falta-saber-sobre-o-acidente-de-lancha-em-buzios-que-matou-o-goleiro-diogenes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2809,8 +2813,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-01T23:07:31.560951Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
