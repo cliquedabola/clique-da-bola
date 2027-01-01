@@ -1,9 +1,102 @@
 {
- "generated_at": "2027-01-01T18:02:11.778704Z",
+ "generated_at": "2027-01-01T18:07:11.121361Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "48d59fc2716f5c7f",
+   "title": "Campeão da Libertadores pelo Inter, Taison deixará os gramados em 2027",
+   "summary": "O jogador de 38 anos está atualmente no Paok, da Grécia, e atuará pelo último ano na carreira",
+   "image": "https://images.metroimg.com/2027/01/gettyimages-2184976099.jpg",
+   "link": "https://www.metropoles.com/esportes/campeao-da-libertadores-pelo-inter-taison-deixara-os-gramados-em-2027",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T18:04:17Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "6a087218733c16c4",
+   "title": "Santos promete homenagens e ajuda pós-contrato à família de Diógenes",
+   "summary": "O presidente do Santos , Marcelo Teixeira, disse que o clube não só manterá o contrato até o fim de 2028 com o goleiro Diógenes, morto em um acidente de lancha em Armação dos Búzios, na última terça-feira (29), como também pretende prestar diversas homenagens…",
+   "image": "https://f.i.uol.com.br/fotografia/2027/01/01/17988265416b37ea2dbfec7_1798826541_3x2_rt.jpg",
+   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/santos-promete-homenagens-e-ajuda-pos-contrato-a-familia-de-diogenes.shtml",
+   "source": "Folha de S.Paulo — Esporte",
+   "source_id": "folha",
+   "published_at": "2027-01-01T18:04:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T18:07:11.121361Z"
+  },
+  {
+   "id": "210fbc960d1df1f9",
+   "title": "Fluminense começa 2027 com Fábio, John Kennedy e outros quatro em último ano de contrato; veja lista",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O Fluminense começa o ano de 2027 com seis jogadores em reta final de contrato com o clube. Entre os principais nomes estão o goleiro Fábio e o centroavante John Kennedy. Completam a…",
+   "image": "https://s2-ge.glbimg.com/QluTIu2kVbjQHxA2BGdo8Hh8eL8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/4/O98V5HS3meOiqpQLBc8w/rib7154.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/fluminense-comeca-2027-com-fabio-john-kennedy-e-outros-quatro-em-ultimo-ano-de-contrato-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:59:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fluminense",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
+  {
+   "id": "a5c0bf87d7757cf1",
+   "title": "Com direito a véu, casal de Uberlândia comemora noivado na Corrida de São Silvestre",
+   "summary": "Repórter entrevista noiva na São Silvestre Em meio a dezenas de milhares de competidores, houve quem aproveitou a Corrida de São Silvestre para celebrar o amor em 2026. Moradores de Uberlândia, Érica Silva e Joni Silva completaram a prova juntos pela primeira…",
+   "image": "https://s2-ge.glbimg.com/e7TwtRw3HGLsytu8w32OUpOFvTg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/z/M/ZmFRdDQea1sg7p8mH5SQ/untitled-design-7-.jpg",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/noticia/2027/01/01/com-direito-a-veu-casal-de-uberlandia-comemora-noivado-na-corrida-de-sao-silvestre.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:58:56Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "uberlandia"
+   ],
+   "club_labels": {
+    "uberlandia": "Uberlandia"
+   }
+  },
+  {
+   "id": "fac8a209ba9cfdf2",
+   "title": "\"Eterno Menino da Vila\", Diógenes é sepultado com a mãe e o filho em Santos",
+   "summary": "Velório de Diógenes: veja como foi e saiba todos os detalhes O goleiro Diógenes , a mãe dele e o filho de 11 meses foram sepultados na tarde desta sexta-feira (1º), no Memorial Necrópole Ecumênica, em Santos. + Siga o canal ge Santos no WhatsApp! Diógenes…",
+   "image": "https://s2-ge.glbimg.com/vocuB7XflT4PgAulMh2u6q5aawM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/J/92qJ7ZThaGa7QdXWe1jA/whatsapp-image-2027-01-01-at-09.53.58.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/eterno-menino-da-vila-diogenes-e-sepultado-com-a-mae-e-o-filho-em-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:56:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "655f6f6761d9239e",
    "title": "Noroeste oficializa a contratação do atacante Breno Herculano",
@@ -2673,100 +2766,6 @@
    "club_labels": {
     "corinthians": "Corinthians"
    }
-  },
-  {
-   "id": "ca05412c39cfe00d",
-   "title": "Empresário de André revela papel de Ancelotti em saída do Corinthians para o Napoli: 'Disse que...'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0826%2Fr1707085_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:32:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "fd78c0432241079d",
-   "title": "Neymar faz homenagem a Diógenes e muda foto de perfil",
-   "summary": "Neymar trocou a foto do seu perfil no Instagram para uma com o goleiro Diógenes",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766001_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17690133/neymar-faz-homenagem-a-diogenes-e-muda-foto-de-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:26:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-01T17:47:28.458669Z"
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T17:47:28.458669Z"
   },
   {
    "id": "202744c2ab0b9033",
