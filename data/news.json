@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:27:03.187951Z",
+ "generated_at": "2027-01-01T18:32:11.800357Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -23,18 +23,26 @@
    }
   },
   {
-   "id": "a90237c8a7f77ba9",
+   "id": "26812221f6369d4c",
    "title": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
    "summary": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
    "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/esposa_arthur_sales-e1798822962175.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/clubes-brasileiros-lamentam-morte-de-arthur-sales-do-mamelodi-sundowns/",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/clubes-brasileiros-lamentam-morte-de-arthur-sales-do-mamelodi-sundowns/",
    "source": "CNN Brasil",
    "source_id": "cnn",
    "published_at": "2027-01-01T18:18:36Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [],
-   "club_labels": {}
+   "clubs": [
+    "palmeiras",
+    "vasco",
+    "bahia"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "vasco": "Vasco",
+    "bahia": "Bahia"
+   }
   },
   {
    "id": "c37a8a28eb5469ff",
