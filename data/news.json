@@ -1,9 +1,70 @@
 {
- "generated_at": "2027-01-01T16:37:09.633161Z",
+ "generated_at": "2027-01-01T16:42:30.111382Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6839f1b9c522cc41",
+   "title": "Vasco e São Paulo desistem de acordo por Adson; clubes têm razões diferentes por desistência de negócio",
+   "summary": "ESPN explica os bastidores da negociação frustrada entre as partes",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0528%2Fr1664630_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T16:42:30.306063Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "ee26a11dad0a0f38",
+   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
+   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T16:42:30.305461Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "644650cbec60957c",
+   "title": "Esposa de Arthur Sales, ex-Vasco, faz post após morte do marido: \"Amor da minha vida me deixou\"",
+   "summary": "Eduarda Pagnoncelli Kavitski Sales, esposa de Arthur Sales, fez um post após a morte do marido, ocorrida nesta sexta-feira, 1º de janeiro de 2027: \"Obrigada por todas as orações e pedidos por ele… mas o amor da minha vida me deixou\".",
+   "image": "https://s2-ge.glbimg.com/v_hx1CL1qvjma_DfrTwK9pHwjGk=/1345x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/B/FKVzOoSmOzgb82Hb3LVg/arthursales.png",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/esposa-de-arthur-sales-ex-vasco-faz-post-apos-morte-do-marido-amor-da-minha-vida-me-deixou.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T16:37:43Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
   {
    "id": "d4add700e926bde9",
    "title": "Arrascaeta e Bruno Henrique terão chance de alcançar feito que só nove atletas atingiram no Flamengo",
@@ -42,8 +103,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "mirassol": "Mirassol"
-   },
-   "og_tried_at": "2027-01-01T16:37:09.633161Z"
+   }
   },
   {
    "id": "8f1fbc8e2fefe3f8",
@@ -161,8 +221,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+   }
   },
   {
    "id": "26cfc145160ccdce",
@@ -2493,80 +2552,6 @@
    }
   },
   {
-   "id": "c5437b6999eec016",
-   "title": "Jornalista panamenho opina sobre Carlos Hernández, aposta do CRB para 2027; assista",
-   "summary": "Jornalista panamenho Samuel McCollin opina sobre atacante Carlos Hernández, do CRB Apresentado oficialmente pelo CRB na última quarta-feira, o atacante panamenho Carlos Hernández é uma das principais apostas do clube para a temporada 2027. Em sua primeira…",
-   "image": "https://s2-ge.glbimg.com/SLyJQ-w5wu1Ls41ALlWNABobdyk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/u/6SMs2WTIuyBlII5mAK0A/captura-de-tela-2026-12-30-164703.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2026/12/31/jornalista-panamenho-opina-sobre-carlos-hernandez-aposta-do-crb-para-2027-assista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:47:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "crb"
-   ],
-   "club_labels": {
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "f2ac26c9d7758ae0",
-   "title": "Athletic se despede de 20 jogadores no último dia de 2026; veja lista de saídas",
-   "summary": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O último dia de 2026 foi de despedidas no Athletic. Em uma postagem nas redes sociais, o clube mineiro confirmou a saída de 20 jogadores que fizeram parte do elenco alvinegro na Série B do…",
-   "image": "https://s2-ge.glbimg.com/VO6Ew78b9b3k6CfQsb9FKfGhBz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/r/tA4ZWaQEKxih8oMseKmA/jl-tm-96-.jpg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/31/athletic-se-despede-de-20-jogadores-no-ultimo-dia-de-2026-veja-lista-de-saidas.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:46:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "athletic-club"
-   ],
-   "club_labels": {
-    "athletic-club": "Athletic Club"
-   }
-  },
-  {
-   "id": "f67e9bef54bab4c5",
-   "title": "Torcida do Inter elege gol de Bernabei o mais bonito de 2026; veja",
-   "summary": "Aos 16 min do 2º tempo - gol de fora da área de Bernabei do Internacional contra o São Luiz O gol de Bernabei na vitória 3 a 1 sobre o São Luiz, pelas quartas de final do Gauchão, foi eleito o gol mais bonito do Inter na temporada 2026 em enquete promovida…",
-   "image": "https://s2-ge.glbimg.com/0uUEKSisnewl03J4rv_1OHSJQEg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/0/w/DYgForSH6rMTnIgznpVA/55085690008-f1790c3fbc-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/torcida-do-inter-elege-o-gol-de-bernabei-o-mais-bonito-de-2026-veja.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:45:53Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "internacional"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "780ac595b0a3c1da",
-   "title": "Endrick sofre fratura no pé esquerdo e vai precisar passar por cirurgia",
-   "summary": "Central do mercado repercute esforço do Milan por Endrick; Mourinho é entrave O atacante Endrick sofreu uma fratura na base do primeiro metatarso do pé esquerdo e vai precisar passar por cirurgia nos próximos dias. O Real Madrid emitiu comunicado sobre a nova…",
-   "image": "https://s2-ge.glbimg.com/yi3J4l577Shoe6dAWka1hu9ON3Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/p/niUJAyRjiAZ4uCLtkZSg/afp-20261018-d3nk842-v1-highres-fblespligarealmadridsevilla.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/endrick-sofre-fratura-no-pe-esquerdo-e-vai-precisar-passar-por-cirurgia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:36:11Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "central"
-   ],
-   "club_labels": {
-    "central": "Central"
-   }
-  },
-  {
    "id": "4322499b5d0216e6",
    "title": "Corinthians anuncia venda de André para o Napoli",
    "summary": "",
@@ -2623,26 +2608,6 @@
    }
   },
   {
-   "id": "4ae173469fb85645",
-   "title": "Tiquinho Soares e Júnior Santos se despedem: \"Não nasci Botafogo, mas prometo ser para sempre\"",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Tiquinho Soares utilizou as redes sociais para se despedir da torcida do Botafogo nesta quinta-feira. O atacante não terá o contrato renovado com o clube carioca e, a partir desta…",
-   "image": "https://s2-ge.glbimg.com/V3EMfEX-PqO2LqRnuhu2_GbToWQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/z/sz8tn2TTyZtZhH6w1mUQ/55576040101-b8c68511be-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/tiquinho-soares-se-despede-nao-nasci-botafogo-mas-prometo-ser-para-sempre.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:25:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "botafogo"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
    "id": "91951bdd87fbce0c",
    "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
    "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
@@ -2681,84 +2646,6 @@
    }
   },
   {
-   "id": "ca62f1b27cdff601",
-   "title": "Pegador de pênaltis, Renan Bragança não se esconde e projeta disputa com Muriel no Náutico",
-   "summary": "Ronald troca o Santa Cruz pelo Náutico e busca novas conquistas O goleiro Renan Bragança está de volta ao Náutico para uma segunda passagem pelo clube, desta vez com a missão de disputar posição com Muriel, um dos líderes do atual elenco. Titular em 2026 e…",
-   "image": "https://s2-ge.glbimg.com/M4bU6HECO9vzanmz_l-PQFgFBtw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/P/8W26ZST5aMv1joJQX4Xg/55729575585-c931a4149a-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2026/12/31/pegador-de-penaltis-renan-braganca-nao-se-esconde-e-projeta-disputa-com-muriel-no-nautico.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:18:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "1e5e0f61b4d67853",
-   "title": "Fluminense usará início de 2027 para observar elenco, identificar carências e definir futuros de jogadores",
-   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 A definição de alguns detalhe do elenco do Fluminense para o ano de 2027 ocorrerá após os primeiros jogos da nova temporada. A reapresentação do elenco, neste sábado, também terá jogadores que…",
-   "image": "https://s2-ge.glbimg.com/gdONiZ701GGnNvpifPfTrxMNUn0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/a/A4KM24R5ajfVeMmIlRhQ/55592193792-79849a6ce4-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/31/fluminense-usara-inicio-de-2027-para-observar-elenco-identificar-carencias-e-definir-futuros-de-jogadores.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:16:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense"
-   }
-  },
-  {
-   "id": "3d6977e74de691f7",
-   "title": "Vila Nova oficializa a contratação de Mailton, do São Paulo",
-   "summary": "Destaque da Série B, Maílton chega ao Vila por empréstimo do São Paulo O Vila Nova oficializou nesta quinta-feira a contratação do lateral-direito Mailton. O jogador de 28 anos chega por empréstimo do São Paulo. Para liberar Mailton, no entanto, o clube…",
-   "image": "https://s2-ge.glbimg.com/GxthlSx7o1Qys6qtUUb_CjWGNkU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/m/6llvh2RFm2YwYSXWmJlA/mailton.jpg",
-   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/31/vila-nova-oficializa-a-contratacao-de-mailton-do-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:11:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vila-nova"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vila-nova": "Vila Nova"
-   }
-  },
-  {
-   "id": "a55c401f30d12770",
-   "title": "Análise: Thiago Couto ou Brenno? Quem larga na frente pelo gol do Sport em 2027",
-   "summary": "Apresentação de Fábio Matias como novo técnico do Sport O Sport está bem servido de goleiros para a disputa da Série B do Campeonato Brasileiro em 2027. Essa é a avaliação do comentarista da TV Globo Cabral Neto, que considera Thiago Couto e Brenno duas…",
-   "image": "https://s2-ge.glbimg.com/0K0qHGUwcwv3bv-DptqTLlwxpPI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/g/V01i9cS7aEvPlovKCZQA/55721040893-f418f838ff-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2026/12/31/analise-thiago-couto-ou-brenno-quem-larga-na-frente-pelo-gol-do-sport-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:10:55Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
    "id": "3ff3f0bd1aa40898",
    "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
    "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
@@ -2774,8 +2661,26 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
    },
-   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
   },
   {
    "id": "202744c2ab0b9033",
@@ -2794,6 +2699,101 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:42:30.111382Z"
   },
   {
    "id": "631dfb088088da66",
