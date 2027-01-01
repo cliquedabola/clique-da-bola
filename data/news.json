@@ -1,9 +1,51 @@
 {
- "generated_at": "2027-01-01T15:32:11.905559Z",
+ "generated_at": "2027-01-01T15:37:11.237589Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "717c29e07635d7d4",
+   "title": "São Paulo não chega a acordo com o Vasco e recua em negócio por Adson",
+   "summary": "O São Paulo não deve mais contratar o atacante Adson, do Vasco. O ge apurou que os clubes não chegaram a um acordo para a divisão dos salários do jogador durante o empréstimo. Adson seria emprestado ao São Paulo até o fim de 2027, para substituir Artur, que…",
+   "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-nao-chega-a-acordo-com-o-vasco-e-recua-em-negocio-por-adson.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:34:03Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "218c0af8b6779db0",
+   "title": "Athletico tem goleiro argentino como alvo para 2027; conheça",
+   "summary": "Athletico-PR posta despedida ao goleiro Santos no último dia de contrato A contratação de um goleiro para assumir a titularidade segue como uma das prioridades do Athletico no planejamento para 2027. De acordo com o jornal argentino Olé, o Furacão e abriu…",
+   "image": "https://s2-ge.glbimg.com/Q4nFsKwSE54YtOkv9JHiqCX6pp4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/K/Z/GBoTurSeAXDYA4RtAWwg/461394259-18456755746019542-8919923961069717860-n.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2027/01/01/athletico-tem-goleiro-argentino-como-alvo-para-2027-conheca.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:26:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "f721d5c48b3a694e",
    "title": "Palmeiras anuncia retorno de Raphael Veiga: \"O mesmo, mas melhor\"",
@@ -2719,22 +2761,6 @@
    "club_labels": {}
   },
   {
-   "id": "d8b992119379bb78",
-   "title": "Gauchão 2027 tem tabela divulgada com datas e horários; confira",
-   "summary": "Gauchão 2027: FGF promove evento de lançamento do campeonato A Federação Gaúcha de Futebol (FGF) divulgou nesta quinta-feira, dia 31, a tabela detalhada das seis rodadas da primeira fase do Gauchão 2027. O campeonato tem início em 9 de janeiro e final…",
-   "image": "https://s2-ge.glbimg.com/P6ENH1Ar-x7PaLzfm5yfqItWO2A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/q/NyEcTURqANVHNkAyjdoA/whatsapp-image-2026-03-08-at-16.40.49.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/campeonato-gaucho/noticia/2026/12/31/gauchao-2027-tem-tabela-divulgada-com-datas-e-horarios-confira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:34:30Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2977,20 +3003,6 @@
    "categories": [
     "selecao"
    ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "68f2c893b56fed72",
-   "title": "Por que jogadores brasileiros estão abandonando a arte dos apelidos no futebol",
-   "summary": "Cafu ficou conhecido na Itália como \"Il Pendolino\", ou Trem Expresso, em referência às arrancadas rápidas e implacáveis que marcaram sua carreira. Leia mais (12/27/2026 - 12h37)",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/27/17983838356b3128db3769b_1798383835_3x2_lg.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/por-que-jogadores-brasileiros-estao-abandonando-a-arte-dos-apelidos-no-futebol.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-27T15:37:00Z",
-   "module": "ultimas",
-   "categories": [],
    "clubs": [],
    "club_labels": {}
   }
