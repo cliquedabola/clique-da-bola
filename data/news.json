@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:42:12.402360Z",
+ "generated_at": "2027-01-01T23:47:27.047812Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2760,26 +2760,6 @@
    }
   },
   {
-   "id": "ca68f19997fb9c12",
-   "title": "Análise: os cinco principais desafios de Fábio Matias para reconstruir o Sport em 2027",
-   "summary": "Conheça mais da trajetória do novo técnico do Sport Fábio Matias chega ao Sport com o aval de boa parte da torcida. Internamente, a diretoria rubro-negra, animada com a contratação, acredita que o perfil do treinador está alinhado ao projeto de reconstrução…",
-   "image": "https://s2-ge.glbimg.com/kXBhF4keztIEbFygrlzJyJ7m_yc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/S/2kopm9S9SElmpldM6vAg/55723363604-55d676612d-k.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2027/01/01/analise-os-cinco-principais-desafios-de-fabio-matias-para-reconstruir-o-sport-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sport"
-   ],
-   "club_labels": {
-    "sport": "Sport"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2814,6 +2794,27 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T23:47:27.047812Z"
   },
   {
    "id": "202744c2ab0b9033",
