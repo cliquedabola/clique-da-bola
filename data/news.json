@@ -1,13 +1,33 @@
 {
- "generated_at": "2027-01-01T15:12:12.451904Z",
+ "generated_at": "2027-01-01T15:17:12.396729Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "1ca41262d59d62c4",
+   "title": "Leandro Sena aponta evolução do Sousa no segundo teste de olho no Paraibano 2027",
+   "summary": "Sousa de olho em 2027 O Sousa segue sem vencer nos testes de pré-temporada, mas o técnico Leandro Sena avaliou positivamente a atuação da equipe no empate em 1 a 1 contra o Iguatu, na nessa quarta-feira (30), no Marizão. Segundo o treinador, o time já…",
+   "image": "https://s2-ge.glbimg.com/EMKXMMudz-m4uvFhRQBakdZCldo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/Y/ta2TqcSz2g6k0vbAYE1g/leandro-sena-tecnico-do-sousa.png",
+   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2027/01/01/leandro-sena-aponta-evolucao-do-sousa-no-segundo-teste-de-olho-no-paraibano-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:07:51Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sousa"
+   ],
+   "club_labels": {
+    "sousa": "Sousa"
+   }
+  },
+  {
    "id": "8e8ee6f55b80d01e",
    "title": "São Paulo anuncia Cícero Souza como executivo de futebol",
-   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco O São Paulo anunciou Cícero Souza nesta sexta-feira para o cargo de executivo de futebol. O ex-dirigente da CBF negociou com Marcelo Portugal Gouvêa antes mesmo da eleição do último…",
+   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco – O esidente deixou muito claro que sabia quem estava contratando, por que estava contratando, e aquilo que eu já tive a oportunidade de ajudar a construir em alguns outros lugares…",
    "image": "https://s2-ge.glbimg.com/rwY-MSfqvaFc96wWUlaRoyV-vJg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/P/kogI4yTnezLrr8uYuk9w/984500376-1443085547899345-6067713921167541490-n.jpg",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-anuncia-cicero-souza-como-executivo-de-futebol.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2712,26 +2732,6 @@
    ],
    "club_labels": {
     "guarani": "Guarani"
-   }
-  },
-  {
-   "id": "45db8862c26a1e67",
-   "title": "Polícia mantém São Januário sem clássicos e avalia veto também a Vasco x Botafogo",
-   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" A Polícia Militar do Estado do Rio de Janeiro ampliou o veto a clássicos no estádio de São Januário. O laudo de segurança vigente concluiu que “atualmente o entorno do Estádio…",
-   "image": "https://s2-ge.glbimg.com/Zjw0bAit3YcFl0v5osjjhybfHa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/3/d/vJ5BLVTMOAJvdiiFm85A/sj.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/31/policia-mantem-sao-januario-sem-classicos-e-avalia-veto-tambem-a-vasco-x-botafogo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:33:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo",
-    "vasco"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "vasco": "Vasco"
    }
   },
   {
