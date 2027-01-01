@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-01T18:07:11.121361Z",
+ "generated_at": "2027-01-01T18:12:12.707203Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "10acebd84d46e855",
+   "title": "E o mexicano da base do Flamengo? Reyes não tem empréstimo renovado e volta para o América-MEX",
+   "summary": "Mexicano faz golaço e marca pela primeira vez na base do Flamengo; veja As duas apostas gringas do Flamengo para a base em 2026 terão destinos diferentes em 2027. O clube decidiu não exercer nenhuma das duas opções de compra ao final da temporada, porém…",
+   "image": "https://s2-ge.glbimg.com/FSdpYzSTLJgHdGlGgxbQk6Mo2Uw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/u/TA33KbR2y83zeiHLd50A/whatsapp-image-2026-10-25-at-14.56.49.jpeg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/e-o-mexicano-da-base-do-flamengo-reyes-nao-tem-emprestimo-renovado-e-volta-para-o-america-mex.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T18:04:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "48d59fc2716f5c7f",
    "title": "Campeão da Libertadores pelo Inter, Taison deixará os gramados em 2027",
@@ -36,8 +56,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T18:07:11.121361Z"
+   }
   },
   {
    "id": "210fbc960d1df1f9",
@@ -2745,26 +2764,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "4322499b5d0216e6",
-   "title": "Corinthians anuncia venda de André para o Napoli",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:32:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
