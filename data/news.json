@@ -1,9 +1,33 @@
 {
- "generated_at": "2027-01-01T21:02:13.013426Z",
+ "generated_at": "2027-01-01T21:07:10.220581Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f26c39e85ceffcca",
+   "title": "CRB desembarca em SP e acelera preparação para estreia na Copinha contra a Portuguesa Santista",
+   "summary": "Técnico do CRB Sub-20, Otávio Augusto explica como está sendo a preparação para a Copinha A delegação do CRB já está em São Paulo para a disputa da Copa São Paulo de Futebol Júnior de 2027. O grupo comandado pelo técnico Otávio Augusto desembarcou na capital…",
+   "image": "https://s2-ge.glbimg.com/tmnO8Q3JpXpv3UY74-UcxYikmsU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/9/7/FkLYDFRzeKWuDsq8cPBA/419703897-18409757377011102-1742871607000747597-n.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2027/01/01/crb-desembarca-em-sp-e-acelera-preparacao-para-estreia-na-copinha-contra-a-portuguesa-santista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T21:05:25Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "crb",
+    "portuguesa-santista"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "crb": "CRB",
+    "portuguesa-santista": "Portuguesa Santista"
+   }
+  },
   {
    "id": "f3cd4aa370ef4157",
    "title": "Justiça mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos e outras 3 pessoas em Búzios",
@@ -2766,24 +2790,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
