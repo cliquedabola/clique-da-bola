@@ -1,13 +1,33 @@
 {
- "generated_at": "2027-01-01T20:27:10.695149Z",
+ "generated_at": "2027-01-01T20:32:13.696600Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "69e16ba4b5ba52c6",
+   "title": "Atlético-MG informa a saída de três jogadores para a temporada de 2027",
+   "summary": "Os três jogadores tinham contratos válidos até o fim de 2026 e não terão o vínculo renovado pelo Atlético-MG",
+   "image": "https://images.metroimg.com/2026/08/igor-gomes-atletico-mg.jpg",
+   "link": "https://www.metropoles.com/esportes/atletico-mg-informa-a-saida-de-tres-jogadores-para-a-temporada-de-2027",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T20:23:36Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
    "id": "5a45637a257d30bd",
    "title": "Que venha 2027! CSA registra imagens da festa de ano novo de seus jogadores; veja",
-   "summary": "Jogoadores do CSA comemora o ano novo em Maceió O CSA fez um registro no primeiro dia do ano de alguns de seus jogadores curtindo a festa de fim de ano em Maceió. Alguns foram à praia, outros ficaram em casa com a família, mas todos tiveram que seguir a…",
+   "summary": "Jogoadores do CSA comemora o ano novo em Maceió O CSA fez um registro no primeiro dia de 2027 de alguns de seus jogadores curtindo a festa de fim de ano em Maceió. Alguns foram à praia, outros ficaram em casa com a família, mas todos tiveram que seguir a…",
    "image": "https://s2-ge.glbimg.com/2noe7LI9Gw21vDN5zsoxbzJ4KEI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/X/s/eOdV2fQpOpBc7xC6RPBQ/sergiobareiro.png",
    "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2027/01/01/que-venha-2027-csa-registra-imagens-da-festa-de-ano-novo-de-seus-jogadores-veja.ghtml",
    "source": "GE (Globo Esporte)",
@@ -20,6 +40,24 @@
    ],
    "club_labels": {
     "csa": "CSA"
+   }
+  },
+  {
+   "id": "16d8e871d076652b",
+   "title": "Palmeiras anuncia retorno do meio-campista Raphael Veiga, ídolo do clube",
+   "summary": "Jogador de 31 anos está de volta ao Verdão após uma temporada emprestado ao América, do México",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/GettyImages-2307278659-e1795904865315.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-anuncia-retorno-do-meio-campista-raphael-veiga-idolo-do-clube/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T20:16:40Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -1091,7 +1129,7 @@
    "id": "ae12323d44a9a49f",
    "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
    "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/arthur_sales_mamelodi_2-e1798826928443.jpg?w=200",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/veiga_retorno_palmeiras-e1798834001720.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2745,46 +2783,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-01T20:17:24.926203Z"
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-01T20:17:24.926203Z"
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    },
    "og_tried_at": "2027-01-01T20:17:24.926203Z"
   },
