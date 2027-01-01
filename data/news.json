@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:32:13.108452Z",
+ "generated_at": "2027-01-01T13:37:27.953875Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -136,7 +136,7 @@
   {
    "id": "abe32396bccb531e",
    "title": "Botafogo anuncia contratação de Rodrigo Caetano para comandar o futebol do clube a partir de 2027",
-   "summary": "O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não teve o contrato renovado pela CBF, vai ser o nome forte para…",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções…",
    "image": "https://s2-ge.glbimg.com/DVF5pfJblYZTnIP2mVUZGIQ3MCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/E/g/3wFxKoQyAbOBAEPzXCtQ/ac4e9b2a394741c2a90b179a950763f7.png",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
    "source": "GE (Globo Esporte)",
@@ -285,7 +285,7 @@
   {
    "id": "43beae3c270a7ec9",
    "title": "Técnico da Seleção sub-17 aponta dois nomes para ficar de olho na Copinha e analisa favoritos",
-   "summary": "Técnico do Brasil sub-17 destaca dois nomes para ficar de olho na Copinha A Copa São Paulo de 2027 começa no próximo sábado, e o ge conversou com o técnico da seleção brasileira sub-17, Dudu Patetuci, para projetar o torneio e conhecer os talentos da nova…",
+   "summary": "Técnico do Brasil sub-17 destaca dois nomes para ficar de olho na Copinha A Copa São Paulo de 2027 começa neste sábado, e o ge conversou com o técnico da seleção brasileira sub-17, Dudu Patetuci, para projetar o torneio e conhecer os talentos da nova geração.…",
    "image": "https://s2-ge.glbimg.com/flgMBswP_RSMzY_pzyupsWNzfsM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/K/VhZlFFRKAACD4njUIVeQ/colagem-1798230311764.jpg",
    "link": "https://ge.globo.com/gato-mestre/noticia/2027/01/01/tecnico-da-selecao-sub-17-aponta-dois-nomes-para-ficar-de-olho-na-copinha-e-analisa-favoritos.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2576,54 +2576,6 @@
    }
   },
   {
-   "id": "484a34744f143243",
-   "title": "Vitinho, que disputou a Série B pelo Fortaleza, é oferecido ao Inter; saiba detalhes",
-   "summary": "Central do Mercado: Inter tenta reformular time para competir a Série B em 2027 O atacante Vitinho, que ajudou o Fortaleza a subir para a Série A, mas pertence ao Tijuana, do México, foi oferecido ao Inter. A direção avalia a possibilidade de contratar o…",
-   "image": "https://s2-ge.glbimg.com/xpIU9R-GPZf-rLFX5Ur0TmEezp0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/T/s/8Xy2FMTMOyTnBwM4Vvew/for-x-nov-4-.jpg.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/vitinho-que-disputou-a-serie-b-pelo-fortaleza-e-oferecido-ao-inter-saiba-detalhes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T15:31:30Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "internacional",
-    "fortaleza",
-    "central"
-   ],
-   "club_labels": {
-    "internacional": "Internacional",
-    "fortaleza": "Fortaleza",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "e3c5fac3faff941d",
-   "title": "De rival a reforço: Magatão chega ao Rio Branco-ES após títulos por Vitória-ES e Serra",
-   "summary": "Entrevista completa com Thiago Magatão, lateral do Rio Branco-ES O Rio Branco-ES ganhou um reforço conhecido do futebol capixaba para a temporada de 2027. Depois de duas temporadas de destaque por Vitória-ES e Serra, Thiago Magatão chega ao Capa-Preta e, pela…",
-   "image": "https://s2-ge.glbimg.com/nti6rSJf6fcDDCGqR6bMX2orRUU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/D/9kqwzOTieiuuBp1S02lA/2026-12-23-treino-106.jpg.jpeg",
-   "link": "https://ge.globo.com/es/futebol/times/rio-branco-es/noticia/2026/12/31/de-rival-a-reforco-magatao-chega-ao-rio-branco-es-apos-titulos-por-vitoria-es-e-serra.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T15:31:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vitoria",
-    "rio-branco-es",
-    "vitoria-es"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "rio-branco-es": "Rio Branco-ES",
-    "vitoria-es": "Vitoria-ES"
-   }
-  },
-  {
    "id": "3ff3f0bd1aa40898",
    "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
    "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
@@ -2730,6 +2682,44 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T13:37:27.953875Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T13:37:27.953875Z"
   },
   {
    "id": "631dfb088088da66",
