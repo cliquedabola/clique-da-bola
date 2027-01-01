@@ -1,9 +1,116 @@
 {
- "generated_at": "2027-01-01T17:17:10.583005Z",
+ "generated_at": "2027-01-01T17:22:26.788860Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ee26a11dad0a0f38",
+   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
+   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T17:33:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "6839f1b9c522cc41",
+   "title": "Vasco e São Paulo desistem de acordo por Adson; clubes têm razões diferentes por desistência de negócio",
+   "summary": "ESPN explica os bastidores da negociação frustrada entre as partes",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0528%2Fr1664630_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T17:32:41Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "ac4efb7795636adf",
+   "title": "São Paulo anuncia Rafael Guanaes como técnico",
+   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T17:22:26.944507Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "mirassol"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "mirassol": "Mirassol"
+   },
+   "og_tried_at": "2027-01-01T17:22:26.788860Z"
+  },
+  {
+   "id": "052dd2638dbd96e7",
+   "title": "Grêmio oficializa contratação do volante Mandaca, ex-Juventude",
+   "summary": "Mandaca recebe sugestão de treinos do Grêmio e faz pré-temporada individual O Grêmio oficializou nesta sexta-feira a contratação do volante Mandaca, ex-Juventude. O atleta de 25 anos é o quarto reforço gremista e assinou vínculo até 2030. + Alô, torcida…",
+   "image": "https://s2-ge.glbimg.com/UqGuwuETRJtxU_ZAwaBt5DQsUwM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/0/ybdVAiTPeBP7UHlLTjDg/ht-b6skxeaaseg8.jfif",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/01/gremio-oficializa-contratacao-do-volante-mandaca-ex-juventude.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:19:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "juventude"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "bddfad1ae1123943",
+   "title": "O que vem por aí? CRB começa o ano negociando com reforços; veja quem pode chegar",
+   "summary": "CRB anuncia contratação do meia Robert, ex-Chapecoense O CRB estreia na temporada 2027 no próximo dia 9, quando recebe o Sporting Teotônio no Estádio Rei Pelé, às 16h, na abertura do Campeonato Alagoano. Porém, a menos de 10 dias do primeiro jogo, o clube…",
+   "image": "https://s2-ge.glbimg.com/Z85kN5NrUofBF3M-d2CesoIUY0A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/N/aZ40OGSNOqxKXRnzLvNg/danielzinho.jpg",
+   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2027/01/01/o-que-vem-por-ai-crb-comeca-o-ano-negociando-com-reforcos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:14:41Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "crb"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "crb": "CRB"
+   }
+  },
   {
    "id": "c1b73167af6c0345",
    "title": "Vasco e Bahia, ex-clubes de Arthur Sales, lamentam morte do jogador",
@@ -62,46 +169,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "6839f1b9c522cc41",
-   "title": "Vasco e São Paulo desistem de acordo por Adson; clubes têm razões diferentes por desistência de negócio",
-   "summary": "ESPN explica os bastidores da negociação frustrada entre as partes",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0528%2Fr1664630_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:02:28.987449Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:02:28.986476Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    }
   },
   {
@@ -242,7 +309,7 @@
    "id": "ae12323d44a9a49f",
    "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
    "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/arthur-sales-mamelodi-sundowns-e1797381048743.jpg?w=200",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/esposa_arthur_sales-e1798822962175.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2525,66 +2592,6 @@
    }
   },
   {
-   "id": "3865f031d3b3544b",
-   "title": "Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil",
-   "summary": "Confira o sorteio da primeira fase da Copa do Brasil 2027 O Marcílio Dias recebe o Primavera, de Indaiatuba, na próxima terça-feira, dia 5 de janeiro, às 19h30 (de Brasília), no estádio Dr. Hercílio Luz, o Gigantão das Avenidas, em Itajaí, pela primeira fase…",
-   "image": "https://s2-ge.glbimg.com/EiEbub4-2JumOtQFnzoTA5WEbM8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/e/B/nInvxnSXmUwdMch4dBQA/28012947-74db-48d6-824d-ddd96422f6da.jfif",
-   "link": "https://ge.globo.com/sc/futebol/times/marcilio-dias/noticia/2026/12/31/marcilio-dias-x-primavera-onde-assistir-e-precos-dos-ingressos-pela-copa-do-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T18:41:01Z",
-   "module": "copa-do-brasil",
-   "categories": [
-    "copa-do-brasil"
-   ],
-   "clubs": [
-    "hercilio-luz",
-    "marcilio-dias"
-   ],
-   "club_labels": {
-    "hercilio-luz": "Hercílio Luz",
-    "marcilio-dias": "Marcilio Dias"
-   }
-  },
-  {
-   "id": "1d7c0624984a684a",
-   "title": "Dentista de Uberlândia completa São Silvestre pela 16ª vez: \"Correr é minha terapia\"",
-   "summary": "Quenianos dominam São Silvestre 2026, e Núbia Oliveira leva o Brasil ao pódio Desde 2010, o dentista Majo Yslei Sousa troca o consultório pelos tênis de corrida no último dia de cada ano. Morador de Uberlândia, o atleta de 50 anos completou nesta quinta-feira…",
-   "image": "https://s2-ge.glbimg.com/jXJ7K_KXboFKqlNRdM8hN1N6Kdo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/a/Y1WwbVRru9ztH7BN8Yyw/untitled-design-6-.jpg",
-   "link": "https://ge.globo.com/mg/triangulo-mineiro/noticia/2026/12/31/dentista-de-uberlandia-completa-sao-silvestre-pela-16a-vez-correr-e-minha-terapia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T18:37:35Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sousa",
-    "uberlandia"
-   ],
-   "club_labels": {
-    "sousa": "Sousa",
-    "uberlandia": "Uberlandia"
-   }
-  },
-  {
-   "id": "dd2f99d781b9f298",
-   "title": "Xabi Alonso explica por que deixou Estêvão fora de mais um jogo do Chelsea",
-   "summary": "Estêvão ficou fora até do banco de reservas na vitória por 4 x 0 do Chelsea sobre o Ipswich Town, válida pelo Campeonato Inglês",
-   "image": "https://images.metroimg.com/2026/11/estevao-chelsea-psg.jpg",
-   "link": "https://www.metropoles.com/esportes/xabi-alonso-explica-por-que-deixou-estevao-fora-de-mais-um-jogo-do-chelsea",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T18:34:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
    "id": "4322499b5d0216e6",
    "title": "Corinthians anuncia venda de André para o Napoli",
    "summary": "",
@@ -2748,8 +2755,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T17:02:28.750647Z"
+   }
   },
   {
    "id": "fa9fd02581a752d5",
@@ -2767,8 +2773,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T17:02:28.750647Z"
+   }
   },
   {
    "id": "631dfb088088da66",
