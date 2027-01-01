@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:37:10.123592Z",
+ "generated_at": "2027-01-01T11:42:20.856097Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2574,122 +2574,6 @@
    }
   },
   {
-   "id": "31978dc6aafe2a64",
-   "title": "Com filho de Hulk, Atlético-MG divulga jogadores para a Copinha; veja lista",
-   "summary": "Filho de Hulk marca duas vezes em goleada por 10 a 0 O Atlético-MG divulgou a lista de jogadores que vão atuar na próxima Copa São Paulo de Futebol Júnior. São 30 jogadores relacionados. O Galo está no Grupo 9, com sede em Franca. Mais notícias do Atlético Da…",
-   "image": "https://s2-ge.glbimg.com/WDoAV1a0qBZ8gunJflFuNuncFhA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/t/I4lRRtRSeDAG09RJV78g/ps-94244.jpg-scaled.jpeg",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/com-filho-de-hulk-atletico-mg-divulga-jogadores-para-a-copinha-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T14:26:54Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "aae969dfe9968efb",
-   "title": "Camboriú anuncia novo patrocinador para a temporada de 2027",
-   "summary": "Campeonato Catarinense 2027 terá 10 times na disputa O Camboriú anunciou um novo patrocinador para a temporada de 2027. O clube fechou acordo com a Rede Graal, que estará ao lado da equipe nas disputas do Campeonato Catarinense e da Série D do Campeonato…",
-   "image": "https://s2-ge.glbimg.com/XKdVd_4_hsnF6lwIQY4ONhNXurQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/Y/o5t1FlTMuTkBnAUCX4cg/saveclip.app-982506411-2271593237575277-2453194029879285491-n.png",
-   "link": "https://ge.globo.com/sc/futebol/times/camboriu/noticia/2026/12/31/camboriu-anuncia-novo-patrocinador-para-a-temporada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T14:26:44Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "camboriu"
-   ],
-   "club_labels": {
-    "camboriu": "Camboriu"
-   }
-  },
-  {
-   "id": "3b690a56569747a9",
-   "title": "Mercado de transferências: Corinthians acerta venda de André para o Napoli",
-   "summary": "Atleta realizou exames médicos na Itália na quarta-feira (30) e será anunciado como novo reforço da equipe europeia em contrato de cinco anos",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jair_botafogo-e1798662860229.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/mercado-de-transferencias-corinthians-acerta-venda-de-andre-para-o-napoli/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-31T14:25:17Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "a0e4811b54a6a963",
-   "title": "Corinthians confirma venda do volante André ao Napoli, da Itália",
-   "summary": "André disputou 56 jogos profissionais com a camisa do Corinthians e conquistou os títulos da Copa do Brasil de 2025 e da Supercopa de 2026",
-   "image": "https://images.metroimg.com/2026/11/andre-luiz-corinthians.jpg",
-   "link": "https://www.metropoles.com/esportes/corinthians-confirma-venda-do-volante-andre-ao-napoli-da-italia",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T14:15:50Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "e900ccc702748cdc",
-   "title": "CEO do Bahia analisa temporada e anuncia que clube vai tentar concessão da Arena Fonte Nova",
-   "summary": "Mensagens de fim de ano e aniversário do CEO do Bahia, Raul Aguirre CEO do Bahia, Raul Aguirre divulgou, nesta quinta-feira, véspera do aniversário de 96 anos do clube, um vídeo em que analisa a temporada 2026 da equipe baiana e anuncia os próximos passos.…",
-   "image": "https://s2-ge.glbimg.com/sH2kHVrYUx47VOf5X404zt7YHY0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/Q/n/f0fDX8SRiksrWtwgB9SQ/arenafontenova-06.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/31/ceo-do-bahia-analisa-temporada-e-anuncia-que-clube-vai-ter-concessao-da-arena-fonte-nova.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T14:13:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "80ea9100f2caa41d",
-   "title": "Corinthians vende André ao Napoli por 11 milhões de euros",
-   "summary": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na cotação atual). O negócio foi anunciado pelos clubes nesta quinta-feira, no último dia de…",
-   "image": "https://s2-ge.glbimg.com/OPmpbHQWwz36zBkrwE01hT1NdB8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/k/kKzCT2QVa4n61qZatXLQ/agif26052422182320.jpg",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T14:13:04Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
    "id": "3ff3f0bd1aa40898",
    "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
    "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
@@ -2708,6 +2592,25 @@
    }
   },
   {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
+  },
+  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2724,6 +2627,101 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T11:42:20.856097Z"
   },
   {
    "id": "631dfb088088da66",
