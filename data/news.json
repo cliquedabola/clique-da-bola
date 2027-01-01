@@ -1,9 +1,47 @@
 {
- "generated_at": "2027-01-01T18:32:11.800357Z",
+ "generated_at": "2027-01-01T18:37:11.201902Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "80597368f3cb4226",
+   "title": "Dois gols, duas assistências... Ex-Barra-SC, Warley Júnior mostra qualidade em goleada do ASA",
+   "summary": "Warley Júnior se destaca em amistoso do ASA Reprodução Instagram O meia-atacante Warley Júnior entrou no segundo tempo e se destacou na goleada do ASA na última quarta-feira contra o Guarany-SE, por 6 a 0. Ex-Barra-SC, ele marcou dois gols, deu duas…",
+   "image": "https://s2-ge.glbimg.com/JV-nUvNHW1dNf3WZjpzYtivR5uU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/v/W/E8SRgjRJ6V0wVjhJYGzw/warley.png",
+   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2027/01/01/dois-gols-duas-assistencias-ex-barra-sc-warley-junior-mostra-qualidade-em-goleada-do-asa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T18:29:21Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "asa",
+    "barra-sc"
+   ],
+   "club_labels": {
+    "asa": "ASA",
+    "barra-sc": "Barra-SC"
+   }
+  },
+  {
+   "id": "7514a92d60b6c6f0",
+   "title": "Presidente do Oeirense revela maior folha salarial da história do clube para 2027: \"R$ 125 mil\"",
+   "summary": "Presidente do Oeirense: \"Essa é a minha maior folha salarial. Gira em torno de R$ 125 mil\" O presidente do Oeirense, Fabiano Pimentel, revelou que o clube terá a maior folha salarial de sua história para a disputa do Campeonato Piauiense de 2027. Em…",
+   "image": "https://s2-ge.glbimg.com/XfMiTvxI4i6eWeyVs_jKii8NQHU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/H/6AOfZyR7W7QHJXcvYerQ/oeirense-oficial-1798498118-4062418534004611313-16562012482.png",
+   "link": "https://ge.globo.com/pi/futebol/times/oeirense/noticia/2027/01/01/presidente-do-oeirense-revela-maior-folha-salarial-da-historia-do-clube-para-2027-r-125-mil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T18:27:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "oeirense"
+   ],
+   "club_labels": {
+    "oeirense": "Oeirense"
+   }
+  },
   {
    "id": "ee26a11dad0a0f38",
    "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
@@ -2764,44 +2802,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T18:27:03.187951Z"
   },
   {
    "id": "631dfb088088da66",
