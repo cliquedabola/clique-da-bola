@@ -1,9 +1,52 @@
 {
- "generated_at": "2027-01-01T18:17:11.867941Z",
+ "generated_at": "2027-01-01T18:22:12.061972Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c37a8a28eb5469ff",
+   "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
+   "summary": "O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta, de 25 anos, morreu na última terça-feira (29), em um acidente de lancha em Armação dos…",
+   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1714020&o=rss",
+   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido",
+   "source": "Agência Brasil — Esportes",
+   "source_id": "agencia-brasil",
+   "published_at": "2027-01-01T18:18:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "bb65553fdadc113b",
+   "title": "Vocem x Fluminense-PI - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Vocem x Fluminense-PI: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vocem-fluminense-pi.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T18:12:41Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "fluminense-pi"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "fluminense-pi": "Fluminense-PI"
+   },
+   "og_tried_at": "2027-01-01T18:22:12.061972Z"
+  },
   {
    "id": "10acebd84d46e855",
    "title": "E o mexicano da base do Flamengo? Reyes não tem empréstimo renovado e volta para o América-MEX",
@@ -2729,26 +2772,6 @@
    }
   },
   {
-   "id": "601d7622d4666967",
-   "title": "Athletico se despede do goleiro Santos após duas temporadas e homenageia ídolo; veja o vídeo",
-   "summary": "Athletico-PR posta despedida ao goleiro Santos no último dia de contrato O Athletico publicou nesta quinta-feira uma mensagem de despedida ao goleiro Santos, no último dia de contrato do jogador com o clube. Aos 36 anos, o ídolo rubro-negro encerra sua…",
-   "image": "https://s2-ge.glbimg.com/OyEZ-Z4o40HxdTddHyRNfwblg34=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/z/jggLj5ScufifGwmKBrrw/agif26051101064576.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/31/athletico-se-despede-do-goleiro-santos-apos-duas-temporadas-e-homenageia-idolo-veja-o-video.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T19:15:06Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2890,28 +2913,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "e57db307c2b6c14a",
-   "title": "Futebol feminino: 2026 foi de novos protagonistas e seleção irregular",
-   "summary": "O ano que antecede o da Copa do Mundo Feminina no Brasil foi histórico. A seleção brasileira colocou mais uma taça no armário, desta vez a primeira em um torneio da Federação Internacional de Futebol (Fifa). Já o cenário nacional teve novos protagonistas e um…",
-   "image": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713283&o=rss",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/futebol-feminino-2026-foi-de-novos-protagonistas-e-selecao-irregular",
-   "source": "Agência Brasil — Esportes",
-   "source_id": "agencia-brasil",
-   "published_at": "2026-12-30T10:31:00Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "ferroviaria": "Ferroviária"
    }
   },
   {
