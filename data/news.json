@@ -1,9 +1,35 @@
 {
- "generated_at": "2027-01-01T11:12:11.646406Z",
+ "generated_at": "2027-01-01T11:17:10.365731Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "692869135cb41540",
+   "title": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos",
+   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O atacante Soteldo permanecerá no Fluminense em 2027. Sem propostas até o momento, o venezuelano continuará no Rio de Janeiro, e o clube carioca terá de pagar mais US$ 2 milhões (pouco…",
+   "image": "https://s2-ge.glbimg.com/sqWD11h4_mfSdJZvKa3dheeSlZw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/1zVegNRMWRCiboSWmLPw/cc5ababb-a244-4293-85de-6cf7ddc4b25d.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/soteldo-permanece-no-fluminense-que-pagara-mais-r-11-milhoes-ao-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T11:12:31Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos",
+    "fluminense",
+    "bragantino",
+    "central"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino",
+    "central": "Central"
+   }
+  },
   {
    "id": "43beae3c270a7ec9",
    "title": "Técnico da Seleção sub-17 aponta dois nomes para ficar de olho na Copinha e analisa favoritos",
@@ -2697,24 +2723,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
