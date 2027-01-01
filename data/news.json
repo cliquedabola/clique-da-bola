@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:02:13.514514Z",
+ "generated_at": "2027-01-01T19:07:10.138873Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -20,6 +20,28 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "3f26177d44e6cf15",
+   "title": "Copinha: veja brasileiros do futebol exterior que já jogaram o torneio",
+   "summary": "Vinícius Júnior garante classificação do Flamengo na Copa São Paulo de Futebol Júnior A Copa São Paulo de Futebol Júnior chega à 57ª edição em 2027. A competição, que começa neste sábado e vai até 25 de janeiro, tem por característica ser o pontapé inicial de…",
+   "image": "https://s2-ge.glbimg.com/ZquPPMcwbEkNs6c80lOt4UlGU4Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/t/nahOhNSOWvBPIEo11tgA/colagem-1798740597825.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/copinha-veja-brasileiros-do-futebol-exterior-que-ja-jogaram-o-torneio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "flamengo",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "sao-paulo": "São Paulo"
    }
   },
   {
@@ -2780,25 +2802,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T18:57:24.446046Z"
   },
   {
    "id": "631dfb088088da66",
