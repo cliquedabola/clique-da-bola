@@ -1,9 +1,72 @@
 {
- "generated_at": "2027-01-01T19:27:10.320881Z",
+ "generated_at": "2027-01-01T19:32:26.378498Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "99a24430502db065",
+   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
+   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:32:26.482880Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "ddf93a146cef0761",
+   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
+   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:32:26.482355Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "5ae49342686e094a",
+   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
+   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:32:26.477888Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "56a7eeedbafa6cc9",
    "title": "2027 começou: veja a agenda de jogos dos clubes piauienses para o 1º mês do ano",
@@ -20,71 +83,6 @@
    ],
    "club_labels": {
     "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "99a24430502db065",
-   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
-   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:17:31.942954Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-01T19:17:31.739471Z"
-  },
-  {
-   "id": "ddf93a146cef0761",
-   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
-   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:17:31.942420Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   },
-   "og_tried_at": "2027-01-01T19:17:31.739471Z"
-  },
-  {
-   "id": "5ae49342686e094a",
-   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
-   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:17:31.937741Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2718,8 +2716,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+   }
   },
   {
    "id": "3ff3f0bd1aa40898",
@@ -2737,8 +2734,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+   }
   },
   {
    "id": "4c1fd39a1d4435df",
@@ -2756,8 +2752,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-01T19:17:31.739471Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
