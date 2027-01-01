@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-01T19:37:10.726197Z",
+ "generated_at": "2027-01-01T19:42:12.478457Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "600bc540ab88d450",
+   "title": "Lucas Barbosa \"fura\" anúncio do Palmeiras e aparece cantando hino em festa de Ano Novo; assista",
+   "summary": "Lucas Barbosa canta hino do Palmeiras antes de ser anunciado como reforço Lucas Barbosa “furou” o Palmeiras e já se anunciou como reforço antes mesmo da confirmação oficial do clube. Durante uma festa de Ano Novo, o atacante apareceu cantando o Hino do Verdão…",
+   "image": "https://s2-ge.glbimg.com/Newjfe3dFP7fgFxTHeXlJ4aWfFU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/R/C/rbdreJTGm2Lg2pEvgiMA/whatsapp-image-2027-01-01-at-16.24.21.jpeg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/lucas-barbosa-fura-anuncio-do-palmeiras-e-aparece-cantando-hino-em-festa-de-ano-novo-assista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T19:33:55Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "99a24430502db065",
    "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
@@ -2756,24 +2774,6 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
