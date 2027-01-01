@@ -1,9 +1,35 @@
 {
- "generated_at": "2027-01-01T13:37:27.953875Z",
+ "generated_at": "2027-01-01T13:42:12.316769Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "88ea6e91f7efd0ea",
+   "title": "Botafogo anuncia a contratação de Rodrigo Caetano, ex-dirigente da CBF",
+   "summary": "Está será a quarta experiência do dirigente no futebol carioca, visto que já foi diretor executivo de Vasco, Fluminense e Flamengo",
+   "image": "https://images.metroimg.com/2026/11/gettyimages-2152357736.jpg",
+   "link": "https://www.metropoles.com/esportes/botafogo-anuncia-a-contratacao-de-rodrigo-caetano-ex-dirigente-da-cbf",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T13:36:26Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "botafogo",
+    "fluminense",
+    "vasco"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "botafogo": "Botafogo",
+    "fluminense": "Fluminense",
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "47cfdcb35b14c30c",
    "title": "De Dubai ao kuduro: jogadores de Athletico, Coritiba e Paraná Clube mostram a chegada de 2027",
@@ -2692,25 +2718,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T13:37:27.953875Z"
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
