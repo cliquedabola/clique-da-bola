@@ -1,9 +1,78 @@
 {
- "generated_at": "2027-01-01T20:12:12.566393Z",
+ "generated_at": "2027-01-01T20:17:24.926203Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ddf93a146cef0761",
+   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
+   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T20:15:05Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "99a24430502db065",
+   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
+   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T20:15:05Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "d97e1c0fd8ed2d8c",
+   "title": "União x Sport Sinop: ingressos estão à venda para jogo da 1ª fase da Copa do Brasil",
+   "summary": "Estádio Mirandão, em Araguaína, antes da reforma Horlan Tavares/Divulgação O União iniciou a venda de ingressos para o duelo diante do Sport Sinop-MT, válido pela primeira fase da Copa do Brasil de 2027. A partida será realizada na próxima terça-feira (5), às…",
+   "image": "https://s2-ge.glbimg.com/olfEbeWNMyyDhS13SszSGExkW3Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/A/vmIuYzQay46AMFK5B0eQ/mirandao-2.jpeg",
+   "link": "https://ge.globo.com/to/futebol/copa-do-brasil/noticia/2027/01/01/uniao-x-sport-sinop-ingressos-estao-a-venda-para-jogo-da-1a-fase-da-copa-do-brasil.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T20:06:03Z",
+   "module": "copa-do-brasil",
+   "categories": [
+    "copa-do-brasil"
+   ],
+   "clubs": [
+    "sport",
+    "araguaina",
+    "sport-sinop"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "araguaina": "Araguaina",
+    "sport-sinop": "Sport Sinop"
+   }
+  },
   {
    "id": "56fc78eb6a01427d",
    "title": "Adson é reprovado em exames médicos e negociação entre São Paulo e Vasco é cancelada",
@@ -24,6 +93,24 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "5ae49342686e094a",
+   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
+   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:57:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
    }
   },
   {
@@ -84,69 +171,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "99a24430502db065",
-   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
-   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:32:26.482880Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "ddf93a146cef0761",
-   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
-   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:32:26.482355Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "5ae49342686e094a",
-   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
-   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:32:26.477888Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
@@ -2552,123 +2576,6 @@
    }
   },
   {
-   "id": "a215aa79273de7b8",
-   "title": "Relevância nacional? Veja todas as participações de paraibanos no Campeonato Brasileiro desde 2001",
-   "summary": "Botafogo-PB fatura série D e é o primeiro campeão brasileiro no ano Pela primeira vez na história, a Paraíba terá cinco clubes dentro das quatro divisões do Campeonato Brasileiro. Botafogo-PB, Campinense, Sousa, Serra Branca e Treze serão os representantes do…",
-   "image": "https://s2-ge.glbimg.com/-HXFJwX1Z5MEoMHQF-n9jv267Ng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/4/Ji1VErSFiRqJvlxyxuAA/design-sem-nome-34-.png",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2027/01/01/relevancia-nacional-veja-todas-as-participacoes-de-paraibanos-no-campeonato-brasileiro-desde-2001.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T03:00:00Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-pb",
-    "treze",
-    "campinense",
-    "serra-branca",
-    "sousa"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-pb": "Botafogo-PB",
-    "treze": "Treze",
-    "campinense": "Campinense",
-    "serra-branca": "Serra Branca",
-    "sousa": "Sousa"
-   }
-  },
-  {
-   "id": "af6687e4339cf6db",
-   "title": "Treze reformula elenco do Sub-20 para Copinha 2027 após promoção de campeões da Copa Paraíba",
-   "summary": "Treze é campeão do Paraibano Sub-20 Único representante da Paraíba na Copa São Paulo de Futebol Júnior 2027, o Treze precisou passar por uma reformulação no elenco para participar da principal competição de base do Brasil. É que alguns atletas do Sub-20 do…",
-   "image": "https://s2-ge.glbimg.com/ATxQ8cMrb1Qfok9uB6H8Fjq1hVo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/g/Q/tH8lS2SCiK8BrrVEtJAw/saveclip.app-920911698-18648224797021764-6942236833073609830-n.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/01/treze-reformula-elenco-do-sub-20-para-copinha-2027-apos-promocao-de-campeoes-da-copa-paraiba.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T03:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "treze"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "treze": "Treze"
-   }
-  },
-  {
-   "id": "b5c2c18a2910f497",
-   "title": "Cuiabá x Coimbra - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Cuiabá x Coimbra: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/cuiaba-coimbra.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T01:09:09Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "cuiaba"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "cuiaba": "Cuiabá"
-   }
-  },
-  {
-   "id": "d76626db379c11eb",
-   "title": "Votuporanguense x Paulistano-MT - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Votuporanguense x Paulistano-MT: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/votuporanguense-paulistano-mt.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T01:08:11Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "votuporanguense"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "votuporanguense": "Votuporanguense"
-   }
-  },
-  {
-   "id": "478e8c47fc75e280",
-   "title": "Clube mais antigo de MT, Paulistano estreia na Copinha; veja convocados",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O Paulistano, clube mais antigo de Mato Grosso, fará sua estreia na Copa São Paulo de Futebol Júnior de 2027 com um elenco de 23 jogadores. Desse total, 19 são remanescentes da equipe vice-campeã…",
-   "image": "https://s2-ge.glbimg.com/MbiEN6GqVGn68cXOCujV-GNsxa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/I/r3gyplRHe9mB8dhhBL2w/img-6510.jpg-1-.jpeg",
-   "link": "https://ge.globo.com/mt/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/clube-mais-antigo-de-mt-paulistano-estreia-na-copinha-veja-convocados.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T00:39:44Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "selecao"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "96d748dd82e522c3",
    "title": "Por que Arboleda ainda não assinou rescisão com São Paulo após contrato ser enviado para zagueiro? Entenda imbróglio",
    "summary": "",
@@ -2783,6 +2690,84 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-01T20:17:24.926203Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T20:17:24.926203Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T20:17:24.926203Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T20:17:24.926203Z"
   },
   {
    "id": "202744c2ab0b9033",
