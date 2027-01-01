@@ -1,9 +1,53 @@
 {
- "generated_at": "2027-01-01T14:27:25.037175Z",
+ "generated_at": "2027-01-01T14:32:12.455549Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "30880ba222ab237e",
+   "title": "Acertado com o Grêmio, Mandaca se despede do Juventude: \"Sempre terá minha gratidão\"",
+   "summary": "Mandaca se despede do Juventude pelas redes sociais Acertado com o Grêmio para 2027, o volante Mandaca se despediu do Juventude, nesta sexta-feira, em publicação nas redes sociais. Com um vídeo de momentos marcantes de sua trajetória, destacou a gratidão e o…",
+   "image": "https://s2-ge.glbimg.com/Q1bRL7EFtVxCWuEkQoOgc9ZRkA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/G/RAPJQYQSe4WBIglt9xcg/whatsapp-image-2026-07-09-at-17.34.01.jpeg",
+   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2027/01/01/acertado-com-o-gremio-mandaca-se-despede-do-juventude-sempre-tera-minha-gratidao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T14:29:52Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "gremio",
+    "juventude"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "juventude": "Juventude"
+   }
+  },
+  {
+   "id": "5084e146701ddb1b",
+   "title": "Londrina oficializa a contratação do goleiro Vagner, ex-Operário-PR",
+   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina oficializou a contratação do goleiro Vagner para a temporada de 2027. Aos 40 anos, o jogador chega em definitivo ao Tubarão após defender o Operário-PR nas últimas duas temporadas. O contrato…",
+   "image": "https://s2-ge.glbimg.com/OMrdAbM9fNKpZ-nEI-zPVNKBGaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/f/J6B4WfSzi2KAmh5CBbCg/ha8zx3bxwaa-0kq.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2027/01/01/londrina-oficializa-a-contratacao-do-goleiro-vagner-ex-operario-pr.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T14:28:23Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "operario-pr",
+    "nautico",
+    "londrina"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "nautico": "Náutico",
+    "londrina": "Londrina"
+   }
+  },
   {
    "id": "d19fe4bb922a8013",
    "title": "Guia histórico: 10 curiosidades que você precisa saber sobre o Campeonato Acreano",
@@ -2698,44 +2742,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T14:27:25.037175Z"
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T14:27:25.037175Z"
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    },
    "og_tried_at": "2027-01-01T14:27:25.037175Z"
   },
