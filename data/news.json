@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:12:11.262325Z",
+ "generated_at": "2027-01-01T06:17:27.163538Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2604,26 +2604,6 @@
    }
   },
   {
-   "id": "2145ec858bb500c5",
-   "title": "Capixaba Breno Herculano se despede do futebol coreano e tem novo desafio no Paulistão",
-   "summary": "Noroeste acerta contratação do atacante Breno Herculano para a temporada 2027 Depois de uma temporada no futebol da Coreia do Sul, o atacante capixaba Breno Herculano está de volta ao Brasil. Natural de Cachoeiro de Itapemirim, o jogador encerra sua passagem…",
-   "image": "https://s2-ge.glbimg.com/U_70oai30CHn54hK3uoFHy7POKs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/q/iTrBUgQMG8irOAG9SZNQ/whatsapp-image-2026-09-21-at-10.57.20.jpeg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2026/12/31/capixaba-breno-herculano-se-despede-do-futebol-coreano-e-tem-novo-desafio-no-paulistao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:58:57Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
-   }
-  },
-  {
    "id": "4c1fd39a1d4435df",
    "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
    "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
@@ -2639,26 +2619,6 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "e23fea231f276544",
-   "title": "Atacante colombiano aposta no Paranaense para deslanchar no Athletico e virar opção a Viveros",
-   "summary": "Jorge Rivaldo faz o quarto do Athletico-PR! Contratado pelo Athletico em junho, o atacante colombiano Jorge Rivaldo terá no Campeonato Paranaense uma oportunidade para ganhar espaço no elenco e se firmar como alternativa a Kevin Viveros, artilheiro do…",
-   "image": "https://s2-ge.glbimg.com/A95iMFfYYjRypDu77aHSOoAi1qs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/N/6OLFNNTKWwLl1rQtgj1w/20261123172120-cbd9a4-scaled.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2026/12/31/atacante-colombiano-aposta-no-paranaense-para-deslanchar-no-athletico-e-virar-opcao-a-viveros.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:46:02Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
@@ -2732,6 +2692,44 @@
    "club_labels": {
     "flamengo": "Flamengo"
    }
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T06:17:27.163538Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T06:17:27.163538Z"
   },
   {
    "id": "631dfb088088da66",
