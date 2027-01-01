@@ -1,9 +1,269 @@
 {
- "generated_at": "2027-01-01T07:02:21.755656Z",
+ "generated_at": "2027-01-01T07:07:10.852432Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "30446afa53736775",
+   "title": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar",
+   "summary": "Mensagens de fim de ano e aniversário do CEO do Bahia, Raul Aguirre Desde 1931 todo início de ano é também o começo de um novo ciclo pessoal para o Esporte Clube Bahia. O time fundado no dia primeiro de janeiro daquele ano completa nesta sexta-feira o 96º…",
+   "image": "https://s2-ge.glbimg.com/5D-Zo_HOqWGjv2h7QRHpCRAhX9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/J/lZMGCcQoSk56bhr0bo1w/55144959084-49a908aabb-k-1-.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2027/01/01/bahia-faz-96-anos-em-temporada-de-maior-exigencia-por-salto-veja-recordes-que-clube-pode-alcancar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "f401e3c75ca939b8",
+   "title": "Corinthians inicia 2027 com transfer ban há 225 dias e grave crise financeira",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida Transfer bans, pagamentos atrasados a diferentes modalidades e inúmeras pendências abertas. O Corinthians inicia 2027 pressionado por cobranças e com uma série de compromissos a resolver. + Siga o…",
+   "image": "https://s2-ge.glbimg.com/WM7CFH_UOrNXx8iGCf5ezl9nqO8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/B/hSfdACQ52UVQcmRDZsJQ/4d50c510-6b50-44ac-ad6b-1e7ee93594ed.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/01/corinthians-inicia-2027-com-transfer-ban-ha-225-dias-e-grave-crise-financeira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "79bfe70376964e9d",
+   "title": "Do futebol aos grandes espetáculos: Castelão terá 2027 de estrelas nacionais e internacionais",
+   "summary": "Copa Feminina: Fortaleza recebe nove jogos em 2027 Engana-se quem pensa que a Arena Castelão é palco apenas de jogos de futebol. O Gigante da Boa Vista também é a casa de grandes shows nacionais e internacionais, e 2027 tem tudo para ser um dos anos mais…",
+   "image": "https://s2-ge.glbimg.com/z5l7ZYa5JncVh2ESDygKP9lmqrw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/O/HA360BTHqf6Ge8SonEBw/2026-07-19t201733z-63279660-up1em7j1kd7bk-rtrmadp-3-soccer-worldcup-esp-arg-halftime.jpg",
+   "link": "https://ge.globo.com/ce/noticia/2027/01/01/do-futebol-aos-grandes-espetaculos-castelao-tera-2027-de-estrelas-nacionais-e-internacionais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "fortaleza"
+   ],
+   "club_labels": {
+    "fortaleza": "Fortaleza"
+   }
+  },
+  {
+   "id": "ca68f19997fb9c12",
+   "title": "Análise: os cinco principais desafios de Fábio Matias para reconstruir o Sport em 2027",
+   "summary": "Conheça mais da trajetória do novo técnico do Sport Fábio Matias chega ao Sport com o aval de boa parte da torcida. Internamente, a diretoria rubro-negra, animada com a contratação, acredita que o perfil do treinador está alinhado ao projeto de reconstrução…",
+   "image": "https://s2-ge.glbimg.com/kXBhF4keztIEbFygrlzJyJ7m_yc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/S/2kopm9S9SElmpldM6vAg/55723363604-55d676612d-k.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/sport/noticia/2027/01/01/analise-os-cinco-principais-desafios-de-fabio-matias-para-reconstruir-o-sport-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "65dd0488c5ce0684",
+   "title": "O que ainda falta saber sobre o acidente de lancha em Búzios que matou o goleiro Diógenes",
+   "summary": "Velório de Diógenes, da mãe e do filho será reservado a familiares e amigos próximos Três dias depois, algumas perguntas ainda seguem sem resposta sobre o acidente de lancha que deixou quatro mortos em Armação de Búzios, na terça-feira (29). A investigação…",
+   "image": "https://s2-ge.glbimg.com/-6F0p8NAjdoJnChSKUYs2QXPrQ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/I/h/s5R0q6QrStTaXWeB1hfA/carrossel-luto-diogenes-1-.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/o-que-ainda-falta-saber-sobre-o-acidente-de-lancha-em-buzios-que-matou-o-goleiro-diogenes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "3f74e6105b403ec3",
+   "title": "Palmeiras inicia último ano da gestão Leila com indefinição sobre futuro de Abel Ferreira",
+   "summary": "Gato Mestre traça o perfil estatístico de Abel Ferreira no comando do Palmeiras O futuro do Palmeiras para além de 2027 passa por duas decisões importantes: a escolha do próximo presidente e a definição sobre a permanência de Abel Ferreira. O treinador tem…",
+   "image": "https://s2-ge.glbimg.com/mEezPt0jRwHDgyisIOeGl9AGykE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/S/g/uLKtgfRnC8Jabuwqq6PQ/53892327364-bcd4cf03a1-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-inicia-ultimo-ano-da-gestao-leila-com-indefinicao-sobre-futuro-de-abel-ferreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
+  {
+   "id": "8ed8dbde420a61d7",
+   "title": "Guia do Campeonato Pernambucano 2027: dez clubes, mais rebaixamentos e semifinal em jogo único",
+   "summary": "AB Esporte: Tabela do Campeonato Pernambucano Turno Frevo Dez equipes e oito cidades representadas, três meses de duração: este é o Campeonato Pernambucano, que inicia a 113ª edição neste sábado. O ge preparou um guia com informações sobre as equipes…",
+   "image": "https://s2-ge.glbimg.com/vwzvS5UTm4R8VYQmjRk0ASbcwmI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/j/BtBe1FS96BK7AutXWPPA/capa-nota-ge-37-.png",
+   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/campeonato-pernambucano/noticia/2027/01/01/guia-do-campeonato-pernambucano-2027-dez-clubes-mais-rebaixamentos-e-semifinal-em-jogo-unico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "5be26e163307afd5",
+   "title": "De volta ao Náutico, Caio Dantas quer repetir faro de gol e escrever nova história nos Aflitos",
+   "summary": "Caio Dantas fala sobre retorno ao Náutico Cinco anos depois de uma passagem curta, mas de bons números, Caio Dantas está de volta ao Náutico. O atacante retorna aos Aflitos para assumir a missão de ser o homem-gol da equipe em 2027. Marco Antônio volta ao…",
+   "image": "https://s2-ge.glbimg.com/ohWg0jOS-eFf-fhxUIJVQpY18eQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/4/mXQeIAQdOoZkzUIBlYEg/caio.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2027/01/01/de-volta-ao-nautico-caio-dantas-quer-repetir-faro-de-gol-e-escrever-nova-historia-nos-aflitos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "45d0a6a4d5ebad44",
+   "title": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco",
+   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco O São Paulo começa 2027 com pendências de 2026. Ainda há negociações abertas e decisões que precisarão ser tomadas nas próximas semanas, já depois da reapresentação do elenco, neste…",
+   "image": "https://s2-ge.glbimg.com/Y2O8EwVQIgSkp2dy18gGZin6xa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/2/9vgagRSsCLWZd80sOjUQ/img-3109-jpg-1229x1536.jpeg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-inicia-2027-com-pendencias-as-vesperas-da-reapresentacao-do-elenco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "2b049e29b03eb088",
+   "title": "Willian Bigode, Ralf, Pablo... veja os \"medalhões\" do Paranaense 2027",
+   "summary": "Talismã coxa-branca: Geraldo está de volta ao futebol paranaense O Campeonato Paranaense de 2027 começa no domingo e terá, em campo, jogadores de renome. Sem considerar atletas da dupla Athletico e Coritiba, que terão elencos formados majoritariamente por…",
+   "image": "https://s2-ge.glbimg.com/NZmZD3olYr26kRJBz8GO9iO2A7Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/i/bu4sB6QzWdTmdsEpAsKQ/colagem-1798718374083.jpg",
+   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/noticia/2027/01/01/willian-bigode-ralf-pablo-veja-os-medalhoes-do-paranaense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "athletico-pr",
+    "coritiba"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "f0144597d2cf85e0",
+   "title": "Pedidos para 2027: veja lista de desejos do Vasco para o ano",
+   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" A torcida do Vasco deseja um ano novo de 2027 de felicidade, paz e conquistas. Para isso, o clube tem algumas demandas que podem encaminhar uma boa temporada, que envolvem o…",
+   "image": "https://s2-ge.glbimg.com/UnqOD9DD6Pwk5mgfptb33SDQAoI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/W/ga2pzgTuyeIC3ZZBSJmA/55664448020-0a76e5f686-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/01/pedidos-para-2027-veja-lista-de-desejos-do-vasco-para-o-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "e12771374a11295f",
+   "title": "Do futebol de areia a passagem pela Europa: quem é Fernandinho, aposta do Santa Cruz em 2027",
+   "summary": "Reformado, estádio Paulo Coelho receberá Petrolina x Santa Cruz A trajetória de Fernandinho até chegar ao Santa Cruz começou longe dos gramados. Aos sete anos, o volante deu os primeiros passos no futebol de areia, no Rio de Janeiro, por incentivo da mãe.…",
+   "image": "https://s2-ge.glbimg.com/f8zYO1icr5BunSoIxAtRQ_wjlRM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/Z/OwcZe5SaSQC82SfewBqA/foto-fernandinho.png",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2027/01/01/do-futebol-de-areia-a-passagem-pela-europa-quem-e-fernandinho-aposta-do-santa-cruz-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santa-cruz",
+    "petrolina"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz",
+    "petrolina": "Petrolina"
+   }
+  },
+  {
+   "id": "c76c561a78dbe252",
+   "title": "Quais são os desejos do Botafogo para 2027? Veja lista de pendências para a temporada",
+   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Um novo ano começa e, com ele, a torcida do Botafogo renova seus desejos. As expectativas terão de ser mais baixas devido à participação na Série B pela quarta vez, mas ainda há diversos…",
+   "image": "https://s2-ge.glbimg.com/uH4Tnw2o_T2dX1H98J5w8mzVvx4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/3/FPQlLMSwC7lIlbglSo5w/agif26042117103094.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/quais-sao-os-desejos-do-botafogo-para-2027-veja-lista-de-pendencias-para-a-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "46228d86910ec16b",
+   "title": "Flamengo abre 2027 com dez jogadores em reta final de contrato; veja lista",
+   "summary": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu Feliz ano novo! No Flamengo, porém, a rotina segue agitada mesmo no primeiro dia do ano. Isso porque dez jogadores abrem 2027 em reta final de contrato e, a partir de julho, poderão assinar…",
+   "image": "https://s2-ge.glbimg.com/JpdqcYGfzY8QoFs2bn71RK8cwe4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/s/HtAbzBRceeds4BqBA8jA/1.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/flamengo-abre-2027-com-dez-jogadores-em-reta-final-de-contrato-veja-lista.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "ea3af9a53e58f9b6",
    "title": "Joia do Cruzeiro: monitorado pelo Bayern e titular da Seleção, volante é aposta de Artur Jorge no Mineiro",
@@ -2444,184 +2704,6 @@
    }
   },
   {
-   "id": "8e34dcbf3b73fb2f",
-   "title": "Tonet avalia teste contra Teresina e aponta potencial de crescimento do Flamengo-PI para 2027",
-   "summary": "Fernando Tonet analisa vitória do Flamengo-PI em amistoso contra o Teresina O técnico Fernando Tonet avaliou positivamente a preparação do Flamengo-PI para o Campeonato Piauiense de 2027 e destacou o potencial de crescimento da equipe após a vitória por 1 a 0…",
-   "image": "https://s2-ge.glbimg.com/smoV05R5YWIt2e4Uap7FbbkU8X8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/I/HDq2wAS6aBvGIOYOaOew/img-5939-original.jpg.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/times/flamengo-pi/noticia/2026/12/31/tonet-avalia-teste-contra-teresina-e-aponta-potencial-de-crescimento-do-flamengo-pi-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:28:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "flamengo-pi",
-    "teresina"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "flamengo-pi": "Flamengo-PI",
-    "teresina": "Teresina"
-   }
-  },
-  {
-   "id": "8bee24e8a6a80788",
-   "title": "Após vitória em amistoso e pausa por fumaça, Amazônia Independente projeta 2º amistoso contra a Seleção de Belterra",
-   "summary": "Jogadores do Amazônia em Belterra Divulgação O Amazônia Independente volta a concentrar as atenções na reta final de preparação para o Campeonato Paraense de 2027 de olho no segundo amistoso da pré-temporada, previsto para o próximo sábado, contra a Seleção…",
-   "image": "https://s2-ge.glbimg.com/XvrZ8eq6AdWaw4PfCFj6AXKLPuM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/w/CmJrEsRE66rC7eoRxVXQ/whatsapp-image-2026-12-15-at-16.30.35.jpeg",
-   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/amazonia-independente/noticia/2026/12/31/apos-vitoria-em-amistoso-e-pausa-por-fumaca-amazonia-independente-projeta-2o-amistoso-contra-a-selecao-de-belterra.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:27:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "amazonia-independente"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "amazonia-independente": "Amazonia Independente"
-   }
-  },
-  {
-   "id": "811ed90344af1e39",
-   "title": "São Raimundo encerra 2026 com amistoso em Belterra e vê estreia contra o Remo mudar de horário",
-   "summary": "São Raimundo no Estádio Dedé Cão, em Belterra Divulgação O São Raimundo encerra a agenda de 2026 com um amistoso na manhã desta quinta-feira (31 de dezembro), no Estádio Dedé Cão, em Belterra, diante da Seleção de Belterra. A movimentação fecha a quinta…",
-   "image": "https://s2-ge.glbimg.com/aeskzJo1oebYzZoXv-r38JooOE4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/5/3uqAmWQzKM1jw089D0ug/whatsapp-image-2026-12-31-at-10.16.33.jpeg",
-   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/sao-raimundo-pa/noticia/2026/12/31/sao-raimundo-encerra-2026-com-amistoso-em-belterra-e-ve-estreia-contra-o-remo-mudar-de-horario.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-raimundo-pa"
-   ],
-   "club_labels": {
-    "sao-raimundo-pa": "Sao Raimundo-PA"
-   }
-  },
-  {
-   "id": "a514aaebc4fc14b5",
-   "title": "Conselho do São Bento questiona origem de recursos e rejeita orçamento para 2027",
-   "summary": "São Bento segue preparação para a disputa da Série A3 do Campeonato Paulista O Conselho Deliberativo do São Bento rejeitou a proposta de orçamento do clube para a temporada 2027. A decisão acata o parecer do Conselho Fiscal que, entre outros pontos, questiona…",
-   "image": "https://s2-ge.glbimg.com/T_Snq3OCHUWMp9nt8-ReRrlxY1w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/n/61Fv3VSPS1u5qOl4WBtg/whatsapp-image-2026-04-22-at-18.17.11.jpeg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/sao-bento/noticia/2026/12/31/conselho-do-sao-bento-questiona-origem-de-recursos-e-rejeita-orcamento-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:15:39Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-bento"
-   ],
-   "club_labels": {
-    "sao-bento": "Sao Bento"
-   }
-  },
-  {
-   "id": "d0f025661cf44a3f",
-   "title": "Galvez encara Independência em amistoso de pré-temporada nesta quinta-feira",
-   "summary": "Galvez e Independência se enfrentam nesta quinta-feira (31), no Estádio Florestinha, em Rio Branco, em amistoso preparatório para o início da próxima temporada. A bola rola a partir das 15h. Estádio Florestinha, em Rio Branco Arquivo pessoal/Rhawan Vital O…",
-   "image": "https://s2-ge.glbimg.com/L05vsvSjAGgu7Y1lsxFfje_jcH8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/1/o/B8uoAlQTqGIo54X6jESg/img-7759.jpg",
-   "link": "https://ge.globo.com/ac/futebol/noticia/2026/12/31/galvez-encara-independencia-em-amistoso-de-pre-temporada-nesta-quinta-feira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:15:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "galvez",
-    "independencia"
-   ],
-   "club_labels": {
-    "galvez": "Galvez",
-    "independencia": "Independencia"
-   }
-  },
-  {
-   "id": "5747e1430c7c7f97",
-   "title": "Paredes supera Messi e dupla do Palmeiras e é eleito Rei da América; confira a lista",
-   "summary": "Volante do Boca Juniors supera Gustavo Gómez e Flaco López, do Palmeiras, na eleição do jornal El País, do Uruguai",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/vini_real_madrid_9d04d0-e1798665844829.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/paredes-supera-messi-e-dupla-do-palmeiras-e-e-eleito-rei-da-america-confira-a-lista/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-31T13:14:13Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "fb9f55662eb616b8",
-   "title": "Avaí anuncia a contratação de Emerson Galego, artilheiro do Figueirense em 2026",
-   "summary": "Nicolas pode trocar o Criciúma pelo Avaí O Avaí anunciou a contratação do centroavante Emerson Galego, de 27 anos, nesta quinta-feira, para a próxima temporada. Emprestado pelo Juventude ao Figueirense em março deste ano, o atacante disputou 22 partidas pelo…",
-   "image": "https://s2-ge.glbimg.com/JeWoNFJ4lB8mXCo2UuupLjBJvh4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/8/tXyhwWRTyJj2JQAVOwyw/55597812204-e859402702-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2026/12/31/avai-anuncia-a-contratacao-de-emerson-galego-artilheiro-do-figueirense-em-2026.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T13:10:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "juventude",
-    "criciuma",
-    "avai",
-    "figueirense"
-   ],
-   "club_labels": {
-    "juventude": "Juventude",
-    "criciuma": "Criciúma",
-    "avai": "Avaí",
-    "figueirense": "Figueirense"
-   }
-  },
-  {
-   "id": "9ecb730798936c12",
-   "title": "Sampaio Corrêa confirma retorno de Pimentinha para a temporada 2027",
-   "summary": "O Sampaio Corrêa confirmou nesta quinta-feira o retorno do atacante Pimentinha para a temporada 2027. O anúncio oficial foi feito em vídeo publicado nas redes sociais do clube, com o vereador de São Luís e deputado federal eleito Aldir Júnior apresentando a…",
-   "image": "https://s2-ge.glbimg.com/hUEQG5JkTElcgh-Nzr-YwVgJsuc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/A/oWxr7qRsiJWbWfqlFmHA/pimentinha.png",
-   "link": "https://ge.globo.com/ma/futebol/times/sampaio-correa/noticia/2026/12/31/sampaio-correa-confirma-retorno-de-pimentinha-para-a-temporada-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:59:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sampaio-correa"
-   ],
-   "club_labels": {
-    "sampaio-correa": "Sampaio Corrêa"
-   }
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2637,96 +2719,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "ce74282cb5fb0f35",
-   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
