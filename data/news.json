@@ -1,9 +1,67 @@
 {
- "generated_at": "2027-01-01T11:02:11.816256Z",
+ "generated_at": "2027-01-01T11:07:10.206510Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "43beae3c270a7ec9",
+   "title": "Técnico da Seleção sub-17 aponta dois nomes para ficar de olho na Copinha e analisa favoritos",
+   "summary": "Técnico do Brasil sub-17 destaca dois nomes para ficar de olho na Copinha A Copa São Paulo de 2027 começa no próximo sábado, e o ge conversou com o técnico da seleção brasileira sub-17, Dudu Patetuci, para projetar o torneio e conhecer os talentos da nova…",
+   "image": "https://s2-ge.glbimg.com/flgMBswP_RSMzY_pzyupsWNzfsM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/K/VhZlFFRKAACD4njUIVeQ/colagem-1798230311764.jpg",
+   "link": "https://ge.globo.com/gato-mestre/noticia/2027/01/01/tecnico-da-selecao-sub-17-aponta-dois-nomes-para-ficar-de-olho-na-copinha-e-analisa-favoritos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T11:00:00Z",
+   "module": "selecao",
+   "categories": [
+    "selecao",
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "a9e64bc2244a3b55",
+   "title": "Perspectiva 2027: futebol amazonense volta a ter dois times na Série C e calendário cheio",
+   "summary": "Tabela do Amazonense de 2027 está definida O futebol amazonense terá um calendário movimentado em 2027, com representantes em diferentes divisões do Campeonato Brasileiro e competições regionais. O principal destaque será o retorno de dois clubes do estado à…",
+   "image": "https://s2-ge.glbimg.com/x9x4fgdsT3IBeaczu9EfmiJtUKk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/O/r/nAvsngRbic0AQufkdF0A/colagem-1798773218572.jpg",
+   "link": "https://ge.globo.com/am/futebol/noticia/2027/01/01/perspectiva-2027-futebol-amazonense-volta-a-ter-dois-times-na-serie-c-e-calendario-cheio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T11:00:00Z",
+   "module": "brasileirao-c",
+   "categories": [
+    "brasileirao-c",
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "8392c1073ba89962",
+   "title": "\"Já ouvi falar\", diz atacante inscrito como \"Max Verstappen\" na Copinha ao ser perguntado sobre piloto da F1",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O jovem \"Max Verstappen\", que vai disputar a Copinha 2027 pelo Batalhão, conversou com o ge e afirmou que já ouviu falar do piloto holandês Max Verstappen, da Fórmula 1. O jogador, que se chama Max…",
+   "image": "https://s2-ge.glbimg.com/p3KpyGEOq9dwShuumF7b6dVdMRs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/E/HeVnGBQSKkvL7UtUUmQw/b7f9d0ec-3350-4975-a68c-68fbf72f3957.jpg",
+   "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2027/01/01/ja-ouvi-falar-diz-atacante-inscrito-como-max-verstappen-na-copinha-ao-ser-perguntado-sobre-piloto-da-f1.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T11:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "batalhao"
+   ],
+   "club_labels": {
+    "batalhao": "Batalhao"
+   }
+  },
   {
    "id": "374cd45011f7f50a",
    "title": "Ídolo, zagueiro Sidimar deixa o Athletic",
@@ -2650,60 +2708,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
