@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-01T13:57:11.047523Z",
+ "generated_at": "2027-01-01T14:02:12.094713Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "048342abfb7945ba",
+   "title": "Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027",
+   "summary": "Atacante de 31 anos assinou contrato até dezembro de 2028 e chega ao Glorioso para a disputa da Série B",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2b50.png",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-ademir-ex-bahia-como-quarto-reforco-para-a-temporada-2027/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T13:45:55Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "93897061fa22b44e",
    "title": "Clubes piauienses desejam feliz ano-novo nas redes sociais; veja mensagens",
@@ -2717,24 +2739,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
    }
   },
   {
