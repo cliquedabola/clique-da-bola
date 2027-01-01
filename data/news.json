@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T15:57:10.724061Z",
+ "generated_at": "2027-01-01T16:02:14.119122Z",
  "timezone": "America/Sao_Paulo",
- "count": 150,
+ "count": 149,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
@@ -2986,22 +2986,6 @@
    "module": "estaduais",
    "categories": [
     "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "ec33f260cf1bcf01",
-   "title": "Ancelotti em home office, bem longe do Brasil",
-   "summary": "\"Imagem é tudo.\" Tinha uma marca de refrigerante que usava esse slogan. Lembrei-me dele ao saber que Carlo Ancelotti , o treinador da seleção brasileira , viajou, novamente, ao Canadá . Leia mais (12/27/2026 - 13h01)",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/26/17982987986b2fdcaeca777_1798298798_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-27T16:01:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
    ],
    "clubs": [],
    "club_labels": {}
