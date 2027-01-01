@@ -1,9 +1,51 @@
 {
- "generated_at": "2027-01-01T17:12:13.247292Z",
+ "generated_at": "2027-01-01T17:17:10.583005Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c1b73167af6c0345",
+   "title": "Vasco e Bahia, ex-clubes de Arthur Sales, lamentam morte do jogador",
+   "summary": "O atleta nascido no Espírito Santo atuou em apenas dois clubes no Brasil, o Vasco, onde foi revelado, e o Bahia; ele morreu nesta sexta",
+   "image": "https://images.metroimg.com/2027/01/arthur-sales-vasco.jpg",
+   "link": "https://www.metropoles.com/esportes/vasco-e-bahia-ex-clubes-de-arthur-sales-lamentam-morte-do-jogador",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-01T17:12:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco",
+    "bahia",
+    "espirito-santo"
+   ],
+   "club_labels": {
+    "vasco": "Vasco",
+    "bahia": "Bahia",
+    "espirito-santo": "Espirito Santo"
+   }
+  },
+  {
+   "id": "b4ab488b3a01b52a",
+   "title": "Marília vira ano invicto em jogos-treino preparatórios e mira mais um amistoso antes da A2",
+   "summary": "Torcedores do Marília se reúnem para pintar o Abreuzão antes da estreia na Série A2 De volta à Série A2 do Campeonato Paulista, o Marília encerrou 2026 com um retrospecto positivo nos jogos-treino de preparação para o estadual. Em quatro compromissos, o MAC…",
+   "image": "https://s2-ge.glbimg.com/0ca6ZthkI9zSUJ5PLx4nYk4MVwg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/L/jdArrmRCe0hPbteIvejA/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/marilia/noticia/2027/01/01/marilia-vira-ano-invicto-em-jogos-treino-preparatorios-e-mira-mais-um-amistoso-antes-da-a2.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:07:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "marilia"
+   ],
+   "club_labels": {
+    "marilia": "Marilia"
+   }
+  },
   {
    "id": "2175f403d003b8ca",
    "title": "Palmeiras oficializa retorno de Raphael Veiga após passagem pelo México",
@@ -2718,44 +2760,6 @@
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T17:02:28.750647Z"
-  },
-  {
-   "id": "5c4258ea08c47af0",
-   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T21:55:31Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T17:02:28.750647Z"
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
