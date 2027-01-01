@@ -1,9 +1,76 @@
 {
- "generated_at": "2027-01-01T23:02:13.186388Z",
+ "generated_at": "2027-01-01T23:07:31.560951Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d768f7d647841630",
+   "title": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1587208_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17692204/artur-jorge-revela-procupa-flamengo-por-que-recusou-convite-para-ficar-cruzeiro-era-impossivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T23:08:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   }
+  },
+  {
+   "id": "99a24430502db065",
+   "title": "Botafogo oficializa contratação de Rodrigo Caetano como novo CEO",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T23:08:09Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "ddf93a146cef0761",
+   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T23:08:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "5dfd2e649748da07",
    "title": "SAF do Confiança confirma Krystian, atacante revelado pelo Barra-SC, para temporada 2027",
@@ -24,73 +91,6 @@
    "club_labels": {
     "confianca": "Confiança",
     "barra-sc": "Barra-SC"
-   }
-  },
-  {
-   "id": "ddf93a146cef0761",
-   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T22:52:31.702723Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "99a24430502db065",
-   "title": "Botafogo oficializa contratação de Rodrigo Caetano como novo CEO",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T22:52:31.702285Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "d768f7d647841630",
-   "title": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
-   "summary": "",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1587208_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17692204/artur-jorge-revela-procupa-flamengo-por-que-recusou-convite-para-ficar-cruzeiro-era-impossivel",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T22:52:31.701765Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2756,24 +2756,6 @@
    }
   },
   {
-   "id": "3f74e6105b403ec3",
-   "title": "Palmeiras inicia último ano da gestão Leila com indefinição sobre futuro de Abel Ferreira",
-   "summary": "Gato Mestre traça o perfil estatístico de Abel Ferreira no comando do Palmeiras O futuro do Palmeiras para além de 2027 passa por duas decisões importantes: a escolha do próximo presidente e a definição sobre a permanência de Abel Ferreira. O treinador tem…",
-   "image": "https://s2-ge.glbimg.com/mEezPt0jRwHDgyisIOeGl9AGykE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/S/g/uLKtgfRnC8Jabuwqq6PQ/53892327364-bcd4cf03a1-h.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-inicia-ultimo-ano-da-gestao-leila-com-indefinicao-sobre-futuro-de-abel-ferreira.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2808,6 +2790,27 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T23:07:31.560951Z"
   },
   {
    "id": "202744c2ab0b9033",
