@@ -1,9 +1,48 @@
 {
- "generated_at": "2027-01-01T16:12:12.015113Z",
+ "generated_at": "2027-01-01T16:17:25.308006Z",
  "timezone": "America/Sao_Paulo",
- "count": 149,
+ "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d2216323580f36b4",
+   "title": "Feliz zagueiro novo: Uberlândia anuncia Luiz Otávio, ex-Ceará, na virada do ano",
+   "summary": "Uberlândia apresenta novos uniformes para 2027 com patch de campeão da Série D A virada do ano teve \"presente\" do Uberlândia para os torcedores. O clube anunciou a contratação do zagueiro Luiz Otávio, de 38 anos, que passou as últimas 10 temporadas no Ceará.…",
+   "image": "https://s2-ge.glbimg.com/sVUEqL1CKWB1YDm__GmluHTZfiI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/N/7vl1RaT5mmope5mkdpJA/img-8068.jpeg",
+   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/times/uberlandia/noticia/2027/01/01/feliz-zagueiro-novo-uberlandia-anuncia-luiz-otavio-ex-ceara-na-virada-do-ano.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T16:12:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ceara",
+    "uberlandia"
+   ],
+   "club_labels": {
+    "ceara": "Ceará",
+    "uberlandia": "Uberlandia"
+   }
+  },
+  {
+   "id": "5ae49342686e094a",
+   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
+   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T15:48:58Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
   {
    "id": "26cfc145160ccdce",
    "title": "São Paulo anuncia a contratação de Rafael Guanaes",
@@ -2599,166 +2638,42 @@
    }
   },
   {
-   "id": "84938bf2b200026b",
-   "title": "Partiu, Copinha! Times sergipanos embarcam para disputa do torneio em São Paulo",
-   "summary": "Confira as notícias do esporte sergipano desta quinta-feira (31) Toda virada de ano é assim: enquanto muita gente pensa nas festas de Réveillon, os times que irão disputar a Copa São Paulo de Futebol Júnior viajam para participar da maior competição de base…",
-   "image": "https://s2-ge.glbimg.com/W_8iOqPU-d43ZZM81gBI-tGWphI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/U/6wuqVGQha4bFb4LB7LrA/whatsapp-image-2026-12-31-at-09.16.36.jpeg",
-   "link": "https://ge.globo.com/se/futebol/copa-sp-de-futebol-junior/noticia/2026/12/31/partiu-copinha-times-sergipanos-embarcam-para-disputa-do-torneio-em-sao-paulo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:10:20Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T14:08:15Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
    ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
+  {
+   "id": "4c1fd39a1d4435df",
+   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
+   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T12:47:41Z",
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "sao-paulo"
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "55b782aeed54af04",
-   "title": "Fluminense x Fast - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Fluminense x Fast: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/to/futebol/copa-sp-de-futebol-junior/jogo/04-01-2027/fluminense-junior-fast.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:09:40Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "fast"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "fast": "Fast"
-   }
-  },
-  {
-   "id": "0e65c1134c7f6ca3",
-   "title": "Conheça o barbeiro convocado por Vini Jr. para cuidar do visual do atacante nas férias",
-   "summary": "Conheça o barbeiro pernambucano que fez o cabelo de Vini Jr. em Alagoas De um pequeno salão no Alto José do Pinho, na Zona Norte do Recife, para cuidar do visual de um dos principais jogadores do futebol mundial. Essa é a trajetória do pernambucano Alyson…",
-   "image": "https://s2-ge.glbimg.com/kmWKkG3HC6KyiSJcGG1toMPDMo0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/9/fdWN2UT5yR9BdU6w8o3g/saveclip.app-985232833-2205620476708043-4517377188719563573-n-fotor-2026123114335.png",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/31/conheca-o-barbeiro-convocado-por-vini-jr-para-cuidar-do-visual-nas-ferias-no-brasil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:05:48Z",
-   "module": "selecao",
-   "categories": [
-    "selecao"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "e84f66e2f84691f1",
-   "title": "Wallace Lemos avalia fim de amistosos na pré-temporada do Teresina sem vitórias: \"Faz parte\"",
-   "summary": "Teresina encerra pré-temporada sem vitórias e mira estreia no Piauiense O técnico Wallace Lemos avaliou o encerramento da sequência de amistosos do Teresina na pré-temporada para o Campeonato Piauiense de 2027. Sem conquistar vitórias nos testes…",
-   "image": "https://s2-ge.glbimg.com/pPWYRqApRQaz-gM8I068nxkN3YM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/z/U6J3bGRymbFfoFdqgrkQ/snapinsta-ai-4047850515574928207.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/teresina/noticia/2026/12/31/wallace-lemos-avalia-fim-de-amistosos-na-pre-temporada-do-teresina-sem-vitorias-faz-parte.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:00:51Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "teresina"
-   ],
-   "club_labels": {
-    "teresina": "Teresina"
-   }
-  },
-  {
-   "id": "f7504ecfe61c2ec7",
-   "title": "Torcida do Cruzeiro elege clássico com o Atlético-MG como o melhor jogo de 2026; veja lista",
-   "summary": "Com briga no fim, Cruzeiro vence Atlético-MG e é campeão mineiro A torcida do Cruzeiro elegeu o clássico com o Atlético-MG na final do Campeonato Mineiro como o melhor jogo da temporada celeste. A vitória por 1 a 0, no Mineirão, com torcida dividida, deu ao…",
-   "image": "https://s2-ge.glbimg.com/-ZQjlyl1uVCuyPQF4MO9y1uUNpc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/A/boQAqBR1ql0IUvDRYueQ/agif26030820525278.jpg",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/31/torcida-do-cruzeiro-elege-classico-com-o-atletico-mg-como-o-melhor-jogo-de-2026-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T17:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-mg",
-    "cruzeiro",
-    "vitoria"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG",
-    "cruzeiro": "Cruzeiro",
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "5c0419dcb73acc68",
-   "title": "Presidente do Vélez acusa Botafogo de golpe em compra de Montoro: “Não recebemos nada”",
-   "summary": "Dirigente afirma que clube argentino não foi pago pela ida do jovem ao Glorioso",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/jair_botafogo-e1798662860229.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/presidente-do-velez-acusa-botafogo-de-golpe-em-compra-de-montoro-nao-recebemos-nada/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2026-12-31T16:57:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "d6b306eb4a237c81",
-   "title": "Vasco oficializa empréstimo de Spinelli ao Mirassol até o fim de 2027",
-   "summary": "Argentino perdeu espaço após a chegada de reforços ao ataque vascaíno e vai disputar a Série A pelo Leão",
-   "image": "https://images.metroimg.com/2026/05/vasco-22.jpg",
-   "link": "https://www.metropoles.com/esportes/vasco-oficializa-emprestimo-de-spinelli-ao-mirassol-ate-o-fim-de-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T16:55:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "vasco",
-    "mirassol"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "cce34490d67ffc1c",
-   "title": "Rwan Cruz rescinde contrato com Botafogo e segue em definitivo para o Ludogorets",
-   "summary": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" Rwan Cruz não é mais jogador do Botafogo. Contratado em fevereiro de 2025, o atacante teve a rescisão do contrato com o clube carioca - que iria até o fim de 2028 - publicada no Boletim…",
-   "image": "https://s2-ge.glbimg.com/I9W1CnHSuBgvapqd5eKwg5R3EeQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/A/h/yyAVvSQ2WzXlbM6Ez7Ig/70.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/31/rwan-cruz-rescinde-contrato-com-botafogo-e-segue-em-definitivo-para-o-ludogorets.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:54:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
   },
   {
    "id": "202744c2ab0b9033",
@@ -2777,6 +2692,101 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
+  },
+  {
+   "id": "ce74282cb5fb0f35",
+   "title": "Irmão de Diógenes e também goleiro, Isaac faz post emocionado após tragédia: 'Irei fazer de tudo para continuar nosso sonho'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T16:17:25.308006Z"
   },
   {
    "id": "631dfb088088da66",
