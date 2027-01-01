@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:47:11.133251Z",
+ "generated_at": "2027-01-01T15:52:13.452698Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -7,8 +7,8 @@
   {
    "id": "26cfc145160ccdce",
    "title": "São Paulo anuncia a contratação de Rafael Guanaes",
-   "summary": "O São Paulo anunciou a contratação do técnico Rafael Guanaes. O treinador assume o novo clube com contrato de duas temporadas. + Siga o canal ge São Paulo no WhatsApp Guanaes foi o escolhido da nova gestão do São Paulo para substituir Dorival Júnior por se…",
-   "image": "https://s2-ge.glbimg.com/YTYL-YiIPVewNv7CNO2VOP7gLz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/l/6tldvDRWyPAAksqCgHMg/ge1-7-.png",
+   "summary": "Veja a vibração de Rafael Guanaes com vitória do Mirassol sobre o Lanús na Libertadores O São Paulo anunciou a contratação do técnico Rafael Guanaes. O treinador assume o novo clube com contrato de duas temporadas. + Siga o canal ge São Paulo no WhatsApp…",
+   "image": "https://s2-ge.glbimg.com/qMBBOHjzBn6Baj9xGDWrd_VsmgQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/J/p/4dtTPqSGmPXiuNYFPTDQ/whatsapp-image-2027-01-01-at-12.44.58.jpeg",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-anuncia-a-contratacao-de-rafael-guanaes.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -18,10 +18,14 @@
     "mercado"
    ],
    "clubs": [
-    "sao-paulo"
+    "sao-paulo",
+    "vitoria",
+    "mirassol"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo"
+    "sao-paulo": "São Paulo",
+    "vitoria": "Vitória",
+    "mirassol": "Mirassol"
    }
   },
   {
