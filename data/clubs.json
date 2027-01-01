@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 165,
+ "count": 166,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -1295,6 +1295,14 @@
     "leao da barra"
    ],
    "source": "cadastro"
+  },
+  "vitoria-es": {
+   "name": "Vitoria-ES",
+   "aliases": [
+    "vitoria es"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2027-01-01"
   },
   "volta-redonda": {
    "name": "Volta Redonda",
