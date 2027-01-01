@@ -1,9 +1,67 @@
 {
- "generated_at": "2027-01-01T17:37:11.130906Z",
+ "generated_at": "2027-01-01T17:42:11.583196Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "aac1e4e0a9691d82",
+   "title": "São Paulo oficializa Cícero Souza, ex-Palmeiras e CBF, como novo executivo de futebol",
+   "summary": "Aos 52 anos, o profissional com passagens por clubes da elite nacional e Seleção Brasileira chega para o cargo que era ocupado por Rafinha",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1fe-1f1ea.png",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-oficializa-cicero-souza-ex-palmeiras-e-cbf-como-novo-executivo-de-futebol/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T17:39:12Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "92c6ed2c08ba86f0",
+   "title": "Novo CEO do futebol do Botafogo, Rodrigo Caetano é pai de jogador do clube; conheça Martin",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Ex-CBF, Rodrigo Caetano foi anunciado nesta sexta-feira como novo CEO do futebol do Botafogo. O dirigente já vinha trabalhando nos bastidores e, a partir de agora, será o…",
+   "image": "https://s2-ge.glbimg.com/L0nA6c_b0d532tY1MtgJhpDC4x0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/H/h/LrIwEGSpyzAj3kll7YXg/saveclip.app-982954101-18256374154315234-9147970330472943747-n-2-.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/novo-ceo-do-futebol-do-botafogo-rodrigo-caetano-e-pai-de-jogador-do-clube-conheca-martin.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:38:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "f6417e7db7d5fa1d",
+   "title": "Cruzeiro-AL perde amistoso e técnico volta para as divisões de base",
+   "summary": "Meia do Cruzeiro-AL, Didira diz que vai surpreender críticos O Campeonato Alagoano ainda não começou, mas um time já mexeu na comissão técnica. Quarta-feira, o Cruzeiro-AL perdeu o amistoso para o CSE por 3 a 1, em Palmeira dos Índios, e o treinador Luiz…",
+   "image": "https://s2-ge.glbimg.com/ZaI9vjGH8-wcpCpLjBCzDstqyWw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/4/rjoKK2RgOrQEaSWofv0Q/captura-de-tela-2026-11-07-142554.png",
+   "link": "https://ge.globo.com/al/futebol/times/cruzeiro-al/noticia/2027/01/01/cruzeiro-al-perde-amistoso-e-tecnico-volta-para-as-divisoes-de-base.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T17:36:08Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "cruzeiro-al"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "cruzeiro-al": "Cruzeiro-AL"
+   }
+  },
   {
    "id": "ee26a11dad0a0f38",
    "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
@@ -349,7 +407,7 @@
    "id": "ae12323d44a9a49f",
    "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
    "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/guanaes_sao_paulo-e1798823965978.jpg?w=200",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/cciero_souza_spfc-e1798824729326.jpg?w=200",
    "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
    "source": "CNN Brasil",
    "source_id": "cnn",
@@ -2703,62 +2761,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "3ff3f0bd1aa40898",
-   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
-   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T14:08:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "4c1fd39a1d4435df",
-   "title": "Após 5 anos, São Paulo encerra dívida com Daniel Alves; veja quanto clube pagou ao lateral",
-   "summary": "Acordo com o lateral foi quitado no dia 30 de dezembro com pagamento de R$ 460 mil",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2021%2F0923%2Fr913259_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17689721/sao-paulo-encerra-divida-com-daniel-alves-apos-5-anos-veja-quanto-clube-pagou-ao-lateral",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:47:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
    }
   },
   {
