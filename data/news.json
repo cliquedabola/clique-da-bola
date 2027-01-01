@@ -1,9 +1,81 @@
 {
- "generated_at": "2027-01-01T15:37:11.237589Z",
+ "generated_at": "2027-01-01T15:42:11.918998Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "26cfc145160ccdce",
+   "title": "São Paulo anuncia a contratação de Rafael Guanaes",
+   "summary": "O São Paulo anunciou a contratação do técnico Rafael Guanaes. O treinador assume o novo clube com contrato de duas temporadas. + Siga o canal ge São Paulo no WhatsApp Guanaes foi o escolhido da nova gestão do São Paulo para substituir Dorival Júnior por se…",
+   "image": "https://s2-ge.glbimg.com/YTYL-YiIPVewNv7CNO2VOP7gLz0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/l/6tldvDRWyPAAksqCgHMg/ge1-7-.png",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-anuncia-a-contratacao-de-rafael-guanaes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:40:56Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "53b7bba141397d3b",
+   "title": "Do futebol ao paradesporto: confira as retrospectivas do esporte acreano de 2026",
+   "summary": "Chegou a hora de relembrar os fatos mais marcantes do esporte acreano em 2026. Dos campeões estaduais do futebol, vôlei, basquete e handebol até medalhas conquistadas em âmbito nacional e internacional. Confira abaixo as retrospectivas: Futebol: todos os…",
+   "image": "https://s2-ge.glbimg.com/tVWGcG0hKoKhddZqbcj981vez5U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/B/ZgidmsRAaU5R2rXtwjtg/whatsapp-image-2026-11-21-at-23.29.06-2-.jpeg",
+   "link": "https://ge.globo.com/ac/noticia/2027/01/01/do-futebol-ao-paradesporto-confira-as-retrospectivas-do-esporte-acreano-de-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:38:56Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "1ba71d32ad859f6c",
+   "title": "Neymar vai a velório de Diógenes em Santos",
+   "summary": "Velório de Diógenes, mãe e filho acontece nesta sexta-feira (1º) Neymar foi um dos companheiros de Diógenes no velório que marcou a despedida do goleiro do Santos, na manhã desta sexta-feira (1º). Ele chegou ao Memorial Necrópole Ecumênica por volta de 12h40.…",
+   "image": "https://s2-ge.glbimg.com/vocuB7XflT4PgAulMh2u6q5aawM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/J/92qJ7ZThaGa7QdXWe1jA/whatsapp-image-2027-01-01-at-09.53.58.jpeg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/neymar-vai-a-velorio-de-diogenes-em-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:38:44Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "cd2540fa55bdd587",
+   "title": "Morre Arthur Sales, ex-Vasco, aos 24 anos",
+   "summary": "Arthur Sales comenta sobre a cobrança de pênalti defendida por Carlos Miguel Arthur Sales, de 24 anos, morreu nesta sexta-feira, 1º de janeiro de 2027. O Mamelodi Sundowns, clube do atacante brasileiro, comunicou o falecimento do jovem com nota oficial.…",
+   "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/morre-arthur-sales-ex-vasco-aos-24-anos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T15:37:02Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
   {
    "id": "717c29e07635d7d4",
    "title": "São Paulo não chega a acordo com o Vasco e recua em negócio por Adson",
@@ -2683,82 +2755,6 @@
    "club_labels": {
     "botafogo": "Botafogo"
    }
-  },
-  {
-   "id": "1ee958e2f3f3a734",
-   "title": "Santos continuará pagando salário de Diógenes à família do goleiro até 2028",
-   "summary": "O Santos manterá os vencimentos de Diógenes em dia, mesmo após a morte do goleiro, até o fim do contrato, em dezembro de 2028",
-   "image": "https://images.metroimg.com/2026/12/maria-clara-coutinho-esposa-de-goleiro-diogenes-3.jpg",
-   "link": "https://www.metropoles.com/esportes/santos-continuara-pagando-salario-de-diogenes-a-familia-do-goleiro-ate-2028",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2026-12-31T16:48:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "f599369bddf29d9e",
-   "title": "Ito Roque avalia preparação do Campinense e aponta ajustes para o Paraibano 2027",
-   "summary": "Torcedores do Campinense sonham com título estadual em 2027 Na preparação para o Campeonato Paraibano 2027, o Campinense realizou apenas um amistoso para avaliar a equipe comandada por Ito Roque. A Raposa enfrentou o ABC e foi superada por 2 a 0, mas, apesar…",
-   "image": "https://s2-ge.glbimg.com/TBXDjw2XoSA4YpaS3_Ur6eZyoow=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/9/2/Xzsm4dRVAjlbDlaUnL0A/ito-roque-e-apresentado-como-tecnico-do-campinense.jpg",
-   "link": "https://ge.globo.com/pb/futebol/times/campinense/noticia/2026/12/31/ito-roque-avalia-preparacao-campinense-e-aponta-ajustes-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:44:09Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "abc",
-    "campinense"
-   ],
-   "club_labels": {
-    "abc": "ABC",
-    "campinense": "Campinense"
-   }
-  },
-  {
-   "id": "ade51c81779e38cf",
-   "title": "Ex-jogadores do Sport não são anunciados oficialmente pelo CSA, mas participam de amistoso",
-   "summary": "Sergio Bareiro marca de pênalti para o CSA contra o América-SE O amistoso do CSA contra o América-SE nesta quarta-feira serviu para o técnico Felipe Surian avaliar os jogadores que fazem parte do elenco azulino. As exceções foram o lateral-direito Joaquin…",
-   "image": "https://s2-ge.glbimg.com/cfCv3F7_JIUWJMH-CGrUMkUIlcA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/T/XcxoIGT7GWGOiPAyRe5A/whatsapp-image-2026-12-30-at-17.33.40-1-.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2026/12/31/ex-jogadores-do-sport-nao-sao-anunciados-oficialmente-pelo-csa-mas-participam-de-amistoso.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:40:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "csa"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "csa": "CSA"
-   }
-  },
-  {
-   "id": "75684e2601e8637d",
-   "title": "Globo e Grupo RBS fecham acordo para transmissão do Campeonato Gaúcho 2027; veja onde assistir",
-   "summary": "Gauchão 2027: FGF promove evento de lançamento do campeonato Globo, sportv, Premiere e Grupo RBS fecharam acordo com a Federação Gaúcha de Futebol (FGF) para a transmissão do Campeonato Gaúcho de 2027. Todas as partidas da competição terão transmissão nas TVs…",
-   "image": "https://s2-ge.glbimg.com/9cB6OvBM7fR8pOlPOLBavTnkMNU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/e/sFgGTyS8ibcDKnCXdFAw/bola.jpg",
-   "link": "https://ge.globo.com/rs/futebol/campeonato-gaucho/noticia/2026/12/31/globo-e-grupo-rbs-fecham-acordo-para-transmissao-do-campeonato-gaucho-2027-veja-onde-assistir.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T16:36:22Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "202744c2ab0b9033",
