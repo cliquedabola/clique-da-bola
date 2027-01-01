@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:27:10.369070Z",
+ "generated_at": "2027-01-01T21:32:12.443317Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -69,7 +69,7 @@
   {
    "id": "8f616f320737bc8f",
    "title": "CBF e Presidente da Fifa lamentam morte de Arthur Sales: \"Profundamente entristecido\"",
-   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira Estou profundamente entristecido com o falecimento trágico do avançado do Mamelodi Sundowns, Arthur Sales, de 24 anos. Há apenas algumas semanas, a 16 de dezembro, participou na…",
+   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira A Confederação de Brasileira de Futebol (CBF) e o presidente da Fifa, Gianni Infantino, manifestaram-se em relação à morte de Arthur Sales, ocorrida nesta sexta-feira, 1º de janeiro…",
    "image": "https://s2-ge.glbimg.com/AcnubvcLnR4l0La5DxwtNJTlvDE=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s02.video.glbimg.com/deo/vi/05/71/15377105",
    "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/presidente-da-fifa-e-cbf-se-manifestam-sobre-morte-de-arthur-sales-profundamente-entristecido.ghtml",
    "source": "GE (Globo Esporte)",
@@ -84,8 +84,7 @@
    "club_labels": {
     "vasco": "Vasco",
     "bahia": "Bahia"
-   },
-   "og_tried_at": "2027-01-01T21:27:10.369070Z"
+   }
   },
   {
    "id": "4792cab825c68d3e",
