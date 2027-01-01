@@ -1,9 +1,139 @@
 {
- "generated_at": "2027-01-01T22:12:12.029622Z",
+ "generated_at": "2027-01-01T22:17:24.160761Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "6839f1b9c522cc41",
+   "title": "Vasco e São Paulo desistem de acordo por Adson; clubes têm razões diferentes por desistência de negócio",
+   "summary": "ESPN explica os bastidores da negociação frustrada entre as partes",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0528%2Fr1664630_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:26:39Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "vasco"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "86669a4618c53202",
+   "title": "São Paulo encaminha rescisão de André Silva e vai parcelar dívida milionária com atacante",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1107%2Fr1572243_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17692382/sao-paulo-encaminha-rescisao-andre-silva-vai-parcelar-divida-milionaria-atacante-veja-detalhes",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:26:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-01T22:17:24.160761Z"
+  },
+  {
+   "id": "ddf93a146cef0761",
+   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:17:24.323691Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "99a24430502db065",
+   "title": "Botafogo oficializa contratação de Rodrigo Caetano como novo CEO",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:17:24.323249Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "d768f7d647841630",
+   "title": "Artur Jorge revela procura do Flamengo e diz por que recusou convite para ficar no Cruzeiro: 'Era impossível...'",
+   "summary": "",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1587208_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17692204/artur-jorge-revela-procupa-flamengo-por-que-recusou-convite-para-ficar-cruzeiro-era-impossivel",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:17:24.322717Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "cruzeiro"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "cruzeiro": "Cruzeiro"
+   },
+   "og_tried_at": "2027-01-01T22:17:24.160761Z"
+  },
+  {
+   "id": "3ff3f0bd1aa40898",
+   "title": "Byanca Brasil acaba com outro domínio do Corinthians e é eleita Rainha da América",
+   "summary": "Vencedora do Prêmio ESPN Bola de Prata de 2025, a 'Rainha das Lambretas' recebeu 66 dos 250 votos de jornalistas e desbancou Vic Albuquerque, agora ex-jogadora do Corinthians, que ficou com a 2ª colocação",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1209%2Fr1586928_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17690126/byanca-brasil-acaba-com-outro-dominio-do-corinthians-e-e-eleita-rainha-da-america",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T22:16:25Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   },
+   "og_tried_at": "2027-01-01T22:17:24.160761Z"
+  },
   {
    "id": "a29de172fffe6452",
    "title": "Thiago Alves deixa cargo de gerente de futebol do Botafogo",
@@ -345,51 +475,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "ddf93a146cef0761",
-   "title": "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo",
-   "summary": "Atacante esteve cedido ao São Paulo na última temporada",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1125%2Fr1751030_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17692121/bahia-negocia-artur-atacante-adeus-sao-paulo-retorno-botafogo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T20:15:05Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "99a24430502db065",
-   "title": "Botafogo oficializa contratação de Rodrigo Caetano, ex-CBF, como novo CEO",
-   "summary": "Glorioso também anunciou nas últimas horas mais duas contratações",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756920_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/serie-b/artigo/_/id/17691241/botafogo-oficializa-rodrigo-caetano-ex-cbf-novo-ceo",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T20:15:05Z",
-   "module": "brasileirao-b",
-   "categories": [
-    "brasileirao-b"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
@@ -1110,28 +1195,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro",
     "cruzeiro-al": "Cruzeiro-AL"
-   }
-  },
-  {
-   "id": "6839f1b9c522cc41",
-   "title": "Vasco e São Paulo desistem de acordo por Adson; clubes têm razões diferentes por desistência de negócio",
-   "summary": "ESPN explica os bastidores da negociação frustrada entre as partes",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0528%2Fr1664630_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T17:32:41Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
    }
   },
   {
@@ -2686,102 +2749,6 @@
    "club_labels": {}
   },
   {
-   "id": "5be26e163307afd5",
-   "title": "De volta ao Náutico, Caio Dantas quer repetir faro de gol e escrever nova história nos Aflitos",
-   "summary": "Caio Dantas fala sobre retorno ao Náutico Cinco anos depois de uma passagem curta, mas de bons números, Caio Dantas está de volta ao Náutico. O atacante retorna aos Aflitos para assumir a missão de ser o homem-gol da equipe em 2027. Marco Antônio volta ao…",
-   "image": "https://s2-ge.glbimg.com/ohWg0jOS-eFf-fhxUIJVQpY18eQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/4/mXQeIAQdOoZkzUIBlYEg/caio.jpg",
-   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2027/01/01/de-volta-ao-nautico-caio-dantas-quer-repetir-faro-de-gol-e-escrever-nova-historia-nos-aflitos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "nautico"
-   ],
-   "club_labels": {
-    "nautico": "Náutico"
-   }
-  },
-  {
-   "id": "45d0a6a4d5ebad44",
-   "title": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco",
-   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco O São Paulo começa 2027 com pendências de 2026. Ainda há negociações abertas e decisões que precisarão ser tomadas nas próximas semanas, já depois da reapresentação do elenco, neste…",
-   "image": "https://s2-ge.glbimg.com/Y2O8EwVQIgSkp2dy18gGZin6xa8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/w/2/9vgagRSsCLWZd80sOjUQ/img-3109-jpg-1229x1536.jpeg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-inicia-2027-com-pendencias-as-vesperas-da-reapresentacao-do-elenco.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "2b049e29b03eb088",
-   "title": "Willian Bigode, Ralf, Pablo... veja os \"medalhões\" do Paranaense 2027",
-   "summary": "Talismã coxa-branca: Geraldo está de volta ao futebol paranaense O Campeonato Paranaense de 2027 começa no domingo e terá, em campo, jogadores de renome. Sem considerar atletas da dupla Athletico e Coritiba, que terão elencos formados majoritariamente por…",
-   "image": "https://s2-ge.glbimg.com/NZmZD3olYr26kRJBz8GO9iO2A7Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/i/bu4sB6QzWdTmdsEpAsKQ/colagem-1798718374083.jpg",
-   "link": "https://ge.globo.com/pr/futebol/campeonato-paranaense/noticia/2027/01/01/willian-bigode-ralf-pablo-veja-os-medalhoes-do-paranaense-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "athletico-pr",
-    "coritiba"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "f0144597d2cf85e0",
-   "title": "Pedidos para 2027: veja lista de desejos do Vasco para o ano",
-   "summary": "Lédio Carmona sobre o Vasco: \"Não consigo ver outro time para surpreender em 2027\" A torcida do Vasco deseja um ano novo de 2027 de felicidade, paz e conquistas. Para isso, o clube tem algumas demandas que podem encaminhar uma boa temporada, que envolvem o…",
-   "image": "https://s2-ge.glbimg.com/UnqOD9DD6Pwk5mgfptb33SDQAoI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/W/ga2pzgTuyeIC3ZZBSJmA/55664448020-0a76e5f686-h.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/01/pedidos-para-2027-veja-lista-de-desejos-do-vasco-para-o-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "e12771374a11295f",
-   "title": "Do futebol de areia a passagem pela Europa: quem é Fernandinho, aposta do Santa Cruz em 2027",
-   "summary": "Reformado, estádio Paulo Coelho receberá Petrolina x Santa Cruz A trajetória de Fernandinho até chegar ao Santa Cruz começou longe dos gramados. Aos sete anos, o volante deu os primeiros passos no futebol de areia, no Rio de Janeiro, por incentivo da mãe.…",
-   "image": "https://s2-ge.glbimg.com/f8zYO1icr5BunSoIxAtRQ_wjlRM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/Z/OwcZe5SaSQC82SfewBqA/foto-fernandinho.png",
-   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2027/01/01/do-futebol-de-areia-a-passagem-pela-europa-quem-e-fernandinho-aposta-do-santa-cruz-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santa-cruz",
-    "petrolina"
-   ],
-   "club_labels": {
-    "santa-cruz": "Santa Cruz",
-    "petrolina": "Petrolina"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2798,6 +2765,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-01T22:17:24.160761Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-01T22:17:24.160761Z"
   },
   {
    "id": "202744c2ab0b9033",
