@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:32:12.460204Z",
+ "generated_at": "2027-01-01T05:37:32.595580Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2619,90 +2619,6 @@
    }
   },
   {
-   "id": "143917be08f59c38",
-   "title": "Esposa de Diógenes descreve acidente",
-   "summary": "Esposa de Diógenes, Maria Clara Coutinho descreveu o acidente de lancha que vitimou goleiro do Santos e outros familiares em Búzios",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765829_923x520_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689020/esposa-diogenes-goleiro-santos-descreve-acidente-afirma-vitimas-cairam-mar-nao-viu-piloto-prestar-socorro-havia-so-um-colete-salva-vida",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T12:22:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "15a7a95ffe272dc3",
-   "title": "Volta Redonda negocia saída definitiva de Gabriel Pinheiro ao Juventude",
-   "summary": "Aos 19 min do 2º tempo - gol de cabeça de Gabriel Pinheiro do Juventude contra o São Paulo O Volta Redonda acertou a venda do zagueiro Gabriel Pinheiro, de 29 anos, ao Juventude. Os valores da negociação não foram divulgados. O defensor, que estava emprestado…",
-   "image": "https://s2-ge.glbimg.com/dVf7nZCG6ZV5C34nkXj78Y08h74=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/C/i/vsLNSbSFeZYMAmbqjamg/whatsapp-image-2025-04-27-at-18.25.32-1-.jpeg",
-   "link": "https://ge.globo.com/rj/sul-do-rio-costa-verde/futebol/times/volta-redonda/noticia/2026/12/31/volta-redonda-negocia-saida-definitiva-de-gabriel-pinheiro-ao-juventude.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:19:30Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "juventude",
-    "volta-redonda"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "juventude": "Juventude",
-    "volta-redonda": "Volta Redonda"
-   }
-  },
-  {
-   "id": "35366c4450683ce7",
-   "title": "Retrospectiva 2026: Atlético-PI enumera conquistas no futebol masculino, feminino e futsal",
-   "summary": "Brasileirão feminino 2027: Atlético-PI anuncia reforços para a temporada O ano de 2026 foi a temporada mais bem-sucedida da história do Atlético-PI como um todo. O clube conquistou diversos feitos inéditos e conquistas marcantes em todos os seus…",
-   "image": "https://s2-ge.glbimg.com/0DdYzudKuRfPo8fvQd6r2W7Vukg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/9/ED74IuSeiHqudyVYivew/saveclip.app-887143106-18129132574865867-2610476267132497628-n.jpg",
-   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2026/12/31/retrospectiva-2026-atletico-pi-enumera-conquistas-no-futebol-masculino-feminino-e-futsal.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:18:58Z",
-   "module": "futebol-feminino",
-   "categories": [
-    "futebol-feminino"
-   ],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "a56feb6f93695311",
-   "title": "Retrospectiva 2026: River-PI e Flamengo-PI retornam à elite estadual; Leão encerra jejum",
-   "summary": "River-PI vence o Flamengo-PI e conquista título do Campeonato Piauiense Série B 2026 O retorno de River-PI e Flamengo-PI à elite marcou a temporada de 2026. Os dois maiores campeões do futebol local conquistaram o acesso à Primeira Divisão Estadual após…",
-   "image": "https://s2-ge.glbimg.com/4thkVGun4sMF2cHWT-VtQDnRdGM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/0/ey5BORSI21fv3a51KbSA/colagem-1798663901651.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2026/12/31/retrospectiva-2026-river-pi-e-flamengo-pi-retornam-a-elite-estadual-apos-quatro-anos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:18:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "flamengo-pi",
-    "river-pi"
-   ],
-   "club_labels": {
-    "flamengo-pi": "Flamengo-PI",
-    "river-pi": "River-PI"
-   }
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2737,6 +2653,82 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "fa9fd02581a752d5",
+   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T00:36:41Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+  },
+  {
+   "id": "5c4258ea08c47af0",
+   "title": "Morre Eduardo Vassoura, ex-dirigente do Flamengo famoso por episódio 'Quem é Waldemar?'",
+   "summary": "",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765684_750x422_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17687989/morre-eduardo-vassoura-dirigente-flamengo-famoso-episodio-quem-e-waldemar",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T21:55:31Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   },
+   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+  },
+  {
+   "id": "670175756471e0b4",
+   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:46Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T05:37:32.595580Z"
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T05:37:32.595580Z"
   },
   {
    "id": "631dfb088088da66",
