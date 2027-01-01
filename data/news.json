@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T13:22:31.535186Z",
+ "generated_at": "2027-01-01T13:27:30.678356Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
    "id": "6bd44de713e245d4",
-   "title": "Elenco do Fluminense-PI sub-20 embarca para disputar Copinha 2027",
+   "title": "Elenco do Fluminense-PI sub-20 embarca para disputar a Copinha 2027",
    "summary": "Fluminense-PI viaja na sexta-feira (01) para disputar a Copinha O elenco sub-20 do Fluminense-PI embarcou nesta sexta-feira, 1º de janeiro, para São Paulo, onde vai disputar a Copa São Paulo de Futebol Júnior de 2027. A delegação tricolor saiu do Aeroporto…",
    "image": "https://s2-ge.glbimg.com/reFTDgZULwfq4Qe7XQyLW2YmV9A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/A/py84CURdaH5tAQHLf5Gg/colagem-1798807434772.jpg",
    "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/elenco-do-fluminense-pi-sub-20-embarca-para-disputar-copinha-2027.ghtml",
@@ -2597,8 +2597,7 @@
    ],
    "club_labels": {
     "corinthians": "Corinthians"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "4c1fd39a1d4435df",
@@ -2616,8 +2615,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
@@ -2653,8 +2651,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "fa9fd02581a752d5",
@@ -2672,8 +2669,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "5c4258ea08c47af0",
@@ -2691,8 +2687,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "670175756471e0b4",
@@ -2710,8 +2705,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "2be4107f6b5823b7",
@@ -2729,8 +2723,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T13:22:31.535186Z"
+   }
   },
   {
    "id": "631dfb088088da66",
