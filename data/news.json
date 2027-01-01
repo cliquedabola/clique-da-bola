@@ -1,9 +1,51 @@
 {
- "generated_at": "2027-01-01T13:27:30.678356Z",
+ "generated_at": "2027-01-01T13:32:13.108452Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "47cfdcb35b14c30c",
+   "title": "De Dubai ao kuduro: jogadores de Athletico, Coritiba e Paraná Clube mostram a chegada de 2027",
+   "summary": "Josué, camisa 10 do Coritiba, curtindo no ritmo kuduro Jogadores de Athletico, Coritiba e Paraná Clube aproveitaram a chegada de 2027 de diferentes maneiras. Entre festas em família, encontros com amigos e comemorações fora do Brasil, os atletas…",
+   "image": "https://s2-ge.glbimg.com/Co45TYeIYj2aOjUs8foa7C8EI88=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/o/v/kmYXATTKCJNeAKfWDlBQ/colagem-1798809557581.jpg",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2027/01/01/de-dubai-ao-kuduro-jogadores-de-athletico-coritiba-e-parana-clube-mostram-a-chegada-de-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T13:26:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "athletico-pr",
+    "coritiba",
+    "parana-clube"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR",
+    "coritiba": "Coritiba",
+    "parana-clube": "Parana Clube"
+   }
+  },
+  {
+   "id": "c80f0ddd403193f8",
+   "title": "Bahia lamenta morte de médica em Salvador após desabamento durante festa de Réveillon",
+   "summary": "Maria Luísa Gama Andrade, de 27 anos, morreu após parte da estrutura de um imóvel ceder no Rio Vermelho",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/DESABAMENTO-REVEILLON-SALVADOR.png?w=1024",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/bahia/bahia-lamenta-morte-de-medica-em-salvador-apos-desabamento-durante-festa-de-reveillon/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-01T13:20:03Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "bahia"
+   ],
+   "club_labels": {
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "6bd44de713e245d4",
    "title": "Elenco do Fluminense-PI sub-20 embarca para disputar a Copinha 2027",
@@ -94,7 +136,7 @@
   {
    "id": "abe32396bccb531e",
    "title": "Botafogo anuncia contratação de Rodrigo Caetano para comandar o futebol do clube a partir de 2027",
-   "summary": "Pacotão de reforços: Botafogo anuncia três novidades para 2027 O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não…",
+   "summary": "O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções masculinas do Brasil, que não teve o contrato renovado pela CBF, vai ser o nome forte para…",
    "image": "https://s2-ge.glbimg.com/DVF5pfJblYZTnIP2mVUZGIQ3MCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/E/g/3wFxKoQyAbOBAEPzXCtQ/ac4e9b2a394741c2a90b179a950763f7.png",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2687,42 +2729,6 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "670175756471e0b4",
-   "title": "Condutor de lancha se desesperou e tentou fugir, diz delegado",
-   "summary": "",
-   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765611_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687441/delegado-diz-que-condutor-de-lancha-em-acidente-que-vitimou-diogenes-se-desesperou-e-tentou-fugir",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:46Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2be4107f6b5823b7",
-   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-30T20:21:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
