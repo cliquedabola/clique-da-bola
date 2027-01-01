@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:42:30.111382Z",
+ "generated_at": "2027-01-01T16:47:25.321740Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://www.espn.com.br/futebol/brasileirao/artigo/_/id/17691750/vasco-e-sao-paulo-desistem-acordo-adson-clubes-razoes-diferentes-desistencia-negocio",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2027-01-01T16:42:30.306063Z",
+   "published_at": "2027-01-01T16:47:25.506744Z",
    "module": "brasileirao-a",
    "categories": [
     "brasileirao-a"
@@ -24,8 +24,7 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "ee26a11dad0a0f38",
@@ -35,7 +34,7 @@
    "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2027-01-01T16:42:30.305461Z",
+   "published_at": "2027-01-01T16:47:25.505760Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
@@ -43,8 +42,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "644650cbec60957c",
@@ -62,14 +60,13 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "d4add700e926bde9",
    "title": "Arrascaeta e Bruno Henrique terão chance de alcançar feito que só nove atletas atingiram no Flamengo",
    "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Arrascaeta e Bruno Henrique estão eternizados no Flamengo. Maiores campeões da história rubro-negra, com 19 títulos oficiais, os dois ídolos viraram bustos na sede da Gávea em 2026. E a dupla…",
-   "image": "https://s2-ge.glbimg.com/10UK0rSL0lXYsQaUBtPpwYu2Lbg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/o/M/4KMNVYQNKAtTl5gs6BvQ/23.jpg",
+   "image": "https://s2-ge.glbimg.com/TujpWqefO1VJ2xcg43qRV3pflWw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/S/waD0rBS5W8azsLfKzYmQ/whatsapp-image-2027-01-01-at-12.43.12.jpeg",
    "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/arrascaeta-e-bruno-henrique-terao-chance-de-alcancar-feito-que-so-nove-atletas-atingiram-no-flamengo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2679,8 +2676,7 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
@@ -2716,8 +2712,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "fa9fd02581a752d5",
@@ -2735,8 +2730,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "5c4258ea08c47af0",
@@ -2754,8 +2748,7 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "670175756471e0b4",
@@ -2773,8 +2766,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "2be4107f6b5823b7",
@@ -2792,8 +2784,7 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-01T16:42:30.111382Z"
+   }
   },
   {
    "id": "631dfb088088da66",
