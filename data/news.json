@@ -1,9 +1,25 @@
 {
- "generated_at": "2027-01-01T12:12:12.727937Z",
+ "generated_at": "2027-01-01T12:17:11.106031Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "2cd8ccf4cb051b21",
+   "title": "Fotógrafo conta como troca de conserto em sua câmera após bolada rendeu trabalho na Copinha",
+   "summary": "Fotógrafo troca conserto de lente por viagem à Copinha após bolada quebrar equipamento O que começou como um prejuízo terminou se tornando a realização de um sonho logo no início da carreira do fotógrafo piauiense Samuel Pereira. Durante uma partida do…",
+   "image": "https://s2-ge.glbimg.com/XpkGy3jRX4v6-8HGV2NSC-N8kjY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/5/RhO6D6SOOaMGrquYNtXg/colagem-1798657923734.jpg",
+   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/fotografo-conta-como-troca-de-conserto-em-sua-camera-apos-bolada-rendeu-trabalho-na-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T12:10:27Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
   {
    "id": "1adcc758fbdadeae",
    "title": "Vasco é o time mais capixaba na Copinha 2027; veja todos os jogadores nascidos no Espírito Santo",
@@ -2702,24 +2718,6 @@
    "summary": "",
    "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765485_1296x729_16%2D9.jpg",
    "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17689316/irmao-diogenes-tambem-goleiro-isaac-faz-post-emocionado-apos-tragedia-irei-fazer-de-tudo-para-continuar-nosso-sonho",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T00:36:41Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "fa9fd02581a752d5",
-   "title": "Empresário de Diógenes se emociona e diz: 'Não sabia nadar'",
-   "summary": "",
-   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765777_1296x729_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17688733/empresario-diogenes-entrevista-espn-emocionado-pede-justica-tragedia",
    "source": "ESPN Brasil",
    "source_id": "espn",
    "published_at": "2026-12-31T00:36:41Z",
