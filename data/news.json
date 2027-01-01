@@ -1,9 +1,47 @@
 {
- "generated_at": "2027-01-01T21:12:12.642881Z",
+ "generated_at": "2027-01-01T21:17:10.805335Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "4792cab825c68d3e",
+   "title": "Antes da estreia do Campeonato Sergipano, Confiança confirma atacante Marcelinho",
+   "summary": "Falta pouco para o início da temporada 2027 mas o Confiança ainda faz algumas movimentações de mercado. Na tarde desta sexta-feira, a diretoria azulina confirmou a contratação de mais um nome para o ataque. É o Marcelinho, de 27 anos. Marcelinho reforça…",
+   "image": "https://s2-ge.glbimg.com/IsNpMYgwfERGD2xEGmQMLTgh-_I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/e/D/VLFWVDTJKLCbXex8jLzA/marcelinhobarra-762x429.jpg",
+   "link": "https://ge.globo.com/se/futebol/times/confianca/noticia/2027/01/01/antes-da-estreia-do-campeonato-sergipano-confianca-confirma-atacante-marcelinho.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T21:15:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "confianca"
+   ],
+   "club_labels": {
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "74c780cf48b9a7d0",
+   "title": "Athetico anuncia que volante Luiz Gustavo não seguirá no clube em 2027",
+   "summary": "O jogador Luiz Gustavo, do Athletico-PR, continua sua entrevista na beira do campo. Ele defende a eq Chegou ao fim a passagem do volante Luiz Gustavo pelo Athletico-PR. Nesta sexta-feira, 1º de janeiro, o clube anunciou em seu site oficial que o jogador não…",
+   "image": "https://s2-ge.glbimg.com/85WWl_0ZWGwQp9JmKO9Ep85hZ7o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/g/tAuB2RTAKeOvaJZ9ZMWg/chaxcap3.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2027/01/01/athetico-anuncia-que-volante-luiz-gustavo-nao-seguira-no-clube-em-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-01T21:12:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "athletico-pr": "Athletico-PR"
+   }
+  },
   {
    "id": "2e1c22d1aa6cf1b1",
    "title": "Atlético-MG comunica saída de trio, e cria do São Paulo fica livre no mercado",
@@ -2756,44 +2794,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "4322499b5d0216e6",
-   "title": "Corinthians anuncia venda de André para o Napoli",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1766015_1080x607_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690315/corinthians-anuncia-venda-de-andre-para-o-napoli",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:32:34Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
-   }
-  },
-  {
-   "id": "ca05412c39cfe00d",
-   "title": "Empresário de André revela papel de Ancelotti em saída do Corinthians para o Napoli: 'Disse que...'",
-   "summary": "",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0826%2Fr1707085_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/corinthians/artigo/_/id/17690376/empresario-andre-revela-papel-ancelotti-saida-corinthians-napoli",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:32:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "corinthians"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians"
    }
   },
   {
