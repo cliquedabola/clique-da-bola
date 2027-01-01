@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:17:18.795596Z",
+ "generated_at": "2027-01-01T03:22:30.193318Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2625,26 +2625,6 @@
    }
   },
   {
-   "id": "bf817872844eddca",
-   "title": "Maguary divulga imagens dos uniformes para 2027",
-   "summary": "AB Esporte: Central lança novos uniformes para 2027 e os Gols do ge desta quarta (23) O Maguary compartilhou nas redes sociais as imagens dos novos uniformes para a temporada 2027. Os padrões foram divulgados junto a confirmação da chegada de dois novos…",
-   "image": "https://s2-ge.glbimg.com/ufpzgbB05sD9VauxqH1XxVTXMgA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/O/RgMTvIScehrKmulVD8Yw/capa-nota-ge-64-.png",
-   "link": "https://ge.globo.com/pe/caruaru-regiao/futebol/times/maguary/noticia/2026/12/31/maguary-divulga-imagens-dos-uniformes-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2026-12-31T12:17:10Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "maguary",
-    "central"
-   ],
-   "club_labels": {
-    "maguary": "Maguary",
-    "central": "Central"
-   }
-  },
-  {
    "id": "202744c2ab0b9033",
    "title": "Paredes supera Messi e atletas do Palmeiras para ser coroado 'rei da América'",
    "summary": "O jornal uruguaio El País divulgou nesta quinta-feira (31) o resultado de seu tradicional prêmio Rei da América. A primeira colocação na categoria masculina ficou com o meio-campista argentino Leandro Paredes, do Boca Juniors. Na disputa feminina, a glória…",
@@ -2733,6 +2713,25 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "2be4107f6b5823b7",
+   "title": "Delegado nega colisões de lanchas e explica acidente que vitimou Diógenes e mais três: 'Mar bastante agitado'",
+   "summary": "",
+   "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1230%2Fr1765604_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687341/santos-delegado-explica-acidente-diogenes-morte-nega-colisoes-lanchas",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-30T20:21:45Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-01T03:22:30.193318Z"
   },
   {
    "id": "631dfb088088da66",
