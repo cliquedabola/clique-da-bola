@@ -1,9 +1,33 @@
 {
- "generated_at": "2027-01-02T13:07:26.222905Z",
+ "generated_at": "2027-01-02T13:12:12.099622Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:08:11Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "america-sp",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "america-sp": "America-SP",
+    "athletic-club": "Athletic Club"
+   }
+  },
   {
    "id": "16f6fa1bdd31af29",
    "title": "Após 'ano mágico', Palmeiras abre 2027 com Abel em último ano de contrato e fim de mandato de Leila; veja quais os próximos passos",
@@ -24,27 +48,27 @@
    "og_tried_at": "2027-01-02T13:07:26.222905Z"
   },
   {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "id": "fb19877cc7d227a9",
+   "title": "Artur Jorge revela procura do Flamengo e coloca preço em zagueiro do Cruzeiro",
+   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O técnico Artur Jorge revelou que foi procurado pelo Flamengo, no ano passado, para assumir o clube carioca quando já estava comandando o Cruzeiro. A situação…",
+   "image": "https://s2-ge.glbimg.com/CvxMgZ-pOUgMiP-2OcF7XcFosxw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/6/lLe1uESaAo26hHIcbrxg/agif26111821272138.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/artur-jorge-revela-procura-do-flamengo-e-coloca-preco-em-zagueiro-do-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:02:11Z",
-   "module": "copinha",
+   "published_at": "2027-01-02T13:07:23Z",
+   "module": "mercado",
    "categories": [
-    "copinha"
+    "mercado"
    ],
    "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
+    "flamengo",
+    "santos",
+    "cruzeiro"
    ],
    "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
+    "flamengo": "Flamengo",
+    "santos": "Santos",
+    "cruzeiro": "Cruzeiro"
    }
   },
   {
@@ -2849,27 +2873,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T13:07:26.222905Z"
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    },
    "og_tried_at": "2027-01-02T13:07:26.222905Z"
   },
