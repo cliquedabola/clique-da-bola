@@ -1,9 +1,435 @@
 {
- "generated_at": "2027-01-02T06:57:10.943537Z",
+ "generated_at": "2027-01-02T07:02:10.747467Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "70b46672f8c419fb",
+   "title": "Paraná Clube no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Paraná Clube compra em definitivo um dos destaques da temporada O Paraná Clube retorna à elite do futebol estadual. O Tricolor foi o vice-campeão da Divisão de Acesso, em 2026, e tem como missão conquistar classificação à Série D para garantir o calendário…",
+   "image": "https://s2-ge.glbimg.com/eY9aSExSAxoepWBaXkKvp0iDlt0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/2/g/I2iK9BSHWzMSu3AUAC2Q/parana01.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/parana-clube/noticia/2027/01/02/parana-clube-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "parana-clube"
+   ],
+   "club_labels": {
+    "parana-clube": "Parana Clube"
+   }
+  },
+  {
+   "id": "77e12c22e373b351",
+   "title": "Serra Branca aposta em juventude no perfil de reforços para a temporada 2027",
+   "summary": "Tiago Batizoco segue como técnico do Serra Branca em 2027 Após ser eliminado na semifinal nas últimas três edições do Campeonato Paraibano, o Serra Branca vai tentar chegar mais longe no Estadual de 2027. Para isso, o Carcará do Cariri vem apostando num…",
+   "image": "https://s2-ge.glbimg.com/bb6IN9hOz_btvwWqlR6NZ-qJ28M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/n/EReDqAScKoe13UYZXAxQ/elenco-do-serra-branca-antes-de-jogo-treino-contra-o-america-rn.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/serra-branca/noticia/2027/01/02/serra-branca-aposta-em-juventude-no-perfil-de-reforcos-para-a-temporada-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "juventude",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "juventude": "Juventude",
+    "serra-branca": "Serra Branca"
+   }
+  },
+  {
+   "id": "4ddc11e921ef4c60",
+   "title": "Zé Ricardo critica início antecipado do Pernambucano e coloca título como objetivo do Santa Cruz",
+   "summary": "Assista à íntegra da entrevista do técnico Zé Ricardo, do Santa Cruz O técnico Zé Ricardo colocou a conquista do Campeonato Pernambucano entre os objetivos do Santa Cruz para a temporada 2027. O treinador destacou que o processo de reconstrução do clube não…",
+   "image": "https://s2-ge.glbimg.com/GO4k0Ep2jFze87XKY0P-l6uT_Zc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/X/R/71JvKtTy6uqCFVyzCW6A/agif26121018462467.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2027/01/02/ze-ricardo-critica-inicio-antecipado-do-pernambucano-e-coloca-titulo-como-objetivo-do-santa-cruz.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santa-cruz"
+   ],
+   "club_labels": {
+    "santa-cruz": "Santa Cruz"
+   }
+  },
+  {
+   "id": "abb154e715435699",
+   "title": "Fluminense se reapresenta para a temporada 2027 sem reforços e com elenco ainda em aberto",
+   "summary": "Jogadores do Fluminense fazem preparação virtual para 2027 O Fluminense inicia 2027 de vez neste sábado (02) quando os jogadores se reapresentam para iniciar os treinamentos presenciais da pré-temporada. O elenco que estará no CT Carlos Castilho tem poucas…",
+   "image": "https://s2-ge.glbimg.com/erRj5fv80to0qqLm7Dj69fuxEnI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/I/uQgek5SBGtkcN6uvoAOQ/55675081844-9d1cf3dc06-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-se-reapresenta-para-a-temporada-2027-sem-reforcos-e-com-elenco-ainda-em-aberto.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "fluminense"
+   ],
+   "club_labels": {
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "d526f11987f516fc",
+   "title": "Menos gastos e confiança na manutenção: Cruzeiro comemora 106 anos em nova era da SAF",
+   "summary": "2026: Cruzeiro volta a superar 1 milhão de torcedores no Mineirão O Cruzeiro comemora 106 anos de existência neste sábado, 2 de janeiro de 2027. Data em que chega sem contratações para presentear o torcedor, mas com um cenário de projeto que baliza a…",
+   "image": "https://s2-ge.glbimg.com/9-kkorkPZdnuJLW3EPxOZxIbFsk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/Y/17AHPaSFCfdB4rAj01pA/55732707119-f873c994c4-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/menos-gastos-e-confianca-na-manutencao-cruzeiro-comemora-106-anos-em-nova-era-da-saf.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "cruzeiro",
+    "confianca"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "confianca": "Confiança"
+   }
+  },
+  {
+   "id": "40a02da8621f031d",
+   "title": "Veja como os clubes cearenses chegam para a Copinha 2027",
+   "summary": "A Copa São Paulo de Futebol Júnior terá início no dia 2 de janeiro e vai contar com a participação de quatro clubes cearenses: Ceará, Fortaleza, Quixadá e Tirol. O ge traz aqui como cada equipe chega para a disputa da Copinha. Ceará Ceará Copinha Gabriel…",
+   "image": "https://s2-ge.glbimg.com/YOvEITKXuK4iGXvCa4auq1UH2n4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/V/DutjLwSl2meEkHtB8YyA/whatsapp-image-2026-12-21-at-13.32.13.jpeg",
+   "link": "https://ge.globo.com/ce/futebol/noticia/2027/01/02/veja-como-os-clubes-cearenses-chegam-para-a-copinha-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fortaleza",
+    "ceara"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fortaleza": "Fortaleza",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "565cf6e0214c3df8",
+   "title": "Solução para o ataque? Dupla retorna ao Atlético-MG e mira chance no Mineiro",
+   "summary": "Contratações caras marcaram as últimas temporadas do Atlético Desde a saída de Hulk e Paulinho, o Atlético-MG procura soluções para o ataque. Em 2026, o setor foi um dos grandes problemas, sem conseguir encontrar um homem-gol. Para este ano, o clube iniciará…",
+   "image": "https://s2-ge.glbimg.com/IAAVeXyvGgShRY5zOQuPjkFiJbk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/m/6/ohr7j2QDeZlDG6zZJ2eA/55731051422-31656e8be8-k-1-.jpg",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2027/01/02/solucao-para-o-ataque-dupla-retorna-ao-atletico-mg-e-mira-chance-no-mineiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "eae5957c7da47ff3",
+   "title": "Operário-PR no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Sincerão! Alberto Valentim projeta temporada de 2027 do Operário Atual bicampeão paranaense, o Operário-PR chega na temporada 2027 para tentar o terceiro título e elevar para quatro o número de conquistas estaduais. O Fantasma ficou com a taça dos Paranaenses…",
+   "image": "https://s2-ge.glbimg.com/o09rjoBBL1nQKTA4YTZqetmyoTM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/g/zPky4SS9GgQaNuidFx5g/whatsapp-image-2026-12-14-at-20.11.14-1-.jpeg",
+   "link": "https://ge.globo.com/pr/futebol/times/operario-pr/noticia/2027/01/02/operario-pr-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "operario-pr"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR"
+   }
+  },
+  {
+   "id": "eb69d6b05ab8cd1b",
+   "title": "Coritiba no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Guila Bossle promete um Coritiba competitivo para 2027 Maior campeão da história do Campeonato Paranaense, o Coritiba chega para a edição de 2027 com o objetivo de encerrar o jejum na competição. A última vez que o Coxa foi campeão paranaense foi em 2022…",
+   "image": "https://s2-ge.glbimg.com/YqLxc26cW_VSPyQBMb_mYG9Ydus=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/J/U/3wHPTORjykKW2aoVbHvw/hzwf4n0wcaaknbb.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/coritiba/noticia/2027/01/02/coritiba-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "coritiba"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba"
+   }
+  },
+  {
+   "id": "2bf08d06daa75c93",
+   "title": "Sport x Decisão: onde assistir ao vivo, horário e escalações",
+   "summary": "Sport e Decisão entram em campo às 16h30 deste sábado, na Ilha do Retiro, na estreia de ambas as equipes no Campeonato Pernambucano. O ge acompanha os lances da partida no Tempo Real. + Confira a tabela do Campeonato Pernambucano Ilha do Retiro Marlon…",
+   "image": "https://s2-ge.glbimg.com/lMVLdcA-DANSV7f77cJPH5LorZ8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/d/QCSaQIRBuLBvlERqvddw/agif26091913500689-1-.jpg",
+   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/noticia/2027/01/02/sport-x-decisao-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   }
+  },
+  {
+   "id": "e368208d3d0b58ea",
+   "title": "Adriano Souza vê evolução do Treze, mas cobra melhora no ataque antes da Recopa",
+   "summary": "Treze apresenta reforço para 2027 O Treze encerrou a sequência de amistosos de preparação para a temporada 2027. Na última quarta-feira (30), o Galo enfrentou o Palmeira-RN, no Estádio Presidente Vargas, e ficou no empate sem gols. Apesar do resultado, o…",
+   "image": "https://s2-ge.glbimg.com/gan8QqwGRnLuRyFFPlYA87Rlcy8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/o/N/idW1P4T5O3CPmJTV3yCw/adriano-souza-tecnico-treze.jpeg",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/02/adriano-souza-ve-evolucao-do-treze-mas-cobra-melhora-no-ataque-antes-da-recopa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "treze"
+   ],
+   "club_labels": {
+    "treze": "Treze"
+   }
+  },
+  {
+   "id": "ee1696fac477e8e0",
+   "title": "Anderson Jesus ganha espaço entre titulares do Náutico e projeta temporada de conquistas",
+   "summary": "De volta pro ex? Jogadores voltam ao Náutico após passagens anteriores O zagueiro Anderson Jesus chega ao Náutico com a expectativa de protagonizar uma temporada de conquistas em 2027. O defensor treinou entre os titulares durante a preparação da equipe e…",
+   "image": "https://s2-ge.glbimg.com/7iNcnoad5BMeTGyWAXLZTrU3sJY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/s/y/MfCbmBS4aXWN9KAA0fvQ/anderson.jpg",
+   "link": "https://ge.globo.com/pe/futebol/times/nautico/noticia/2027/01/02/anderson-jesus-ganha-espaco-entre-titulares-do-nautico-e-projeta-temporada-de-conquistas.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "nautico"
+   ],
+   "club_labels": {
+    "nautico": "Náutico"
+   }
+  },
+  {
+   "id": "994adee4fe46e34a",
+   "title": "Atlético-MG x Ponte Preta na Copinha: onde assistir ao vivo e horário",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF Atlético-MG e Ponte Preta entram em campo às 19h (de Brasília) deste sábado pela primeira rodada do Grupo 9 da Copinha. A partida será no Estádio Lancha Filho, em Franca (SP). O ge acompanha em…",
+   "image": "https://s2-ge.glbimg.com/EQ4HV33c6lCzY52DZLTO81kIvos=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/C/h/v2yEvPSBil3h0Yb4M2Rg/53685523140-fc6dcfdf65-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/atletico-mg-x-ponte-preta-na-copinha-onde-assistir-ao-vivo-e-horario.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "ponte-preta": "Ponte Preta"
+   }
+  },
+  {
+   "id": "1dc8aae5f19d2d05",
+   "title": "Elenco do Corinthians se reapresenta para pré-temporada com baixas e valores a receber",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida O elenco do Corinthians se reapresenta na manhã deste sábado, no CT Joaquim Grava, para dar início à pré-temporada de 2027. + Siga o canal ge Corinthians no WhatsApp Em relação ao último ano, o…",
+   "image": "https://s2-ge.glbimg.com/9Z0xUER5IANK_PgjVgODNasaZhI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/9/zv3yx2Qtu9bPGSeu7aEg/captura-de-tela-2026-10-26-191703.png",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/02/elenco-do-corinthians-se-reapresenta-para-pre-temporada-com-baixas-e-valores-a-receber.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
+  {
+   "id": "45ca0ea4e23e4668",
+   "title": "Athletico no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Athletico-PR posta despedida ao goleiro Santos no último dia de contrato Com foco no Campeonato Brasileiro e na pré-Libertadores, o Athletico repete a estratégia da temporada passada e vai com o time de aspirantes no Campeonato Paranaense 2027. O objetivo do…",
+   "image": "https://s2-ge.glbimg.com/A0JarJpyHTi39pGFkIi4yXg7WJE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/Q/9Lnr3uSUKa0eVuFij4NQ/capxlec-1.jpg.jpeg",
+   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2027/01/02/athletico-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "santos",
+    "athletico-pr"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "athletico-pr": "Athletico-PR"
+   }
+  },
+  {
+   "id": "ad9fbf03d5877e86",
+   "title": "Flamengo mira \"ano da escadinha\" em 2027 e terá chance de alcançar feito raro nos pontos corridos",
+   "summary": "Rizek sobre o novo técnico do Flamengo: \"Nunca dirigiu um time deste tamanho\" O Flamengo começa 2027 com uma incógnita do que vai ser o trabalho do novo técnico uruguaio Joaquín Papa, mas ao mesmo tempo rodeado por oportunidades de grandes feitos. Clube…",
+   "image": "https://s2-ge.glbimg.com/ET6rDdH6wZR99dczL8gu3EkjpeY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/Z/2qpMYMRMaEBooWKFcNCg/52.jpg",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/02/flamengo-mira-ano-da-escadinha-em-2027-e-tera-chance-de-alcancar-feito-raro-nos-pontos-corridos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "brasileirao-a",
+   "categories": [
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "49ca11ca838db08c",
+   "title": "Sem contrato, Lucas analisa renovação com o São Paulo e fica fora de início da pré-temporada",
+   "summary": "São Paulo inicia 2027 com pendências às vésperas da reapresentação do elenco Lucas não estará na reapresentação do São Paulo neste sábado, no CT da Barra Funda. O contrato do atacante com o clube terminou na última quinta-feira. As negociações pela renovação…",
+   "image": "https://s2-ge.glbimg.com/Q5_aSchXmS24Z7124SOkxb44BkA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/C/NqvREbS5GeGAWhBwz1Rw/rib2363.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sem-contrato-lucas-analisa-renovacao-com-o-sao-paulo-e-fica-fora-de-inicio-da-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "21f742c948c42332",
+   "title": "Carlos Vinícius e Mosquera se apresentam ao Vasco para iniciar pré-temporada",
+   "summary": "Vasco divulga os jogadores relacionados para a Copinha; veja os nomes Carlos Vinícius e Mosquera chegam ao Rio neste sábado para se apresentarem ao Vasco. Os dois primeiros reforços da temporada voltarão das férias para o Rio de Janeiro e são aguardados no CT…",
+   "image": "https://s2-ge.glbimg.com/n4WjW0WIyNjA3er3lZlA6ThffcY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/J/Q77UlMRMmDMll5Um94Wg/55506815381-8bc6f7bab1-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/carlos-vinicius-e-mosquera-se-apresentam-ao-vasco-para-iniciar-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "1226c0139418ac35",
+   "title": "Sem concessões: entenda como rigidez norteia negociações com elenco do Botafogo para 2027",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo segue se movimentando nos primeiros dias de 2027 para arrumar a casa de olho na Série B do Brasileirão. Internamente, comandado pelo novo CEO do futebol Rodrigo…",
+   "image": "https://s2-ge.glbimg.com/yRPoB-HYykm1wjtbMg-94OWSLcY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/0/ukziUjSLy4g0jbjufFhQ/55677442704-780ab2b346-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/sem-concessoes-entenda-como-rigidez-norteia-negociacoes-com-elenco-do-botafogo-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "brasileirao-b",
+   "categories": [
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "76e423eee82d1e67",
+   "title": "Santos vai incluir Diógenes entre \"Ídolos Eternos\" e pagar auxílio à família após o fim do contrato",
+   "summary": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes O Santos promete incluir Diógenes no projeto Ídolos Históricos e pagar uma ajuda de custo à família mesmo depois do fim do contrato do goleiro, em 2028. Na manhã desta sexta-feira (1º), no…",
+   "image": "https://s2-ge.glbimg.com/f-JE0EQLoggn249WK5bod1WMvx0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/A/j/3EhwAAQjyV9aoWB32oHA/55583601729-3d307d088c-3k.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/02/santos-vai-incluir-diogenes-entre-idolos-eternos-e-pagar-auxilio-a-familia-apos-o-fim-do-contrato.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
+  {
+   "id": "085642ea06e9b6eb",
+   "title": "Não é só Veiga: Palmeiras tem mais três jogadores que voltam de empréstimo para 2027",
+   "summary": "Palmeiras anuncia o retorno de Raphael Veiga: \"O mesmo, mas melhor\" Além de Raphael Veiga, outros jogadores que estavam emprestados pelo Palmeiras tiveram seus vínculos com os respectivos clubes encerrados na virada do ano. Nomes como Gilberto, Luighi e…",
+   "image": "https://s2-ge.glbimg.com/Yw51EjV3buQmLUPY52GbolKIgBE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/o/UxVbdjS3m3dBHYUPyWDg/55654106203-88d6817e98-k.png",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/02/nao-e-so-veiga-palmeiras-tem-mais-tres-jogadores-que-voltam-de-emprestimo-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T07:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "1e484646aa539e9a",
    "title": "União São João x Porto Vitória - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
@@ -2375,406 +2801,6 @@
    }
   },
   {
-   "id": "88ea6e91f7efd0ea",
-   "title": "Botafogo anuncia a contratação de Rodrigo Caetano, ex-dirigente da CBF",
-   "summary": "Está será a quarta experiência do dirigente no futebol carioca, visto que já foi diretor executivo de Vasco, Fluminense e Flamengo",
-   "image": "https://images.metroimg.com/2026/11/gettyimages-2152357736.jpg",
-   "link": "https://www.metropoles.com/esportes/botafogo-anuncia-a-contratacao-de-rodrigo-caetano-ex-dirigente-da-cbf",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T13:36:26Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "botafogo",
-    "fluminense",
-    "vasco"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "botafogo": "Botafogo",
-    "fluminense": "Fluminense",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "47cfdcb35b14c30c",
-   "title": "De Dubai ao kuduro: jogadores de Athletico, Coritiba e Paraná Clube mostram a chegada de 2027",
-   "summary": "Josué, camisa 10 do Coritiba, curtindo no ritmo kuduro Jogadores de Athletico, Coritiba e Paraná Clube aproveitaram a chegada de 2027 de diferentes maneiras. Entre festas em família, encontros com amigos e comemorações fora do Brasil, os atletas…",
-   "image": "https://s2-ge.glbimg.com/Co45TYeIYj2aOjUs8foa7C8EI88=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/o/v/kmYXATTKCJNeAKfWDlBQ/colagem-1798809557581.jpg",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2027/01/01/de-dubai-ao-kuduro-jogadores-de-athletico-coritiba-e-parana-clube-mostram-a-chegada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:26:01Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "athletico-pr",
-    "coritiba",
-    "parana-clube"
-   ],
-   "club_labels": {
-    "athletico-pr": "Athletico-PR",
-    "coritiba": "Coritiba",
-    "parana-clube": "Parana Clube"
-   }
-  },
-  {
-   "id": "c80f0ddd403193f8",
-   "title": "Bahia lamenta morte de médica em Salvador após desabamento durante festa de Réveillon",
-   "summary": "Maria Luísa Gama Andrade, de 27 anos, morreu após parte da estrutura de um imóvel ceder no Rio Vermelho",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/DESABAMENTO-REVEILLON-SALVADOR.png?w=1024",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/bahia/bahia-lamenta-morte-de-medica-em-salvador-apos-desabamento-durante-festa-de-reveillon/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T13:20:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "6bd44de713e245d4",
-   "title": "Elenco do Fluminense-PI sub-20 embarca para disputar a Copinha 2027",
-   "summary": "Fluminense-PI viaja na sexta-feira (01) para disputar a Copinha O elenco sub-20 do Fluminense-PI embarcou nesta sexta-feira, 1º de janeiro, para São Paulo, onde vai disputar a Copa São Paulo de Futebol Júnior de 2027. A delegação tricolor saiu do Aeroporto…",
-   "image": "https://s2-ge.glbimg.com/reFTDgZULwfq4Qe7XQyLW2YmV9A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/A/py84CURdaH5tAQHLf5Gg/colagem-1798807434772.jpg",
-   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/elenco-do-fluminense-pi-sub-20-embarca-para-disputar-copinha-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:15:33Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "fluminense-pi"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "fluminense-pi": "Fluminense-PI"
-   }
-  },
-  {
-   "id": "3f0d48c92bc6d451",
-   "title": "Veja os jogos dos catarinenses na Copinha 2027 e onde assistir ao vivo",
-   "summary": "Copa São Paulo de Futebol Júnior divulga tabela oficial O Barra abre a participação de Santa Catarina na 57ª edição da Copa São Paulo de Futebol Júnior neste domingo, dia 3 de janeiro. Às 8h45 (de Brasília), o Pescador enfrenta o União Mogi, anfitrião do…",
-   "image": "https://s2-ge.glbimg.com/NiF71WBl1lYTRRU10F6Mv7tYtXY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/R/Z/oxr5wlTvuMcAgJ9yBUaA/52652546028-75f9ee231d-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2027/01/01/veja-os-jogos-dos-catarinenses-na-copinha-2027-e-onde-assistir-ao-vivo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "8acc50fa25522398",
-   "title": "Com saídas de titulares e poucas contratações, Mirassol tem lacunas no elenco para 2027",
-   "summary": "Mirassol apresenta oficialmente o técnico Mozart para a temporada 2027 A caminho da terceira temporada consecutiva na Série A do Campeonato Brasileiro, o Mirassol terá o desafio de corrigir os problemas apresentados em 2026 com um novo treinador, sem o…",
-   "image": "https://s2-ge.glbimg.com/Rd1wPLBmpgWTYE-ZlwyadVcakvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/0/BRTs7DShudK2pdbmB6AA/1.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2027/01/01/com-saidas-de-titulares-e-poucas-contratacoes-mirassol-tem-lacunas-no-elenco-para-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado",
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "mirassol"
-   ],
-   "club_labels": {
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "345d27e48cfd6b60",
-   "title": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
-   "summary": "O artilheiro do Figueirense em 2026 vai jogar no Avaí em 2027. O Leão da Ilha anunciou a contratação do atacante Emerson Galego, de 27 anos, que marcou oito gols em 22 jogos pelo Alvinegro nesta temporada. Foram seis na Série C do Brasileiro e dois na Copa…",
-   "image": "https://s2-ge.glbimg.com/Y0BOVf_nSQ6OZImDsx8zSWxAIkc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/w/O1ampjStAazuGaAtsRfw/51232791760-34dd8e18b1-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/noticia/2027/01/01/confira-alguns-jogadores-que-ja-vestiram-as-camisas-de-avai-e-figueirense.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:00:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sport",
-    "avai",
-    "figueirense"
-   ],
-   "club_labels": {
-    "sport": "Sport",
-    "avai": "Avaí",
-    "figueirense": "Figueirense"
-   }
-  },
-  {
-   "id": "abe32396bccb531e",
-   "title": "Botafogo anuncia contratação de Rodrigo Caetano para comandar o futebol do clube a partir de 2027",
-   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo anunciou nesta sexta-feira a contratação de Rodrigo Caetano para ser o CEO do futebol do clube a partir de 2027. O ex-coordenador executivo das seleções…",
-   "image": "https://s2-ge.glbimg.com/DVF5pfJblYZTnIP2mVUZGIQ3MCo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/E/g/3wFxKoQyAbOBAEPzXCtQ/ac4e9b2a394741c2a90b179a950763f7.png",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-anuncia-a-contratacao-do-diretor-rodrigo-caetano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T12:40:35Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
-   }
-  },
-  {
-   "id": "2cd8ccf4cb051b21",
-   "title": "Fotógrafo conta como troca de conserto em sua câmera após bolada rendeu trabalho na Copinha",
-   "summary": "Fotógrafo troca conserto de lente por viagem à Copinha após bolada quebrar equipamento O que começou como um prejuízo terminou se tornando a realização de um sonho logo no início da carreira do fotógrafo piauiense Samuel Pereira. Durante uma partida do…",
-   "image": "https://s2-ge.glbimg.com/XpkGy3jRX4v6-8HGV2NSC-N8kjY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/5/RhO6D6SOOaMGrquYNtXg/colagem-1798657923734.jpg",
-   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/fotografo-conta-como-troca-de-conserto-em-sua-camera-apos-bolada-rendeu-trabalho-na-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T12:10:27Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "1adcc758fbdadeae",
-   "title": "Vasco é o time mais capixaba na Copinha 2027; veja todos os jogadores nascidos no Espírito Santo",
-   "summary": "Aos 38' do 1T - Gol do Vasco! Minete aproveita vacilo da zaga e marca! A Copa SP de Futebol Júnior de 2027 tem 4.534 jogadores inscritos, entre eles 81 nascidos no Espírito Santo. A maioria deles, 53 atletas, defenderá times de outros estados, mostrando que…",
-   "image": "https://s2-ge.glbimg.com/11Am8KmehKsjEZmsbIApchphse8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/7/f9e2RfR3SvfpQyBk7ziw/11dez2026supercopadobrasilsub20-203.jpg",
-   "link": "https://ge.globo.com/es/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/vasco-e-o-time-mais-capixaba-na-copinha-2027-veja-todos-os-jogadores-nascidos-no-espirito-santo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T12:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "estaduais"
-   ],
-   "clubs": [
-    "vasco",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "862cd6e65ba24fdb",
-   "title": "Taison na Chapecoense? Entenda a situação envolvendo o atacante",
-   "summary": "Chapecoense inicia pré-temporada para 2027 Nos últimos dias rumores movimentaram os bastidores do mercado da bola envolvendo a Chapecoense, um deles se concretizou, a venda de Túlio Eduardo para o Botafogo. Outro, sobre a possibilidade da contratação do…",
-   "image": "https://s2-ge.glbimg.com/jS8uSl4P8NwR07LiYSjBoTlXPvc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/G/f/CFfpaDRGertiHGAoAN1A/52497323602-690dc7ad66-k.jpg",
-   "link": "https://ge.globo.com/sc/futebol/times/chapecoense/noticia/2027/01/01/taison-na-chapecoense-entenda-a-situacao-envolvendo-o-atacante.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T12:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "chapecoense"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "0090cec38451bef7",
-   "title": "Juventude anuncia a contratação do atacante Júnior Santos; saiba detalhes",
-   "summary": "Juventude anuncia dois reforços para temporada 2027 O atacante Júnior Santos é o novo reforço do Juventude para 2027. A contratação foi oficializada pelo clube nos últimos minutos de 2026. O atleta de 32 anos é o quarto reforço alviverde e chega por…",
-   "image": "https://s2-ge.glbimg.com/BwvR-OpHTsud3biGzFO9GXLLfRA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/S/jRAYA2R4eg7GgZeV7tuw/55528513174-2f421fd4b3-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2027/01/01/juventude-anuncia-a-contratacao-do-atacante-junior-santos-do-atletico-mg.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:52:42Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "atletico-mg",
-    "juventude"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "atletico-mg": "Atlético-MG",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "9e00fc7972b0a1e9",
-   "title": "Vitória repete calendário e vai fazer de 54 a 68 jogos em 2027",
-   "summary": "Michel Alves é apresentado como novo diretor do Vitória Depois de 2026 sem a desejada classificação para a Copa Sul-Americana, o Vitória vai disputar as mesmas quatro competições em 2027 e pode chegar a 68 jogos neste ano. Siga o ge Vitória nos Canais do…",
-   "image": "https://s2-ge.glbimg.com/pnrbXtwGxNHlOSiULlBSUgN8LGU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/t/9TX9RwRkOaAo8dbGb3qA/55651195928-d8f41da808-3k-1-.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2027/01/01/vitoria-repete-calendario-e-vai-fazer-de-54-a-68-jogos-em-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:26:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória"
-   }
-  },
-  {
-   "id": "692869135cb41540",
-   "title": "Soteldo permanece no Fluminense, que pagará mais R$ 11 milhões ao Santos",
-   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O atacante Soteldo permanecerá no Fluminense em 2027. Sem propostas até o momento, o venezuelano continuará no Rio de Janeiro, e o clube carioca terá de pagar mais US$ 2 milhões (pouco…",
-   "image": "https://s2-ge.glbimg.com/sqWD11h4_mfSdJZvKa3dheeSlZw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/W/1zVegNRMWRCiboSWmLPw/cc5ababb-a244-4293-85de-6cf7ddc4b25d.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/soteldo-permanece-no-fluminense-que-pagara-mais-r-11-milhoes-ao-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:12:31Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "fluminense",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "43beae3c270a7ec9",
-   "title": "Técnico da Seleção sub-17 aponta dois nomes para ficar de olho na Copinha e analisa favoritos",
-   "summary": "Técnico do Brasil sub-17 destaca dois nomes para ficar de olho na Copinha A Copa São Paulo de 2027 começa neste sábado, e o ge conversou com o técnico da seleção brasileira sub-17, Dudu Patetuci, para projetar o torneio e conhecer os talentos da nova geração.…",
-   "image": "https://s2-ge.glbimg.com/flgMBswP_RSMzY_pzyupsWNzfsM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/K/VhZlFFRKAACD4njUIVeQ/colagem-1798230311764.jpg",
-   "link": "https://ge.globo.com/gato-mestre/noticia/2027/01/01/tecnico-da-selecao-sub-17-aponta-dois-nomes-para-ficar-de-olho-na-copinha-e-analisa-favoritos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:00:00Z",
-   "module": "selecao",
-   "categories": [
-    "selecao",
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "a9e64bc2244a3b55",
-   "title": "Perspectiva 2027: futebol amazonense volta a ter dois times na Série C e calendário cheio",
-   "summary": "Tabela do Amazonense de 2027 está definida O futebol amazonense terá um calendário movimentado em 2027, com representantes em diferentes divisões do Campeonato Brasileiro e competições regionais. O principal destaque será o retorno de dois clubes do estado à…",
-   "image": "https://s2-ge.glbimg.com/x9x4fgdsT3IBeaczu9EfmiJtUKk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/O/r/nAvsngRbic0AQufkdF0A/colagem-1798773218572.jpg",
-   "link": "https://ge.globo.com/am/futebol/noticia/2027/01/01/perspectiva-2027-futebol-amazonense-volta-a-ter-dois-times-na-serie-c-e-calendario-cheio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:00:00Z",
-   "module": "brasileirao-c",
-   "categories": [
-    "brasileirao-c",
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "8392c1073ba89962",
-   "title": "\"Já ouvi falar\", diz atacante inscrito como \"Max Verstappen\" na Copinha ao ser perguntado sobre piloto da F1",
-   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF O jovem \"Max Verstappen\", que vai disputar a Copinha 2027 pelo Batalhão, conversou com o ge e afirmou que já ouviu falar do piloto holandês Max Verstappen, da Fórmula 1. O jogador, que se chama Max…",
-   "image": "https://s2-ge.glbimg.com/p3KpyGEOq9dwShuumF7b6dVdMRs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/E/HeVnGBQSKkvL7UtUUmQw/b7f9d0ec-3350-4975-a68c-68fbf72f3957.jpg",
-   "link": "https://ge.globo.com/to/futebol/times/batalhao/noticia/2027/01/01/ja-ouvi-falar-diz-atacante-inscrito-como-max-verstappen-na-copinha-ao-ser-perguntado-sobre-piloto-da-f1.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T11:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "batalhao"
-   ],
-   "club_labels": {
-    "batalhao": "Batalhao"
-   }
-  },
-  {
-   "id": "374cd45011f7f50a",
-   "title": "Ídolo, zagueiro Sidimar deixa o Athletic",
-   "summary": "Um dos jogadores mais identificados com o Athletic disse adeus ao clube mineiro. Revelado pelo Atllético-MG, o zagueiro Sidimar se despediu do Esquadrão de Aço e não fica para 2027. O jogador, que chegou a São João del-Rei em 2018, participou do processo de…",
-   "image": "https://s2-ge.glbimg.com/oy2vDTsEh9tTD4nT7GmYba_s-E4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/e/b/8qbAEeSp6YtQSrIWr0IA/sidimar.jpg",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2027/01/01/idolo-zagueiro-sidimar-deixa-o-athletic.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T10:44:33Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "bahia": "Bahia",
-    "athletic-club": "Athletic Club"
-   }
-  },
-  {
-   "id": "5880369809d1925c",
-   "title": "Ferroviária abre 2027 em busca de substituto para Jorge Macedo",
-   "summary": "Técnico Rogério Corrêa fala sobre expectativas para temporada da Ferroviária em 2027 A Ferroviária começa a nova temporada sem um substituto para o diretor-executivo de futebol Jorge Macedo. A saída dele foi anunciada no dia 16 de dezembro. Macedo estava no…",
-   "image": "https://s2-ge.glbimg.com/axe0oQH0oBB48MFLvCP_g8Q2I9g=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/B/rQyZSjReeCtNGcaYcfnw/55676427920-406cf736ce-k.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/ferroviaria/noticia/2027/01/01/ferroviaria-abre-2027-em-busca-de-substituto-para-jorge-macedo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T09:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ferroviaria"
-   ],
-   "club_labels": {
-    "ferroviaria": "Ferroviária"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2791,46 +2817,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T06:47:22.919678Z"
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-02T06:47:22.919678Z"
   },
   {
    "id": "202744c2ab0b9033",
