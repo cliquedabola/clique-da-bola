@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:52:12.258101Z",
+ "generated_at": "2027-01-02T12:57:10.146466Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T12:46:42Z",
+   "published_at": "2027-01-02T12:49:56Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -27,6 +27,29 @@
     "america-sp": "America-SP",
     "athletic-club": "Athletic Club"
    }
+  },
+  {
+   "id": "cf7d5d140453ce33",
+   "title": "Corinthians x Cerrado - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Corinthians x Cerrado: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/corinthians-cerrado.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:49:48Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "corinthians",
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians",
+    "sao-paulo": "São Paulo"
+   },
+   "og_tried_at": "2027-01-02T12:57:10.146466Z"
   },
   {
    "id": "51714850693f55e9",
@@ -2814,26 +2837,6 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2027-01-01T16:15:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "bahia"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "ce433848d87569f9",
-   "title": "Imprensa internacional repercute a morte do brasileiro Arthur Sales na África do Sul",
-   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira A morte do atacante Arthur Sales, de 24 anos, nesta sexta-feira, repercutiu na imprensa internacional. Alguns dos principais veículos esportivos deram espaço ao caso do brasileiro…",
-   "image": "https://s2-ge.glbimg.com/wf3vHBZdm_nfv9t9BvE5EskPNdk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/2/f/vLte9HQHKkySoiY7kqtA/arthur.png",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/imprensa-internacional-repercute-a-morte-do-brasileiro-arthur-sales-na-africa-do-sul.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:15:33Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
