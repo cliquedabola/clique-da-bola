@@ -1,9 +1,74 @@
 {
- "generated_at": "2027-01-02T13:02:11.241678Z",
+ "generated_at": "2027-01-02T13:07:26.222905Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "16f6fa1bdd31af29",
+   "title": "Após 'ano mágico', Palmeiras abre 2027 com Abel em último ano de contrato e fim de mandato de Leila; veja quais os próximos passos",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766299_1280x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17692057/palmeiras-2027-ultimo-ano-contrato-abel-ferreira-fim-mandato-leila-pereira",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-02T13:07:26.382087Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T13:07:26.222905Z"
+  },
+  {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:02:11Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "america-sp",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "america-sp": "America-SP",
+    "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "55550da8c1bc869f",
+   "title": "Gehring valoriza defesa sem sofrer gol e projeta estreia do Moto no Maranhense",
+   "summary": "O Moto Club entra na reta final da pré-temporada com a estreia no Campeonato Maranhense no horizonte. No domingo, dia 10 de janeiro, às 16h, o Papão do Norte enfrenta o Araioses/Olímpia, no Estádio Nhozinho Santos, pela primeira rodada do Estadual. Volante do…",
+   "image": "https://s2-ge.glbimg.com/tjVf4Ir0R11u4AoGnpOLx_t2Ahs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/5/f/GoFT1ERXWJmbxol41puw/volante-do-moto.jpg",
+   "link": "https://ge.globo.com/ma/futebol/times/moto-club/noticia/2027/01/02/gehring-valoriza-defesa-sem-sofrer-gol-e-projeta-estreia-do-moto-no-maranhense.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:00:55Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "santos",
+    "moto-club"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "moto-club": "Moto Club"
+   }
+  },
   {
    "id": "62ab671210f57ad9",
    "title": "Da capoeira ao futebol: irmãos levam ensinamentos das rodas para as categorias de base de Atlético e Santos",
@@ -63,30 +128,6 @@
    ],
    "club_labels": {
     "chapecoense": "Chapecoense"
-   }
-  },
-  {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-02T12:59:04Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
    }
   },
   {
@@ -2753,42 +2794,6 @@
    }
   },
   {
-   "id": "ae12323d44a9a49f",
-   "title": "Neymar marca presença no velório de Diógenes, goleiro do Santos",
-   "summary": "Camisa 10 do time esteve no Memorial Necrópole Ecumênica, em Santos, para se despedir do colega, que morreu após um acidente de lancha em Búzios, no Rio de Janeiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/troyes_rennes_cnn.png?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/neymar-marca-presenca-no-velorio-de-diogenes-goleiro-do-santos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T16:36:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "d4add700e926bde9",
-   "title": "Arrascaeta e Bruno Henrique terão chance de alcançar feito que só nove atletas atingiram no Flamengo",
-   "summary": "Gente Boa! Zico fala sobre infância, Flamengo e Jogo das Estrelas Arrascaeta e Bruno Henrique estão eternizados no Flamengo. Maiores campeões da história rubro-negra, com 19 títulos oficiais, os dois ídolos viraram bustos na sede da Gávea em 2026. E a dupla…",
-   "image": "https://s2-ge.glbimg.com/TujpWqefO1VJ2xcg43qRV3pflWw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/S/waD0rBS5W8azsLfKzYmQ/whatsapp-image-2027-01-01-at-12.43.12.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/arrascaeta-e-bruno-henrique-terao-chance-de-alcancar-feito-que-so-nove-atletas-atingiram-no-flamengo.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:34:25Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
    "id": "9f5cadbf834ed0d6",
    "title": "São Paulo confirma a contratação do técnico Rafael Guanaes",
    "summary": "O São Paulo anunciou nesta sexta-feira (1º) a contratação do técnico Rafael Guanaes, ex-Mirassol. A chegada do novo treinador, que assume o posto no lugar de Dorival Júnior , já havia sido encaminhada desde o fim do ano passado pelo novo presidente do clube…",
@@ -2811,46 +2816,6 @@
    }
   },
   {
-   "id": "8f1fbc8e2fefe3f8",
-   "title": "São Paulo anuncia contratação do treinador Rafael Guanaes, ex-Mirassol",
-   "summary": "O treinador de 45 anos assinou contrato com o Tricolor Paulista até dezembro de 2028. Ele passou as duas últimas temporadas no Mirassol",
-   "image": "https://images.metroimg.com/2027/01/design-sem-nome-37.jpg",
-   "link": "https://www.metropoles.com/esportes/sao-paulo-anuncia-contratacao-do-treinador-rafael-guanaes-ex-mirassol",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T16:29:49Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "mirassol"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "1aa1aa65123b8cf8",
-   "title": "Vasco, clube que revelou Arthur Sales, lamenta morte do jogador aos 24 anos",
-   "summary": "Atacante do Mamelodi Sundowns havia passado por cirurgia de emergência após lesão na cabeça em treino",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/arthur_mamelodi-e1798818145752.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-clube-que-revelou-arthur-sales-lamenta-morte-do-jogador-aos-24-anos/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T16:28:29Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2867,6 +2832,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T13:07:26.222905Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-02T13:07:26.222905Z"
   },
   {
    "id": "202744c2ab0b9033",
