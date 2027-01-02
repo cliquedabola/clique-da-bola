@@ -1,9 +1,51 @@
 {
- "generated_at": "2027-01-02T15:37:09.815758Z",
+ "generated_at": "2027-01-02T15:42:14.810612Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "30e88069dfe3a410",
+   "title": "Fluminense encaminha a transferência de Vitor Eudes para o São Paulo",
+   "summary": "Veja as defesas de Vitor Eudes nos melhores momentos de Bragantino 2 x 1 Fluminense O Fluminense encaminhou a transferência do goleiro Vitor Eudes para o São Paulo. A negociação está em estágio avançado e deve ser concluída ainda neste final de semana.…",
+   "image": "https://s2-ge.glbimg.com/MvY4HEL10mt-TBtJDuwhcaVMYMA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/C/s/OUeEDERsaCBvDmty1bTQ/55687007351-333600d0f3-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-encaminha-a-transferencia-de-vitor-eudes-para-o-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:39:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense",
+    "bragantino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense",
+    "bragantino": "Bragantino"
+   }
+  },
+  {
+   "id": "8ae4938710a793e7",
+   "title": "Corinthians decide não renovar patrocínio com a Ezze Seguros e tem cinco espaços vagos na camisa",
+   "summary": "Indefinições no ataque do time do Corinthians preocupa torcida O Corinthians anunciou neste sábado que não renovará o contrato de patrocínio com a Ezze Seguros para 2027. A empresa, que estampava a marca na parte superior das costas da camisa do clube…",
+   "image": "https://s2-ge.glbimg.com/QrSDee7Drd4aULSSeI5zVUtHKLU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/k/5/DxunElRuC7YDILJ0Of1Q/hqm2h0exeaa8fgy.jpg",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2027/01/02/corinthians-decide-nao-renovar-patrocinio-com-a-ezze-seguros-e-tem-cinco-espacos-vagos-na-camisa.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:39:28Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "corinthians"
+   ],
+   "club_labels": {
+    "corinthians": "Corinthians"
+   }
+  },
   {
    "id": "c83d8ec79da9172f",
    "title": "São Paulo confirma a contratação de Kanu; Bahia se despede do atleta",
@@ -2863,44 +2905,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
