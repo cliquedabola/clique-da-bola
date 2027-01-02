@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:32:11.154201Z",
+ "generated_at": "2027-01-02T13:37:11.391424Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:28:38Z",
+   "published_at": "2027-01-02T13:33:50Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -48,7 +48,7 @@
   },
   {
    "id": "2797408658597203",
-   "title": "Vitor Jacaré, do Atlético-PI, classifica: \"Minha melhor parte física da minha carreira\"",
+   "title": "Vitor Jacaré, do Atlético-PI, classifica: \"Melhor parte física da minha carreira\"",
    "summary": "Assista à entrevista coletiva de Vitor Jacaré, atacante do Atlético-PI Vitor Jacaré, atacante do Atlético-PI, destacou o seu desempenho físico para a temporada de 2027 e afirmou que essa é a sua melhor condição física em toda a sua carreira. Segundo o…",
    "image": "https://s2-ge.glbimg.com/E8zSiD86qvE5SZOGR4OQgBvgcaQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/S/tREalFSPelSlswLoxZdw/snapinsta-ai-4049401326123169002.jpg",
    "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2027/01/02/vitor-jacare-do-atletico-pi-classifica-minha-melhor-parte-fisica-da-minha-carreira.ghtml",
