@@ -1,9 +1,28 @@
 {
- "generated_at": "2027-01-02T16:12:10.954020Z",
+ "generated_at": "2027-01-02T16:17:10.306820Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ec73aaff881ebc8a",
+   "title": "Carlos Vinicius desembarca no Rio de Janeiro para se apresentar ao Vasco",
+   "summary": "Em atualização O atacante Carlos Vinicius desembarcou no Rio de Janeiro no começo da tarde deste sábado (02) para se apresentar ao Vasco. O jogador pousou às 13h15 e foi direto para o CT do Almirante, onde fará o primeiro treino com o elenco comandado por…",
+   "image": "",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/carlos-vinicius-desembarca-no-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:10:20Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-02T16:17:10.306820Z"
+  },
   {
    "id": "5aceb02fc42d8258",
    "title": "Santos anuncia a renovação de contrato de Philippe Coutinho por seis meses",
@@ -2813,24 +2832,6 @@
    "club_labels": {
     "botafogo": "Botafogo",
     "botafogo-sp": "Botafogo-SP"
-   }
-  },
-  {
-   "id": "56a7eeedbafa6cc9",
-   "title": "2027 começou: veja a agenda de jogos dos clubes piauienses para o 1º mês do ano",
-   "summary": "Copa do Brasil: Capitão Poço-PA x Atlético-PI é a terça-feira, pela 1ª fase no Pará O futebol piauiense inicia 2027 com compromissos em competições estaduais e nacionais. No futebol profissional masculino, os clubes terão pela frente a Copa do Brasil e o…",
-   "image": "https://s2-ge.glbimg.com/xd4DA7fjk8LCZfvbREunltIyk5U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/d/k/Z6OvisT9WXzTnsRqBCDA/img-6499-1-.jpg.jpeg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2027/01/01/2027-comecou-veja-a-agenda-de-jogos-dos-clubes-piauienses-para-o-1o-mes-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:18:37Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "atletico-pi"
-   ],
-   "club_labels": {
-    "atletico-pi": "Atlético-PI"
    }
   },
   {
