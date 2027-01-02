@@ -1,9 +1,32 @@
 {
- "generated_at": "2027-01-02T05:07:12.501399Z",
+ "generated_at": "2027-01-02T05:12:12.563701Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7df35e53c4b123b9",
+   "title": "Supercopa reunirá os dois maiores campeões brasileiros da Libertadores. Garanta seu ingresso",
+   "summary": "Flamengo e Palmeiras duelam no dia 24 de janeiro, na Arena Mané Garrincha, em Brasília, pelo título da Supercopa do Brasil",
+   "image": "https://images.metroimg.com/2027/01/palmeiras-flamengo-cesar-greco2.jpg",
+   "link": "https://www.metropoles.com/esportes/supercopa-reunira-os-dois-maiores-campeoes-brasileiros-da-libertadores-garanta-seu-ingresso",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T05:00:21Z",
+   "module": "libertadores",
+   "categories": [
+    "libertadores",
+    "supercopa"
+   ],
+   "clubs": [
+    "flamengo",
+    "palmeiras"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "palmeiras": "Palmeiras"
+   }
+  },
   {
    "id": "60f89a5d4ef84b19",
    "title": "57ª edição da Copa São Paulo de Futebol Júnior inicia neste sábado (2/1)",
@@ -2797,24 +2820,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
