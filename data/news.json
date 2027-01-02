@@ -1,9 +1,113 @@
 {
- "generated_at": "2027-01-02T16:02:11.108286Z",
+ "generated_at": "2027-01-02T16:07:10.779189Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "47584f3007b2e805",
+   "title": "Acreano Mateus Silva celebra “ano da carreira” após bi na Corrida da Virada e projeta 2027",
+   "summary": "Momento Esporte: Galvez encara Independência em amistoso de pré-temporada nesta quinta (31 O corredor acreano Mateus Silva fechou a temporada de 2026 no topo do pódio. Na última quinta-feira (31), o atleta conquistou o bicampeonato da Corrida da Virada, em…",
+   "image": "https://s2-ge.glbimg.com/A2IC-Jewac1lPWY1d5PACjlaUDM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/R/B/Wr02AMQTWoMPNzXfWZww/mateus-silva-corredor-do-acre.jpg",
+   "link": "https://ge.globo.com/ac/noticia/2027/01/02/acreano-mateus-silva-celebra-ano-da-carreira-apos-bi-na-corrida-da-virada-e-projeta-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:00:00Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "galvez",
+    "independencia"
+   ],
+   "club_labels": {
+    "galvez": "Galvez",
+    "independencia": "Independencia"
+   }
+  },
+  {
+   "id": "f4a1556bf46427e7",
+   "title": "Bahia se despede do zagueiro Kanu, anunciado pelo São Paulo; veja vídeo",
+   "summary": "Bahia se despede do zagueiro Kanu, a caminho do São Paulo Com direito a depoimento de familiares e lances marcantes, o Bahia anunciou a saída do zagueiro Kanu na tarde deste sábado. O atleta de 29, inclusive, já foi anunciado pelo São Paulo depois de vestir a…",
+   "image": "https://s2-ge.glbimg.com/eu-afFP4Ctv8ojUsHMusd2AsEms=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/n/B/PIr04ZTHivNIAwxousAA/53601391324-634c83088f-k.jpg",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2027/01/02/bahia-se-despede-do-zagueiro-kanu-anunciado-pelo-sao-paulo-veja-video.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:57:51Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "190e63bfd0d54a56",
+   "title": "Copinha 2027: CRB, CSA e CSE estreiam neste domingo; veja grupos, adversários, horários e elencos",
+   "summary": "Técnico Carlos Ricelli fala sobre início de trabalho na base do CSA A Copa São Paulo de Futebol Júnior de 2027 começa neste domingo para os três representantes alagoanos. CRB, CSA e CSE garantiram vaga na 57ª edição do torneio de base depois de terminarem o…",
+   "image": "https://s2-ge.glbimg.com/xey8sadlXEGsk9L7EhwIEzz2YFQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/L/C/BDqCLzT7CzEHgOLDsNrQ/tacacopinha2026.png",
+   "link": "https://ge.globo.com/al/noticia/2027/01/02/copinha-2027-crb-csa-e-cse-estreiam-neste-domingo-veja-grupos-adversarios-horarios-e-elencos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:57:45Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "crb",
+    "csa"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "crb": "CRB",
+    "csa": "CSA"
+   }
+  },
+  {
+   "id": "d9bf5c9ea06d2936",
+   "title": "Agente de Quiñones revela causa da morte de esposa do jogador da Seleção Mexicana",
+   "summary": "Ana Gabriela Amato, esposa do atacante, morreu no dia 28 de dezembro de 2026",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Alcivar-e-a-esposa-Georca-e1798894693222.jpeg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/agente-de-quinones-revela-causa-da-morte-de-esposa-do-jogador-da-selecao-mexicana/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T15:54:55Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
+  },
+  {
+   "id": "a64446a8f6e1a773",
+   "title": "São Paulo anuncia a contratação do zagueiro Kanu, ex-Bahia",
+   "summary": "Contratação visa reforçar setor defensivo para a temporada de 2027, após problemas na última temporada",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/Patrick-e1798897913434.png?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-anuncia-a-contratacao-do-zagueiro-kanu-ex-bahia/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T15:46:29Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "30e88069dfe3a410",
    "title": "Fluminense encaminha a transferência de Vitor Eudes para o São Paulo",
@@ -454,7 +558,7 @@
   {
    "id": "85eca24306deb28f",
    "title": "Cruzeiro anuncia a contratação de Vitinho, do Botafogo",
-   "summary": "Lucas Monzón (contra) e Vitinho fizeram os gols de Botafogo 1 x 1 Bragantino O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. O clube mineiro vai pagar 2,7 milhões de euros (R$ 16,2 milhões na cotação atual) e ceder o jovem Kauã Moraes…",
+   "summary": "Lucas Monzón (contra) e Vitinho fizeram os gols de Botafogo 1 x 1 Bragantino O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. O clube mineiro vai pagar 3 milhões de euros (R$ 18,1 milhões na cotação atual) e ceder o jovem Kauã Moraes em…",
    "image": "https://s2-ge.glbimg.com/dgc3bxC6wADs6rw08skyIv5ztMU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/t/Q/LnTUrbRvu8XnUM8NezFg/vitinho-cruzeiro.jpeg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-acerta-venda-de-vitinho-para-o-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2727,108 +2831,6 @@
     "palmeiras": "Palmeiras",
     "vasco": "Vasco",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:08:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "f10324ba4567a956",
-   "title": "Abalado, irmão de Arthur Sales lamenta a perda: \"O céu ganhou uma estrela forte\"",
-   "summary": "Morre capixaba Arthur Sales, ex-Vasco, aos 24 anos Irmão do atacante Arthur Sales, atacante do Mamelodi Sundowns, que faleceu nesta sexta-feira, 1º de janeiro, Henrique Tapias conversou com a reportagem do ge de forma breve. Abalado, ele agradeceu o carinho…",
-   "image": "https://s2-ge.glbimg.com/-mvdtBcBN6VLnPwGmj0JGUf8DjM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/D/h/TJTB51TASU4I1hB1KWxg/2026-12-12t183317z-91455143-up1emcc1fjfl9-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
-   "link": "https://ge.globo.com/es/futebol/noticia/2027/01/01/abalado-irmao-de-arthur-sales-lamenta-a-perda-o-ceu-ganhou-uma-estrela-forte.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:07:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "a2b6040686859446",
-   "title": "CSE viaja para a disputa da Copinha 2027; estreia de domingo tem horário alterado devido ao calor",
-   "summary": "Copinha começa neste domingo com jogos em sedes da região do Centro-Oeste e Oeste Paulista A delegação do CSE já está a caminho da Copa São Paulo de Futebol Júnior. Comandado pelo técnico Sóstenes Félix, o grupo tricolor embarcou de ônibus no dia 31 de…",
-   "image": "https://s2-ge.glbimg.com/3KYhcFH1OUJNUOUyq4GY66ZEhSk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/O/L/Mb16A3SFGpph2ofcnlxQ/csecopinha.png",
-   "link": "https://ge.globo.com/al/futebol/times/cse/noticia/2027/01/01/cse-viaja-para-a-disputa-da-copinha-2027-estreia-de-domingo-tem-horario-alterado-devido-ao-calor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:06:05Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "cse"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "cse": "Cse"
-   }
-  },
-  {
-   "id": "423dc318495019a2",
-   "title": "Pode isso? Atacante Walter, ex-Fluminense e Inter, é anunciado por dois clubes em oito dias",
-   "summary": "Assista a gol de falta de Walter pelo Santa Cruz, em 2022 Em um intervalo de oito dias, o atacante Walter, de 37 anos, foi anunciado como reforço de dois clubes. Após acertar com o Grêmio Catanduvense para a disputa da Bezinha, a quinta divisão do Campeonato…",
-   "image": "https://s2-ge.glbimg.com/XIygEGfjYsjP-NRyt8P2WgRrYwk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/B/J/SuyPerSomxcZHPBVJyIw/1.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2027/01/01/pode-isso-atacante-walter-ex-fluminense-e-inter-e-anunciado-por-dois-clubes-em-oito-dias.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:04:08Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "fluminense",
-    "catanduvense"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "fluminense": "Fluminense",
-    "catanduvense": "Catanduvense"
-   }
-  },
-  {
-   "id": "3f26177d44e6cf15",
-   "title": "Copinha: veja brasileiros do futebol exterior que já jogaram o torneio",
-   "summary": "Vinícius Júnior garante classificação do Flamengo na Copa São Paulo de Futebol Júnior A Copa São Paulo de Futebol Júnior chega à 57ª edição em 2027. A competição, que começa neste sábado e vai até 25 de janeiro, tem por característica ser o pontapé inicial de…",
-   "image": "https://s2-ge.glbimg.com/ZquPPMcwbEkNs6c80lOt4UlGU4Q=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/t/nahOhNSOWvBPIEo11tgA/colagem-1798740597825.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/copinha-veja-brasileiros-do-futebol-exterior-que-ja-jogaram-o-torneio.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:00:00Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "flamengo",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "sao-paulo": "São Paulo"
    }
   },
   {
