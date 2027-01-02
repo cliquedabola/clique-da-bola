@@ -1,9 +1,53 @@
 {
- "generated_at": "2027-01-02T15:27:10.923976Z",
+ "generated_at": "2027-01-02T15:32:29.423994Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "c83d8ec79da9172f",
+   "title": "São Paulo confirma a contratação de Kanu; Bahia se despede do atleta",
+   "summary": "Kanu atuou pelo Bahia em 2026 e foi anunciado pelo São Paulo neste sábado (2/1). O atleta assinou contrato por dois anos",
+   "image": "https://images.metroimg.com/2027/01/kanu-sao-paulo.jpg",
+   "link": "https://www.metropoles.com/esportes/sao-paulo-confirma-a-contratacao-de-kanu-bahia-se-despede-do-atleta",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T15:29:59Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
+  {
+   "id": "8954eb577542fa25",
+   "title": "Ex-Boca, Iván Alvarinõ promete “100% de entrega” ao Botafogo-SP",
+   "summary": "Botafogo-SP inicia preparação para 2027 O volante argentino Iván Alvariño agora é oficialmente um reforço do Botafogo-SP. Até então com um pré-contrato assinado com o clube, ele ficou livre para atuar após encerrar o vínculo com o Novorizontino em 31 de…",
+   "image": "https://s2-ge.glbimg.com/9-b_0s4lMwTbomI-MD_b7ptSW4c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/0/DKJeCiTkuJKNyhYxKdZA/932874599-2487776188418685-5571800524999752178-n.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2027/01/02/ex-boca-ivan-alvarino-promete-100percent-de-entrega-ao-botafogo-sp.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:29:14Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo",
+    "botafogo-sp",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo",
+    "botafogo-sp": "Botafogo-SP",
+    "novorizontino": "Novorizontino"
+   }
+  },
   {
    "id": "7f6fb7e6f187eae8",
    "title": "Porto Vitória chega à Copinha com cinco jogadores integrados ao profissionais; veja relacionados",
@@ -320,8 +364,7 @@
     "mercado"
    ],
    "clubs": [],
-   "club_labels": {},
-   "og_tried_at": "2027-01-02T15:22:33.749197Z"
+   "club_labels": {}
   },
   {
    "id": "d1fda46f0908b11d",
@@ -2747,38 +2790,6 @@
    }
   },
   {
-   "id": "80b11f606aa4df53",
-   "title": "CBF lamenta falecimento de Arthur Sales e relembra trajetória do jogador",
-   "summary": "A entidade divulgou uma nota de pesar relembrando a trajetória do jogador brasileiro no esporte",
-   "image": "https://images.metroimg.com/2026/12/arthur-sales-scaled.jpg",
-   "link": "https://www.metropoles.com/esportes/cbf-lamenta-falecimento-de-arthur-sales-e-relembra-trajetoria-do-jogador",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T18:59:15Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "24be0fad4bd02246",
-   "title": "Guanaes explica estilo de jogo e o que espera construir no São Paulo: \"Torcedor se sentir representado\"",
-   "summary": "São Paulo anuncia Rafael Guanaes; veja primeira entrevista O novo técnico do São Paulo, Rafael Guanaes, falou pela primeira vez sobre o desafio de comandar o Tricolor na temporada 2027. Ele destacou que seu principal objetivo é fazer com que o torcedor se…",
-   "image": "https://s2-ge.glbimg.com/L8HytwSc8pdjUAWX_mUMl7Pytrc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/p/K/IeBj3OSJ20iY4wiP2pbA/55738546396-44c614f1c7-6k.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/guanaes-explica-estilo-de-jogo-e-o-que-espera-construir-no-sao-paulo-torcedor-se-sentir-representado.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:52:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
    "id": "c37a8a28eb5469ff",
    "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
    "summary": "O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta, de 25 anos, morreu na última terça-feira (29), em um acidente de lancha em Armação dos…",
@@ -2870,8 +2881,7 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T15:22:33.749197Z"
+   }
   },
   {
    "id": "0894dbb2f0233c5a",
@@ -2891,8 +2901,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-02T15:22:33.749197Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
