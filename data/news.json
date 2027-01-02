@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:27:09.472062Z",
+ "generated_at": "2027-01-02T08:32:25.498942Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2766,46 +2766,6 @@
    }
   },
   {
-   "id": "d19fe4bb922a8013",
-   "title": "Guia histórico: 10 curiosidades que você precisa saber sobre o Campeonato Acreano",
-   "summary": "O Campeonato Acreano 2027 começa no dia 9 de janeiro e vai até 20 de março, reunindo oito clubes na disputa pelo título estadual e por três vagas em competições nacionais. A partida de abertura será entre Santa Cruz-AC e Atlético-AC, atuais campeões das…",
-   "image": "https://s2-ge.glbimg.com/kYnf41tGh3WjwfYrmdtfrExtuWA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/R/P3sSM6RFi0ASiCEDM0Nw/disputa-intensa-pela-bola-no-estadio.png",
-   "link": "https://ge.globo.com/ac/futebol/campeonato-acreano/noticia/2027/01/01/guia-historico-10-curiosidades-que-voce-precisa-saber-sobre-o-campeonato-acreano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:19:20Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "atletico-ac",
-    "santa-cruz-ac"
-   ],
-   "club_labels": {
-    "atletico-ac": "Atletico-AC",
-    "santa-cruz-ac": "Santa Cruz-AC"
-   }
-  },
-  {
-   "id": "8b8784f6d27a16e3",
-   "title": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes e cita homenagens",
-   "summary": "Marcelo Teixeira confirma que Santos vai cumprir contrato de Diógenes O presidente Marcelo Teixeira confirmou que o Santos vai cumprir o contrato de Diógenes, válido até o fim de 2028. O goleiro, a mãe dele e o filho de 11 meses foram velados na manhã desta…",
-   "image": "https://s2-ge.glbimg.com/vocuB7XflT4PgAulMh2u6q5aawM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/J/92qJ7ZThaGa7QdXWe1jA/whatsapp-image-2027-01-01-at-09.53.58.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/marcelo-teixeira-confirma-que-santos-vai-cumprir-contrato-de-diogenes-e-cita-homenagens.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:12:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2822,6 +2782,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T08:32:25.498942Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-02T08:32:25.498942Z"
   },
   {
    "id": "202744c2ab0b9033",
