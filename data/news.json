@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:42:11.306513Z",
+ "generated_at": "2027-01-02T11:47:10.947180Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T11:34:30Z",
+   "published_at": "2027-01-02T11:42:05Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -27,6 +27,27 @@
     "america-sp": "America-SP",
     "athletic-club": "Athletic Club"
    }
+  },
+  {
+   "id": "e802122a01fa03b9",
+   "title": "Sport x Decisão - Campeonato Pernambucano 2026/2027 - globoesporte.com",
+   "summary": "Campeonato Pernambucano 2026/2027 no globoesporte.com - acompanhe tudo sobre Sport x Decisão: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/pe/futebol/campeonato-pernambucano/jogo/02-01-2027/sport-decisao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T11:40:03Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais"
+   ],
+   "clubs": [
+    "sport"
+   ],
+   "club_labels": {
+    "sport": "Sport"
+   },
+   "og_tried_at": "2027-01-02T11:47:10.947180Z"
   },
   {
    "id": "62158c6e0965d6cd",
@@ -2797,26 +2818,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "1ca41262d59d62c4",
-   "title": "Leandro Sena aponta evolução do Sousa no segundo teste de olho no Paraibano 2027",
-   "summary": "Sousa fica no empate com o Iguatu no Marizão O Sousa segue sem vencer nos testes de pré-temporada, mas o técnico Leandro Sena avaliou positivamente a atuação da equipe no empate em 1 a 1 contra o Iguatu, na nessa quarta-feira (30), no Marizão. Segundo o…",
-   "image": "https://s2-ge.glbimg.com/EMKXMMudz-m4uvFhRQBakdZCldo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/Y/ta2TqcSz2g6k0vbAYE1g/leandro-sena-tecnico-do-sousa.png",
-   "link": "https://ge.globo.com/pb/futebol/times/sousa/noticia/2027/01/01/leandro-sena-aponta-evolucao-do-sousa-no-segundo-teste-de-olho-no-paraibano-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T15:07:51Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "sousa"
-   ],
-   "club_labels": {
-    "sousa": "Sousa"
    }
   },
   {
