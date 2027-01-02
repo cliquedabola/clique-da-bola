@@ -1,9 +1,37 @@
 {
- "generated_at": "2027-01-02T15:17:12.130741Z",
+ "generated_at": "2027-01-02T15:22:33.749197Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7f6fb7e6f187eae8",
+   "title": "Porto Vitória chega à Copinha com cinco jogadores integrados ao profissionais; veja relacionados",
+   "summary": "Porto Vitória 5 x 0 Rio Branco-ES | Gols | Finais | Campeonato Capixaba Sub-20 2026 O Porto Vitória inicia neste domingo sua caminhada na Copa SP de Futebol Júnior 2027. Representante do Espírito Santo no Grupo 18, o Verdão Capixaba chega à competição com…",
+   "image": "https://s2-ge.glbimg.com/337-HxW00Lg7SlAEQ3BZyHuKB_k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/I/rIPtn0Q0qnKXVvv2hQAA/55306349714-46365f6d18-o.jpg",
+   "link": "https://ge.globo.com/es/futebol/times/porto-vitoria/noticia/2027/01/02/porto-vitoria-chega-a-copinha-com-cinco-jogadores-integrados-ao-profissionais-veja-relacionados.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:15:33Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "palmeiras",
+    "vitoria",
+    "porto-vitoria",
+    "espirito-santo",
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "vitoria": "Vitória",
+    "porto-vitoria": "Porto Vitoria",
+    "espirito-santo": "Espirito Santo",
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
   {
    "id": "9267f77c8a018c00",
    "title": "Cruzeiro anuncia a contratação do lateral-direito Vitinho, do Botafogo",
@@ -279,6 +307,23 @@
    }
   },
   {
+   "id": "8a0dc2be0b176b16",
+   "title": "Mercado da bola AO VIVO: siga em tempo real as contratações no Brasil e no mundo",
+   "summary": "",
+   "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0102%2Fr1272739_1279x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-02T14:04:39Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [],
+   "club_labels": {},
+   "og_tried_at": "2027-01-02T15:22:33.749197Z"
+  },
+  {
    "id": "d1fda46f0908b11d",
    "title": "Amazonas renova com Bernardo Daciolo, promessa da base, até 2028",
    "summary": "Amazonas avança na Copa do Brasil Sub-20 O Amazonas anunciou a renovação de contrato com o atacante Bernardo Daciolo até 2028. Aos 20 anos, o jogador segue no elenco do técnico Aderbal Lana depois de um 2026 de firmação no sub-20 e oportunidades no time…",
@@ -434,7 +479,7 @@
   {
    "id": "79160de6ad93d57a",
    "title": "Mosquera chega ao Rio de Janeiro para se apresentar ao Vasco",
-   "summary": "O atacante Henry Mosquera chegou ao Rio de Janeiro para se apresentar ao Vasco e iniciar a pré-temporada. Ele desembarcou na manhã deste sábado para fazer exames médicos e assinar o contrato que irá até o final de 2030. — Este ano vai ser bom para todos. Bora…",
+   "summary": "Reforço do Vasco, Mosquera desembarca no Rio de Janeiro O atacante Henry Mosquera chegou ao Rio de Janeiro para se apresentar ao Vasco e iniciar a pré-temporada. Ele desembarcou na manhã deste sábado para fazer exames médicos e assinar o contrato que irá até…",
    "image": "https://s2-ge.glbimg.com/yp1QbV5_QVv-YX0xrX0DNL3LgGE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/U/F/Ol5uurQQCb0K35ivYfXg/img-7302.jpg.jpeg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/mosquera-chega-ao-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
    "source": "GE (Globo Esporte)",
@@ -487,6 +532,24 @@
    ],
    "club_labels": {
     "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "16f6fa1bdd31af29",
+   "title": "Após 'ano mágico', Palmeiras abre 2027 com Abel em último ano de contrato e fim de mandato de Leila; veja quais os próximos passos",
+   "summary": "",
+   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766299_1280x720_16%2D9.png",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17692057/palmeiras-2027-ultimo-ano-contrato-abel-ferreira-fim-mandato-leila-pereira",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-02T13:40:05Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
    }
   },
   {
@@ -586,25 +649,6 @@
    "club_labels": {
     "maranhao": "Maranhao"
    }
-  },
-  {
-   "id": "16f6fa1bdd31af29",
-   "title": "Após 'ano mágico', Palmeiras abre 2027 com Abel em último ano de contrato e fim de mandato de Leila; veja quais os próximos passos",
-   "summary": "",
-   "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766299_1280x720_16%2D9.png",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17692057/palmeiras-2027-ultimo-ano-contrato-abel-ferreira-fim-mandato-leila-pereira",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-02T13:07:26.382087Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T13:07:26.222905Z"
   },
   {
    "id": "fb19877cc7d227a9",
@@ -2735,90 +2779,6 @@
    }
   },
   {
-   "id": "410bc157f27b1b3c",
-   "title": "Botafogo tem negociações avançadas para transferir atacante Artur ao Bahia",
-   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo negocia uma transferência do atacante Artur ao Bahia. O jogador estava emprestado ao São Paulo, mas retornou ao clube carioca neste 1º de janeiro. A negociação…",
-   "image": "https://s2-ge.glbimg.com/ezSx85gOLptlGtsBL0IuHLweEvA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/a/e/ozIKhMTOKH13VYpCtTww/54940652128-bb0a8251fd-k.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-negocia-a-transferencia-do-atacante-artur-ao-bahia.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:44:44Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "80597368f3cb4226",
-   "title": "Dois gols, duas assistências... Ex-Barra-SC, Warley Júnior mostra qualidade em goleada do ASA",
-   "summary": "Warley Júnior se destaca em amistoso do ASA Reprodução Instagram O meia-atacante Warley Júnior entrou no segundo tempo e se destacou na goleada do ASA na última quarta-feira contra o Guarany-SE, por 6 a 0. Ex-Barra-SC, ele marcou dois gols, deu duas…",
-   "image": "https://s2-ge.glbimg.com/JV-nUvNHW1dNf3WZjpzYtivR5uU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/v/W/E8SRgjRJ6V0wVjhJYGzw/warley.png",
-   "link": "https://ge.globo.com/al/futebol/times/asa/noticia/2027/01/01/dois-gols-duas-assistencias-ex-barra-sc-warley-junior-mostra-qualidade-em-goleada-do-asa.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:29:21Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "asa",
-    "barra-sc"
-   ],
-   "club_labels": {
-    "asa": "ASA",
-    "barra-sc": "Barra-SC"
-   }
-  },
-  {
-   "id": "7514a92d60b6c6f0",
-   "title": "Presidente do Oeirense revela maior folha salarial da história do clube para 2027: \"R$ 125 mil\"",
-   "summary": "Presidente do Oeirense: \"Essa é a minha maior folha salarial. Gira em torno de R$ 125 mil\" O presidente do Oeirense, Fabiano Pimentel, revelou que o clube terá a maior folha salarial de sua história para a disputa do Campeonato Piauiense de 2027. Em…",
-   "image": "https://s2-ge.glbimg.com/XfMiTvxI4i6eWeyVs_jKii8NQHU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/H/6AOfZyR7W7QHJXcvYerQ/oeirense-oficial-1798498118-4062418534004611313-16562012482.png",
-   "link": "https://ge.globo.com/pi/futebol/times/oeirense/noticia/2027/01/01/presidente-do-oeirense-revela-maior-folha-salarial-da-historia-do-clube-para-2027-r-125-mil.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:27:17Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "oeirense"
-   ],
-   "club_labels": {
-    "oeirense": "Oeirense"
-   }
-  },
-  {
-   "id": "26812221f6369d4c",
-   "title": "Clubes brasileiros lamentam morte de Arthur Sales, do Mamelodi Sundowns",
-   "summary": "Jogador brasileiro havia passado por cirurgia de emergência após lesão na cabeça em treino",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/esposa_arthur_sales-e1798822962175.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/clubes-brasileiros-lamentam-morte-de-arthur-sales-do-mamelodi-sundowns/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T18:18:36Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "vasco",
-    "bahia"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "vasco": "Vasco",
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "c37a8a28eb5469ff",
    "title": "Presidente do Santos afirma que contrato de Diógenes será cumprido",
    "summary": "O presidente do Santos, Marcelo Teixeira, afirmou nesta quinta-feira (1º) que o clube cumprirá o contrato do goleiro Diógenes, válido até 31 de dezembro de 2028. O atleta, de 25 anos, morreu na última terça-feira (29), em um acidente de lancha em Armação dos…",
@@ -2893,6 +2853,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T15:22:33.749197Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-02T15:22:33.749197Z"
   },
   {
    "id": "202744c2ab0b9033",
