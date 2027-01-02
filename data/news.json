@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:22:11.076405Z",
+ "generated_at": "2027-01-02T13:27:11.043869Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:14:23Z",
+   "published_at": "2027-01-02T13:23:06Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -26,6 +26,42 @@
     "sao-paulo": "São Paulo",
     "america-sp": "America-SP",
     "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "d3fda416af029b3a",
+   "title": "Carlos Coronel abre mão de contrato, aceita parcelar dívida e encaminha saída do São Paulo",
+   "summary": "São Paulo anuncia Rafael Guanaes; veja primeira entrevista O goleiro Carlos Coronel encaminhou a rescisão de contrato com o São Paulo e deve voltar a atuar na liga de futebol dos Estados Unidos, a Major League Soccer (MLS). Para viabilizar a saída, Coronel…",
+   "image": "https://s2-ge.glbimg.com/3YeoTH9dAFfVYPeXUPUlw0x-L98=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/I/EwGywYSQAC1d4N4QNAaQ/carlos-coronel.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/carlos-coronel-abre-mao-de-contrato-aceita-parcelar-divida-e-encaminha-saida-do-sao-paulo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:21:33Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "2797408658597203",
+   "title": "Vitor Jacaré, do Atlético-PI, classifica: \"Minha melhor parte física da minha carreira\"",
+   "summary": "Assista à entrevista coletiva de Vitor Jacaré, atacante do Atlético-PI Vitor Jacaré, atacante do Atlético-PI, destacou o seu desempenho físico para a temporada de 2027 e afirmou que essa é a sua melhor condição física em toda a sua carreira. Segundo o…",
+   "image": "https://s2-ge.glbimg.com/E8zSiD86qvE5SZOGR4OQgBvgcaQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/S/tREalFSPelSlswLoxZdw/snapinsta-ai-4049401326123169002.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/atletico-pi/noticia/2027/01/02/vitor-jacare-do-atletico-pi-classifica-minha-melhor-parte-fisica-da-minha-carreira.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:21:32Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-pi"
+   ],
+   "club_labels": {
+    "atletico-pi": "Atlético-PI"
    }
   },
   {
@@ -2791,48 +2827,6 @@
    ],
    "club_labels": {
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "a8712dc84e95ad21",
-   "title": "Artur Jorge revela preocupação com Kaio Jorge em janela do Cruzeiro",
-   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos Artur Jorge revelou uma preocupação especial para a janela de janeiro: o interesse de times europeus pelo atacante Kaio Jorge. A ideia do treinador do Cruzeiro…",
-   "image": "https://s2-ge.glbimg.com/mcLJnRsrPBQqEPwtOCwiL09oRtg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/c/e94Hu4RtK4NkMuGSRDJA/2026-11-27t231422z-1799321983-up1embr1sjwhc-rtrmadp-3-soccer-brazil-flu-cru.jpg",
-   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/01/artur-jorge-revela-preocupacao-com-kaio-jorge-em-janela-do-cruzeiro.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:44:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "santos",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "343f9b3967025b9f",
-   "title": "Palmeiras vai pagar hospedagem de rivais na Copinha após problema com hotel em Barueri",
-   "summary": "Eric Faria: 'A base do Palmeiras tem sido fundamental para o time ser certeiro no mercado' O Palmeiras decidiu assumir os custos de hospedagem de Pinheiro-MA, Cascavel-PR e Santa Cruz-PE, adversários do seu grupo na primeira fase da Copinha, após essas…",
-   "image": "https://s2-ge.glbimg.com/OIF2VnDSBmGzgUJGAO7a41qiEuw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/j/8/AcizUpREW07621GyG6ig/agif2602252054364.jpg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-vai-pagar-hospedagem-de-rivais-na-copinha-apos-problema-com-hotel-em-barueri.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:42:09Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
