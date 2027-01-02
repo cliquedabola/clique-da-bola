@@ -1,9 +1,27 @@
 {
- "generated_at": "2027-01-02T14:27:11.210628Z",
+ "generated_at": "2027-01-02T14:32:12.165946Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "a80dbe54d8f9ed3c",
+   "title": "Brighton deslancha no segundo tempo, vence United e é vice-líder da Premier League",
+   "summary": "O Brighton segue sendo a sensação da Premier League na temporada. Neste sábado, jogando em casa, venceu o Manchester United por 4 a 2, pela 19ª rodada, em partida eletrizante. Brighton vence o Manchester United TONY O BRIEN / REUTERS Com a vitória, o Brighton…",
+   "image": "https://s2-ge.glbimg.com/Qf7ynpASj3wLyrnnZg67nWmbsPo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/s/b/VcENybQ0CS8t9aAcHpBQ/2027-01-02t141224z-1052071850-up1en1213gnh6-rtrmadp-3-soccer-england-bha-mun.jpg",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/noticia/2027/01/02/brighton-deslancha-no-segundo-tempo-vence-united-e-e-vice-lider-da-premier-league.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:27:19Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "dcf66086e78de3c5",
    "title": "Gerson Gusmão faz balanço e vê \"estágio bom para a estreia\" em pré-temporada do River-PI",
@@ -24,8 +42,8 @@
   },
   {
    "id": "6aa960c2ad4bb2e8",
-   "title": "Cruzeiro assina com Vitinho até 2030 e inicia anúncio de reforços; veja prioridades",
-   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense, é…",
+   "title": "Cruzeiro assina com Vitinho até 2030 e busca mais reforços; veja prioridades",
+   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense e…",
    "image": "https://s2-ge.glbimg.com/5oQYaPSKC13FKbPfma86Q6Di6S8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/W/6/rCQDZZRWOHlvB2TgKbrg/hbcl4dyxoaa3b85.jpg",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/cruzeiro-assina-com-vitinho-ate-2030-e-inicia-anuncio-de-reforcos-veja-prioridades.ghtml",
    "source": "GE (Globo Esporte)",
@@ -113,7 +131,7 @@
    "id": "85eca24306deb28f",
    "title": "Cruzeiro anuncia a contratação de Vitinho, do Botafogo",
    "summary": "Lucas Monzón (contra) e Vitinho fizeram os gols de Botafogo 1 x 1 Bragantino O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. O clube mineiro vai pagar 2,7 milhões de euros (R$ 16,2 milhões na cotação atual) e ceder o jovem Kauã Moraes…",
-   "image": "https://s2-ge.glbimg.com/lrM6Du_dyOxi4iS2u3mHbf0mtJI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/P/U0EWrVQyCBAC9RAl0ymA/agif2604211858470.jpg",
+   "image": "https://s2-ge.glbimg.com/dgc3bxC6wADs6rw08skyIv5ztMU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/t/Q/LnTUrbRvu8XnUM8NezFg/vitinho-cruzeiro.jpeg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-acerta-venda-de-vitinho-para-o-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -616,7 +634,7 @@
   {
    "id": "875115adf310d096",
    "title": "São Paulo anuncia a contratação do zagueiro Patrick, do Novorizontino",
-   "summary": "Veja lances de Patrick, zagueiro do Novorizontino na mira do São Paulo O São Paulo anunciou na manhã deste sábado a contratação do zagueiro Patrick, de 27 anos, que na última temporada se destacou pelo Novorizontino. Patrick assinou contrato de três…",
+   "summary": "Patrick é anunciado como reforço do São Paulo: “Podem esperar muita dedicação” O São Paulo anunciou na manhã deste sábado a contratação do zagueiro Patrick, de 27 anos, que na última temporada se destacou pelo Novorizontino. Patrick assinou contrato de três…",
    "image": "https://s2-ge.glbimg.com/sWLg_1BXGRv1OLw9IpsEPnwiXag=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/7/D/ShUBXnQFq7Pa9o06mZQQ/1240x362-1-1600x466.png",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sao-paulo-anuncia-a-contratacao-do-zagueiro-patrick-do-novorizontino.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2820,28 +2838,6 @@
    "club_labels": {
     "vitoria": "Vitória",
     "csa": "CSA"
-   }
-  },
-  {
-   "id": "2b16f117a8f6d7b7",
-   "title": "Artur Jorge fala da janela do Cruzeiro e revela sondagem do Flamengo",
-   "summary": "Após boa temporada no Cruzeiro, Artur Jorge comenta sobre a procura internacional por Kaio Jorge, artilheiro da equipe na temporada",
-   "image": "https://images.metroimg.com/2026/08/jornais-ingleses-23.png",
-   "link": "https://www.metropoles.com/esportes/artur-jorge-fala-da-janela-do-cruzeiro-e-revela-sondagem-do-flamengo",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T17:54:21Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo",
-    "cruzeiro"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo",
-    "cruzeiro": "Cruzeiro"
    }
   },
   {
