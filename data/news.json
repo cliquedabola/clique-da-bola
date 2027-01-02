@@ -1,9 +1,49 @@
 {
- "generated_at": "2027-01-02T14:17:10.084823Z",
+ "generated_at": "2027-01-02T14:22:12.068822Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dcf66086e78de3c5",
+   "title": "Gerson Gusmão faz balanço e vê \"estágio bom para a estreia\" em pré-temporada do River-PI",
+   "summary": "Gerson Gusmão faz balanço e vê \"estágio bom para a estreia\" em pré-temporada do River-PI O técnico Gerson Gusmão fez um balanço da pré-temporada do River-PI e avaliou positivamente o trabalho realizado durante o mês de dezembro. Após o recesso de Réveillon, o…",
+   "image": "https://s2-ge.glbimg.com/KSSvKmD68ODgfDqjqXNJXpMAhDA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/f/F/SUODQjSPK3vHxS9Bpd2g/screenshot-1.jpg",
+   "link": "https://ge.globo.com/pi/futebol/times/river-pi/noticia/2027/01/02/gerson-gusmao-faz-balanco-e-ve-estagio-bom-para-a-estreia-em-pre-temporada-do-river-pi.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:18:47Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "river-pi"
+   ],
+   "club_labels": {
+    "river-pi": "River-PI"
+   }
+  },
+  {
+   "id": "6aa960c2ad4bb2e8",
+   "title": "Cruzeiro assina com Vitinho até 2030 e inicia anúncio de reforços; veja prioridades",
+   "summary": "O Cruzeiro assinou contrato até 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense, é o primeiro reforço da janela de transferências. Mas não será o único. Mais notícias do Cruzeiro Vitinho é anunciado…",
+   "image": "https://s2-ge.glbimg.com/5oQYaPSKC13FKbPfma86Q6Di6S8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/W/6/rCQDZZRWOHlvB2TgKbrg/hbcl4dyxoaa3b85.jpg",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/cruzeiro-assina-com-vitinho-ate-2030-e-inicia-anuncio-de-reforcos-veja-prioridades.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:18:40Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "botafogo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "4c851e5dd4f3ad85",
    "title": "Análise: renovação do elenco é principal desafio do Central para 2027",
@@ -69,9 +109,9 @@
   },
   {
    "id": "85eca24306deb28f",
-   "title": "Botafogo acerta venda de Vitinho para o Cruzeiro",
+   "title": "Cruzeiro anuncia a contratação de Vitinho, do Botafogo",
    "summary": "Lucas Monzón (contra) e Vitinho fizeram os gols de Botafogo 1 x 1 Bragantino O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. O clube mineiro vai pagar 2,7 milhões de euros (R$ 16,2 milhões na cotação atual) e ceder o jovem Kauã Moraes…",
-   "image": "https://s2-ge.glbimg.com/GDuNQG1SYio8HeowbZiW1dL0rYE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/j/Rc8NuATgCBKFhWB5jMmA/41.jpg",
+   "image": "https://s2-ge.glbimg.com/lrM6Du_dyOxi4iS2u3mHbf0mtJI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/P/U0EWrVQyCBAC9RAl0ymA/agif2604211858470.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-acerta-venda-de-vitinho-para-o-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2801,44 +2841,6 @@
    "club_labels": {
     "flamengo": "Flamengo",
     "cruzeiro": "Cruzeiro"
-   }
-  },
-  {
-   "id": "aac1e4e0a9691d82",
-   "title": "São Paulo oficializa Cícero Souza, ex-Palmeiras e CBF, como novo executivo de futebol",
-   "summary": "Aos 52 anos, o profissional com passagens por clubes da elite nacional e Seleção Brasileira chega para o cargo que era ocupado por Rafinha",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f1fe-1f1ea.png",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-oficializa-cicero-souza-ex-palmeiras-e-cbf-como-novo-executivo-de-futebol/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T17:39:12Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "92c6ed2c08ba86f0",
-   "title": "Novo CEO do futebol do Botafogo, Rodrigo Caetano é pai de jogador do clube; conheça Martin",
-   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Ex-CBF, Rodrigo Caetano foi anunciado nesta sexta-feira como novo CEO do futebol do Botafogo. O dirigente já vinha trabalhando nos bastidores e, a partir de agora, será o…",
-   "image": "https://s2-ge.glbimg.com/L0nA6c_b0d532tY1MtgJhpDC4x0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/H/h/LrIwEGSpyzAj3kll7YXg/saveclip.app-982954101-18256374154315234-9147970330472943747-n-2-.jpg",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/novo-ceo-do-futebol-do-botafogo-rodrigo-caetano-e-pai-de-jogador-do-clube-conheca-martin.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:38:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "botafogo"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo"
    }
   },
   {
