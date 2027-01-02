@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:27:11.043869Z",
+ "generated_at": "2027-01-02T13:32:11.154201Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:23:06Z",
+   "published_at": "2027-01-02T13:28:38Z",
    "module": "copinha",
    "categories": [
     "copinha"
