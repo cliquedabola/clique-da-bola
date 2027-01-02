@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:57:22.634119Z",
+ "generated_at": "2027-01-02T17:02:13.117602Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -19,6 +19,28 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "5dc8deb4ff12ec63",
+   "title": "Carlos Vinícius é anunciado como novo reforço do Vasco",
+   "summary": "Atacante que estava no Grêmio assinou contrato de três anos com o Cruzmaltino",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/270d.png",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/carlos-vinicius-e-anunciado-como-novo-reforco-do-vasco/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T16:53:14Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "vasco"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "vasco": "Vasco"
+   }
   },
   {
    "id": "8f2e30c77103720e",
@@ -3088,22 +3110,6 @@
    "published_at": "2026-12-29T23:44:00Z",
    "module": "ultimas",
    "categories": [],
-   "clubs": [],
-   "club_labels": {}
-  },
-  {
-   "id": "d445ca48cd64218d",
-   "title": "A São Silvestre carioca",
-   "summary": "Ao longo de seus 101 anos, a São Silvestre já teve distâncias muito diferentes: de 6,5km aos atuais 15km, fixados em 1991. Foi disputada pouco antes da virada do Ano Novo e há tempos ocorre pela manhã. O que nunca muda é a data: 31 de dezembro. Leia mais…",
-   "image": "https://f.i.uol.com.br/fotografia/2026/12/28/17984681776b3272518fef3_1798468177_3x2_rt.jpg",
-   "link": "https://redir.folha.com.br/redir/online/esporte/rss091/*https://www1.folha.uol.com.br/colunas/no-corre/2026/12/a-sao-silvestre-carioca.shtml",
-   "source": "Folha de S.Paulo — Esporte",
-   "source_id": "folha",
-   "published_at": "2026-12-28T17:00:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
    "clubs": [],
    "club_labels": {}
   }
