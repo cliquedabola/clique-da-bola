@@ -1,9 +1,35 @@
 {
- "generated_at": "2027-01-02T12:37:10.275850Z",
+ "generated_at": "2027-01-02T12:42:11.340284Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "51714850693f55e9",
+   "title": "Samas e Rosário/Pinheiro estreiam na Copinha 2027 contra Olímpia-SP e Palmeiras, respectivamente",
+   "summary": "A Copa São Paulo de Futebol Júnior de 2027 começa neste sábado, e o Maranhão será representado por Juventude Samas e Pinheiro/Liga de Rosário. Os dois clubes garantiram vaga como finalistas da Supercopa Maranhão Sub-20 e estreiam nos próximos dias: o Peixe…",
+   "image": "https://s2-ge.glbimg.com/arF6p8TVdWj8Lthv2v5QYh2HwmQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/o/wo5iOOQReaf6CjZRyDlw/55672202613-47160212ab-k.jpg",
+   "link": "https://ge.globo.com/ma/futebol/noticia/2027/01/02/samas-e-rosariopinheiro-estreiam-na-copinha-2027-contra-olimpia-sp-e-palmeiras-respectivamente.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:37:38Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "palmeiras",
+    "sao-paulo",
+    "juventude",
+    "maranhao"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "sao-paulo": "São Paulo",
+    "juventude": "Juventude",
+    "maranhao": "Maranhao"
+   }
+  },
   {
    "id": "27a4ab2f061da542",
    "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
@@ -12,7 +38,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T12:30:36Z",
+   "published_at": "2027-01-02T12:36:54Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -2817,26 +2843,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "d2216323580f36b4",
-   "title": "Feliz zagueiro novo: Uberlândia anuncia Luiz Otávio, ex-Ceará, na virada do ano",
-   "summary": "Uberlândia apresenta novos uniformes para 2027 com patch de campeão da Série D A virada do ano teve \"presente\" do Uberlândia para os torcedores. O clube anunciou a contratação do zagueiro Luiz Otávio, de 38 anos, que passou as últimas 10 temporadas no Ceará.…",
-   "image": "https://s2-ge.glbimg.com/sVUEqL1CKWB1YDm__GmluHTZfiI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/P/N/7vl1RaT5mmope5mkdpJA/img-8068.jpeg",
-   "link": "https://ge.globo.com/mg/triangulo-mineiro/futebol/times/uberlandia/noticia/2027/01/01/feliz-zagueiro-novo-uberlandia-anuncia-luiz-otavio-ex-ceara-na-virada-do-ano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:12:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "ceara",
-    "uberlandia"
-   ],
-   "club_labels": {
-    "ceara": "Ceará",
-    "uberlandia": "Uberlandia"
    }
   },
   {
