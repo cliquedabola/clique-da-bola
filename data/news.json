@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:12:12.099622Z",
+ "generated_at": "2027-01-02T13:17:11.904590Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:08:11Z",
+   "published_at": "2027-01-02T13:12:38Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -26,6 +26,26 @@
     "sao-paulo": "São Paulo",
     "america-sp": "America-SP",
     "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "c675c9e9265a6161",
+   "title": "Oito maranhenses são convocados para as seleções brasileiras de beach soccer",
+   "summary": "O Maranhão estará representado nas três seleções brasileiras de beach soccer que abrem o calendário de 2027. Ao todo, são oito maranhenses convocados: o técnico Chicão Castelo Branco e mais sete atletas. Adriele no duelo entre Brasil e Ucrânia pela segunda…",
+   "image": "https://s2-ge.glbimg.com/whLsKky4mi4UX49keRU3NvHgWLk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/n/d/Mr1ACpQlSTEt8BAf2XvQ/confira-as-imagens-da-estreia-das-selecoes-brasileiras-feminina-e-masculina-no-mundialito-em-an-1-.jpg",
+   "link": "https://ge.globo.com/ma/futebol-de-areia/noticia/2027/01/02/oito-maranhenses-sao-convocados-para-as-selecoes-brasileiras-de-beach-soccer.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:10:09Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [
+    "maranhao"
+   ],
+   "club_labels": {
+    "maranhao": "Maranhao"
    }
   },
   {
@@ -70,6 +90,22 @@
     "santos": "Santos",
     "cruzeiro": "Cruzeiro"
    }
+  },
+  {
+   "id": "78d63d77c76b6560",
+   "title": "Esposa de jogador da Seleção Equatoriana é assassinada a tiros",
+   "summary": "Georca Heilyn Martínez, de 24 anos, estava em veículo quando foi alvejada em Manta, cidade natal do atleta",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/03/rafa_benitez_celta-e1741180013385.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/esposa-de-jogador-da-selecao-equatoriana-e-assassinada-a-tiros/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T13:03:38Z",
+   "module": "selecao",
+   "categories": [
+    "selecao"
+   ],
+   "clubs": [],
+   "club_labels": {}
   },
   {
    "id": "55550da8c1bc869f",
@@ -2800,24 +2836,6 @@
    }
   },
   {
-   "id": "644650cbec60957c",
-   "title": "Esposa de Arthur Sales, ex-Vasco, faz post após morte do marido: \"Amor da minha vida me deixou\"",
-   "summary": "Arthur Sales não escondeu a ansiedade para o confronto contra o PSG no Intercontinental Eduarda Pagnoncelli Kavitski Sales, esposa de Arthur Sales, fez um post após a morte do marido, ocorrida nesta sexta-feira, 1º de janeiro de 2027: Veja lances de Arthur…",
-   "image": "https://s2-ge.glbimg.com/3L8iurVVUlw-8ToOz7wVJccUiqk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/B/FKVzOoSmOzgb82Hb3LVg/arthursales.png",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/esposa-de-arthur-sales-ex-vasco-faz-post-apos-morte-do-marido-amor-da-minha-vida-me-deixou.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:37:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
    "id": "9f5cadbf834ed0d6",
    "title": "São Paulo confirma a contratação do técnico Rafael Guanaes",
    "summary": "O São Paulo anunciou nesta sexta-feira (1º) a contratação do técnico Rafael Guanaes, ex-Mirassol. A chegada do novo treinador, que assume o posto no lugar de Dorival Júnior , já havia sido encaminhada desde o fim do ano passado pelo novo presidente do clube…",
@@ -2856,25 +2874,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T13:07:26.222905Z"
   },
   {
    "id": "202744c2ab0b9033",
