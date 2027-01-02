@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-02T14:32:12.165946Z",
+ "generated_at": "2027-01-02T14:37:11.015195Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "d70b245515a2dc71",
+   "title": "Flamengo-PI anuncia a contratação do volante Erick Pitbull, ex-Santa Cruz, para 2027",
+   "summary": "Flamengo-PI vence o Teresina por 1 a 0 no último amistoso antes do Piauiense O Flamengo-PI anunciou a contratação do volante Erick Pitbull, de 23 anos, para a disputa do Campeonato Piauiense de 2027. O jogador, que também é conhecido como Erick Costa, chega…",
+   "image": "https://s2-ge.glbimg.com/iaOvARDEJ4k9WVtNtC4KxIOxF2w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/j/i/tGxUTTRN6uYlI6gv8uBg/novo-projeto.png",
+   "link": "https://ge.globo.com/pi/futebol/noticia/2027/01/02/flamengo-pi-anuncia-a-contratacao-do-volante-erick-pitbull-ex-santa-cruz-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:34:23Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo-pi",
+    "teresina"
+   ],
+   "club_labels": {
+    "flamengo-pi": "Flamengo-PI",
+    "teresina": "Teresina"
+   }
+  },
   {
    "id": "a80dbe54d8f9ed3c",
    "title": "Brighton deslancha no segundo tempo, vence United e é vice-líder da Premier League",
@@ -44,7 +66,7 @@
    "id": "6aa960c2ad4bb2e8",
    "title": "Cruzeiro assina com Vitinho até 2030 e busca mais reforços; veja prioridades",
    "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense e…",
-   "image": "https://s2-ge.glbimg.com/5oQYaPSKC13FKbPfma86Q6Di6S8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/W/6/rCQDZZRWOHlvB2TgKbrg/hbcl4dyxoaa3b85.jpg",
+   "image": "https://s2-ge.glbimg.com/dgc3bxC6wADs6rw08skyIv5ztMU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/t/Q/LnTUrbRvu8XnUM8NezFg/vitinho-cruzeiro.jpeg",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/cruzeiro-assina-com-vitinho-ate-2030-e-inicia-anuncio-de-reforcos-veja-prioridades.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2818,26 +2840,6 @@
    ],
    "club_labels": {
     "noroeste": "Noroeste"
-   }
-  },
-  {
-   "id": "57a4d53e91010b1c",
-   "title": "Jonatan Gómez e Edinho disputam amistoso no CSA e são elogiados por Surian",
-   "summary": "Sergio Bareiro marca de pênalti para o CSA contra o América-SE O CSA foi buscar dois ídolos do clube para dar experiência ao elenco de 2027. Quarta-feira, Jonatan Gómez e Edinho entraram no segundo tempo da vitória por 1 a 0 sobre o América-SE e foram…",
-   "image": "https://s2-ge.glbimg.com/mvMpKZ7UjwnsB7ZvJV9tMrQ0RrE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/v/K/tfpGutRYG8qo750FDDmQ/whatsapp-image-2026-12-22-at-16.02.53.jpeg",
-   "link": "https://ge.globo.com/al/futebol/times/csa/noticia/2027/01/01/jonatan-gomez-e-edinho-disputam-amistoso-no-csa-e-sao-elogiados-por-surian.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:54:45Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "csa"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "csa": "CSA"
    }
   },
   {
