@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T05:37:10.298863Z",
+ "generated_at": "2027-01-02T05:42:33.314671Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2765,46 +2765,6 @@
    }
   },
   {
-   "id": "e81d6c0d25d45de7",
-   "title": "Grêmio vira o ano sem acerto com jogadores em fim de contrato; veja situação de cada um",
-   "summary": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação O ano de 2026 chegou ao fim e com ele o contrato de seis jogadores do Grêmio. Destes, três já têm a vida resolvida, enquanto o atacante Amuzu e o volante Dodi ainda negociam a permanência no clube…",
-   "image": "https://s2-ge.glbimg.com/UL_2WNDCCK-ohbvSRGcW533uMvE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/e/0SPB7YQZmh6IGWHuABVg/55248543292-50ab6fe3fd-k.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/01/gremio-vira-o-ano-sem-acerto-com-jogadores-em-fim-de-contrato-veja-situacao-de-cada-um.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T08:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "gremio",
-    "central"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "30446afa53736775",
-   "title": "Bahia faz 96 anos em temporada de maior exigência por salto; veja recordes que clube pode alcançar",
-   "summary": "Mensagens de fim de ano e aniversário do CEO do Bahia, Raul Aguirre Desde 1931 todo início de ano é também o começo de um novo ciclo pessoal para o Esporte Clube Bahia. O time fundado no dia primeiro de janeiro daquele ano completa nesta sexta-feira o 96º…",
-   "image": "https://s2-ge.glbimg.com/5D-Zo_HOqWGjv2h7QRHpCRAhX9I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/q/J/lZMGCcQoSk56bhr0bo1w/55144959084-49a908aabb-k-1-.jpg",
-   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2027/01/01/bahia-faz-96-anos-em-temporada-de-maior-exigencia-por-salto-veja-recordes-que-clube-pode-alcancar.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T07:00:01Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "bahia"
-   ],
-   "club_labels": {
-    "bahia": "Bahia"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2821,6 +2781,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T05:42:33.314671Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-02T05:42:33.314671Z"
   },
   {
    "id": "202744c2ab0b9033",
