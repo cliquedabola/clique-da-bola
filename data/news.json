@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-02T15:12:11.975592Z",
+ "generated_at": "2027-01-02T15:17:12.130741Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9267f77c8a018c00",
+   "title": "Cruzeiro anuncia a contratação do lateral-direito Vitinho, do Botafogo",
+   "summary": "Revelado pelo Cruzeiro, Vitinho retorna ao Cabuloso após passagem marcante pelo Botafogo, onde conquistou a Libertadores e o Brasileirão",
+   "image": "https://images.metroimg.com/2027/01/vitinho-cruzeiro.jpg",
+   "link": "https://www.metropoles.com/esportes/cruzeiro-anuncia-a-contratacao-do-lateral-direito-vitinho-do-botafogo",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T15:13:28Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "botafogo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "338c63d627a69510",
    "title": "Fluminense mira quebrar jejum de 38 anos na Copinha em primeiro torneio nacional de Fred",
@@ -2812,30 +2834,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "bb65553fdadc113b",
-   "title": "Vocem x Fluminense-PI - Copa São Paulo de Futebol Júnior 2027 - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre Vocem x Fluminense-PI: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/pi/futebol/copa-sp-de-futebol-junior/jogo/03-01-2027/vocem-fluminense-pi.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:12:41Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "fluminense",
-    "fluminense-pi"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "fluminense": "Fluminense",
-    "fluminense-pi": "Fluminense-PI"
    }
   },
   {
