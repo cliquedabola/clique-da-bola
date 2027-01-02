@@ -1,14 +1,32 @@
 {
- "generated_at": "2027-01-02T17:27:09.576214Z",
+ "generated_at": "2027-01-02T17:32:11.167572Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "fce6d2d74d8e11bb",
+   "title": "São Raimundo faz primeiro treino de 2027 e entra na reta final de preparação para estrear contra o Remo",
+   "summary": "São Raimundo faz primeiro treino de 2027 Ascom/São Raimundo O São Raimundo deu início aos trabalhos de 2027 neste sábado (2 de janeiro) com foco total na contagem regressiva para o Campeonato Paraense. No Estádio Panterão, o técnico Rogerinho Gameleira…",
+   "image": "https://s2-ge.glbimg.com/naaAnEhd-8d0F9Htp06j1YJ6jEs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/3/4/BvvVKpSc26LC7dSQWXDQ/whatsapp-image-2027-01-02-at-11.44.16.jpeg",
+   "link": "https://ge.globo.com/pa/santarem-regiao/futebol/times/sao-raimundo-pa/noticia/2027/01/02/sao-raimundo-faz-primeiro-treino-de-2027-e-entra-na-reta-final-de-preparacao-para-estrear-contra-o-remo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T17:25:07Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-raimundo-pa"
+   ],
+   "club_labels": {
+    "sao-raimundo-pa": "Sao Raimundo-PA"
+   }
+  },
+  {
    "id": "22bb35f3cb9b7460",
    "title": "Cruzeiro-AL anuncia a contratação do técnico Higor César",
-   "summary": "O Cruzeiro-AL anunciou neste sábado a contratação do técnico Higor César, de 44 anos, para comandar a equipe na disputa do Campeonato Alagoano. Ele chega para substituir Luiz Gustavo, que retornou às categorias de base do clube após a derrota por 3 a 1 para o…",
-   "image": "https://s2-ge.glbimg.com/3iNKtNxivfTWkpHPt-tApqjg8F8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/M/x/v0DNxHQbaYa7Og6U5Img/saveclip.app-514657724-18514285699043942-5633045354970846045-n.jpg",
+   "summary": "Meia do Cruzeiro-AL, Didira diz que vai surpreender críticos O Cruzeiro-AL anunciou neste sábado a contratação do técnico Higor César, de 44 anos, para comandar a equipe na disputa do Campeonato Alagoano. Ele chega para substituir Luiz Gustavo, que retornou…",
+   "image": "https://s2-ge.glbimg.com/YNt5hTCGb-04JXInT53uqP2FYrA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/s/W/TsSGAtSJm65ArVxcWqzg/agif25012216155387.jpg",
    "link": "https://ge.globo.com/al/noticia/2027/01/02/cruzeiro-al-anuncia-a-contratacao-do-tecnico-higor-cesar.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -731,7 +749,7 @@
   {
    "id": "72f5d534f5003bbd",
    "title": "São Paulo anuncia a contratação do zagueiro Kanu, do Bahia",
-   "summary": "Veja gol de Kanu pelo Bahia no Brasileirão O zagueiro Kanu é o novo reforço do São Paulo. Na manhã deste sábado, o clube anunciou a contratação do jogador de 29 anos, que estava no Bahia. Kanu assinou contrato de duas temporadas com o São Paulo, com a…",
+   "summary": "Kanu celebra chegada ao São Paulo: \"Uma alegria imensa\" O zagueiro Kanu é o novo reforço do São Paulo. Na manhã deste sábado, o clube anunciou a contratação do jogador de 29 anos, que estava no Bahia. Kanu assinou contrato de duas temporadas com o São Paulo…",
    "image": "https://s2-ge.glbimg.com/VCo6THn2C1xVv1Vjzf3zXUA3MC0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/A/xfu50vRoyE7KbFRk8nig/55187268796-e8829fb967-k.jpg",
    "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sao-paulo-anuncia-a-contratacao-do-zagueiro-kanu-do-bahia.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2824,26 +2842,6 @@
    ],
    "club_labels": {
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "8f616f320737bc8f",
-   "title": "CBF e Presidente da Fifa lamentam morte de Arthur Sales: \"Profundamente entristecido\"",
-   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira A Confederação de Brasileira de Futebol (CBF) e o presidente da Fifa, Gianni Infantino, manifestaram-se em relação à morte de Arthur Sales, ocorrida nesta sexta-feira, 1º de janeiro…",
-   "image": "https://s2-ge.glbimg.com/f--Axe3HPpz27if22tsl9u_AFbA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/g/U/DBcu39TKWuR33TQbrpHw/arthur.jpeg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/presidente-da-fifa-e-cbf-se-manifestam-sobre-morte-de-arthur-sales-profundamente-entristecido.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T21:21:24Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "bahia"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "bahia": "Bahia"
    }
   },
   {
