@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:42:24.717867Z",
+ "generated_at": "2027-01-02T16:47:11.415487Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -19,6 +19,27 @@
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "5c9c91d4bed9153b",
+   "title": "Philippe Coutinho renova contrato com o Santos e vai disputar Libertadores",
+   "summary": "Philippe Coutinho chegou ao Santos em setembro de 2026. Novo contrato do meia com o Peixe é de seis meses",
+   "image": "https://images.metroimg.com/2027/01/coutinho-santos.jpg",
+   "link": "https://www.metropoles.com/esportes/philippe-coutinho-renova-contrato-com-o-santos-e-disputara-libertadores",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T16:41:38Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "libertadores"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
   },
   {
    "id": "bfbd07f8193b426b",
@@ -173,17 +194,15 @@
   },
   {
    "id": "ec73aaff881ebc8a",
-   "title": "Vasco anuncia contratação de Carlos Vinícius, que chega ao Rio",
-   "summary": "Em atualização O atacante Carlos Vinicius desembarcou no Rio de Janeiro no começo da tarde deste sábado (02) para se apresentar ao Vasco. O jogador pousou às 13h15 e foi direto para o CT do Almirante, onde fará o primeiro treino com o elenco comandado por…",
-   "image": "https://s2-ge.glbimg.com/e9k-W8yw-8h7LvYYXLq3zRjZfBo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/n/t/7ALRMSShaJxNFm3M5Vvw/hbcqu7fxiaafxrc.jpg",
+   "title": "Carlos Vinicius desembarca no Rio para se apresentar ao Vasco: \"Tempo de glória chegou\"",
+   "summary": "O atacante Carlos Vinicius desembarcou no Rio de Janeiro no começo da tarde deste sábado (02) para se apresentar ao Vasco. O jogador pousou às 13h15 e foi direto para o CT do Almirante, onde fará o primeiro treino com o elenco comandado por Pedro Emanuel.…",
+   "image": "https://s2-ge.glbimg.com/pdbNWZjzeQ29up4nByH76yrlGyQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/B/K/PJB0dzR9uowRixkAHE5Q/whatsapp-image-2027-01-02-at-13.33.20.jpeg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/carlos-vinicius-desembarca-no-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2027-01-02T16:10:20Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
+   "module": "ultimas",
+   "categories": [],
    "clubs": [
     "vasco"
    ],
@@ -2821,25 +2840,6 @@
    "club_labels": {
     "santos": "Santos"
    }
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:08:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-02T16:42:24.717867Z"
   },
   {
    "id": "c37a8a28eb5469ff",
