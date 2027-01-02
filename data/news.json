@@ -1,9 +1,78 @@
 {
- "generated_at": "2027-01-02T11:57:10.445618Z",
+ "generated_at": "2027-01-02T12:02:12.774561Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:01:08Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "america-sp",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "america-sp": "America-SP",
+    "athletic-club": "Athletic Club"
+   }
+  },
+  {
+   "id": "4916c63cff9d7849",
+   "title": "Veja elenco da Chapecoense para o Catarinense 2027",
+   "summary": "Chapecoense inicia pré-temporada para 2027 A estreia da Chapecoense no Campeonato Catarinense está marcada para o dia 10 de janeiro, às 19h (de Brasília), na Arena Condá, contra o Marcílio Dias. Com o vai e vem do mercado da bola, a Chape perdeu jogadores que…",
+   "image": "https://s2-ge.glbimg.com/DBHx69hVclIoMZmqGipcir7ZDTI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/m/MXVgFGQna8B3fttmFDzw/55729427473-c2c7f7d252-k.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/chapecoense/noticia/2027/01/02/veja-elenco-da-chapecoense-para-o-catarinense-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:00:02Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "chapecoense",
+    "marcilio-dias"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense",
+    "marcilio-dias": "Marcilio Dias"
+   }
+  },
+  {
+   "id": "f708b37f2060b283",
+   "title": "Tocantins tem 62 jogadores inscritos na Copinha 2027 distribuídos em 21 clubes",
+   "summary": "Isack Gabriel é natural de Porto Nacional e atua no Fluminense Leonardo Brasil/ Fluminense FC O futebol do Tocantins estará representado por 62 atletas locais entre os mais de 4.500 jogadores inscritos na Copa São Paulo de Futebol Júnior (Copinha) de 2027…",
+   "image": "https://s2-ge.glbimg.com/0kdJEAESxdHX5B-R45FvCwxxpng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/f/c/znFkaHRMi9iMEyd9W8kA/copia-de-foto-e-montagem-vertical-82-.png",
+   "link": "https://ge.globo.com/to/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/tocantins-tem-62-jogadores-inscritos-na-copinha-2027-distribuidos-em-21-clubes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense"
+   }
+  },
   {
    "id": "0a4a4a582c52b7e7",
    "title": "Técnico do Palmeiras Sub-20 revela opinião sobre uso de jovens da Copinha no Paulistão",
@@ -25,30 +94,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-02T11:50:30Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
    }
   },
   {
@@ -2780,48 +2825,6 @@
    "club_labels": {
     "vasco": "Vasco",
     "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "717c29e07635d7d4",
-   "title": "São Paulo não chega a acordo com o Vasco e recua em negócio por Adson",
-   "summary": "São Paulo não chega a acordo com o Vasco e recua em negociação por Adson O São Paulo não deve mais contratar o atacante Adson, do Vasco. O ge apurou que os clubes não chegaram a um acordo para a divisão dos salários do jogador durante o empréstimo. Adson…",
-   "image": "https://s2-ge.glbimg.com/LYWtSw9F-Y-m_17kptHQBTH57T0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/x/7/eMwgUDTQSCbIDCVRfrlg/55588532743-e43b3186fe-h.jpg",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-nao-chega-a-acordo-com-o-vasco-e-recua-em-negocio-por-adson.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T15:34:03Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "vasco"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "218c0af8b6779db0",
-   "title": "Athletico tem goleiro argentino como alvo para 2027; conheça",
-   "summary": "Athletico-PR posta despedida ao goleiro Santos no último dia de contrato A contratação de um goleiro para assumir a titularidade segue como uma das prioridades do Athletico no planejamento para 2027. De acordo com o jornal argentino Olé, o Furacão e abriu…",
-   "image": "https://s2-ge.glbimg.com/Q4nFsKwSE54YtOkv9JHiqCX6pp4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2024/K/Z/GBoTurSeAXDYA4RtAWwg/461394259-18456755746019542-8919923961069717860-n.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2027/01/01/athletico-tem-goleiro-argentino-como-alvo-para-2027-conheca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T15:26:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos",
-    "athletico-pr"
-   ],
-   "club_labels": {
-    "santos": "Santos",
-    "athletico-pr": "Athletico-PR"
    }
   },
   {
