@@ -1,6 +1,6 @@
 {
  "note": "Cadastro persistente de clubes do Clique da Bola: clubes do cadastro inicial + clubes aprendidos automaticamente pelo padrao de URL das fontes. Nunca apaga clube ja aprendido.",
- "count": 169,
+ "count": 173,
  "clubs": {
   "abc": {
    "name": "ABC",
@@ -179,6 +179,14 @@
     "avai"
    ],
    "source": "cadastro"
+  },
+  "azuriz": {
+   "name": "Azuriz",
+   "aliases": [
+    "azuriz"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2027-01-02"
   },
   "bahia": {
    "name": "Bahia",
@@ -582,6 +590,14 @@
    ],
    "source": "cadastro"
   },
+  "foz-do-iguacu": {
+   "name": "Foz do Iguacu",
+   "aliases": [
+    "foz do iguacu"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2027-01-02"
+  },
   "galvez": {
    "name": "Galvez",
    "aliases": [
@@ -919,6 +935,14 @@
    "source": "aprendido-url-ge",
    "first_seen": "2026-12-25"
   },
+  "paranavai": {
+   "name": "Paranavai",
+   "aliases": [
+    "paranavai"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2027-01-02"
+  },
   "parintins": {
    "name": "Parintins",
    "aliases": [
@@ -1124,6 +1148,14 @@
     "sao jose rs"
    ],
    "source": "cadastro"
+  },
+  "sao-joseense": {
+   "name": "Sao Joseense",
+   "aliases": [
+    "sao joseense"
+   ],
+   "source": "aprendido-url-ge",
+   "first_seen": "2027-01-02"
   },
   "sao-paulo": {
    "name": "São Paulo",

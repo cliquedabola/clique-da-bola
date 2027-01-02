@@ -1,9 +1,141 @@
 {
- "generated_at": "2027-01-02T08:02:11.897952Z",
+ "generated_at": "2027-01-02T08:07:10.733260Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "7885ac4f1d03d345",
+   "title": "Azuriz no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Parente do Carleto? Analista de desempenho do Azuriz também é Ancelotti O Azuriz chega com ambição para o Campeonato Paranaense 2027. Prova disso são os movimentos feitos pelo clube de Pato Branco de olho na disputa da elite estadual pela sétima vez seguida…",
+   "image": "https://s2-ge.glbimg.com/BQPsODouZHGYKQwKJCXhfvxVhIA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/G/yG2BnHSuygIxSCgMX6HQ/snapinsta-ai-4048386807570761757.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/azuriz/noticia/2027/01/02/azuriz-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "azuriz"
+   ],
+   "club_labels": {
+    "azuriz": "Azuriz"
+   }
+  },
+  {
+   "id": "4c6347cc315c6d35",
+   "title": "São Joseense no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Talismã coxa-branca: Geraldo está de volta ao futebol paranaense O São Joseense vem motivado pela melhor campanha no estadual neste ano e quer repetir a dose no Campeonato Paranaense 2027. O time de São José dos Pinhais promete novamente incomodar os…",
+   "image": "https://s2-ge.glbimg.com/cuYiXU2SUtoHSZGAF7OOKjO_1M0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/N/A/TA3sXuQ9ScITXRsKBArA/vlcsnap-2026-12-14-10h03m04s395.png",
+   "link": "https://ge.globo.com/pr/futebol/times/sao-joseense/noticia/2027/01/02/sao-joseense-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "coritiba",
+    "sao-joseense"
+   ],
+   "club_labels": {
+    "coritiba": "Coritiba",
+    "sao-joseense": "Sao Joseense"
+   }
+  },
+  {
+   "id": "1693aaa138490e94",
+   "title": "Da Copinha ao protagonismo na Série B: conheça Melk, novo reforço do Grêmio",
+   "summary": "Grêmio anuncia contratação de Melk, promessa da base do Ceará Melquisedeque Costa de Oliveira, ou apenas Melk. Anunciado na última quarta-feira, o meia-atacante de 20 anos é o novo reforço do Grêmio, com contrato até 2030. Revelado na base do Ceará, foi um…",
+   "image": "https://s2-ge.glbimg.com/MdLsmR94GyhZhTPoZCjqiclMf54=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/W/e/zndWBGTSOmyf5IeZsY2w/agif26090520213915.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/02/da-copinha-ao-protagonismo-na-serie-b-conheca-melk-novo-reforco-do-gremio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "copinha",
+    "brasileirao-b"
+   ],
+   "clubs": [
+    "gremio",
+    "ceara"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "ceara": "Ceará"
+   }
+  },
+  {
+   "id": "ca7f5c5cd351901b",
+   "title": "Futuro de Alan Patrick no Inter terá nova discussão depois de reapresentação; saiba mais",
+   "summary": "De saída do Internacional, Rochet acerta com o Inter Miami e jogará ao lado de Messi O futuro de Alan Patrick no Inter voltará à pauta na retomada dos treinos no começo do novo ano. O empresário do meia, André Cury, projeta uma conversa com a nova direção…",
+   "image": "https://s2-ge.glbimg.com/Ych1cqcQW_vBxElIPhZMQ5mpLn0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/G/2zTppbQ1qNT7a1BkkIPQ/agif26091301110441.jpg",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/02/futuro-de-alan-patrick-no-inter-tera-nova-discussao-depois-de-reapresentacao-saiba-mais.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "internacional"
+   ],
+   "club_labels": {
+    "internacional": "Internacional"
+   }
+  },
+  {
+   "id": "87b38e84da640ee7",
+   "title": "Foz do Iguaçu no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Operário-PR ergue a taça de campeão Paranaense de 2026 O Foz do Iguaçu chega à disputa do Campeonato Paranaense de 2027 depois de uma temporada de conquistas. Em 2026, a equipe cumpriu o maior objetivo ao permanecer na primeira divisão estadual e ainda…",
+   "image": "https://s2-ge.glbimg.com/7tAnW4m4QoIbH9pumRREGAHI39U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/M/AFKuaySgeJv2Cq4seSDg/whatsapp-image-2026-07-31-at-12.13.55-1.jpeg",
+   "link": "https://ge.globo.com/pr/futebol/times/foz-do-iguacu/noticia/2027/01/02/foz-do-iguacu-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "operario-pr",
+    "foz-do-iguacu"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "foz-do-iguacu": "Foz do Iguacu"
+   }
+  },
+  {
+   "id": "bc8f0fac162b9ffc",
+   "title": "Paranavaí no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Operário-PR ergue a taça de campeão Paranaense de 2026 O Paranavaí está de volta à primeira divisão do Campeonato Paranaense depois de 13 anos e busca uma campanha de permanência na elite estadual. Atual campeão da segunda divisão, o Vermelhinho vai reeditar…",
+   "image": "https://s2-ge.glbimg.com/73kwzrj2MsNK-P4R3kJVDQ8RMag=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/t/z/ZGqehtTvK8JBGLEdxkcw/snapinsta-ai-4047237091953996097.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/paranavai/noticia/2027/01/02/paranavai-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T08:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "operario-pr",
+    "paranavai"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "paranavai": "Paranavai"
+   }
+  },
   {
    "id": "70b46672f8c419fb",
    "title": "Paraná Clube no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
@@ -2669,135 +2801,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "707664416496ac6f",
-   "title": "Yamal se recupera de lesão e volta ao Barcelona contra o Espanyol",
-   "summary": "Yamal é o grande craque da nova geração na Champions League Depois de um mês fora, Lamine Yamal voltará a defender o Barcelona. O atacante espanhol se recuperou de lesão na coxa direita e foi confirmado pelo técnico Hansi Flick na relação dos jogadores que…",
-   "image": "https://s2-ge.glbimg.com/B2n7hl0nhO9Htc3lnVI4ibw87A0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/z/AFuBXjSkGcFSVm0zAF3Q/2026-12-02t215545z-1246231469-up1emc21owwvh-rtrmadp-3-soccer-spain-bar-atm.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/yamal-se-recupera-de-lesao-e-volta-ao-barcelona-contra-o-espanyol.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:00:49Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "coritiba"
-   ],
-   "club_labels": {
-    "coritiba": "Coritiba"
-   }
-  },
-  {
-   "id": "c6d65c0a6e9e27d0",
-   "title": "Campeão da Libertadores pelo Corinthians, Leandro Castán fará estreia como técnico na Copinha",
-   "summary": "Leandro Castán diz que tem que ser homem pra vestir a camisa do Corinthians A Copa São Paulo de Futebol Júnior de 2027 marcará um momento especial na carreira de Leandro Castán. Aos 40 anos, o ex-zagueiro fará sua primeira participação na competição como…",
-   "image": "https://s2-ge.glbimg.com/j3-3UrcOegvh1uFvCNs2C-je8Os=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/E/3/usqpwwRFA66J5AAWeAmQ/whatsapp-image-2026-12-29-at-11.21.48-1-.jpg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2027/01/01/campeao-da-libertadores-pelo-corinthians-leandro-castan-fara-estreia-como-tecnico-na-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:00:01Z",
-   "module": "copinha",
-   "categories": [
-    "copinha",
-    "libertadores"
-   ],
-   "clubs": [
-    "corinthians",
-    "sao-paulo"
-   ],
-   "club_labels": {
-    "corinthians": "Corinthians",
-    "sao-paulo": "São Paulo"
-   }
-  },
-  {
-   "id": "076b3da153c9f99c",
-   "title": "Alessandro Barcellos sai de cena no Inter com rebaixamento e só um título; veja raio-X",
-   "summary": "Podcast ge Inter repercute as declarações do presidente Alessandro Barcellos Alessandro Barcellos encerra sua passagem pela presidência do Inter marcado pelo rebaixamento à Série B e deixa o clube com uma dívida bilionária. Em seis anos no comando do clube…",
-   "image": "https://s2-ge.glbimg.com/80RXVlgc9REKnIOsNuW_BFwiegw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/p/a/n2ly6ESmuip1a3GAC78Q/rfd-9602-90476bfa04.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/01/alessandro-barcellos-sai-de-cena-no-inter-com-rebaixamento-e-so-um-titulo-veja-raio-x.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:00:00Z",
-   "module": "brasileirao-a",
-   "categories": [
-    "brasileirao-a"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
-   "id": "37d301db16d0c5fd",
-   "title": "“Eterno Menino da Vila”: torcida do Santos homenageia Diógenes em velório do goleiro",
-   "summary": "Torcedores penduraram faixa no local em que acontece sepultamento de goleiro",
-   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/diogenes_jogo_santos-e1798647518320.jpg?w=200",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/eterno-menino-da-vila-torcida-do-santos-homenageia-diogenes-em-velorio/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T13:59:59Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "048342abfb7945ba",
-   "title": "Botafogo anuncia Ademir, ex-Bahia, como quarto reforço para a temporada 2027",
-   "summary": "Atacante de 31 anos assinou contrato até dezembro de 2028 e chega ao Glorioso para a disputa da Série B",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2b50.png",
-   "link": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-ademir-ex-bahia-como-quarto-reforco-para-a-temporada-2027/",
-   "source": "CNN Brasil",
-   "source_id": "cnn",
-   "published_at": "2027-01-01T13:45:55Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "bahia"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "bahia": "Bahia"
-   }
-  },
-  {
-   "id": "93897061fa22b44e",
-   "title": "Clubes piauienses desejam feliz ano-novo nas redes sociais; veja mensagens",
-   "summary": "Fernando Tonet analisa vitória do Flamengo-PI em amistoso contra o Teresina Os clubes do futebol piauiense utilizaram as redes sociais para celebrar a chegada de 2027 e desejar um feliz ano-novo aos torcedores. Altos, Atlético-PI, Parnahyba, Oeirense…",
-   "image": "https://s2-ge.glbimg.com/FspGSxegcyfDMs3gxBBOP8CX0yM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/D/3/AH2N49RuaearaaFaUcBQ/colagem-1798811143092.jpg",
-   "link": "https://ge.globo.com/pi/futebol/noticia/2027/01/01/clubes-piauienses-desejam-feliz-ano-novo-nas-redes-sociais-veja-mensagens.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T13:44:20Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vitoria",
-    "altos",
-    "atletico-pi",
-    "flamengo-pi",
-    "oeirense",
-    "teresina"
-   ],
-   "club_labels": {
-    "vitoria": "Vitória",
-    "altos": "Altos",
-    "atletico-pi": "Atlético-PI",
-    "flamengo-pi": "Flamengo-PI",
-    "oeirense": "Oeirense",
-    "teresina": "Teresina"
    }
   },
   {
