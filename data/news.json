@@ -1,9 +1,79 @@
 {
- "generated_at": "2027-01-02T15:07:11.379143Z",
+ "generated_at": "2027-01-02T15:12:11.975592Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "338c63d627a69510",
+   "title": "Fluminense mira quebrar jejum de 38 anos na Copinha em primeiro torneio nacional de Fred",
+   "summary": "Veja bastidores do título da Copa Xerém conquistado pelo Fluminense sob comando de Fred A Copa São Paulo de Futebol Junior começa neste sábado e para o Fluminense ela terá grande valor em 2027 por vários aspectos. Além do natural, de dar visibilidade aos…",
+   "image": "https://s2-ge.glbimg.com/788Se8S-nApHnJYOqN1eftT-MdI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/n/D/CtRcQ8T2KBjFIROVS53Q/55731600057-2820cf8e9d-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-mira-quebrar-jejum-de-38-anos-na-copinha-em-primeiro-torneio-nacional-de-fred.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:05:39Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "fluminense"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "fluminense": "Fluminense"
+   }
+  },
+  {
+   "id": "eddc2c9c73ab4459",
+   "title": "Avaí anuncia a contratação do atacante Nicolas: \"o arqueiro está na Ilha\"",
+   "summary": "Avaí apresenta os primeiros reforços para 2027 O Avaí anunciou a contratação do atacante Nicolas, de 37 anos, na manhã deste sábado. O experiente centroavante assumirá a camisa 9 do Leão da Ilha. Nicolas pelo Criciúma após marcar três gols contra o Concórdia…",
+   "image": "https://s2-ge.glbimg.com/yJXeeS2uwz4A_AkPgNTstjA1Slg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/q/L/Dwt7RjTGWfcnfzrNmuHA/nicolas-com-a-camisa-do-criciuma.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/avai/noticia/2027/01/02/avai-anuncia-a-contratacao-do-atacante-nicolas-o-arqueiro-esta-na-ilha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:04:49Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sport",
+    "criciuma",
+    "avai",
+    "concordia"
+   ],
+   "club_labels": {
+    "sport": "Sport",
+    "criciuma": "Criciúma",
+    "avai": "Avaí",
+    "concordia": "Concordia"
+   }
+  },
+  {
+   "id": "72f5d534f5003bbd",
+   "title": "São Paulo anuncia a contratação do zagueiro Kanu, do Bahia",
+   "summary": "Veja gol de Kanu pelo Bahia no Brasileirão O zagueiro Kanu é o novo reforço do São Paulo. Na manhã deste sábado, o clube anunciou a contratação do jogador de 29 anos, que estava no Bahia. Kanu assinou contrato de duas temporadas com o São Paulo. + Siga o…",
+   "image": "https://s2-ge.glbimg.com/VCo6THn2C1xVv1Vjzf3zXUA3MC0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/A/xfu50vRoyE7KbFRk8nig/55187268796-e8829fb967-k.jpg",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sao-paulo-anuncia-a-contratacao-do-zagueiro-kanu-do-bahia.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:03:08Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "e14a2ad3c9aa0114",
    "title": "Vasco chega à Copinha embalado por temporada vitoriosa em 2026",
@@ -2767,64 +2837,6 @@
     "fluminense": "Fluminense",
     "fluminense-pi": "Fluminense-PI"
    }
-  },
-  {
-   "id": "ac4efb7795636adf",
-   "title": "São Paulo anuncia Rafael Guanaes como técnico",
-   "summary": "Treinador de 45 anos assinou por duas temporadas com o Tricolor",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2025%2F1205%2Fr1585196_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17691753/sao-paulo-anuncia-contratacao-rafael-guanaes-ex-mirassol-treinador",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T18:11:39Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "mirassol"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "mirassol": "Mirassol"
-   }
-  },
-  {
-   "id": "10acebd84d46e855",
-   "title": "E o mexicano da base do Flamengo? Reyes não tem empréstimo renovado e volta para o América-MEX",
-   "summary": "Mexicano faz golaço e marca pela primeira vez na base do Flamengo; veja As duas apostas gringas do Flamengo para a base em 2026 terão destinos diferentes em 2027. O clube decidiu não exercer nenhuma das duas opções de compra ao final da temporada, porém…",
-   "image": "https://s2-ge.glbimg.com/FSdpYzSTLJgHdGlGgxbQk6Mo2Uw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/u/TA33KbR2y83zeiHLd50A/whatsapp-image-2026-10-25-at-14.56.49.jpeg",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/e-o-mexicano-da-base-do-flamengo-reyes-nao-tem-emprestimo-renovado-e-volta-para-o-america-mex.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T18:04:29Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "flamengo"
-   ],
-   "club_labels": {
-    "flamengo": "Flamengo"
-   }
-  },
-  {
-   "id": "48d59fc2716f5c7f",
-   "title": "Campeão da Libertadores pelo Inter, Taison deixará os gramados em 2027",
-   "summary": "O jogador de 38 anos está atualmente no Paok, da Grécia, e atuará pelo último ano na carreira",
-   "image": "https://images.metroimg.com/2027/01/gettyimages-2184976099.jpg",
-   "link": "https://www.metropoles.com/esportes/campeao-da-libertadores-pelo-inter-taison-deixara-os-gramados-em-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T18:04:17Z",
-   "module": "libertadores",
-   "categories": [
-    "libertadores"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "6a087218733c16c4",
