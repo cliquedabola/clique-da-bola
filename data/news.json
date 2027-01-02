@@ -1,9 +1,49 @@
 {
- "generated_at": "2027-01-02T15:02:11.697368Z",
+ "generated_at": "2027-01-02T15:07:11.379143Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "e14a2ad3c9aa0114",
+   "title": "Vasco chega à Copinha embalado por temporada vitoriosa em 2026",
+   "summary": "Vasco 3 x 1 Atlético-MG | Melhores momentos | Supercopa Sub-20 2026 O Vasco chega para a Copinha de 2027 com a expectativa de dar sequência à temporada vitoriosa que teve nas categorias de base no último ano. Campeão de seis títulos no sub-20, o clube terá…",
+   "image": "https://s2-ge.glbimg.com/XRXUxgjoLsYfd0EQoJZHXokv15k=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/U/Mjg4iPSbyO7tuxR7nQcg/55508460807-767537de58-h.jpg",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/vasco-chega-a-copinha-embalado-por-temporada-vitoriosa-em-2026.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T15:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "atletico-mg",
+    "vasco"
+   ],
+   "club_labels": {
+    "atletico-mg": "Atlético-MG",
+    "vasco": "Vasco"
+   }
+  },
+  {
+   "id": "2589bbaf491a6125",
+   "title": "Brighton vence, assume vice-liderança e interrompe recuperação do United na Premier League",
+   "summary": "Com vitória por 4 a 2, Seagulls encerram sequência positiva do gigante inglês e se aproximam da liderança da competição",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/endrick_jogo_real-e1797594314543.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/brighton-vence-assume-vice-lideranca-e-interrompe-recuperacao-do-united-na-premier-league/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T14:48:42Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vitoria"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória"
+   }
+  },
   {
    "id": "3a7dd8087bdc4502",
    "title": "Copinha 2027: confira a agenda da primeira rodada em Mogi das Cruzes",
@@ -2802,46 +2842,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "210fbc960d1df1f9",
-   "title": "Fluminense começa 2027 com Fábio, John Kennedy e outros quatro em último ano de contrato; veja lista",
-   "summary": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O Fluminense começa o ano de 2027 com seis jogadores em reta final de contrato com o clube. Entre os principais nomes estão o goleiro Fábio e o centroavante John Kennedy. Completam a…",
-   "image": "https://s2-ge.glbimg.com/QluTIu2kVbjQHxA2BGdo8Hh8eL8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/4/O98V5HS3meOiqpQLBc8w/rib7154.jpg",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/01/fluminense-comeca-2027-com-fabio-john-kennedy-e-outros-quatro-em-ultimo-ano-de-contrato-veja-lista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:59:32Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "fluminense",
-    "bragantino",
-    "central"
-   ],
-   "club_labels": {
-    "fluminense": "Fluminense",
-    "bragantino": "Bragantino",
-    "central": "Central"
-   }
-  },
-  {
-   "id": "a5c0bf87d7757cf1",
-   "title": "Com direito a véu, casal de Uberlândia comemora noivado na Corrida de São Silvestre",
-   "summary": "Repórter entrevista noiva na São Silvestre Em meio a dezenas de milhares de competidores, houve quem aproveitou a Corrida de São Silvestre para celebrar o amor em 2026. Moradores de Uberlândia, Érica Silva e Joni Silva completaram a prova juntos pela primeira…",
-   "image": "https://s2-ge.glbimg.com/e7TwtRw3HGLsytu8w32OUpOFvTg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/z/M/ZmFRdDQea1sg7p8mH5SQ/untitled-design-7-.jpg",
-   "link": "https://ge.globo.com/mg/triangulo-mineiro/noticia/2027/01/01/com-direito-a-veu-casal-de-uberlandia-comemora-noivado-na-corrida-de-sao-silvestre.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:58:56Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "uberlandia"
-   ],
-   "club_labels": {
-    "uberlandia": "Uberlandia"
    }
   },
   {
