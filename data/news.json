@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T13:42:10.414266Z",
+ "generated_at": "2027-01-02T13:47:10.160055Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "9cbbc69cad80f5f7",
+   "title": "De Riquelme a Raikkonen: xarás de ex-atletas chamam atenção na Copinha",
+   "summary": "57ª edição da Copa São Paulo de Futebol Júnior, a Copinha, começa neste sábado (2/1). Competição conta com 25 ídolos lembrados",
+   "image": "https://images.metroimg.com/2027/01/riquelme-raikkonen-copinha.jpg",
+   "link": "https://www.metropoles.com/esportes/de-riquelme-a-raikkonen-xaras-de-ex-atletas-chamam-atencao-na-copinha",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T13:43:31Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "27a4ab2f061da542",
    "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
@@ -12,7 +32,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:39:36Z",
+   "published_at": "2027-01-02T13:43:17Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -31,8 +51,8 @@
   {
    "id": "4e3dc838c7a1897c",
    "title": "Botafogo anuncia rescisão de contrato amigável com Medina",
-   "summary": "O Botafogo anunciou que chegou a um acordo para a rescisão de contrato amigável com o meia Cristian Medina. + ✅Clique aqui para seguir o canal ge Botafogo no WhatsApp 🗞️ Leia mais notícias do Botafogo 🎧 Ouça o podcast ge Botafogo 🎧 Assista: tudo sobre o…",
-   "image": "https://s2-ge.glbimg.com/9TbAZgbQ-_8CofuIxtEO5NgCY7k=/3543x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/k/CJYACETvuTTjEEAHWKxw/agif26120222373488.jpg",
+   "summary": "Em atualização O Botafogo anunciou que chegou a um acordo para a rescisão de contrato amigável com o meia Cristian Medina. O argentino tinha vínculo com o clube até o final de 2029 e aceitou as condições para o rompimento. Com a queda para a Série B, o…",
+   "image": "https://s2-ge.glbimg.com/u5sIHReH14QJMCkIJlZdsSRxB4Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/k/CJYACETvuTTjEEAHWKxw/agif26120222373488.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-anuncia-rescisao-de-contrato-amigavel-com-medina.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -46,8 +66,7 @@
    ],
    "club_labels": {
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-02T13:42:10.414266Z"
+   }
   },
   {
    "id": "c94f26a0ff2c2190",
@@ -2813,24 +2832,6 @@
    ],
    "clubs": [],
    "club_labels": {}
-  },
-  {
-   "id": "d822050488599b0a",
-   "title": "Taison, ex-Inter e Seleção, anuncia que se aposentará em 2027: \"Última dança\"",
-   "summary": "Taison revela desejo de voltar ao Beira-Rio: \"Eu nunca falaria não ao Inter\" O atacante Taison, ex-Inter e com passagem pela seleção brasileira, decidiu que 2027 será o último ano da carreira. O jogador de 38 anos tem contrato com o PAOK, da Grécia, até maio.…",
-   "image": "https://s2-ge.glbimg.com/3Bj2ZkSOJ17vG7OZ4mUBX1bxv2U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/v/A/eOkZhIQiqYbMEZJEDbCg/taison.jpg",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2027/01/01/taison-ex-inter-e-selecao-anuncia-que-se-aposentara-em-2027-ultima-danca.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:50:30Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
   },
   {
    "id": "9f5cadbf834ed0d6",
