@@ -1,9 +1,30 @@
 {
- "generated_at": "2027-01-02T11:12:28.769133Z",
+ "generated_at": "2027-01-02T11:17:09.937288Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "62158c6e0965d6cd",
+   "title": "Galáctico, rival de CR7, joia do São Paulo e mais: veja reforços dos times do Campeonato Mineiro",
+   "summary": "Federação Mineira de Futebol define fórmula de disputa do Campeonato Mineiro 2027 O Campeonato Mineiro 2027 terá rostos conhecidos entre os clubes do interior. Seja no gramado ou no banco de reservas, a competição reunirá atletas experientes, com passagens…",
+   "image": "https://s2-ge.glbimg.com/YuZtYI8-dHizidZ9Hrr5LcM0E4M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/d/OqVIAdRWC7ivv23ayrcg/jl-tm-37-.jpg",
+   "link": "https://ge.globo.com/mg/futebol/campeonato-mineiro/noticia/2027/01/02/galactico-rival-de-cr7-joia-do-sao-paulo-e-mais-veja-reforcos-dos-times-do-campeonato-mineiro.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T11:11:18Z",
+   "module": "estaduais",
+   "categories": [
+    "estaduais",
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "16aa6923d0244e51",
    "title": "Por que promessa marfinense do Santos pula a Copinha e começa o ano no profissional",
@@ -2804,27 +2825,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   },
-   "og_tried_at": "2027-01-02T11:12:28.769133Z"
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    },
    "og_tried_at": "2027-01-02T11:12:28.769133Z"
   },
