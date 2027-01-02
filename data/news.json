@@ -1,9 +1,70 @@
 {
- "generated_at": "2027-01-02T12:57:10.146466Z",
+ "generated_at": "2027-01-02T13:02:11.241678Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "62ab671210f57ad9",
+   "title": "Da capoeira ao futebol: irmãos levam ensinamentos das rodas para as categorias de base de Atlético e Santos",
+   "summary": "Da capoeira ao futebol: irmãos santistas seguem carreira nos gramados Antes de dividirem os gramados de Atlético-MG e Santos, Manu e Marcos Peres já compartilhavam outra paixão: a capoeira. Filhos do mestre Márcio Rodrigues, os irmãos santistas cresceram…",
+   "image": "https://s2-ge.glbimg.com/KO3N6eSJ0F25va0wH-hFtApvvbA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/B/AZm0cnThWN5QShCMuc4g/foto-tradicional-8-.png",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/noticia/2027/01/02/da-capoeira-ao-futebol-irmaos-levam-ensinamentos-das-rodas-para-as-categorias-de-base-de-atletico-e-santos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos",
+    "atletico-mg"
+   ],
+   "club_labels": {
+    "santos": "Santos",
+    "atletico-mg": "Atlético-MG"
+   }
+  },
+  {
+   "id": "33a77433d6788c1f",
+   "title": "Com ataque reformulado, Novorizontino ainda tem posições em aberto para 2027",
+   "summary": "Enderson Moreira e Edgard Montemor detalham planos do Novorizontino para 2027 Estreante na elite nacional em 2027, o Novorizontino tem se mostrado bastante ativo no mercado da bola. Com nove contratações acertadas até o momento, o Tigre do Vale avançou na…",
+   "image": "https://s2-ge.glbimg.com/obpzZyfYGzIdGAv60y__SRc91Tw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/Z/kYtxJnT2W5zQqenhBJCw/2.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2027/01/02/com-ataque-reformulado-novorizontino-ainda-tem-posicoes-em-aberto-para-2027.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "novorizontino"
+   ],
+   "club_labels": {
+    "novorizontino": "Novorizontino"
+   }
+  },
+  {
+   "id": "a73e202cffd9defd",
+   "title": "Com feitos históricos, Nívia de Lima comanda a Chapecoense mais uma vez na Copinha",
+   "summary": "Nívia de Lima é primeira auxiliar técnica mulher na Série A Primeira mulher a vencer um jogo como treinadora na Copinha ao longo da história, e a ocupar a função de auxiliar técnica de uma equipe na Série A do Campeonato Brasileiro, Nívia de Lima comandará o…",
+   "image": "https://s2-ge.glbimg.com/tDnsMmaW2rRS3f991NxJCxMcfP8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/D/44mh8fTWGDYyZGOLnvFQ/agif26040821123935.jpg",
+   "link": "https://ge.globo.com/sc/futebol/times/chapecoense/noticia/2027/01/02/com-feitos-historicos-nivia-de-lima-comanda-a-chapecoense-mais-uma-vez-na-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "brasileirao-a"
+   ],
+   "clubs": [
+    "chapecoense"
+   ],
+   "club_labels": {
+    "chapecoense": "Chapecoense"
+   }
+  },
   {
    "id": "27a4ab2f061da542",
    "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
@@ -12,7 +73,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T12:49:56Z",
+   "published_at": "2027-01-02T12:59:04Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -48,8 +109,7 @@
    "club_labels": {
     "corinthians": "Corinthians",
     "sao-paulo": "São Paulo"
-   },
-   "og_tried_at": "2027-01-02T12:57:10.146466Z"
+   }
   },
   {
    "id": "51714850693f55e9",
@@ -2788,64 +2848,6 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "360e0dddee50abc6",
-   "title": "Esposa de Arthur Sales se pronuncia após morte de jogador de 24 anos",
-   "summary": "Revelado pelo Vasco e atualmente no Mamelodi Sundowns, da África do Sul, o jogador de 24 anos, Arthur Sales, faleceu nesta sexta (1°/1)",
-   "image": "https://images.metroimg.com/2027/01/arthur-sales.jpg",
-   "link": "https://www.metropoles.com/esportes/esposa-de-arthur-sales-se-pronuncia-apos-morte-de-jogador-de-24-anos",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T16:22:40Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   }
-  },
-  {
-   "id": "05d8591d64fb4949",
-   "title": "Arthur Sales atuou contra o Palmeiras durante a Copa Intercontinental",
-   "summary": "O jogador brasileiro defendeu o Mamelodi Sundowns durante o torneio e eliminou o Alviverde na semifinal",
-   "image": "https://images.metroimg.com/2027/01/gettyimages-2309560207.jpg",
-   "link": "https://www.metropoles.com/esportes/arthur-sales-atuou-contra-o-palmeiras-durante-a-copa-intercontinental",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T16:16:09Z",
-   "module": "ultimas",
-   "categories": [
-    "mundial"
-   ],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "6c71bce9e7639322",
-   "title": "Vasco, Bahia e outros clubes lamentam morte de Arthur Sales: \"Momento de imensa dor\"",
-   "summary": "Vasco divulga os jogadores relacionados para a Copinha; veja os nomes Vasco, Bahia e clubes do futebol brasileiro lamentaram, nesta sexta-feira, a morte do jogador Arthur Sales. O atleta de 24 anos, cria do clube carioca, defendia o Mamelodi Sundowns, da…",
-   "image": "https://s2-ge.glbimg.com/C1ib3pzdR_jpaZYQvBFFHCSOyBo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/0/FvEF7VRdy27yCaDrNDRA/sales-web.jpg",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/01/vasco-lamenta-morte-de-arthur-sales-momento-de-imensa-dor.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T16:15:43Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "bahia"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "bahia": "Bahia"
    }
   },
   {
