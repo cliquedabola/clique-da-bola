@@ -1,9 +1,55 @@
 {
- "generated_at": "2027-01-02T13:47:10.160055Z",
+ "generated_at": "2027-01-02T13:52:13.727545Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP faz gol no fim e vence Athletic na abertura da Copa São Paulo",
+   "summary": "Enzo Conti faz gol nos minutos finais e dá vitória a anfitrião do Grupo 3, o mesmo do Grêmio",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:47:48Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "gremio",
+    "vitoria",
+    "america-sp"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "gremio": "Grêmio",
+    "vitoria": "Vitória",
+    "america-sp": "America-SP"
+   }
+  },
+  {
+   "id": "d64811a5748c0262",
+   "title": "Vai para o chuveiro: time da Copinha adota solução inusitada para amenizar calor",
+   "summary": "Uma cena inusitada chamou a atenção na partida de abertura da Copinha 2027, na manhã deste sábado. A medida, aliás, deu uma outra conotação à expressão \"vai para o chuveiro\" no futebol. Para amenizar os efeitos do calor em São José do Rio Preto, o América-SP…",
+   "image": "https://s2-ge.glbimg.com/v3kMYzao4V4KkqTHJ3dhM3h-euI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/5/n/fBAGNmRFKoXZYt69AqJw/1.png",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/vai-para-o-chuveiro-time-da-copinha-adota-solucao-inusitada-para-amenizar-calor.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:47:20Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "america-sp"
+   ],
+   "club_labels": {
+    "america-sp": "America-SP"
+   }
+  },
   {
    "id": "9cbbc69cad80f5f7",
    "title": "De Riquelme a Raikkonen: xarás de ex-atletas chamam atenção na Copinha",
@@ -25,33 +71,9 @@
    }
   },
   {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-02T13:43:17Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
-   }
-  },
-  {
    "id": "4e3dc838c7a1897c",
-   "title": "Botafogo anuncia rescisão de contrato amigável com Medina",
-   "summary": "Em atualização O Botafogo anunciou que chegou a um acordo para a rescisão de contrato amigável com o meia Cristian Medina. O argentino tinha vínculo com o clube até o final de 2029 e aceitou as condições para o rompimento. Com a queda para a Série B, o…",
+   "title": "Botafogo anuncia rescisão de contrato em comum acordo com Medina",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo anunciou que chegou a um acordo para a rescisão de contrato amigável com o meia Cristian Medina. O argentino tinha vínculo com o clube até o final de 2029 e…",
    "image": "https://s2-ge.glbimg.com/u5sIHReH14QJMCkIJlZdsSRxB4Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/7/k/CJYACETvuTTjEEAHWKxw/agif26120222373488.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-anuncia-rescisao-de-contrato-amigavel-com-medina.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2816,22 +2838,6 @@
    "club_labels": {
     "palmeiras": "Palmeiras"
    }
-  },
-  {
-   "id": "d41f42715545f725",
-   "title": "Cartomante prevê campeão inédito no Paraibano 2027; confira todas as projeções",
-   "summary": "Cartomante prevê campeão paraibano inédito em 2027 Após acertar todas as previsões do Estadual do ano passado, a cartomante Renata Soares, conhecida como Feiticeira Saturno, projetou um campeão inédito para o Campeonato Paraibano 2027. Segundo a vidente, o…",
-   "image": "https://s2-ge.glbimg.com/oEbEGAEZBGma85n9iIiqe0WJKOA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/w/Xrp1G0R9i6bl0ZSWcm2A/whatsapp-image-2026-11-25-at-20.28.14.jpeg",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2027/01/01/cartomante-preve-campeao-inedito-no-paraibano-2027-confira-todas-as-projecoes.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:01:33Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [],
-   "club_labels": {}
   },
   {
    "id": "9f5cadbf834ed0d6",
