@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T16:07:10.779189Z",
+ "generated_at": "2027-01-02T16:12:10.954020Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "5aceb02fc42d8258",
+   "title": "Santos anuncia a renovação de contrato de Philippe Coutinho por seis meses",
+   "summary": "Neymar 😗 Coutinho O Santos anunciou neste sábado a renovação do meia Philippe Coutinho, de 34 anos, por mais seis meses. Ele é o último dos jogadores em fim de contrato a renovar neste ano, depois de Arthur, Neymar e Everton Cebolinha. O Peixe também tem…",
+   "image": "https://s2-ge.glbimg.com/7K6lPLVCkuC_l_shmstqPEZouTE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/j/P/aYd81HRgelU6QACTIaCg/coutinho.jpg",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/02/santos-anuncia-a-renovacao-de-contrato-de-philippe-coutinho-por-seis-meses.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:02:54Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   }
+  },
   {
    "id": "47584f3007b2e805",
    "title": "Acreano Mateus Silva celebra “ano da carreira” após bi na Corrida da Virada e projeta 2027",
@@ -455,7 +475,7 @@
   {
    "id": "6aa960c2ad4bb2e8",
    "title": "Cruzeiro assina com Vitinho até 2030 e busca mais reforços; veja prioridades",
-   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense e…",
+   "summary": "5 Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense e…",
    "image": "https://s2-ge.glbimg.com/dgc3bxC6wADs6rw08skyIv5ztMU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/t/Q/LnTUrbRvu8XnUM8NezFg/vitinho-cruzeiro.jpeg",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/cruzeiro-assina-com-vitinho-ate-2030-e-inicia-anuncio-de-reforcos-veja-prioridades.ghtml",
    "source": "GE (Globo Esporte)",
@@ -685,9 +705,9 @@
   },
   {
    "id": "d64811a5748c0262",
-   "title": "Vai para o chuveiro: time da Copinha adota solução inusitada para amenizar calor",
-   "summary": "Uma cena inusitada chamou a atenção na partida de abertura da Copinha 2027, na manhã deste sábado. A medida, aliás, deu uma outra conotação à expressão \"vai para o chuveiro\" no futebol. Para amenizar os efeitos do calor em São José do Rio Preto, o América-SP…",
-   "image": "https://s2-ge.glbimg.com/v3kMYzao4V4KkqTHJ3dhM3h-euI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/5/n/fBAGNmRFKoXZYt69AqJw/1.png",
+   "title": "Estádio da Copinha tem chuveiro no banco de reservas; veja fotos",
+   "summary": "Copinha 2027 começa com vitória do América-SP sobre o Athletic Uma cena inusitada chamou a atenção na partida de abertura da Copinha 2027, na manhã deste sábado. A medida, aliás, deu uma outra conotação à expressão \"vai para o chuveiro\" no futebol. Para…",
+   "image": "https://s2-ge.glbimg.com/M92PLGwKQl14IP74vUk8DdiDGZU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/h/B/JkmCmJSJa0iFOzswqkVQ/whatsapp-image-2027-01-02-at-12.58.49-1-.png",
    "link": "https://ge.globo.com/sp/tem-esporte/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/vai-para-o-chuveiro-time-da-copinha-adota-solucao-inusitada-para-amenizar-calor.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -697,9 +717,11 @@
     "copinha"
    ],
    "clubs": [
+    "vitoria",
     "america-sp"
    ],
    "club_labels": {
+    "vitoria": "Vitória",
     "america-sp": "America-SP"
    }
   },
@@ -2809,28 +2831,6 @@
    ],
    "club_labels": {
     "atletico-pi": "Atlético-PI"
-   }
-  },
-  {
-   "id": "1cbd1aa352c48289",
-   "title": "Antes de Arthur Sales, Mamelodi sofreu com morte de outro jogador há menos de seis meses",
-   "summary": "Veja lances de Arthur Sales, ex-Vasco e Bahia, que faleceu nesta sexta-feira Num período em que surpreendeu o mundo ao chegar à final da Copa Intercontinental contra o PSG depois de passar pelo favorito Palmeiras, o Mamelodi Sundowns sofreu duas tragédias num…",
-   "image": "https://s2-ge.glbimg.com/pvpICh-U0QHpgJ-yr9DXMWGlYbY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/k/W/4SZG40SqC4uVBRTggh3g/2026-12-12t202912z-1323558034-up1emcc1kwnre-rtrmadp-3-soccer-intercontinental-pal-mls.jpg",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2027/01/01/antes-de-arthur-sales-mamelodi-sofreu-com-morte-de-outro-jogador-ha-menos-de-seis-meses.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:14:03Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "vasco",
-    "bahia"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "vasco": "Vasco",
-    "bahia": "Bahia"
    }
   },
   {
