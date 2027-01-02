@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T03:02:11.269943Z",
+ "generated_at": "2027-01-02T03:07:11.253065Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "214efd064e5a2de5",
+   "title": "Copinha 2027 começa neste sábado com quatro jogos; veja tudo sobre o torneio",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A 57ª edição da Copa São Paulo de Futebol Júnior, o maior torneio de categorias de base do Brasil, começa neste sábado com quatro jogos. As partidas são válidas pelos grupos 3 e 9, com destaque…",
+   "image": "https://s2-ge.glbimg.com/arF6p8TVdWj8Lthv2v5QYh2HwmQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/o/wo5iOOQReaf6CjZRyDlw/55672202613-47160212ab-k.jpg",
+   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-comeca-neste-sabado-com-quatro-jogos-veja-tudo-sobre-o-torneio.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T03:01:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "9a12549ffc351ed7",
    "title": "Fast anuncia argentino Leonardo Rolón, ex-Vélez e companheiro de Ángel Correa na seleção sub-20",
@@ -2795,26 +2815,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
