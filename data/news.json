@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T14:42:11.762469Z",
+ "generated_at": "2027-01-02T14:47:10.372320Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "3a7dd8087bdc4502",
+   "title": "Copinha 2027: confira a agenda da primeira rodada em Mogi das Cruzes",
+   "summary": "União Mogi entra na reta final da prepração para Copinha 2027 A 57ª edição da Copa São Paulo de Futebol Júnior, o maior torneio de categorias de base do Brasil, começa neste domingo (4), na região do Alto Tietê. As partidas são válidas pelo Grupo 21, no…",
+   "image": "https://s2-ge.glbimg.com/ER7mGtzvhOT4Qo2wU5ruN8Ktjts=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/X/0/KHA1YwTWi1PBAOtRTeaA/nogueirao.jpeg",
+   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-confira-a-agenda-da-primeira-rodada-em-mogi-das-cruzes.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:40:40Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "67bcbc4d3aacab2a",
    "title": "Botafogo anuncia a rescisão de contrato do meio-campista Cristian Medina",
@@ -2822,24 +2842,6 @@
    ],
    "club_labels": {
     "uberlandia": "Uberlandia"
-   }
-  },
-  {
-   "id": "fac8a209ba9cfdf2",
-   "title": "\"Eterno Menino da Vila\", Diógenes é sepultado com a mãe e o filho em Santos",
-   "summary": "Velório de Diógenes: veja como foi e saiba todos os detalhes O goleiro Diógenes , a mãe dele e o filho de 11 meses foram sepultados na tarde desta sexta-feira (1º), no Memorial Necrópole Ecumênica, em Santos. + Siga o canal ge Santos no WhatsApp! Diógenes…",
-   "image": "https://s2-ge.glbimg.com/vocuB7XflT4PgAulMh2u6q5aawM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/L/J/92qJ7ZThaGa7QdXWe1jA/whatsapp-image-2027-01-01-at-09.53.58.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/eterno-menino-da-vila-diogenes-e-sepultado-com-a-mae-e-o-filho-em-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:56:47Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
    }
   },
   {
