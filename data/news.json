@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T13:52:13.727545Z",
+ "generated_at": "2027-01-02T13:57:10.957129Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,7 +12,7 @@
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:47:48Z",
+   "published_at": "2027-01-02T13:53:23Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -29,6 +29,25 @@
     "vitoria": "Vitória",
     "america-sp": "America-SP"
    }
+  },
+  {
+   "id": "79160de6ad93d57a",
+   "title": "Mosquera chega ao Rio de Janeiro para se apresentar ao Vasco",
+   "summary": "Em atualização O atacante Henry Mosquera chegou ao Rio de Janeiro para se apresentar ao Vasco e iniciar a pré-temporada. Ele desembarcou na manhã deste sábado para fazer exames médicos e assinar o contrato que irá até o final de 2030. — Este ano vai ser bom…",
+   "image": "",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/mosquera-chega-ao-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:53:17Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-02T13:57:10.957129Z"
   },
   {
    "id": "d64811a5748c0262",
@@ -539,7 +558,7 @@
   {
    "id": "62158c6e0965d6cd",
    "title": "Galáctico, rival de CR7, joia do São Paulo e mais: veja reforços dos times do Campeonato Mineiro",
-   "summary": "Federação Mineira de Futebol define fórmula de disputa do Campeonato Mineiro 2027 O Campeonato Mineiro 2027 terá rostos conhecidos entre os clubes do interior. Seja no gramado ou no banco de reservas, a competição reunirá atletas experientes, com passagens…",
+   "summary": "Comentarista Henrique Fernandes faz análise dos times do Campeonato Mineiro 2027 O Campeonato Mineiro 2027 terá rostos conhecidos entre os clubes do interior. Seja no gramado ou no banco de reservas, a competição reunirá atletas experientes, com passagens por…",
    "image": "https://s2-ge.glbimg.com/YuZtYI8-dHizidZ9Hrr5LcM0E4M=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/d/OqVIAdRWC7ivv23ayrcg/jl-tm-37-.jpg",
    "link": "https://ge.globo.com/mg/futebol/campeonato-mineiro/noticia/2027/01/02/galactico-rival-de-cr7-joia-do-sao-paulo-e-mais-veja-reforcos-dos-times-do-campeonato-mineiro.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2819,24 +2838,6 @@
    ],
    "club_labels": {
     "marilia": "Marilia"
-   }
-  },
-  {
-   "id": "2175f403d003b8ca",
-   "title": "Palmeiras oficializa retorno de Raphael Veiga após passagem pelo México",
-   "summary": "O meio-campista está de volta ao Palmeiras após empréstimo ao América, do México, e reforça a equipe para a temporada 2027",
-   "image": "https://images.metroimg.com/2027/01/raphael-veiga-retorno-palmeiras.jpg",
-   "link": "https://www.metropoles.com/esportes/palmeiras-oficializa-retorno-de-raphael-veiga-apos-passagem-pelo-mexico",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T17:05:54Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
