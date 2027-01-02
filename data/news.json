@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-02T16:32:12.971438Z",
+ "generated_at": "2027-01-02T16:37:10.721816Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "ee16854955e2e210",
+   "title": "Vila Nova contrata atacante Felipinho, que começou na base do Flamengo",
+   "summary": "Presidente do Vila Nova detalha planos do clube para 2027 O Vila Nova anunciou a contratação do atacante Felipinho, de 24 anos, para reforçar o elenco na temporada 2027. A chegada do jogador foi oficializada pelo clube em suas redes sociais neste sábado. Com…",
+   "image": "https://s2-ge.glbimg.com/91bFRL9KrDk0XhO5jvQDaNXUP6I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/V/j/g7oBddTfaqSLAj5vgJMA/felipinho.jpg",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2027/01/02/vila-nova-contrata-atacante-felipinho-que-comecou-na-base-do-flamengo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:32:12Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo",
+    "vila-nova"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo",
+    "vila-nova": "Vila Nova"
+   }
+  },
   {
    "id": "cb2dd6d2b0777241",
    "title": "União São João x Porto Vitória: onde assistir ao vivo e horário do jogo da Copinha",
@@ -1171,7 +1193,7 @@
   {
    "id": "236db2847221abf8",
    "title": "Sem renovação, Luiz Gustavo se despede do Athletico com vídeo, desabafo e reflexão sobre futuro",
-   "summary": "Luiz Gustavo desabafa sobre não permanência no Athletico-PR Luiz Gustavo tenta encontrar respostas para mais uma situação difícil na carreira. Após o Athletico anunciar que não renovará seu contrato para 2027, o volante de 39 anos publicou uma mensagem de…",
+   "summary": "Athletico surpreende e decide não renovar com volante Luiz Gustavo Luiz Gustavo tenta encontrar respostas para mais uma situação difícil na carreira. Após o Athletico anunciar que não renovará seu contrato para 2027, o volante de 39 anos publicou uma mensagem…",
    "image": "https://s2-ge.glbimg.com/NJqNaWRYDxJc9Xourjjh-AE-xxo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/h/is3886QbSqDAwlGRnWHw/agif26080721191575.jpg",
    "link": "https://ge.globo.com/pr/futebol/times/athletico-pr/noticia/2027/01/02/sem-renovacao-luiz-gustavo-se-despede-do-athletico-com-video-desabafo-e-reflexao-sobre-futuro.ghtml",
    "source": "GE (Globo Esporte)",
@@ -2819,26 +2841,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "athletico-pr": "Athletico-PR"
-   }
-  },
-  {
-   "id": "9e89671b25f3848b",
-   "title": "Romance, família e praia: jogadores do Bragantino celebram a chegada de 2027",
-   "summary": "Jogadores do Red Bull Bragantino aproveitaram a folga para celebrar a chegada de 2027. Réveillon do elenco do Bragantino Reprodução Treinando de forma remota durante o fim de 2026, boa parte do elenco aproveitou para voltar para cidades natais para celebrar o…",
-   "image": "https://s2-ge.glbimg.com/5EHhOkaYte4FyCw265bs1Rr_ges=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/5/z/8YCEfASKAmWDbghFJfzQ/colagem-1798832506062.jpg",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/futebol/times/bragantino/noticia/2027/01/01/romance-familia-e-praia-jogadores-do-bragantino-celebram-a-chegada-de-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:43:51Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "bragantino"
-   ],
-   "club_labels": {
-    "bragantino": "Bragantino"
    }
   },
   {
