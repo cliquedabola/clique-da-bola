@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:52:11.345783Z",
+ "generated_at": "2027-01-02T02:57:23.186577Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2815,8 +2815,7 @@
    "club_labels": {
     "palmeiras": "Palmeiras",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-02T02:22:32.555155Z"
+   }
   },
   {
    "id": "202744c2ab0b9033",
