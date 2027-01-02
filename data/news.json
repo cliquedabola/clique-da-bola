@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T17:07:10.178538Z",
+ "generated_at": "2027-01-02T17:12:12.597652Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "38872056e5b82b0c",
+   "title": "Flamengo informa saída de atleta sobrevivente do acidente no Ninho do Urubu",
+   "summary": "O clube informou a saída do goleiro Dyogo Alves, sobrevivente da tragédia do Ninho do Urubu, após mais de 10 anos no clube",
+   "image": "https://images.metroimg.com/2026/12/whatsapp-image-2026-12-02-at-23-16-22-1.jpg",
+   "link": "https://www.metropoles.com/esportes/flamengo-informa-saida-de-atleta-sobrevivente-do-acidente-no-ninho-do-urubu",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T17:07:09Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "flamengo"
+   ],
+   "club_labels": {
+    "flamengo": "Flamengo"
+   }
+  },
   {
    "id": "069f6ea13047727b",
    "title": "Experiência com acessos e reestruturação: o currículo de Rodrigo Caetano antes do Botafogo",
@@ -2821,30 +2841,6 @@
    "club_labels": {
     "sao-paulo": "São Paulo",
     "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
-   "id": "f26c39e85ceffcca",
-   "title": "CRB desembarca em SP e acelera preparação para estreia na Copinha contra a Portuguesa Santista",
-   "summary": "Técnico do CRB Sub-20, Otávio Augusto explica como está sendo a preparação para a Copinha A delegação do CRB já está em São Paulo para a disputa da Copa São Paulo de Futebol Júnior de 2027. O grupo comandado pelo técnico Otávio Augusto desembarcou na capital…",
-   "image": "https://s2-ge.glbimg.com/xMSVqzq8bpv9XiuYcax3gzkYf08=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/Q/Q/v6x9OgReOKFJSKWvvdjw/delegacaocrb.png",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2027/01/01/crb-desembarca-em-sp-e-acelera-preparacao-para-estreia-na-copinha-contra-a-portuguesa-santista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T21:05:25Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "crb",
-    "portuguesa-santista"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "crb": "CRB",
-    "portuguesa-santista": "Portuguesa Santista"
    }
   },
   {
