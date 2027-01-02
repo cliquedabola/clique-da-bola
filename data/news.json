@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T08:17:09.917935Z",
+ "generated_at": "2027-01-02T08:22:11.966883Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "1295ff87df82bf71",
+   "title": "Copinha 2027 começa neste sábado (2); veja jogos do dia",
+   "summary": "Torneio será disputado entre os dias 2 e 25 de janeiro e vai contar com 128 equipes divididas em 32 grupos",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/veiga_retorno_palmeiras-e1798834001720.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/copinha-2027-comeca-neste-sabado-2-veja-jogos-do-dia/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T08:00:36Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
   {
    "id": "7885ac4f1d03d345",
    "title": "Azuriz no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
@@ -2776,24 +2796,6 @@
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2027-01-01T14:12:09Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
-   "id": "2bff4e8f6fe20532",
-   "title": "Serginho Chulapa lamenta \"perda irreparável\" de Diógenes, do Santos",
-   "summary": "\"Perda irreparável\", lamenta Serginho Chulapa na chegada ao velório de Diógenes O goleiro Diógenes, do Santos, a mãe dele e o filho de 11 meses estão sendo velados na manhã desta sexta-feira (1º), no Memorial Necrópole Ecumênica. Serginho Chulapa, ídolo do…",
-   "image": "https://s2-ge.glbimg.com/Jp9vQvIwedv5xUaJdc25j8lB6UE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/V/5/0b6KqwQnurFAozCvA3ng/whatsapp-image-2027-01-01-at-11.01.47.jpeg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/serginho-chulapa-lamenta-perda-irreparavel-de-diogenes-do-santos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:02:44Z",
    "module": "ultimas",
    "categories": [],
    "clubs": [
