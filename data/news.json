@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T17:17:26.881378Z",
+ "generated_at": "2027-01-02T17:22:11.280894Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -41,6 +41,28 @@
    ],
    "club_labels": {
     "flamengo": "Flamengo"
+   }
+  },
+  {
+   "id": "71131efdf732ea1f",
+   "title": "Presente de aniversário: Cruzeiro anuncia contratação do lateral Vitinho, ex-Botafogo",
+   "summary": "No dia em que celebra 106 anos, time mineiro anunciou a chegada do jogador multicampeão pelo Glorioso",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2027/01/carlos_vinicius_vasco-e1798908424215.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/presente-de-aniversario-cruzeiro-anuncia-contratacao-do-lateral-vitinho-ex-botafogo/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T17:06:02Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "botafogo"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "botafogo": "Botafogo"
    }
   },
   {
@@ -253,7 +275,7 @@
    "id": "0437601e8289b81f",
    "title": "Bahia acerta compra do atacante Artur junto ao Botafogo",
    "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Bahia acertou a compra do atacante Artur, que pertence ao Botafogo. O atacante de 28 anos estava emprestado ao São Paulo e retorna ao Tricolor baiano depois de uma…",
-   "image": "https://s2-ge.glbimg.com/AgKcfhM1bcIeH7VEnhAM56J-VC4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/i/t/mPSdUyRQq8WjMb2HJbBA/artur.jpg",
+   "image": "https://s2-ge.glbimg.com/bwolcq9A0w85c5ZPUd4Fyo57x4o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/S/nVADHdQNeZfKT9uuj0sQ/rib4539.jpg",
    "link": "https://ge.globo.com/ba/futebol/noticia/2027/01/02/bahia-acerta-compra-do-atacante-artur-junto-ao-botafogo.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -2838,25 +2860,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-02T17:17:26.881378Z"
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:08:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
    },
    "og_tried_at": "2027-01-02T17:17:26.881378Z"
   },
