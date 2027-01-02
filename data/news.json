@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:22:12.068822Z",
+ "generated_at": "2027-01-02T14:27:11.210628Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -25,7 +25,7 @@
   {
    "id": "6aa960c2ad4bb2e8",
    "title": "Cruzeiro assina com Vitinho até 2030 e inicia anúncio de reforços; veja prioridades",
-   "summary": "O Cruzeiro assinou contrato até 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense, é o primeiro reforço da janela de transferências. Mas não será o único. Mais notícias do Cruzeiro Vitinho é anunciado…",
+   "summary": "Cruzeiro busca reforços defensivos e Atlético envolve garoto sub-17 no empréstimo de Júnior Santos O Cruzeiro assinou contrato até o fim de junho de 2030 com o lateral Vitinho, em negociação acertada com o Botafogo. O jogador, revelado na base cruzeirense, é…",
    "image": "https://s2-ge.glbimg.com/5oQYaPSKC13FKbPfma86Q6Di6S8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/W/6/rCQDZZRWOHlvB2TgKbrg/hbcl4dyxoaa3b85.jpg",
    "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2027/01/02/cruzeiro-assina-com-vitinho-ate-2030-e-inicia-anuncio-de-reforcos-veja-prioridades.ghtml",
    "source": "GE (Globo Esporte)",
@@ -36,10 +36,12 @@
     "mercado"
    ],
    "clubs": [
+    "santos",
     "cruzeiro",
     "botafogo"
    ],
    "club_labels": {
+    "santos": "Santos",
     "cruzeiro": "Cruzeiro",
     "botafogo": "Botafogo"
    }
@@ -220,8 +222,8 @@
   {
    "id": "79160de6ad93d57a",
    "title": "Mosquera chega ao Rio de Janeiro para se apresentar ao Vasco",
-   "summary": "Em atualização O atacante Henry Mosquera chegou ao Rio de Janeiro para se apresentar ao Vasco e iniciar a pré-temporada. Ele desembarcou na manhã deste sábado para fazer exames médicos e assinar o contrato que irá até o final de 2030. — Este ano vai ser bom…",
-   "image": "",
+   "summary": "O atacante Henry Mosquera chegou ao Rio de Janeiro para se apresentar ao Vasco e iniciar a pré-temporada. Ele desembarcou na manhã deste sábado para fazer exames médicos e assinar o contrato que irá até o final de 2030. — Este ano vai ser bom para todos. Bora…",
+   "image": "https://s2-ge.glbimg.com/yp1QbV5_QVv-YX0xrX0DNL3LgGE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/U/F/Ol5uurQQCb0K35ivYfXg/img-7302.jpg.jpeg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/mosquera-chega-ao-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -233,8 +235,7 @@
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-02T13:57:10.957129Z"
+   }
   },
   {
    "id": "d64811a5748c0262",
