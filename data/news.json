@@ -1,9 +1,33 @@
 {
- "generated_at": "2027-01-02T16:27:11.556180Z",
+ "generated_at": "2027-01-02T16:32:12.971438Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "cb2dd6d2b0777241",
+   "title": "União São João x Porto Vitória: onde assistir ao vivo e horário do jogo da Copinha",
+   "summary": "Porto Vitória 5 x 0 Rio Branco-ES | Gols | Finais | Campeonato Capixaba Sub-20 2026 União São João e Porto Vitória se enfrentam neste domingo, às 21h15 (de Brasília), no Estádio Hermínio Ometto, em Araras, pelo jogo da primeira rodada do Grupo 18 da Copa SP…",
+   "image": "https://s2-ge.glbimg.com/J41kwHKxWbq2sVzSo91aiRYi-Uo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/C/Y/uBK0s6TD6qv5upi7GnHA/uniaosaojoaodeararas-1797889254-4057311567496271659-7638443319.jpg",
+   "link": "https://ge.globo.com/es/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/uniao-sao-joao-x-porto-vitoria-onde-assistir-ao-vivo-e-horario-do-jogo-da-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:25:55Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "vitoria",
+    "porto-vitoria",
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "vitoria": "Vitória",
+    "porto-vitoria": "Porto Vitoria",
+    "rio-branco-es": "Rio Branco-ES"
+   }
+  },
   {
    "id": "f6c03642728a4238",
    "title": "Bahia acerta compra do atacante Artur junto ao Botafogo",
@@ -28,22 +52,23 @@
   },
   {
    "id": "ec73aaff881ebc8a",
-   "title": "Carlos Vinicius desembarca no Rio de Janeiro para se apresentar ao Vasco",
+   "title": "Vasco anuncia contratação de Carlos Vinícius, que chega ao Rio",
    "summary": "Em atualização O atacante Carlos Vinicius desembarcou no Rio de Janeiro no começo da tarde deste sábado (02) para se apresentar ao Vasco. O jogador pousou às 13h15 e foi direto para o CT do Almirante, onde fará o primeiro treino com o elenco comandado por…",
-   "image": "",
+   "image": "https://s2-ge.glbimg.com/e9k-W8yw-8h7LvYYXLq3zRjZfBo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/n/t/7ALRMSShaJxNFm3M5Vvw/hbcqu7fxiaafxrc.jpg",
    "link": "https://ge.globo.com/futebol/times/vasco/noticia/2027/01/02/carlos-vinicius-desembarca-no-rio-de-janeiro-para-se-apresentar-ao-vasco.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
    "published_at": "2027-01-02T16:10:20Z",
-   "module": "ultimas",
-   "categories": [],
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
    "clubs": [
     "vasco"
    ],
    "club_labels": {
     "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-02T16:17:10.306820Z"
+   }
   },
   {
    "id": "5aceb02fc42d8258",
@@ -2814,24 +2839,6 @@
    ],
    "club_labels": {
     "bragantino": "Bragantino"
-   }
-  },
-  {
-   "id": "600bc540ab88d450",
-   "title": "Lucas Barbosa \"fura\" anúncio do Palmeiras e aparece cantando hino em festa de Ano Novo; assista",
-   "summary": "Lucas Barbosa canta hino do Palmeiras antes de ser anunciado como reforço Lucas Barbosa “furou” o Palmeiras e já se anunciou como reforço antes mesmo da confirmação oficial do clube. Durante uma festa de Ano Novo, o atacante apareceu cantando o Hino do Verdão…",
-   "image": "https://s2-ge.glbimg.com/Newjfe3dFP7fgFxTHeXlJ4aWfFU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/R/C/rbdreJTGm2Lg2pEvgiMA/whatsapp-image-2027-01-01-at-16.24.21.jpeg",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/lucas-barbosa-fura-anuncio-do-palmeiras-e-aparece-cantando-hino-em-festa-de-ano-novo-assista.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:33:55Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
    }
   },
   {
