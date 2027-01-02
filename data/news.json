@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:42:12.041222Z",
+ "generated_at": "2027-01-02T06:47:22.919678Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -2775,46 +2775,6 @@
    }
   },
   {
-   "id": "0d403d214da6605b",
-   "title": "Ecus contrata goleiro e zagueiro e promove jovens do Sub-17 para a Série A4",
-   "summary": "O Ecus confirmou, pelas redes sociais, mais duas contratações para o elenco que vai disputar o Campeonato Paulista da Série A4 de 2027. As novidades são o goleiro Pedrão e o zagueiro Lucas Cirilo. + Confira a tabela da Série A4 Goleiro Pedrão e zagueiro Lucas…",
-   "image": "https://s2-ge.glbimg.com/EE69SNZy6RfuewdvafyS7frvlPQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/i/So7Tn0TVKzHC1STdQOWQ/colagem-1798745016248.jpg",
-   "link": "https://ge.globo.com/sp/mogi-das-cruzes-suzano/futebol/times/ecus/noticia/2027/01/01/ecus-contrata-goleiro-e-zagueiro-e-promove-jovens-do-sub-17-para-a-serie-a4.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T09:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "ecus"
-   ],
-   "club_labels": {
-    "ecus": "Ecus"
-   }
-  },
-  {
-   "id": "ffd59e3c411faf0b",
-   "title": "Inter abre 2027 com seis reforços acertados e prepara anúncios; veja quem são",
-   "summary": "De saída do Internacional, Rochet acerta com o Inter Miami e jogará ao lado de Messi Após o traumático 2026, o Inter abre 2027 com a missão de enfrentar a dívida bilionária e sair da Série B. Para buscar o acesso, a nova direção prometeu uma reformulação no…",
-   "image": "https://s2-ge.glbimg.com/DUQc57Rx-lyoEneVowSojwqA-vo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/h/mNR5ljQ3CfoN7pdOfUmg/agif26080920225622.jpg",
-   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2027/01/01/inter-abre-2027-com-seis-reforcos-acertados-e-prepara-anuncios-veja-quem-sao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T08:00:00Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "internacional"
-   ],
-   "club_labels": {
-    "internacional": "Internacional"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2831,6 +2791,46 @@
    "club_labels": {
     "santos": "Santos"
    }
+  },
+  {
+   "id": "91951bdd87fbce0c",
+   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
+   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:23Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras"
+   },
+   "og_tried_at": "2027-01-02T06:47:22.919678Z"
+  },
+  {
+   "id": "0894dbb2f0233c5a",
+   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
+   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2026-12-31T17:21:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "palmeiras",
+    "botafogo"
+   ],
+   "club_labels": {
+    "palmeiras": "Palmeiras",
+    "botafogo": "Botafogo"
+   },
+   "og_tried_at": "2027-01-02T06:47:22.919678Z"
   },
   {
    "id": "202744c2ab0b9033",
