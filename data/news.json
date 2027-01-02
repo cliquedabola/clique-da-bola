@@ -1,9 +1,29 @@
 {
- "generated_at": "2027-01-02T14:37:11.015195Z",
+ "generated_at": "2027-01-02T14:42:11.762469Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "67bcbc4d3aacab2a",
+   "title": "Botafogo anuncia a rescisão de contrato do meio-campista Cristian Medina",
+   "summary": "De acordo com comunicado, o acordo foi feito a a partir da compreensão do atleta em relação ao atual contexto do time",
+   "image": "https://images.metroimg.com/2027/01/cristian-medina-botafogo.jpg",
+   "link": "https://www.metropoles.com/esportes/botafogo-anuncia-a-rescisao-de-contrato-do-meio-campista-cristian-medina",
+   "source": "Metrópoles",
+   "source_id": "metropoles",
+   "published_at": "2027-01-02T14:37:16Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
   {
    "id": "d70b245515a2dc71",
    "title": "Flamengo-PI anuncia a contratação do volante Erick Pitbull, ex-Santa Cruz, para 2027",
@@ -2820,26 +2840,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "655f6f6761d9239e",
-   "title": "Noroeste oficializa a contratação do atacante Breno Herculano",
-   "summary": "Colecionador reúne 213 camisas do Noroeste em acervo alvirrubro O Noroeste oficializou nesta sexta-feira a contratação do atacante Breno Herculano, de 27 anos, para a disputa do Campeonato Paulista de 2027. O ge havia antecipado, no início de dezembro, que o…",
-   "image": "https://s2-ge.glbimg.com/zdWvHVPGNu-7RZpgEZX7tMC6dRA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/F/aj9K9URlGWB0wgEPPTKQ/whatsapp-image-2026-07-29-at-15.41.18-1-.jpeg",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/noroeste/noticia/2027/01/01/noroeste-oficializa-a-contratacao-do-atacante-breno-herculano.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:55:32Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "noroeste"
-   ],
-   "club_labels": {
-    "noroeste": "Noroeste"
    }
   },
   {
