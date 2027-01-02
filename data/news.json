@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-02T17:22:11.280894Z",
+ "generated_at": "2027-01-02T17:27:09.576214Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "22bb35f3cb9b7460",
+   "title": "Cruzeiro-AL anuncia a contratação do técnico Higor César",
+   "summary": "O Cruzeiro-AL anunciou neste sábado a contratação do técnico Higor César, de 44 anos, para comandar a equipe na disputa do Campeonato Alagoano. Ele chega para substituir Luiz Gustavo, que retornou às categorias de base do clube após a derrota por 3 a 1 para o…",
+   "image": "https://s2-ge.glbimg.com/3iNKtNxivfTWkpHPt-tApqjg8F8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/M/x/v0DNxHQbaYa7Og6U5Img/saveclip.app-514657724-18514285699043942-5633045354970846045-n.jpg",
+   "link": "https://ge.globo.com/al/noticia/2027/01/02/cruzeiro-al-anuncia-a-contratacao-do-tecnico-higor-cesar.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T17:22:38Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "cruzeiro",
+    "cruzeiro-al"
+   ],
+   "club_labels": {
+    "cruzeiro": "Cruzeiro",
+    "cruzeiro-al": "Cruzeiro-AL"
+   }
+  },
   {
    "id": "467feb38f8d0a802",
    "title": "Com direito a gol olímpico, Odegaard decide e dá vitória ao Arsenal contra o Ipswich Town",
@@ -2843,25 +2865,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "5ae49342686e094a",
-   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
-   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:57:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-02T17:17:26.881378Z"
   },
   {
    "id": "c37a8a28eb5469ff",
