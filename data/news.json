@@ -1,9 +1,31 @@
 {
- "generated_at": "2027-01-02T16:22:11.667349Z",
+ "generated_at": "2027-01-02T16:27:11.556180Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "f6c03642728a4238",
+   "title": "Bahia acerta compra do atacante Artur junto ao Botafogo",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Bahia acertou a compra do atacante Artur, que pertence ao Botafogo. O atacante de 28 anos estava emprestado ao São Paulo e retorna ao Tricolor baiano depois de uma…",
+   "image": "https://s2-ge.glbimg.com/AgKcfhM1bcIeH7VEnhAM56J-VC4=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2019/i/t/mPSdUyRQq8WjMb2HJbBA/artur.jpg",
+   "link": "https://ge.globo.com/rj/futebol/noticia/2027/01/02/bahia-acerta-compra-do-atacante-artur-junto-ao-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:22:36Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "sao-paulo",
+    "botafogo",
+    "bahia"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "botafogo": "Botafogo",
+    "bahia": "Bahia"
+   }
+  },
   {
    "id": "ec73aaff881ebc8a",
    "title": "Carlos Vinicius desembarca no Rio de Janeiro para se apresentar ao Vasco",
@@ -2810,28 +2832,6 @@
    ],
    "club_labels": {
     "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "b33ab0dd7fb8ebd8",
-   "title": "Botafogo-SP ainda busca um meia, mas esbarra em dificuldades, diz Tencati",
-   "summary": "Botafogo-SP inicia preparação para 2027 O técnico Cláudio Tencati afirmou que o Botafogo-SP ainda está em busca de um meio-campista ofensivo que possa servir como opção para as vagas de Rafael Gava e Everton Morelli. No entanto, de acordo com o treinador, as…",
-   "image": "https://s2-ge.glbimg.com/eosmvUOvnTwxycvIIPl4AF1IhMA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/O/B/seCCScSs64nP4hBvW0OA/55708056664-850a4835b5-c.jpg",
-   "link": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/times/botafogo-sp/noticia/2027/01/01/botafogo-sp-ainda-busca-um-meia-mas-esbarra-em-dificuldades-diz-tencati.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T19:29:50Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "botafogo",
-    "botafogo-sp"
-   ],
-   "club_labels": {
-    "botafogo": "Botafogo",
-    "botafogo-sp": "Botafogo-SP"
    }
   },
   {
