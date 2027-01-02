@@ -1,9 +1,69 @@
 {
- "generated_at": "2027-01-02T17:02:13.117602Z",
+ "generated_at": "2027-01-02T17:07:10.178538Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "069f6ea13047727b",
+   "title": "Experiência com acessos e reestruturação: o currículo de Rodrigo Caetano antes do Botafogo",
+   "summary": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado A virada do ano marcou o início oficial de um novo momento do Botafogo: a chegada do novo CEO do futebol, Rodrigo Caetano. O dirigente acumula experiências com buscas por…",
+   "image": "https://s2-ge.glbimg.com/8F5OCucz6Nt9HgHYaakGZ5a6IaY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/F/o9XNY9TSug5vAXHv0xtg/whatsapp-image-2026-05-27-at-01.19.52-1-.jpeg",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/experiencia-com-acessos-e-reestruturacao-o-curriculo-de-rodrigo-caetano-antes-do-botafogo.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T17:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "botafogo"
+   ],
+   "club_labels": {
+    "botafogo": "Botafogo"
+   }
+  },
+  {
+   "id": "3823109016b81489",
+   "title": "Treze se prepara para estreia na Copinha com foco na adaptação ao gramado sintético",
+   "summary": "Serra Branca bate o Treze Sub-20 por 4 a 2 em jogo-treino de preparação A equipe Sub-20 do Treze já está em São Paulo para a disputa da Copa São Paulo de Futebol Júnior, principal competição de base do futebol brasileiro. Integrante do Grupo 31, o Galo…",
+   "image": "https://s2-ge.glbimg.com/No4zdB4XaYBlYUoyY2WdgNajB3c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/c/E/HrO6GFR2KEmAaW9SaKTw/saveclip.app-972858902-18023350310970997-4480377184435030263-n.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/treze/noticia/2027/01/02/treze-se-prepara-para-estreia-na-copinha-com-foco-na-adaptacao-ao-gramado-sintetico.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T17:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "treze",
+    "serra-branca"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "treze": "Treze",
+    "serra-branca": "Serra Branca"
+   }
+  },
+  {
+   "id": "8c5e594a656ce7f6",
+   "title": "Atlético Santa Rita anuncia Miguel Vera e define início da pré-temporada",
+   "summary": "Atlético Santa Rita ou Itapororoca FC? O Atlético Santa Rita anunciou, neste sábado (2), mais um reforço para a disputa do Campeonato Paraibano 2027. O meia Miguel Vera, de 21 anos, é o sexto nome confirmado pelo clube para a temporada. Além do anúncio, a…",
+   "image": "https://s2-ge.glbimg.com/td3X4ozqqrr95bkGUvvySb6MqBo=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/f/S/awG3oNQtadth37pqclTA/saveclip.app-650140457-18425651020188123-1304485906095544095-n.jpg",
+   "link": "https://ge.globo.com/pb/futebol/times/atletico-santa-rita/noticia/2027/01/02/atletico-santa-rita-anuncia-miguel-vera-e-define-inicio-pre-temporada.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T17:00:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "atletico-santa-rita"
+   ],
+   "club_labels": {
+    "atletico-santa-rita": "Atletico Santa Rita"
+   }
+  },
   {
    "id": "8a0dc2be0b176b16",
    "title": "Mercado da bola AO VIVO: siga em tempo real as contratações no Brasil e no mundo",
@@ -2788,24 +2848,6 @@
    }
   },
   {
-   "id": "f3cd4aa370ef4157",
-   "title": "Justiça mantém prisão de piloto de lancha envolvida em acidente que matou goleiro do Santos e outras 3 pessoas em Búzios",
-   "summary": "Justiça mantém prisão de piloto de lancha que levava Diógenes A Justiça manteve a prisão de Elialdo Paes da Silva, de 41 anos, piloto da lancha envolvida no acidente que matou o goleiro Diógenes Vinícius, do Santos, e outras três pessoas em Armação dos…",
-   "image": "https://s2-ge.glbimg.com/PlxCX2_Qr3whcXvO0czWieG1q-U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/h/I/0tjcvSQ1OPdpy4ddNptw/dioooo111.jpg",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/justica-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos-e-outras-3-pessoas-em-buzios.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T20:51:34Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   }
-  },
-  {
    "id": "94e2bae86ba89dd3",
    "title": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
    "summary": "Campeã da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi a ganhadora do prêmio Rainha da América, organizado pelo jornal uruguaio El País . Em pleito que teve a participação de 250 jornalistas do continente, a jogadora de 31 anos recebeu 66 votos, 26…",
@@ -2824,44 +2866,6 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
-  },
-  {
-   "id": "5ae49342686e094a",
-   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
-   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:57:00Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "santos"
-   ],
-   "club_labels": {
-    "santos": "Santos"
-   },
-   "og_tried_at": "2027-01-02T16:57:22.634119Z"
-  },
-  {
-   "id": "ee26a11dad0a0f38",
-   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
-   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
-   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2027-01-01T19:08:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco"
-   ],
-   "club_labels": {
-    "vasco": "Vasco"
-   },
-   "og_tried_at": "2027-01-02T16:57:22.634119Z"
   },
   {
    "id": "c37a8a28eb5469ff",
