@@ -1,9 +1,33 @@
 {
- "generated_at": "2027-01-02T12:47:10.290625Z",
+ "generated_at": "2027-01-02T12:52:12.258101Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "27a4ab2f061da542",
+   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
+   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
+   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T12:46:42Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "america-sp",
+    "athletic-club"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "america-sp": "America-SP",
+    "athletic-club": "Athletic Club"
+   }
+  },
   {
    "id": "51714850693f55e9",
    "title": "Samas e Rosário/Pinheiro estreiam na Copinha 2027 contra Olímpia-SP e Palmeiras, respectivamente",
@@ -28,30 +52,6 @@
     "sao-paulo": "São Paulo",
     "juventude": "Juventude",
     "maranhao": "Maranhao"
-   }
-  },
-  {
-   "id": "27a4ab2f061da542",
-   "title": "América-SP x Athletic Club - Copa São Paulo de Futebol Júnior 2027 - Ao vivo - globoesporte.com",
-   "summary": "Copa São Paulo de Futebol Júnior 2027 no globoesporte.com - acompanhe tudo sobre América-SP x Athletic Club: escalação, informações sobre o jogo, fotos e muito mais",
-   "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
-   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-02T12:36:54Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "america-sp",
-    "athletic-club"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "america-sp": "America-SP",
-    "athletic-club": "Athletic Club"
    }
   },
   {
@@ -560,7 +560,7 @@
    "id": "70b46672f8c419fb",
    "title": "Paraná Clube no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
    "summary": "Paraná Clube compra em definitivo um dos destaques da temporada O Paraná Clube retorna à elite do futebol estadual. O Tricolor foi o vice-campeão da Divisão de Acesso, em 2026, e tem como missão conquistar classificação à Série D para garantir o calendário…",
-   "image": "https://s2-ge.glbimg.com/eY9aSExSAxoepWBaXkKvp0iDlt0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2025/2/g/I2iK9BSHWzMSu3AUAC2Q/parana01.jpg",
+   "image": "https://s2-ge.glbimg.com/c-7973LZDeWCjtq6CILgJuaa6kI=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/P/ecMj9ISImd5jLfARU9Ng/mm-2026-11-21-841976-copiar-scaled.jpg",
    "link": "https://ge.globo.com/pr/futebol/times/parana-clube/noticia/2027/01/02/parana-clube-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
