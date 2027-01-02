@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T14:07:10.595606Z",
+ "generated_at": "2027-01-02T14:12:11.598386Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -50,8 +50,8 @@
   {
    "id": "85eca24306deb28f",
    "title": "Botafogo acerta venda de Vitinho para o Cruzeiro",
-   "summary": "Em atualização O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. A negociação gira em torno de 2,7 milhões de euros (R$ 16,2 milhões na cotação atual) e um jogador cruzeirense deve ser cedido na contrapartida. Revalado pelo clube mineiro…",
-   "image": "https://s2-ge.glbimg.com/tZdxd2xrIs_IUcMsNoKD6K5YNvg=/4623x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/j/Rc8NuATgCBKFhWB5jMmA/41.jpg",
+   "summary": "Em atualização O Botafogo acertou a venda do lateral-direito Vitinho para o Cruzeiro. A negociação gira em torno de 2,7 milhões de euros (R$ 16,2 milhões na cotação atual) além da ida do jovem lateral-direito Kauã Moraes para o clube carioca. Revalado pelo…",
+   "image": "https://s2-ge.glbimg.com/GDuNQG1SYio8HeowbZiW1dL0rYE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/J/j/Rc8NuATgCBKFhWB5jMmA/41.jpg",
    "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/02/botafogo-acerta-venda-de-vitinho-para-o-cruzeiro.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
@@ -67,8 +67,7 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro",
     "botafogo": "Botafogo"
-   },
-   "og_tried_at": "2027-01-02T14:07:10.595606Z"
+   }
   },
   {
    "id": "0b9fb65089ed6212",
