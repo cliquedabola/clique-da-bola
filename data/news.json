@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:52:11.572711Z",
+ "generated_at": "2027-01-02T16:57:22.634119Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
@@ -12,13 +12,38 @@
    "link": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17630251/mercado-da-bola-ao-vivo-siga-contratacoes-principais-times-brasil-e-mundo-tempo-real",
    "source": "ESPN Brasil",
    "source_id": "espn",
-   "published_at": "2027-01-02T16:42:24.799937Z",
+   "published_at": "2027-01-02T16:58:39Z",
    "module": "mercado",
    "categories": [
     "mercado"
    ],
    "clubs": [],
    "club_labels": {}
+  },
+  {
+   "id": "8f2e30c77103720e",
+   "title": "Grêmio Prudente x Rio Branco-ES: onde assistir ao vivo e horário do jogo da Copinha",
+   "summary": "Grêmio Prudente anuncia atacante Caio Vieira como primeiro reforço de 2027 Grêmio Prudente e Rio Branco-ES se enfrentam neste domingo, às 17h15 (de Brasília), no Estádio Municipal Paulo Constantino, em Presidente Prudente, pelo jogo da primeira rodada da Copa…",
+   "image": "https://s2-ge.glbimg.com/Jo4ZG7hDa4vVPxA0j4a7YFcrj9A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/s/I/cAhDfDRRWfDUZlHVlJ3Q/825340456-1709613937835943-8918149928018540512-n.jpg",
+   "link": "https://ge.globo.com/es/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/gremio-prudente-x-rio-branco-es-onde-assistir-ao-vivo-e-horario-do-jogo-da-copinha.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T16:51:38Z",
+   "module": "copinha",
+   "categories": [
+    "copinha",
+    "mercado"
+   ],
+   "clubs": [
+    "gremio",
+    "gremio-prudente",
+    "rio-branco-es"
+   ],
+   "club_labels": {
+    "gremio": "Grêmio",
+    "gremio-prudente": "Gremio Prudente",
+    "rio-branco-es": "Rio Branco-ES"
+   }
   },
   {
    "id": "5c9c91d4bed9153b",
@@ -2759,71 +2784,6 @@
    }
   },
   {
-   "id": "08dabb45da2f82bb",
-   "title": "Fast anuncia Gilson Maciel, ex-Brasil de Pelotas, para substituir Darlan Sant’Ana no Barezão 2027",
-   "summary": "Após a demissão de Darlan Sant’Ana, nesta quinta (31), o Fast agiu rápido e acertou a contratação de Gilson Maciel para comandar a equipe no Campeonato Amazonense de 2027. O novo treinador, de 58 anos, foi confirmado nesta sexta (1º) pelo vice-presidente do…",
-   "image": "https://s2-ge.glbimg.com/SeuregRba14g9Ye0gwycFwouIhc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/O/d/VtzUmbRoygpkVerrA4Zw/colagem-1798835499458.jpg",
-   "link": "https://ge.globo.com/am/futebol/times/fast/noticia/2027/01/01/fast-anuncia-gilson-maciel-ex-brasil-de-pelotas-para-substituir-darlan-santana-no-barezao-2027.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T20:34:41Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais",
-    "mercado"
-   ],
-   "clubs": [
-    "brasil-de-pelotas",
-    "fast"
-   ],
-   "club_labels": {
-    "brasil-de-pelotas": "Brasil de Pelotas",
-    "fast": "Fast"
-   }
-  },
-  {
-   "id": "b419798edb78bf4a",
-   "title": "Com atacante sul-coreano, Remo define elenco com 23 jogadores para a disputa da Copinha",
-   "summary": "De volta pra casa! Remo finaliza pré-temporada em Belém O Clube do Remo definiu a lista dos 23 atletas que disputarão a 57ª edição da Copa São Paulo de Futebol Júnior, a Copinha 2027. Sob o comando do técnico Netão, a delegação azulina embarca de avião na…",
-   "image": "https://s2-ge.glbimg.com/bhjYCGXHSZZitoyT1fS5agicYOA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/1/2/8nEbqNQpm6yXvtM2gFcw/e2c42a2a-655b-4455-aca1-7c3c49e8677c.jpg",
-   "link": "https://ge.globo.com/pa/futebol/times/remo/noticia/2027/01/01/com-atacante-sul-coreano-remo-define-elenco-com-23-jogadores-para-a-disputa-da-copinha.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T20:34:32Z",
-   "module": "copinha",
-   "categories": [
-    "copinha"
-   ],
-   "clubs": [
-    "sao-paulo",
-    "remo"
-   ],
-   "club_labels": {
-    "sao-paulo": "São Paulo",
-    "remo": "Remo"
-   }
-  },
-  {
-   "id": "69e16ba4b5ba52c6",
-   "title": "Atlético-MG informa a saída de três jogadores para a temporada de 2027",
-   "summary": "Os três jogadores tinham contratos válidos até o fim de 2026 e não terão o vínculo renovado pelo Atlético-MG",
-   "image": "https://images.metroimg.com/2026/08/igor-gomes-atletico-mg.jpg",
-   "link": "https://www.metropoles.com/esportes/atletico-mg-informa-a-saida-de-tres-jogadores-para-a-temporada-de-2027",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T20:23:36Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "atletico-mg"
-   ],
-   "club_labels": {
-    "atletico-mg": "Atlético-MG"
-   }
-  },
-  {
    "id": "94e2bae86ba89dd3",
    "title": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
    "summary": "Campeã da Libertadores Feminina pelo Cruzeiro, Byanca Brasil foi a ganhadora do prêmio Rainha da América, organizado pelo jornal uruguaio El País . Em pleito que teve a participação de 250 jornalistas do continente, a jogadora de 31 anos recebeu 66 votos, 26…",
@@ -2842,6 +2802,44 @@
    "club_labels": {
     "cruzeiro": "Cruzeiro"
    }
+  },
+  {
+   "id": "5ae49342686e094a",
+   "title": "Presidente do Santos se emociona e promete homenagens a Diógenes: 'Ele permanecerá conosco'",
+   "summary": "Marcelo Teixeira garantiu que goleiro terá contrato respeitado como forma de ajuda à família",
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0306%2Fr1623977_2_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/santos/artigo/_/id/17691366/presidente-do-santos-se-emociona-promete-homenagens-diogenes-permanecera-conosco",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:57:00Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "santos"
+   ],
+   "club_labels": {
+    "santos": "Santos"
+   },
+   "og_tried_at": "2027-01-02T16:57:22.634119Z"
+  },
+  {
+   "id": "ee26a11dad0a0f38",
+   "title": "Quem era Arthur Sales, brasileiro do Mamelodi Sundowns e cria do Vasco que morreu nesta sexta-feira",
+   "summary": "Atacante de 24 anos sofreu grave traumatismo craniano durante treinamento da equipe na África do Sul",
+   "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758089_1296x729_16%2D9.jpg",
+   "link": "https://www.espn.com.br/futebol/artigo/_/id/17691703/arthur-sales-brasileiro-mamelodi-sundowns-cria-do-vasco-morreu-nesta-sexta-feira-perfil",
+   "source": "ESPN Brasil",
+   "source_id": "espn",
+   "published_at": "2027-01-01T19:08:22Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "vasco"
+   ],
+   "club_labels": {
+    "vasco": "Vasco"
+   },
+   "og_tried_at": "2027-01-02T16:57:22.634119Z"
   },
   {
    "id": "c37a8a28eb5469ff",
