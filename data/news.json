@@ -1,18 +1,56 @@
 {
- "generated_at": "2027-01-02T13:57:10.957129Z",
+ "generated_at": "2027-01-02T14:02:12.327321Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
   {
+   "id": "0b9fb65089ed6212",
+   "title": "Copinha 2027: veja jogadores para ficar de olho na competição",
+   "summary": "Taça da Copinha 2027 vai para estratosfera em campanha da FPF A Copa São Paulo de Futebol Júnior é tradicionalmente conhecida por revelar jogadores ao futebol brasileiro e mundial. A 57ª edição do campeonato, considerado um dos maiores entre os torneios de…",
+   "image": "https://s2-ge.glbimg.com/80_lJx9FU0DlL2ebkfFbYtFJEkY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/5/qqAs6eQCe0kMvZCqpMTg/whatsapp-image-2026-11-27-at-16.16.31-1-.jpeg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/copa-sp-de-futebol-junior/noticia/2027/01/02/copinha-2027-veja-jogadores-para-ficar-de-olho-na-competicao.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T14:00:00Z",
+   "module": "copinha",
+   "categories": [
+    "copinha"
+   ],
+   "clubs": [
+    "sao-paulo"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo"
+   }
+  },
+  {
+   "id": "8adcf2a89feb36b8",
+   "title": "Ponte Preta vira o ano sem pagamento, e volta do elenco é adiada mais uma vez",
+   "summary": "Paralisação na Ponte Preta por falta de pagamentos chega ao terceiro dia seguido A Ponte Preta virou o ano sem o pagamento combinado com os jogadores. A volta aos treinos estava prevista para a tarde deste sábado (2), mas a reapresentação foi adiada mais uma…",
+   "image": "https://s2-ge.glbimg.com/tkDFxwWDO7zRoYPvwzVzv8dj6kE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/r/v/FdrwuWRx2zzJXPv2i9MQ/treino.ponte.jpg",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/ponte-preta/noticia/2027/01/02/ponte-preta-vira-o-ano-sem-pagamento-e-volta-do-elenco-e-adiada-mais-uma-vez.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T13:58:49Z",
+   "module": "ultimas",
+   "categories": [],
+   "clubs": [
+    "ponte-preta"
+   ],
+   "club_labels": {
+    "ponte-preta": "Ponte Preta"
+   }
+  },
+  {
    "id": "27a4ab2f061da542",
    "title": "América-SP faz gol no fim e vence Athletic na abertura da Copa São Paulo",
-   "summary": "Enzo Conti faz gol nos minutos finais e dá vitória a anfitrião do Grupo 3, o mesmo do Grêmio",
+   "summary": "Enzo Conti marca nos minutos finais e dá vitória a anfitrião do Grupo 3, o mesmo do Grêmio",
    "image": "https://s3.glbimg.com/v1/AUTH_378ee63fe83141e69caddd838034e850/static/preview-share-min.png",
    "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/copa-sp-de-futebol-junior/jogo/02-01-2027/america-sp-athletic-club.ghtml",
    "source": "GE (Globo Esporte)",
    "source_id": "ge",
-   "published_at": "2027-01-02T13:53:23Z",
+   "published_at": "2027-01-02T13:57:24Z",
    "module": "copinha",
    "categories": [
     "copinha"
@@ -28,6 +66,28 @@
     "gremio": "Grêmio",
     "vitoria": "Vitória",
     "america-sp": "America-SP"
+   }
+  },
+  {
+   "id": "5d8e3bf32d9a7d14",
+   "title": "São Paulo anuncia a contratação do zagueiro Patrick, do Novorizontino; veja detalhes",
+   "summary": "Clube busca reforços para a temporada de 2027 após problemas defensivos em 2026",
+   "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/01/cruzeiro-taca-copinha-e1769360915744.jpg?w=200",
+   "link": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-anuncia-a-contratacao-do-zagueiro-patrick-do-novorizontino-veja-detalhes/",
+   "source": "CNN Brasil",
+   "source_id": "cnn",
+   "published_at": "2027-01-02T13:56:06Z",
+   "module": "mercado",
+   "categories": [
+    "mercado"
+   ],
+   "clubs": [
+    "sao-paulo",
+    "novorizontino"
+   ],
+   "club_labels": {
+    "sao-paulo": "São Paulo",
+    "novorizontino": "Novorizontino"
    }
   },
   {
@@ -2774,70 +2834,6 @@
    "club_labels": {
     "gremio": "Grêmio",
     "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "bddfad1ae1123943",
-   "title": "CRB começa o ano negociando com reforços; veja quem ainda pode chegar",
-   "summary": "CRB anuncia contratação do meia Robert, ex-Chapecoense O CRB estreia na temporada 2027 no próximo dia 9, quando recebe o Sporting Teotônio no Estádio Rei Pelé, às 16h, na abertura do Campeonato Alagoano. Porém, a menos de 10 dias do primeiro jogo, o clube…",
-   "image": "https://s2-ge.glbimg.com/Z85kN5NrUofBF3M-d2CesoIUY0A=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/N/aZ40OGSNOqxKXRnzLvNg/danielzinho.jpg",
-   "link": "https://ge.globo.com/al/futebol/times/crb/noticia/2027/01/01/o-que-vem-por-ai-crb-comeca-o-ano-negociando-com-reforcos.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:14:41Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "chapecoense",
-    "crb"
-   ],
-   "club_labels": {
-    "chapecoense": "Chapecoense",
-    "crb": "CRB"
-   }
-  },
-  {
-   "id": "c1b73167af6c0345",
-   "title": "Vasco e Bahia, ex-clubes de Arthur Sales, lamentam morte do jogador",
-   "summary": "O atleta nascido no Espírito Santo atuou em apenas dois clubes no Brasil, o Vasco, onde foi revelado, e o Bahia; ele morreu nesta sexta",
-   "image": "https://images.metroimg.com/2027/01/arthur-sales-vasco.jpg",
-   "link": "https://www.metropoles.com/esportes/vasco-e-bahia-ex-clubes-de-arthur-sales-lamentam-morte-do-jogador",
-   "source": "Metrópoles",
-   "source_id": "metropoles",
-   "published_at": "2027-01-01T17:12:19Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "vasco",
-    "bahia",
-    "espirito-santo"
-   ],
-   "club_labels": {
-    "vasco": "Vasco",
-    "bahia": "Bahia",
-    "espirito-santo": "Espirito Santo"
-   }
-  },
-  {
-   "id": "b4ab488b3a01b52a",
-   "title": "Marília vira ano invicto em jogos-treino preparatórios e mira mais um amistoso antes da A2",
-   "summary": "Torcedores do Marília se reúnem para pintar o Abreuzão antes da estreia na Série A2 De volta à Série A2 do Campeonato Paulista, o Marília encerrou 2026 com um retrospecto positivo nos jogos-treino de preparação para o estadual. Em quatro compromissos, o MAC…",
-   "image": "https://s2-ge.glbimg.com/0ca6ZthkI9zSUJ5PLx4nYk4MVwg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/L/jdArrmRCe0hPbteIvejA/1.png",
-   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/marilia/noticia/2027/01/01/marilia-vira-ano-invicto-em-jogos-treino-preparatorios-e-mira-mais-um-amistoso-antes-da-a2.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T17:07:00Z",
-   "module": "estaduais",
-   "categories": [
-    "estaduais"
-   ],
-   "clubs": [
-    "marilia"
-   ],
-   "club_labels": {
-    "marilia": "Marilia"
    }
   },
   {
