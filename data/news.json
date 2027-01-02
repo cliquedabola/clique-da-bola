@@ -1,9 +1,96 @@
 {
- "generated_at": "2027-01-02T09:07:10.474906Z",
+ "generated_at": "2027-01-02T09:12:12.785563Z",
  "timezone": "America/Sao_Paulo",
  "count": 150,
  "note": "Títulos, resumos curtos e miniaturas dos feeds RSS das fontes; a matéria completa está no link original de cada notícia.",
  "items": [
+  {
+   "id": "dbe6273c7042a705",
+   "title": "Maringá no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Maringá FC projeta aumentar receita em R$ 15 milhões em 2027 A missão do Maringá no Campeonato Paranaense 2027 é retomar a potência dos últimos anos. A equipe decepcionou na edição passada do estadual e terminou na zona de rebaixamento, escapando da queda no…",
+   "image": "https://s2-ge.glbimg.com/5AC4gyO23Qf9R2B2vAQtl5W9VPs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/8/CRNK8xQsikZOfoLt7G1Q/saveclip.app-958781300-1045865378568516-6980571776645512304-n-2-.png",
+   "link": "https://ge.globo.com/pr/futebol/times/maringa/noticia/2027/01/02/maringa-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T09:00:01Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "maringa"
+   ],
+   "club_labels": {
+    "maringa": "Maringá"
+   }
+  },
+  {
+   "id": "8990d0f4281e135a",
+   "title": "Londrina no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Londrina se prepara para temporada 2027 com foco na Série C Em um momento de reconstrução depois da queda para a Série C do Campeonato Brasileiro, o Londrina tem o Campeonato Paranaense como o primeiro desafio para tentar dar uma resposta depois da temporada…",
+   "image": "https://s2-ge.glbimg.com/tsF6hNZyomaLuqe0F6_0YWVBFvQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/S/a33JcASKOh7ZZr34lQBg/55732544097-6687772d90-k.jpg",
+   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2027/01/02/londrina-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T09:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais",
+    "brasileirao-c"
+   ],
+   "clubs": [
+    "londrina"
+   ],
+   "club_labels": {
+    "londrina": "Londrina"
+   }
+  },
+  {
+   "id": "fbb27905ed5437c6",
+   "title": "Cascavel no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Lances que marcaram o futebol paranaense em 2026 Após brigar contra o rebaixamento no estadual passado, o Cascavel quer fazer diferente no Campeonato Paranaense 2027. A Serpente busca voltar às quartas de final da competição depois de ficar de fora nas duas…",
+   "image": "https://s2-ge.glbimg.com/KfJIkysCrgH5j2MsBQKBnB18HOw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/V/V/xk9nSRQJ2uI3WRtVJnnw/saveclip.app-958749957-1891926755490747-7954299265179485653-n.png",
+   "link": "https://ge.globo.com/pr/futebol/times/fc-cascavel/noticia/2027/01/02/cascavel-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T09:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "fc-cascavel"
+   ],
+   "club_labels": {
+    "fc-cascavel": "FC Cascavel"
+   }
+  },
+  {
+   "id": "cf62d8e56ea4dbc3",
+   "title": "Cianorte no Paranaense 2027: time-base, reforços, objetivo e agenda de jogos",
+   "summary": "Operário-PR ergue a taça de campeão Paranaense de 2026 O Cianorte chega para o Campeonato Paranaense de 2027 depois de uma grande reformulação tanto na administração, quanto no elenco e busca ter uma temporada de consolidação após as mudanças internas pelas…",
+   "image": "https://s2-ge.glbimg.com/OYq485d3QV-uDnFXDbgDH1k_TAk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Z/x/3g15WBRAWJKjyAdXcQeQ/img-9050.jpg.jpeg",
+   "link": "https://ge.globo.com/pr/futebol/times/cianorte/noticia/2027/01/02/cianorte-no-paranaense-2027-time-base-reforcos-objetivo-e-agenda-de-jogos.ghtml",
+   "source": "GE (Globo Esporte)",
+   "source_id": "ge",
+   "published_at": "2027-01-02T09:00:00Z",
+   "module": "mercado",
+   "categories": [
+    "mercado",
+    "estaduais"
+   ],
+   "clubs": [
+    "operario-pr",
+    "cianorte"
+   ],
+   "club_labels": {
+    "operario-pr": "Operário-PR",
+    "cianorte": "Cianorte"
+   }
+  },
   {
    "id": "1295ff87df82bf71",
    "title": "Copinha 2027 começa neste sábado (2); veja jogos do dia",
@@ -2722,50 +2809,6 @@
    }
   },
   {
-   "id": "30880ba222ab237e",
-   "title": "Acertado com o Grêmio, Mandaca se despede do Juventude: \"Sempre terá minha gratidão\"",
-   "summary": "Mandaca se despede do Juventude pelas redes sociais Acertado com o Grêmio para 2027, o volante Mandaca se despediu do Juventude nesta sexta-feira. Em publicação nas redes sociais, com vídeo de momentos marcantes de sua trajetória, destacou a gratidão e o…",
-   "image": "https://s2-ge.glbimg.com/Q1bRL7EFtVxCWuEkQoOgc9ZRkA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/G/RAPJQYQSe4WBIglt9xcg/whatsapp-image-2026-07-09-at-17.34.01.jpeg",
-   "link": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2027/01/01/acertado-com-o-gremio-mandaca-se-despede-do-juventude-sempre-tera-minha-gratidao.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:29:52Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "gremio",
-    "juventude"
-   ],
-   "club_labels": {
-    "gremio": "Grêmio",
-    "juventude": "Juventude"
-   }
-  },
-  {
-   "id": "5084e146701ddb1b",
-   "title": "Londrina oficializa a contratação do goleiro Vagner, ex-Operário-PR",
-   "summary": "LEC vence o Náutico e se despede da Série B em Londrina O Londrina oficializou a contratação do goleiro Vagner para a temporada de 2027. Aos 40 anos, o jogador chega em definitivo ao Tubarão após defender o Operário-PR nas últimas duas temporadas. O contrato…",
-   "image": "https://s2-ge.glbimg.com/OMrdAbM9fNKpZ-nEI-zPVNKBGaU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/6/f/J6B4WfSzi2KAmh5CBbCg/ha8zx3bxwaa-0kq.jpg",
-   "link": "https://ge.globo.com/pr/futebol/times/londrina/noticia/2027/01/01/londrina-oficializa-a-contratacao-do-goleiro-vagner-ex-operario-pr.ghtml",
-   "source": "GE (Globo Esporte)",
-   "source_id": "ge",
-   "published_at": "2027-01-01T14:28:23Z",
-   "module": "mercado",
-   "categories": [
-    "mercado"
-   ],
-   "clubs": [
-    "operario-pr",
-    "nautico",
-    "londrina"
-   ],
-   "club_labels": {
-    "operario-pr": "Operário-PR",
-    "nautico": "Náutico",
-    "londrina": "Londrina"
-   }
-  },
-  {
    "id": "43cd8e821f9b4c1f",
    "title": "Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028",
    "summary": "O Santos manterá ativo o contrato do goleiro Diógenes , morto em um acidente de lancha em Búzios (RJ), ativo até 2028, ano em que se encerraria o vínculo do jogador com o clube. A equipe decretou luto oficial de três dias após o corpo do atleta ter sido…",
@@ -2781,44 +2824,6 @@
    ],
    "club_labels": {
     "santos": "Santos"
-   }
-  },
-  {
-   "id": "91951bdd87fbce0c",
-   "title": "Paredes desbanca jogadores do Palmeiras e Messi e é eleito o Rei da América de 2026",
-   "summary": "No último dia do ano, o jornal uruguaio El País anunciou o vencedor do 'Rei da América', premiação dada ao melhor jogador do continente",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1122%2Fr1749390_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/artigo/_/id/17689638/paredes-desbanca-jogadores-do-palmeiras-e-messi-e-e-eleito-o-rei-da-america-de-2026",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:23Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras"
-   }
-  },
-  {
-   "id": "0894dbb2f0233c5a",
-   "title": "Palmeiras põe 6 em time ideal do Rei da América e fica a um de recorde do Botafogo; veja a seleção do ano",
-   "summary": "O Alviverde, campeão da CONMEBOL Libertadores, teve nada menos do que seis jogadores no time de 2026, superando o Boca Juniors, que emplacou quatro atletas",
-   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752853_1296x729_16%2D9.jpg",
-   "link": "https://www.espn.com.br/futebol/palmeiras/artigo/_/id/17690105/palmeiras-poe-6-em-time-ideal-do-rei-da-america-e-fica-a-um-de-recorde-do-botafogo-veja-a-selecao-do-ano",
-   "source": "ESPN Brasil",
-   "source_id": "espn",
-   "published_at": "2026-12-31T17:21:22Z",
-   "module": "ultimas",
-   "categories": [],
-   "clubs": [
-    "palmeiras",
-    "botafogo"
-   ],
-   "club_labels": {
-    "palmeiras": "Palmeiras",
-    "botafogo": "Botafogo"
    }
   },
   {
